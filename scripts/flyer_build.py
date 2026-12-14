@@ -7,8 +7,8 @@ URL = 'https://campusia-uasd.github.io/oraculoenurm/'
 mil = lambda n: f'{n:,}'.replace(',', '.')
 m = json.loads((R / 'temario' / 'temas.json').read_text(encoding='utf-8'))
 d = json.loads((R / 'data' / 'enurm.json').read_text(encoding='utf-8'))
-corto = {'Digestivo y Cirugía general': 'Digestivo y Cirugía', 'Neurología y Neurocirugía': 'Neurología', 'Traumatología y Cirugía ortopédica': 'Traumatología',
-         'Enfermedades infecciosas y Microbiología': 'Infecciosas', 'Ginecología y Obstetricia': 'Ginecología', 'Endocrinología y Nutrición': 'Endocrinología'}
+corto = {'Cirugía digestiva y de la pared abdominal': 'Cirugía digestiva', 'Infecciosas, vacunas y salud pública en Pediatría': 'Infecciosas pediátricas',
+         'Cirugía general, oncológica y endocrina': 'Cirugía general', 'Respiratorio y ORL pediátricos': 'Respiratorio pediátrico'}
 top = sorted(m['asignaturas'], key=lambda a: -a['prevision'])[:6]; mx = top[0]['prevision']
 barras = '\n        '.join(f'<div class="bar"><span>{corto.get(a["nombre"], a["nombre"])}<em>{round(a["prevision"])}</em></span><i style="width:{a["prevision"] / mx * 100:.0f}%"></i></div>' for a in top)
 qr = qrcode.make(URL, image_factory=qrcode.image.svg.SvgPathImage, border=0).to_string().decode()

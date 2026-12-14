@@ -4,3 +4,4 @@ all.js
 node_modules/
 *.png
 !icons/*.png
+!flyer/*.png
