@@ -1,8 +1,8 @@
 /* OráculoENURM · service worker: la app, el banco de preguntas y las imágenes ya vistas funcionan sin conexión.
    index.html y data/*.json: primero la red (para recibir actualizaciones) y, si no hay, la copia guardada.
    Imágenes e iconos: primero la copia guardada. Las llamadas a proveedores de IA nunca se guardan. */
-const CACHE = 'oraculoenurm-v2';
-const BASE = ['./', 'index.html', 'data/enurm.json', 'data/asignaturas.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'oraculoenurm-v3';
+const BASE = ['./', 'index.html', 'data/enurm.json', 'data/asignaturas.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/campusia-uasd.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
