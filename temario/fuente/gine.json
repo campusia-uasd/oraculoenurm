@@ -1,0 +1,1562 @@
+{
+ "asig": "gine",
+ "temas": [
+  {
+   "id": "gine-01",
+   "nombre": "Infecciones de transmisión sexual",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 22 veces.",
+   "guia": [
+    "Sífilis",
+    "Gonorrea",
+    "Infecciones por chlamydia",
+    "Virus del herpes simple",
+    "Cancroide",
+    "Virus del papiloma humano",
+    "Vaginitis",
+    "Virus de inmunodeficiencia humana"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El cuello uterino «en fresa» es típico de la tricomoniasis.",
+     "preguntas": [
+      "2024-054"
+     ],
+     "nota": "El agente es Trichomonas vaginalis; el examen escribió «Tricomona hominis»."
+    },
+    {
+     "texto": "Secreción con olor a pescado tras el coito = vaginosis bacteriana.",
+     "preguntas": [
+      "2025-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis latente de más de un año o de duración desconocida se trata con 3 dosis semanales de penicilina benzatina 2,4 millones UI.",
+     "preguntas": [
+      "2025-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, leucocitosis con neutrofilia y dolor pélvico = enfermedad inflamatoria pélvica.",
+     "preguntas": [
+      "2016-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria gonorrhoeae produce a menudo la inflamación de las trompas en la enfermedad inflamatoria pélvica.",
+     "preguntas": [
+      "2016-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria gonorrhoeae y Chlamydia trachomatis son los agentes más comunes de la enfermedad pélvica inflamatoria.",
+     "preguntas": [
+      "2017-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una secreción blanquecina adherente a la pared vaginal es criterio de vaginosis bacteriana.",
+     "preguntas": [
+      "2017-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Secreción endocervical purulenta amarillo-verdosa = cervicitis.",
+     "preguntas": [
+      "2021-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prurito vulvar con cuello «en fresa» = vaginitis por Trichomonas.",
+     "preguntas": [
+      "2021-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Parches mucosos y condilomas planos perianales = sífilis secundaria.",
+     "preguntas": [
+      "2021-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La penicilina es el tratamiento de elección de la sífilis en el embarazo.",
+     "preguntas": [
+      "2021-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la gestante con clamidia, el examen da eritromicina 500 mg cada 6 horas 7 días.",
+     "preguntas": [
+      "2021-246"
+     ],
+     "nota": "Las guías actuales (CDC 2021) prefieren azitromicina 1 g en dosis única en el embarazo; la eritromicina es alternativa."
+    },
+    {
+     "texto": "Los lactobacilos de la flora vaginal producen peróxido de hidrógeno.",
+     "preguntas": [
+      "2022-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH vaginal normal es menor de 4,5.",
+     "preguntas": [
+      "2022-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Células clave y prueba de KOH positiva = vaginosis bacteriana.",
+     "preguntas": [
+      "2022-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vaginosis bacteriana se trata con metronidazol.",
+     "preguntas": [
+      "2022-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neisseria gonorrhoeae infecta solo el epitelio glandular del endocérvix.",
+     "preguntas": [
+      "2022-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El exantema macular difuso es propio de la sífilis secundaria.",
+     "preguntas": [
+      "2022-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FTA-ABS es una prueba treponémica.",
+     "preguntas": [
+      "2022-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los condilomas en la gestante se tratan con ácido tricloroacético.",
+     "preguntas": [
+      "2022-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido tricloroacético se aplica al 80-90 % una vez por semana.",
+     "preguntas": [
+      "2022-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen da metronidazol oral; el pH mayor de 4,5 sin olor a aminas encaja con tricomoniasis o vaginosis.",
+     "preguntas": [
+      "2023-054"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Úlceras genitales",
+     "puntos": [
+      "Sífilis primaria: chancro indoloro con adenopatía no dolorosa. Secundaria: exantema palmoplantar, condilomas planos. Pruebas no treponémicas (VDRL, RPR) y treponémicas (FTA-ABS, TPPA). Penicilina G benzatina.",
+      "Herpes: vesículas dolorosas agrupadas; aciclovir o valaciclovir.",
+      "Chancroide (Haemophilus ducreyi): úlcera dolorosa con bubón supurado."
+     ]
+    },
+    {
+     "titulo": "Cervicitis y enfermedad pélvica inflamatoria",
+     "puntos": [
+      "Chlamydia trachomatis: la ITS bacteriana más frecuente, a menudo asintomática.",
+      "Gonorrea: Neisseria gonorrhoeae infecta el epitelio glandular del endocérvix.",
+      "Enfermedad pélvica inflamatoria: dolor pélvico, dolor a la movilización cervical y anexial. Riesgo de infertilidad y ectópico. Perihepatitis: Fitz-Hugh-Curtis."
+     ]
+    },
+    {
+     "titulo": "Vaginitis",
+     "puntos": [
+      "pH vaginal normal menor de 4,5; los lactobacilos producen ácido láctico y peróxido de hidrógeno.",
+      "Vaginosis bacteriana: flujo gris maloliente, pH mayor de 4,5, prueba de aminas (KOH) positiva, células clave. Metronidazol.",
+      "Candidiasis: flujo blanco grumoso, prurito, pH normal. Azoles.",
+      "Tricomoniasis: flujo verde-amarillo espumoso, cuello en fresa; metronidazol a la pareja también."
+     ]
+    },
+    {
+     "titulo": "VPH y VIH",
+     "puntos": [
+      "Condilomas acuminados por VPH 6 y 11. Tratamiento: ácido tricloroacético (seguro en el embarazo), crioterapia, imiquimod.",
+      "Cribado de VIH en toda mujer con una ITS."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías CDC 2021 tratan la gonorrea con ceftriaxona 500 mg intramuscular en dosis única y ya no añaden azitromicina; la clamidia, con doxiciclina 7 días.",
+     "fuente": "CDC 2021 · Guías de ITS (resumen AAFP)",
+     "url": "https://www.aafp.org/afp/2022/0500/p553.html",
+     "anio": 2021
+    },
+    {
+     "texto": "Las mismas guías añaden metronidazol al tratamiento habitual de la enfermedad pélvica inflamatoria y tratan la tricomoniasis vaginal 7 días.",
+     "fuente": "CDC 2021 · Actualización de ITS (American Family Physician)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35559639/",
+     "anio": 2021
+    },
+    {
+     "texto": "El CDC recomienda desde 2024 ofrecer doxiciclina 200 mg en las 72 horas siguientes al sexo (doxy-PEP) a hombres que tienen sexo con hombres y mujeres trans con una ITS bacteriana en el último año.",
+     "fuente": "CDC 2024 · Guía de profilaxis posexposición con doxiciclina (MMWR)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38833414/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Femenina de 22 años viene a emergencia con historia de dolor en abdomen bajo que inició 4 días luego de pasar la menstruación, asociado a malestar general, temperatura de 38.5 °C; hemoglobina 12 gr%; leucocitos 18,500/mm, neutrófilos igual a 82% y linfocitos igual a 18%. ¿Cuál de estos es su diagnóstico?",
+     "r": "Enfermedad inflamatoria pélvica"
+    },
+    {
+     "p": "El microorganismo que produce con frecuencia lesión inflamatoria de la mucosa de las trompas de Falopio en la enfermedad inflamatoria pélvica es:",
+     "r": "Neisseria gonorrhoeae"
+    },
+    {
+     "p": "¿ Cuáles son los microorganismos causales más comunes de la enfermedad pélvica inflamatoria?",
+     "r": "Neisseria gonorrhea y Clamidea trachomatis"
+    },
+    {
+     "p": "¿Cuál de las siguientes alternativas es un criterio para establecer el diagnóstico de vaginosis bacteriana?",
+     "r": "Secreción blanquecina adherente a la pared vaginal"
+    },
+    {
+     "p": "Paciente 28 años llega a consulta, en la evaluación el ginecólogo encuentra como hallazgos una secreción endocervical purulenta, color amarillenta - verdosa, referida como pus. ¿Cuál es su diagnóstico clínico?",
+     "r": "Cervicitis"
+    },
+    {
+     "p": "Paciente de 27 años de edad G2P2, llega a consulta refiriendo salida de secreción transvaginal profusa, a la evaluación se observan las secreciones purulentas y muy mal olientes, paciente refiere prurito vulvar, se visualiza un cuello de útero en fresa. ¿Cuál sería su diagnóstico presuntivo según la clínica presentada y su evaluación?",
+     "r": "Vaginitis por Tricomona"
+    },
+    {
+     "p": "Paciente de 25 años, 14 semanas de edad gestacional, presenta exantema macular difuso, lesiones en forma de diana plantares y palmares, alopecia en placa o parches de mucosas. En el perineo y región perianal se evidencian pápulas y nódulos de color carnoso. ¿Cuál es el diagnóstico con mayor probabilidad?",
+     "r": "Sífilis"
+    },
+    {
+     "p": "Tratamiento farmacológico de elección para la sífilis en el embarazo",
+     "r": "Penicilina"
+    },
+    {
+     "p": "Tratamiento farmacológico y esquema para la infección de transmisión sexual causada por la chlamydia trachomatis en pacientes embarazadas",
+     "r": "Eritromicina 500 mg vía oral cuatro veces al día, durante 7 días"
+    },
+    {
+     "p": "Bacterias de la flora vaginal productora de peróxido de hidrógeno",
+     "r": "Lactobacilos"
+    },
+    {
+     "p": "PH normal de la vagina",
+     "r": "Menor de 4,5"
+    },
+    {
+     "p": "Paciente femenina, en edad reproductiva y vida sexual activa, acude a la consulta ginecológica por presentar historia de secreción vaginal grisácea, olor a pescado, particularmente después de las relaciones sexuales. El estudio microscópico de las secreciones vaginales muestra aumento de células clave y de los leucocitos. Prueba de hidróxido de potasio positiva. ¿Cuál es el diagnóstico?",
+     "r": "Vaginosis bacteriana"
+    },
+    {
+     "p": "¿Cuál sería el tratamiento de elección?",
+     "r": "Metronidazol"
+    },
+    {
+     "p": "Respecto a las infecciones del cuello uterino, identifique el agente causal que solo infecta el epitelio glandular (endocérvix)",
+     "r": "Neiseria gonorrhoeae"
+    },
+    {
+     "p": "Identifique la manifestación clínica que corresponde a la sífilis secundaria.",
+     "r": "Exantema macular difuso"
+    },
+    {
+     "p": "¿Cuál de las siguientes corresponde a una prueba treponémica?",
+     "r": "FTA-ABS"
+    },
+    {
+     "p": "Paciente embarazada, primigesta, adolescente, acude a la consulta prenatal por primera vez; a la evaluación clínica y obstétrica se evidencian condiciones generales y físicas estables, así como un curso adecuado del estado de gravidez. Sin embargo, a la inspección de genitales externos se observan verrugas mucocutáneas externas (condilomas acuminados). Se decide tratar dichas lesiones. ¿Cuál es el tratamiento a ser aplicado?",
+     "r": "Acido tricloroacético Luego de seleccionar la opción de tratamiento correcto,"
+    },
+    {
+     "p": "Identifique el esquema de mayor eficacia.",
+     "r": "Solución al 80 a 90% aplicado de forma tópica una vez a la semana"
+    },
+    {
+     "p": "Paciente femenina acude a la consulta por presentar secreción espumosa y fétida, verde amarillento, disuria, prurito y goteo vaginal, pH >4.5, prueba de aminas con KOH ausente. En esta paciente, según la patología sospechada, ¿Cuál sería el tratamiento de elección?",
+     "r": "Metronidazol vía oral"
+    },
+    {
+     "p": "El cuello uterino de color “fresa” se observa cuando la infección es causada por:",
+     "r": "Tricomona hominis"
+    },
+    {
+     "p": "Paciente femenina, 25 años, refiere secreción vaginal con olor a pescado, particularmente luego del coito. Al examen ginecológico se observa secreción vaginal de coloración grisácea, La prueba de KOH resulta positiva. La microscopía de las secreciones vaginales revela aumento de las células clave con leucocitos ausentes. ¿Cuál es el diagnóstico?",
+     "r": "Vaginosis bacteriana"
+    },
+    {
+     "p": "Selecciona el esquema de tratamiento correcto para la sífilis latente de más de un año de duración o de duración desconocida:",
+     "r": "Tres dosis de penicilina benzatínica de 2.4 millones de unidades cada semana por tres semanas"
+    }
+   ]
+  },
+  {
+   "id": "gine-02",
+   "nombre": "Enfermedades benignas del aparato reproductor femenino",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Edad prepuberal",
+    "Edad adolescentes",
+    "Edad reproductiva",
+    "Edad posmenopáusica"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Ascitis con CA-125 elevado en una mujer sugiere cáncer de ovario.",
+     "preguntas": [
+      "2016-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cáncer de ovario es más frecuente hacia los 60 años.",
+     "preguntas": [
+      "2016-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para el sangrado anormal en una mujer en edad fértil, la ecografía transvaginal define la causa probable.",
+     "preguntas": [
+      "2017-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estroma y glándulas endometriales en el miometrio = adenomiosis.",
+     "preguntas": [
+      "2018-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa ovárica grande multilocular con tabiques y más flujo vascular: el examen da quiste de ovario.",
+     "preguntas": [
+      "2022-148"
+     ],
+     "nota": "Una masa multilocular con tabiques y aumento del flujo vascular es sospechosa de malignidad y obliga a descartar neoplasia ovárica."
+    },
+    {
+     "texto": "La arteria ovárica derecha nace de la aorta abdominal.",
+     "preguntas": [
+      "2023-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cáncer de ovario con extensión pélvica = estadio II.",
+     "preguntas": [
+      "2026-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glándulas redondeadas con más glándulas que estroma, sin apiñamiento ni atipia = hiperplasia simple.",
+     "preguntas": [
+      "2026-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por edades",
+     "puntos": [
+      "Prepuberal: vulvovaginitis inespecífica por mala higiene, cuerpos extraños, sinequias de labios menores, liquen escleroso.",
+      "Adolescencia: sangrado uterino anormal por anovulación; masas ováricas funcionales y teratoma maduro.",
+      "Edad reproductiva: quistes funcionales (foliculares y de cuerpo lúteo), endometriomas, miomas, pólipos.",
+      "Posmenopausia: todo sangrado obliga a descartar cáncer de endometrio."
+     ]
+    },
+    {
+     "titulo": "Masas anexiales",
+     "puntos": [
+      "La ecografía transvaginal es la prueba inicial.",
+      "Sospechosas de malignidad: sólidas, multiloculares con tabiques gruesos, papilas, flujo vascular aumentado, ascitis.",
+      "Torsión ovárica: dolor brusco con náuseas; urgencia quirúrgica.",
+      "La arteria ovárica nace directamente de la aorta abdominal."
+     ]
+    },
+    {
+     "titulo": "Endometrio y cáncer de ovario",
+     "puntos": [
+      "Hiperplasia endometrial: sin atipia (simple o compleja) y con atipia, que tiene alto riesgo de cáncer.",
+      "Cáncer de ovario: estadio I limitado al ovario, II extensión pélvica, III peritoneo abdominal o ganglios, IV a distancia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Femenina de 64 años presenta dificultad respiratoria, abdomen distendido, signo de onda líquida presente y antecedentes de tener el marcador CEA 125 elevado. ¿Cuál es su diagnóstico?",
+     "r": "Cancer de ovario"
+    },
+    {
+     "p": "El período de edad más frecuente en que se presenta el cáncer de ovario es alrededor de los:",
+     "r": "60 años"
+    },
+    {
+     "p": "Mujer de 30 años acude a emergencia por presentar sangrado vaginal abundante hace 3 días, tomó anticonceptivo oral de emergencia hace 6 días. FUR fué hace 15 días. Al examen: útero de 7x4x3 cm. Resto del examen normal. ¿Cuál es el examen a solicitar para definir la probable causa del sangrado?",
+     "r": "Ecografía transvaginal"
+    },
+    {
+     "p": "La presencia de estroma y glándulas endometriales dentro del miometrio se considera:",
+     "r": "Adenomiosis"
+    },
+    {
+     "p": "En la sonografía de una paciente femenina que acude a la consulta ginecológica, se reportan formaciones grandes, multiloculados con septos y aumento del flujo vascular en uno de sus ovarios, la sospecha diagnóstica es:",
+     "r": "Quiste de ovario"
+    },
+    {
+     "p": "¿En cuál de las siguientes arterias nace la arteria ovárica derecha?",
+     "r": "Aorta abdominal"
+    },
+    {
+     "p": "Paciente de 60 años a la cual se le ha diagnosticado carcinoma primario de ovario. En función de los criterios de la FIGO (Federación Internacional de Ginecología y Obstetricia), seleccione el estadiaje considerando que las características del cáncer, son las siguientes: crecimiento que afecta uno o ambos ovarios con extensión pélvica.",
+     "r": "Etapa II"
+    },
+    {
+     "p": "la hiperplasia endometrial caracterizada por glándulas dilatadas, con formas redondeadas o ligeramente irregulares, razón glandular-estrómica aumentada, sin apiñamiento glandular ni atipia citológica corresponde a:",
+     "r": "Hiperplasia simple"
+    }
+   ]
+  },
+  {
+   "id": "gine-03",
+   "nombre": "Miomas uterinos (LEIOMIOMAS)",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Orígenes de los miomas uterinos",
+    "Síntomas",
+    "Diagnóstico",
+    "Fecundidad",
+    "Miomas y embarazo",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Tras suspender los análogos de GnRH, la regla vuelve en 4-8 semanas.",
+     "preguntas": [
+      "2021-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embarazo reduce la incidencia y el número de miomas.",
+     "preguntas": [
+      "2021-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nuliparidad se asocia a miomatosis uterina.",
+     "preguntas": [
+      "2022-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Origen y factores",
+     "puntos": [
+      "Tumor benigno del músculo liso uterino, monoclonal, dependiente de estrógenos y progesterona.",
+      "Más frecuentes en mujeres de raza negra, nulíparas y con menarquia precoz u obesidad.",
+      "Submucosos, intramurales y subserosos.",
+      "Degeneración hialina, la más frecuente; roja en el embarazo (dolor)."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Sangrado menstrual abundante (sobre todo los submucosos), dolor, compresión.",
+      "Infertilidad y abortos en los submucosos.",
+      "Ecografía transvaginal; histeroscopia para los submucosos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Asintomáticos: vigilar.",
+      "Médico: AINE, ácido tranexámico, DIU de levonorgestrel, análogos o antagonistas de GnRH (temporales).",
+      "Quirúrgico: miomectomía (si quiere tener hijos) o histerectomía; embolización de arterias uterinas.",
+      "Leiomiosarcoma: raro; sospechar si crece en la posmenopausia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2021 el relugolix oral combinado con estradiol y noretindrona para el sangrado abundante por miomas, con un máximo de 24 meses por la pérdida de masa ósea.",
+     "fuente": "FDA · Ficha técnica de Myfembree",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214846Orig1s000Lbl.pdf",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Luego del tratamiento con agonistas de la gonadoliberina (GnRH-a) en las pacientes que padecen de miomas uterinos, a los fines de disminuir el tamaño del útero y de los miomas. ¿En qué rango de tiempo regresa la menstruación ?",
+     "r": "4-8 semanas"
+    },
+    {
+     "p": "De los siguientes factores de riesgo, identifique el factor relacionado con la disminución de la incidencia y el número de miomas clínicamente aparentes:",
+     "r": "Embarazo"
+    },
+    {
+     "p": "De los siguientes factores, señale el que está asociado a la miomatosis uterina.",
+     "r": "Nuliparidad"
+    }
+   ]
+  },
+  {
+   "id": "gine-04",
+   "nombre": "Dolor pélvico y dismenorrea",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Definiciones",
+    "dolor agudo",
+    "Dolor cíclico: dismenorrea primaria y secundaria",
+    "Endometriosis",
+    "Dolor pélvico crónico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la endometriosis, suprimir la función ovárica reduce el dolor.",
+     "preguntas": [
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhibidores de prostaglandinas para la dismenorrea se toman 1-3 días antes de la regla.",
+     "preguntas": [
+      "2018-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lactancia es un factor protector frente a la endometriosis.",
+     "preguntas": [
+      "2021-157"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dolor pélvico agudo",
+     "puntos": [
+      "Descartar embarazo (ectópico) en toda mujer en edad fértil.",
+      "Causas ginecológicas: torsión ovárica, rotura de quiste, enfermedad pélvica inflamatoria.",
+      "No ginecológicas: apendicitis, cólico renal."
+     ]
+    },
+    {
+     "titulo": "Dismenorrea",
+     "puntos": [
+      "Primaria: sin enfermedad pélvica, por prostaglandinas; empieza con los ciclos ovulatorios. AINE y anticonceptivos.",
+      "Secundaria: por enfermedad (endometriosis, adenomiosis, miomas); empieza más tarde."
+     ]
+    },
+    {
+     "titulo": "Endometriosis",
+     "puntos": [
+      "Tejido endometrial fuera del útero; teoría de la menstruación retrógrada.",
+      "Dismenorrea progresiva, dispareunia profunda, dolor pélvico crónico, infertilidad.",
+      "Endometrioma («quiste de chocolate») en el ovario; nódulos en el fondo de saco.",
+      "Tratamiento: AINE, progestágenos, anticonceptivos; cirugía para dolor o infertilidad."
+     ]
+    },
+    {
+     "titulo": "Dolor pélvico crónico",
+     "puntos": [
+      "Más de 6 meses. Causas múltiples: endometriosis, adherencias, cistitis intersticial, colon irritable, dolor miofascial."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESHRE 2022 de endometriosis deja de considerar la laparoscopia el patrón de referencia: se diagnostica con clínica e imagen, y la laparoscopia queda si la imagen es negativa o falla el tratamiento empírico.",
+     "fuente": "ESHRE 2022 · Guía de endometriosis",
+     "url": "https://www.consultant360.com/eshre-issues-2022-revision-endometriosis-guideline",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "En las pacientes que padecen de dismenorrea primaria con ciclos menstruales regulares, ¿Cuáles son los días, previos a la menstruación, recomendados para tomarse los inhibidores de la síntesis de prostaglandinas como tratamiento sintomático?",
+     "r": "1-3 días"
+    },
+    {
+     "p": "De los siguientes factores para la endometriosis, identifique el factor considerado como protector:",
+     "r": "La lactancia"
+    },
+    {
+     "p": "Escoja la respuesta correcta con relación a la endometriosis:",
+     "r": "La supresión de la función ovárica reduce el dolor asociado a endometriosis"
+    }
+   ]
+  },
+  {
+   "id": "gine-05",
+   "nombre": "Enfermedad intraepitelial del cuello uterino, la vagina y la vulva",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Neoplasia cervical intraepitelial",
+    "Neoplasia vaginal intraepitelial",
+    "Enfermedad intraepitelial de la vulva"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El VPH 16 es el más común en el cáncer invasivo de cuello uterino.",
+     "preguntas": [
+      "2025-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un Papanicolau previo NIC 2, se indican colposcopia, biopsia y legrado.",
+     "preguntas": [
+      "2016-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los VPH 16 y 18 son los más relacionados con el cáncer invasivo de cuello uterino.",
+     "preguntas": [
+      "2016-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una citología ASC-US en la gestante lleva, según el examen, a colposcopia y biopsia.",
+     "preguntas": [
+      "2017-050"
+     ],
+     "nota": "En embarazadas con ASC-US las guías permiten repetir la citología o hacer prueba de VPH y aplazar la colposcopia; la biopsia se reserva para lesiones sospechosas."
+    },
+    {
+     "texto": "Una lesión intraepitelial de alto grado obliga a colposcopia y biopsia.",
+     "preguntas": [
+      "2017-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VPH 16 es el que más se asocia a cáncer cervical invasor y CIN 2-3.",
+     "preguntas": [
+      "2021-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vacunas del VPH bivalente y tetravalente tienen eficacia cercana al 100 % con 3 dosis frente a los tipos vacunales.",
+     "preguntas": [
+      "2022-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NIC II-III es la lesión cervical de alto riesgo de malignidad.",
+     "preguntas": [
+      "2022-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coilocitosis se asocia al virus del papiloma humano.",
+     "preguntas": [
+      "2023-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VPH se asocia al cáncer de cérvix.",
+     "preguntas": [
+      "2026-060"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neoplasia cervical intraepitelial",
+     "puntos": [
+      "Causada por el VPH de alto riesgo (16 y 18 causan cerca del 70 % de los cánceres).",
+      "Zona de transformación: unión escamocolumnar, donde aparecen las lesiones.",
+      "Coilocitos: marca citológica de la infección por VPH.",
+      "Terminología: LSIL (NIC 1) y HSIL (NIC 2-3). NIC 2-3 es la lesión de alto riesgo.",
+      "NIC 1 suele regresar: vigilancia. NIC 2-3: escisión con asa (LEEP) o conización."
+     ]
+    },
+    {
+     "titulo": "Cribado",
+     "puntos": [
+      "Citología (Papanicolaou), prueba de VPH o ambas.",
+      "Resultado anómalo: colposcopia con biopsia.",
+      "Inspección visual con ácido acético en lugares con pocos recursos."
+     ]
+    },
+    {
+     "titulo": "Vagina y vulva",
+     "puntos": [
+      "Neoplasia intraepitelial vaginal (VaIN): rara, asociada al VPH, a menudo con lesión cervical.",
+      "Vulva: lesión intraepitelial de alto grado (asociada al VPH) y VIN diferenciada (asociada al liquen escleroso)."
+     ]
+    },
+    {
+     "titulo": "Prevención",
+     "puntos": [
+      "Vacuna del VPH antes del inicio de las relaciones sexuales."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS prefiere la prueba de ADN del VPH como cribado primario, desde los 30 años cada 5-10 años (desde los 25 en mujeres con VIH), y acepta la autotoma.",
+     "fuente": "OMS 2021 · Guía de cribado y tratamiento de lesiones precancerosas de cuello uterino",
+     "url": "https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer",
+     "anio": 2021
+    },
+    {
+     "texto": "La OMS acepta desde 2022 una sola dosis de la vacuna del VPH en niñas de 9 a 14 años y en mujeres de hasta 20, con eficacia comparable a dos dosis.",
+     "fuente": "OMS 2022 · Documento de posición sobre la vacuna del VPH",
+     "url": "https://www.who.int/news/item/20-12-2022-WHO-updates-recommendations-on-hpv-vaccination-schedule",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Procedimiento de elección para la detección temprana de cancer de cuello uterino en una femenina de 25 años de edad G3 P3 con hallazgos de cervicitis crónica y un Papanicolau anterior NIC 2:",
+     "r": "Colposcopía, biopsia y legrado"
+    },
+    {
+     "p": "De los subtipos de alto riesgo del virus del papiloma humano, ¿cuáles de estos estan más relacionados con el cáncer invasivo del cuello uterino?",
+     "r": "16 y"
+    },
+    {
+     "p": "Mujer de 29 años, con 10 semanas de embarazo por FUR, G: 2, P: 1. Citología de cuello uterino reporta: células escamosas atípicas de significado incierto. ¿Cuál es la conducta a seguir?",
+     "r": "Colposcopia y biopsia"
+    },
+    {
+     "p": "¿En cuál de las siguientes alternativas se debe solicitar colposcopia y biopsia?",
+     "r": "Lesión intraepitelial de alto grado"
+    },
+    {
+     "p": "Identifique la cepa de VPH que con mayor frecuencia se asocia a cáncer invasor cervical uterino, CIN 2 y CIN 3:",
+     "r": "Cepa"
+    },
+    {
+     "p": "Eficacia de las vacunas contra el virus del papiloma humano, bivalente y tetravalente, cuando se administran bajo esquema de tres dosis.",
+     "r": "100%"
+    },
+    {
+     "p": "La lesión sinónimo de alto riesgo de malignidad del cervix es:",
+     "r": "NIC II-III"
+    },
+    {
+     "p": "¿Cuál de los siguientes agentes microbiológicos se asocia la coilocitosis?",
+     "r": "Virus del papiloma humano"
+    },
+    {
+     "p": "De los siguientes virus del VPH (Virus del Papiloma Humano) de alto riesgo, selecciona el más común encontrado en el cáncer invasivo del cuello uterino, neoplasia cervical intraepitelial 2 y 3 (NIC 2, NIC 3).",
+     "r": "16"
+    },
+    {
+     "p": "¿Qué microorganismo está más frecuentemente asociado al cáncer de cérvix?",
+     "r": "Virus del papiloma humano (VPH)"
+    }
+   ]
+  },
+  {
+   "id": "gine-06",
+   "nombre": "Enfermedad benigna de la mama",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Detección",
+    "Estudio de tejido mamario: histología y citología",
+    "Trastornos benignos de la mama",
+    "Situaciones mamarias que requieren estudio"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El fibroadenoma es el tumor benigno más común de la mama.",
+     "preguntas": [
+      "2016-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quistes mamarios se diagnostican sobre todo entre los 25 y 40 años.",
+     "preguntas": [
+      "2017-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la mama completa su desarrollo después del primer hijo.",
+     "preguntas": [
+      "2017-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Forma lisa y redondeada en la ecografía caracteriza el quiste mamario simple.",
+     "preguntas": [
+      "2021-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fibroadenoma es el tumor benigno de mama más frecuente.",
+     "preguntas": [
+      "2022-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estudio",
+     "puntos": [
+      "Exploración clínica, ecografía (menores de 30-35 años) y mamografía.",
+      "Clasificación BI-RADS para la imagen.",
+      "Biopsia con aguja gruesa para las lesiones sólidas sospechosas."
+     ]
+    },
+    {
+     "titulo": "Trastornos benignos",
+     "puntos": [
+      "Fibroadenoma: el tumor benigno más frecuente en mujeres jóvenes; móvil, elástico, indoloro.",
+      "Cambios fibroquísticos: dolor cíclico y nodularidad.",
+      "Papiloma intraductal: la causa más frecuente de secreción sanguinolenta por el pezón.",
+      "Tumor filodes: crece rápido; se extirpa con márgenes.",
+      "Galactorrea: descartar prolactinoma, hipotiroidismo y fármacos."
+     ]
+    },
+    {
+     "titulo": "Riesgo",
+     "puntos": [
+      "Lesiones proliferativas con atipia (hiperplasia ductal o lobulillar atípica) y carcinoma lobulillar in situ aumentan el riesgo de cáncer."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF considera insuficiente la evidencia para recomendar a favor o en contra de añadir ecografía o resonancia en mujeres con mamas densas y mamografía normal.",
+     "fuente": "USPSTF 2024 · Cribado de cáncer de mama",
+     "url": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El tumor benigno más común de la mama es:",
+     "r": "Fibroadenoma"
+    },
+    {
+     "p": "¿ Durante cuál periodos de edad los quistes mamarios son diagnosticados con mayor frecuencia?",
+     "r": "25-40 años"
+    },
+    {
+     "p": "¿ Cuándo alcanzan las mamas su desarrollo completo?",
+     "r": "Después del primer hijo"
+    },
+    {
+     "p": "Uno de los hallazgos ecográficos que contribuye a caracterizar y confirmar un quiste simple de mama es:",
+     "r": "Forma lisa y redondeada"
+    },
+    {
+     "p": "Tumor de mama, benigno, de mayor frecuencia.",
+     "r": "Fibroadenoma"
+    }
+   ]
+  },
+  {
+   "id": "gine-07",
+   "nombre": "Trastornos de las vías urinarias inferiores",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Fisiología de la misión",
+    "Incontinencia urinaria",
+    "Trastornos de la micción y síndromes dolorosos vesicales"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El rectocele es la protrusión del recto hacia la vagina.",
+     "preguntas": [
+      "2022-155"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiología de la micción",
+     "puntos": [
+      "Llenado: simpático (relaja el detrusor, contrae el cuello vesical). Vaciado: parasimpático (contrae el detrusor).",
+      "Esfínter externo voluntario (nervio pudendo)."
+     ]
+    },
+    {
+     "titulo": "Incontinencia",
+     "puntos": [
+      "De esfuerzo: al toser o reír, por debilidad del suelo pélvico o hipermovilidad uretral. Ejercicios de Kegel y cirugía (bandas suburetrales).",
+      "De urgencia (vejiga hiperactiva): por contracciones del detrusor. Antimuscarínicos o mirabegrón.",
+      "Mixta, por rebosamiento y funcional."
+     ]
+    },
+    {
+     "titulo": "Prolapsos y dolor vesical",
+     "puntos": [
+      "Cistocele: vejiga hacia la vagina. Rectocele: recto hacia la vagina. Enterocele, prolapso uterino.",
+      "Cistitis intersticial (síndrome de dolor vesical): dolor con el llenado sin infección."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Protrusión del recto hacia la luz vaginal, secundario a debilidad de la pared muscular del recto y del tejido musculo conectivo paravaginal.",
+     "r": "Retócele"
+    }
+   ]
+  },
+  {
+   "id": "gine-08",
+   "nombre": "Pubertad",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Desarrollo puberal normal",
+    "Alteraciones del desarrollo puberal",
+    "Genitales ambiguos al nacer"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La vulva son las estructuras externas desde el pubis hasta el periné.",
+     "preguntas": [
+      "2017-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La FSH predomina en la fase folicular.",
+     "preguntas": [
+      "2017-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estradiol regenera el endometrio tras la menstruación.",
+     "preguntas": [
+      "2018-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pico de LH ocurre 10-12 horas antes de la ovulación.",
+     "preguntas": [
+      "2018-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pérdida media de sangre por regla es de unos 35 ml.",
+     "preguntas": [
+      "2021-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La menstruación de las adolescentes dura de media 4,7 días.",
+     "preguntas": [
+      "2022-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo normal en adolescentes dura 21-45 días.",
+     "preguntas": [
+      "2022-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin tejido mamario palpable y areola menor de 2 cm = estadio de Tanner 1.",
+     "preguntas": [
+      "2022-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La menstruación se produce por la caída de progesterona y estrógenos.",
+     "preguntas": [
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disgenesia gonadal causa amenorrea primaria.",
+     "preguntas": [
+      "2023-044"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pubertad normal",
+     "puntos": [
+      "En niñas, la primera señal es la telarquia (botón mamario), hacia los 8-13 años; luego pubarquia, estirón y menarquia (unos 2-3 años después de la telarquia).",
+      "Estadios de Tanner: 1 prepuberal (sin tejido mamario, areola menor de 2 cm) a 5 adulto.",
+      "Ciclos normales en adolescentes: 21-45 días; sangrado de unos 2-7 días."
+     ]
+    },
+    {
+     "titulo": "Alteraciones",
+     "puntos": [
+      "Pubertad precoz: antes de los 8 años en niñas. Central (por GnRH, a menudo idiopática en niñas) o periférica.",
+      "Pubertad retrasada: sin telarquia a los 13 años. Causas: retraso constitucional, hipogonadismo (Turner, Kallmann).",
+      "Telarquia o pubarquia prematuras aisladas: benignas."
+     ]
+    },
+    {
+     "titulo": "Genitales ambiguos",
+     "puntos": [
+      "Causa más frecuente en un cariotipo 46,XX: hiperplasia suprarrenal congénita por déficit de 21-hidroxilasa (virilización, pérdida salina).",
+      "Urgencia: descartar crisis suprarrenal; no asignar sexo hasta completar el estudio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿ Qué nombre reciben todas las estructuras visibles externamente desde el borde inferior del pubis hasta el periné?",
+     "r": "Vulva"
+    },
+    {
+     "p": "¿ Cuál es la hormona predominante en la fase folicular del ciclo ovárico?",
+     "r": "Hormona estimulante de los folículos"
+    },
+    {
+     "p": "¿Cuál factor tiene mayor importancia para la regeneración del endometrio luego de la menstruación:",
+     "r": "Estradiol"
+    },
+    {
+     "p": "El pico de secreción máxima de la hormona luteinizante (LH) respecto a la ovulación, se produce:",
+     "r": "10-12 horas antes de la ovulación"
+    },
+    {
+     "p": "La media de la pérdida de sangre menstrual por ciclo en la mujer en edad reproductiva es:",
+     "r": "35 ml"
+    },
+    {
+     "p": "Duración media de la menstruación en las adolescentes",
+     "r": "4,7 días"
+    },
+    {
+     "p": "Frecuencia del ciclo menstrual normal en las adolescentes",
+     "r": "21-45 días"
+    },
+    {
+     "p": "De acuerdo a la clasificación de Tanner respecto al desarrollo mamario en prepúber del sexo femenino, identifique el estadio caracterizado por ausencia de palpación del tejido mamario, con la areola menor de 2 cm de diámetro, y los pezones pueden estar invertidos, planos o elevados.",
+     "r": "Tanner"
+    },
+    {
+     "p": "El proceso conocido como menstruación o descamación de la decidua funcional del endometrio es consecuencia de:",
+     "r": "Disminución de progesterona y estrógenos"
+    },
+    {
+     "p": "De las siguientes causas de amenorrea, señale la que corresponda a una amenorrea primaria:",
+     "r": "Disgenesia gonadal"
+    }
+   ]
+  },
+  {
+   "id": "gine-09",
+   "nombre": "Amenorrea",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Amenorrea sin caracteres sexuales secundarios",
+    "Amenorrea con caracteres sexuales secundarios y alteraciones en la anatomía pélvica",
+    "Amenorrea con caracteres sexuales secundarios y anatomía pélvica normal"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Anovulación con ovarios grandes y muchos folículos periféricos = síndrome de ovario poliquístico.",
+     "preguntas": [
+      "2016-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenorrea primaria: sin regla a los 13 años sin caracteres sexuales secundarios (o a los 15 con ellos).",
+     "preguntas": [
+      "2021-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anovulación con ovarios grandes y folículos periféricos = síndrome de ovario poliquístico.",
+     "preguntas": [
+      "2022-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de la libido no corresponde a un prolactinoma.",
+     "preguntas": [
+      "2023-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SOP es la causa más frecuente de hiperandrogenismo, hirsutismo y esterilidad anovulatoria.",
+     "preguntas": [
+      "2023-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anovulación es un criterio mayor del SOP.",
+     "preguntas": [
+      "2026-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Amenorrea primaria",
+     "puntos": [
+      "Sin menarquia a los 15 años con caracteres sexuales, o a los 13 sin ellos.",
+      "Sin desarrollo mamario: disgenesia gonadal (Turner 45,X) o hipogonadismo hipogonadotropo.",
+      "Con mamas y anomalía anatómica: agenesia mülleriana (Mayer-Rokitansky), himen imperforado, insensibilidad a andrógenos (46,XY)."
+     ]
+    },
+    {
+     "titulo": "Amenorrea secundaria",
+     "puntos": [
+      "Primero descartar embarazo.",
+      "Causas: síndrome de ovario poliquístico, hipotalámica (estrés, ejercicio, bajo peso), hiperprolactinemia, hipotiroidismo, insuficiencia ovárica prematura, síndrome de Asherman.",
+      "Prolactinoma: galactorrea, amenorrea, cefalea; cabergolina.",
+      "Síndrome de Sheehan tras hemorragia posparto."
+     ]
+    },
+    {
+     "titulo": "Síndrome de ovario poliquístico",
+     "puntos": [
+      "La causa más frecuente de hiperandrogenismo e infertilidad anovulatoria.",
+      "Criterios de Rotterdam: 2 de 3 (disfunción ovulatoria, hiperandrogenismo, ovarios poliquísticos).",
+      "Asocia resistencia a la insulina, obesidad y riesgo de diabetes y cáncer de endometrio.",
+      "Tratamiento: estilo de vida, anticonceptivos, metformina; letrozol para inducir la ovulación."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía internacional de 2023 del síndrome de ovario poliquístico admite la hormona antimülleriana (AMH) como alternativa a la ecografía para definir los ovarios poliquísticos en adultas.",
+     "fuente": "Guía internacional 2023 de SOP (revisión en Thieme)",
+     "url": "https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0044-1786731?lang=en",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Mujer de 18 años que consulta por oligomenorrea primaria. Presenta un desarrollo femenino normal. Los niveles de andrógenos estan elevados. En la exploración se aprecia hirsutismo y obesidad y esterilidad anovulatoria. En la sonografía se encuentran ovarios aumentados de volumen con numerosos folículos periféricos. El diagnóstico a considerar es:",
+     "r": "Síndrome de ovario poliquístico"
+    },
+    {
+     "p": "De los siguientes argumentos, seleccione el que mejor define a la amenorrea primaria",
+     "r": "Ausencia de menstruación a los 13 años en ausencia de desarrollo visible de caracteres sexuales secundarios"
+    },
+    {
+     "p": "Mujer de 18 años, consulta por oligomenorrea primaria. Presenta un desarrollo femenino normal. Los niveles de andrógenos están elevados. En la exploración se aprecia hirsutismo y obesidad y esterilidad anovulatoria. En la sonografía se observan ovarios aumentados de volumen con numerosos folículos periféricos. ¿Cuál es el diagnóstico a considerar?",
+     "r": "Síndrome de ovario poliquístico"
+    },
+    {
+     "p": "¿Cuál de las siguientes manifestaciones clínicas, no corresponderían con la presencia de una prolactinoma?",
+     "r": "Aumento de libido"
+    },
+    {
+     "p": "Escoja la respuesta correcta en relación con el síndrome del ovario poliquístico (SOP):",
+     "r": "Es la causa más frecuente de hiperandrogenismo, hirsutismo y esterilidad anovulatoria"
+    },
+    {
+     "p": "Paciente femenina de 27 años, acude a consulta por deseos de fertilidad y es diagnosticada con síndrome de ovario poliquísticos (SOP), para hacer este diagnóstico se tomaron en consideración los siguientes criterios. ¿Cuál de estos es un criterio mayor?",
+     "r": "Anovulación"
+    }
+   ]
+  },
+  {
+   "id": "gine-10",
+   "nombre": "Menopausia",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Aspecto de la salud tras la menopausia",
+    "Uso del tratamiento hormonal",
+    "Disfunción sexual"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La FSH es la hormona más elevada en la posmenopausia.",
+     "preguntas": [
+      "2024-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad hepática activa contraindica la terapia hormonal de reemplazo.",
+     "preguntas": [
+      "2017-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenorrea de 2 meses con beta-hCG negativa en la edad típica = premenopausia.",
+     "preguntas": [
+      "2017-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En mujeres sanas con sofocos se usan estrógenos con dosis bajas de progestágeno (si tienen útero).",
+     "preguntas": [
+      "2021-047"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "Última regla tras 12 meses de amenorrea; edad media hacia los 50-51 años.",
+      "FSH alta y estradiol bajo.",
+      "Insuficiencia ovárica prematura: antes de los 40 años."
+     ]
+    },
+    {
+     "titulo": "Consecuencias",
+     "puntos": [
+      "Síntomas vasomotores (sofocos), insomnio, cambios de humor.",
+      "Síndrome genitourinario: sequedad, dispareunia, infecciones urinarias.",
+      "Osteoporosis y aumento del riesgo cardiovascular."
+     ]
+    },
+    {
+     "titulo": "Tratamiento hormonal",
+     "puntos": [
+      "El tratamiento más eficaz de los sofocos.",
+      "Con útero: estrógeno más progestágeno (protege el endometrio). Sin útero: estrógeno solo.",
+      "Mejor beneficio en menores de 60 años o en los 10 años siguientes a la menopausia.",
+      "Contraindicado: cáncer de mama, trombosis, enfermedad hepática activa, sangrado no estudiado.",
+      "Estrógenos vaginales para el síndrome genitourinario."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA retiró en noviembre de 2025 las advertencias en recuadro de riesgo cardiovascular, cáncer de mama y demencia de los fármacos de terapia hormonal de la menopausia.",
+     "fuente": "FDA · Cambios en el etiquetado de la terapia hormonal de la menopausia",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products",
+     "anio": 2025
+    },
+    {
+     "texto": "Se mantiene la advertencia de que la mujer con útero debe recibir estrógeno con progestágeno por el riesgo de cáncer de endometrio.",
+     "fuente": "AP · Cobertura de la decisión de la FDA",
+     "url": "https://abc13.com/post/fda-removes-long-standing-warning-hrt-hormone-replacement-therapy-based-menopause-drugs/18139846/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes patologías es contraindicación absoluta para el uso de la terapia de reemplazo hormonal?",
+     "r": "Enfermedades hepáticas activas"
+    },
+    {
+     "p": "Mujer de 42 años, casada sin hijos; acude a consulta por presentar desde hace 5 meses irregularidad en su ciclo menstrual, sofocos, sudoración nocturna y cambios de carácter. Su fecha de última menstruación fué hace 2 meses, no usa métodos anticonceptivos. La subunidad beta de la HGC: reporta negativo. ¿Cuál es el diagnóstico probable?",
+     "r": "Premenopausia"
+    },
+    {
+     "p": "El criterio correcto en el tratamiento hormonal tras la menopausia, sobre todo en mujeres sanas con sofocos es:",
+     "r": "Estrógenos y dosis bajas de progesterona"
+    },
+    {
+     "p": "La hormona que se encuentra más elevada en la postmenopausia es:",
+     "r": "FSH"
+    }
+   ]
+  },
+  {
+   "id": "gine-11",
+   "nombre": "Cáncer de cuello uterino y de vagina",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Cáncer de cuello uterino",
+    "Carcinoma de vagina"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las múltiples parejas sexuales son factor de riesgo de cáncer de cérvix.",
+     "preguntas": [
+      "2017-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma estrictamente confinado al cuello uterino es el estadio I de la FIGO.",
+     "preguntas": [
+      "2021-048"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cáncer de cuello uterino",
+     "puntos": [
+      "Causado por el VPH de alto riesgo; el carcinoma epidermoide es el más frecuente.",
+      "Factores: inicio sexual precoz, múltiples parejas, tabaco, VIH e inmunodepresión.",
+      "Clínica: sangrado poscoital, flujo, dolor en fases avanzadas.",
+      "Estadificación FIGO (2018) con imagen y patología.",
+      "Precoz: cirugía (conización o histerectomía radical). Localmente avanzado: quimiorradioterapia con cisplatino y braquiterapia.",
+      "Causa de muerte frecuente en estadios avanzados: uremia por obstrucción ureteral."
+     ]
+    },
+    {
+     "titulo": "Carcinoma de vagina",
+     "puntos": [
+      "Raro; casi siempre metastásico de otros órganos.",
+      "Primario: epidermoide, asociado al VPH.",
+      "Adenocarcinoma de células claras: asociado a la exposición intrauterina al dietilestilbestrol."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2024 añadir pembrolizumab a la quimiorradioterapia en el cáncer de cuello uterino de estadio FIGO 2014 III-IVA, según el ensayo KEYNOTE-A18.",
+     "fuente": "FDA 2024 · Pembrolizumab con quimiorradioterapia",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-chemoradiotherapy-figo-2014-stage-iii-iva-cervical-cancer",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes alternativas constituye un factor de riesgo para cáncer de cérvix?",
+     "r": "Promiscuidad sexual"
+    },
+    {
+     "p": "El carcinoma cervical estrictamente confinado al cuello uterino según la clasificación de la Federación Internacional de Ginecología y Obstetricia (FIGO) corresponde al estadio:",
+     "r": "Estadio I"
+    }
+   ]
+  },
+  {
+   "id": "gine-12",
+   "nombre": "Cáncer de mama",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Factores predisponentes",
+    "Diagnóstico",
+    "Anatomía patológica y evolución natural",
+    "Cáncer de mama especiales",
+    "Cáncer de mama en el embarazo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El antecedente familiar de cáncer de mama aumenta el riesgo.",
+     "preguntas": [
+      "2025-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cáncer de mama es más frecuente en el cuadrante superior externo.",
+     "preguntas": [
+      "2021-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores de riesgo",
+     "puntos": [
+      "Edad, antecedentes familiares, mutaciones BRCA1 y BRCA2, menarquia precoz, menopausia tardía, nuliparidad o primer hijo tardío, obesidad posmenopáusica, alcohol, radiación torácica.",
+      "Lesiones de riesgo: hiperplasia atípica, carcinoma lobulillar in situ."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Masa dura, irregular, fija; retracción del pezón, piel de naranja, adenopatías axilares.",
+      "Mamografía y ecografía; biopsia con aguja gruesa.",
+      "Subtipos: luminal (receptores hormonales), HER2 positivo y triple negativo."
+     ]
+    },
+    {
+     "titulo": "Anatomía patológica y tratamiento",
+     "puntos": [
+      "El carcinoma ductal infiltrante es el más frecuente.",
+      "Cirugía conservadora más radioterapia, o mastectomía. Biopsia de ganglio centinela con axila clínicamente negativa.",
+      "Hormonoterapia (tamoxifeno, inhibidores de aromatasa), anti-HER2 (trastuzumab) y quimioterapia según el subtipo."
+     ]
+    },
+    {
+     "titulo": "Formas especiales",
+     "puntos": [
+      "Carcinoma inflamatorio: piel de naranja difusa y eritema; mal pronóstico.",
+      "Enfermedad de Paget del pezón: lesión eccematosa con carcinoma subyacente.",
+      "Cáncer de mama en el embarazo: se puede operar y dar quimioterapia desde el 2.º trimestre; no radioterapia ni hormonoterapia ni trastuzumab durante el embarazo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF recomienda desde 2024 mamografía cada dos años a todas las mujeres de 40 a 74 años (antes, la decisión entre 40 y 49 era individual).",
+     "fuente": "USPSTF 2024 · Cribado de cáncer de mama",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening1",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Localización más frecuente del cáncer de mama:",
+     "r": "Cuadrante superior externo"
+    },
+    {
+     "p": "Escoja la respuesta correcta en relación con el cáncer de mama:",
+     "r": "El antecedente familiar de cáncer de mama aumenta el riesgo de padecer la enfermedad"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-042": "gine-02",
+  "2016-043": "gine-05",
+  "2016-044": "gine-01",
+  "2016-050": "gine-05",
+  "2016-051": "gine-06",
+  "2016-052": "gine-09",
+  "2016-059": "gine-01",
+  "2016-060": "gine-02",
+  "2017-041": "gine-08",
+  "2017-042": "gine-01",
+  "2017-043": "gine-06",
+  "2017-044": "gine-06",
+  "2017-045": "gine-08",
+  "2017-049": "gine-02",
+  "2017-050": "gine-05",
+  "2017-051": "gine-10",
+  "2017-054": "gine-10",
+  "2017-055": "gine-11",
+  "2017-058": "gine-01",
+  "2017-059": "gine-05",
+  "2018-044": "gine-04",
+  "2018-045": "gine-02",
+  "2018-049": "gine-08",
+  "2018-050": "gine-08",
+  "2021-041": "gine-01",
+  "2021-042": "gine-05",
+  "2021-043": "gine-06",
+  "2021-045": "gine-09",
+  "2021-046": "gine-03",
+  "2021-047": "gine-10",
+  "2021-048": "gine-11",
+  "2021-050": "gine-08",
+  "2021-051": "gine-12",
+  "2021-143": "gine-01",
+  "2021-155": "gine-01",
+  "2021-156": "gine-01",
+  "2021-157": "gine-04",
+  "2021-160": "gine-03",
+  "2021-246": "gine-01",
+  "2022-145": "gine-06",
+  "2022-146": "gine-08",
+  "2022-147": "gine-08",
+  "2022-148": "gine-02",
+  "2022-149": "gine-03",
+  "2022-150": "gine-01",
+  "2022-151": "gine-01",
+  "2022-152": "gine-01",
+  "2022-153": "gine-01",
+  "2022-154": "gine-05",
+  "2022-155": "gine-07",
+  "2022-156": "gine-08",
+  "2022-157": "gine-01",
+  "2022-158": "gine-09",
+  "2022-250": "gine-01",
+  "2022-251": "gine-01",
+  "2022-254": "gine-01",
+  "2022-255": "gine-01",
+  "2022-259": "gine-05",
+  "2023-041": "gine-08",
+  "2023-044": "gine-08",
+  "2023-045": "gine-02",
+  "2023-047": "gine-05",
+  "2023-051": "gine-09",
+  "2023-054": "gine-01",
+  "2023-056": "gine-09",
+  "2024-054": "gine-01",
+  "2024-055": "gine-10",
+  "2025-041": "gine-12",
+  "2025-045": "gine-01",
+  "2025-046": "gine-01",
+  "2025-049": "gine-05",
+  "2025-054": "gine-04",
+  "2026-042": "gine-02",
+  "2026-043": "gine-02",
+  "2026-051": "gine-09",
+  "2026-060": "gine-05"
+ }
+}

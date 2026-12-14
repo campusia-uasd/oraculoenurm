@@ -1,0 +1,466 @@
+{
+ "asig": "digestivo",
+ "temas": [
+  {
+   "id": "digestivo-01",
+   "nombre": "Enfermedades gastrointestinales",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 20 veces.",
+   "guia": [
+    "Hemorragia digestiva alta y baja",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La hipocalcemia aparece en un 25 % de las pancreatitis agudas.",
+     "preguntas": [
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el whisky es la bebida alcohólica más asociada al carcinoma epidermoide de esófago.",
+     "preguntas": [
+      "2024-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago de Barrett es la metaplasia cilíndrica del esófago distal por reflujo.",
+     "preguntas": [
+      "2024-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Somnolencia y confusión en un cirrótico sugieren encefalopatía hepática.",
+     "preguntas": [
+      "2024-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hepatitis viral aguda es la necroinflamación hepática tras un periodo de incubación.",
+     "preguntas": [
+      "2025-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor abdominal tras alcohol con amilasa y lipasa altas = pancreatitis aguda.",
+     "preguntas": [
+      "2016-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bilirrubina no conjugada es la indirecta: insoluble en agua y unida a la albúmina.",
+     "preguntas": [
+      "2017-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estreñimiento y diarrea alternantes de años, sin sangre ni anemia = síndrome del intestino irritable.",
+     "preguntas": [
+      "2018-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cambios del hábito intestinal con dolor, sin alteraciones estructurales = síndrome del colon irritable.",
+     "preguntas": [
+      "2021-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirrosis es la hepatopatía crónica más frecuente, según el examen.",
+     "preguntas": [
+      "2021-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atresia esofágica es la anomalía esofágica congénita más común (1 de cada 5000 nacidos).",
+     "preguntas": [
+      "2022-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipocalcemia aparece en un 25 % de las pancreatitis agudas.",
+     "preguntas": [
+      "2022-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desgarro en la unión esofagogástrica tras vómitos = Mallory-Weiss.",
+     "preguntas": [
+      "2022-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor cólico, vómitos, distensión y ausencia de gases y heces = obstrucción intestinal.",
+     "preguntas": [
+      "2022-279"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago de Barrett se relaciona con el adenocarcinoma.",
+     "preguntas": [
+      "2023-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En adultos jóvenes la hemorragia baja se debe sobre todo a hemorroides y fisuras.",
+     "preguntas": [
+      "2023-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En mayores de 70 años la hemorragia de colon se debe a divertículos y ectasias vasculares.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coledocolitiasis es la causa más frecuente de ictericia obstructiva.",
+     "preguntas": [
+      "2023-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de enfermedad de Wilson, lo primero es medir la ceruloplasmina.",
+     "preguntas": [
+      "2023-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ictericia es un hallazgo característico de la cirrosis, según el examen.",
+     "preguntas": [
+      "2026-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esófago",
+     "puntos": [
+      "Reflujo gastroesofágico: pirosis y regurgitación; inhibidores de la bomba de protones.",
+      "Esófago de Barrett: metaplasia intestinal (cilíndrica) del esófago distal por reflujo; riesgo de adenocarcinoma.",
+      "Carcinoma epidermoide: tabaco y alcohol. Adenocarcinoma: reflujo, Barrett, obesidad.",
+      "Mallory-Weiss: desgarro de la unión esofagogástrica tras vómitos.",
+      "Atresia esofágica: la anomalía congénita esofágica más frecuente."
+     ]
+    },
+    {
+     "titulo": "Hígado",
+     "puntos": [
+      "Bilirrubina indirecta (no conjugada): insoluble, unida a albúmina. Directa (conjugada): hidrosoluble, sale en orina.",
+      "Cirrosis: ictericia, ascitis, varices, encefalopatía (somnolencia, confusión, asterixis). Tratar la encefalopatía con lactulosa y rifaximina.",
+      "Hepatitis viral aguda: necroinflamación tras incubación; transaminasas muy altas.",
+      "Wilson: ceruloplasmina baja, anillo de Kayser-Fleischer."
+     ]
+    },
+    {
+     "titulo": "Páncreas y vía biliar",
+     "puntos": [
+      "Pancreatitis aguda: dolor en cinturón, amilasa y lipasa más de 3 veces lo normal. Causas: litiasis biliar y alcohol. Hipocalcemia en un cuarto de los casos.",
+      "Coledocolitiasis: la causa más frecuente de ictericia obstructiva."
+     ]
+    },
+    {
+     "titulo": "Intestino",
+     "puntos": [
+      "Síndrome del intestino irritable: dolor con cambio del hábito, sin alarma ni lesión estructural (Roma IV).",
+      "Obstrucción: dolor cólico, vómitos, distensión, sin gases ni heces.",
+      "Hemorragia baja: hemorroides y fisuras en jóvenes; divertículos y angiodisplasias en ancianos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Una femenina de 68 años acude a la consulta refiriendo dolor epigástrico agudo irradiado a la espalda de varias horas de evolución. Tiene como antecedentes colelitiasis y consumo habitual de alcohol; en los resultados de laboratorio se destaca: leucocitosis, aumento de amilasa y lipasa en suero. ¿Cúal debe ser su primera sospecha diagnóstica?",
+     "r": "Pancreatitis aguda"
+    },
+    {
+     "p": "¿ Cómo se conoce la fracción no conjugada de la bilirrubina?",
+     "r": "Fracción indirecta, insoluble en agua y que se une a la albúmina en sangre"
+    },
+    {
+     "p": "En un paciente con antecedentes crónicos de estreñimiento y diarrea alternante desde la edad adulta temprana y sin datos de sangre en heces o anemia; se debe pensar en:",
+     "r": "Síndrome de intestino irritable"
+    },
+    {
+     "p": "Masculino 56 años, con trastorno digestivo caracterizado por alteración de los hábitos intestinales, sensación de evacuar frecuente y dolor o malestar abdominales en ausencia de anomalías estructurales detectables.",
+     "r": "Síndrome de colon irritable"
+    },
+    {
+     "p": "Es la hepatopatía crónica más frecuente en muchas partes del mundo, incluido Estados Unidos:",
+     "r": "Cirrosis hepática"
+    },
+    {
+     "p": "Es la anomalía esofágica congénita más común, que afecta a alrededor de uno por cada 5,000 nacidos vivos.",
+     "r": "Atresia esofágica"
+    },
+    {
+     "p": "Trastorno hidroelectrolítico que se presenta en un 25% de los pacientes con pancreatitis aguda:",
+     "r": "Hipocalcemia"
+    },
+    {
+     "p": "Un masculino, de 38 años de edad, acude al servicio de urgencias tras presentar hematemesis, melena, datos de hipovolemia, e hipo de 2 días de evolución. Como antecedentes de importancia refirió consumo de alcohol en dosis altas. Se le realiza una endoscopía diagnóstica donde se identificó en la unión esofagogástrica, un coágulo adherente a la mucosa de 6 mm, ¿Cuál de estos diagnósticos corresponde a este caso clínico?",
+     "r": "Desgarro de Mallory Weiss"
+    },
+    {
+     "p": "Paciente de 70 años de edad llega a la emergencia por dolor abdominal, tipo cólico, vómitos, abdomen distendido, incapacidad para evacuar gases y heces, ante este cuadro. ¿Su primer diagnóstico en qué pensaría?",
+     "r": "Obstrucción intestinal"
+    },
+    {
+     "p": "Paciente viene a la consulta de medicina interna del Hospital Oncológico nacional Dr. Heriberto Pieter porque le preocupa su riesgo de cáncer, pues tiene un diagnóstico de esófago de Barrett ¿Con cuál tipo de cáncer está relacionado esta patología?",
+     "r": "Adenocarcinoma"
+    },
+    {
+     "p": "¿Cuál de las siguientes patologías son las causas más frecuentes de hemorragia del colon en adultos jóvenes?",
+     "r": "Hemorroides y las fisuras anales"
+    },
+    {
+     "p": "¿Cuál de las siguientes son las causas más frecuentes de hemorragia del colon en adultos mayores de 70 años?",
+     "r": "Divertículos y ectasias vasculares"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de ictericia obstructiva?",
+     "r": "Coledocolitiasis"
+    },
+    {
+     "p": "El primer dato que se debe investigar si se sospecha enfermedad de Wilson, es la medición de:",
+     "r": "Ceruloplasmina"
+    },
+    {
+     "p": "Trastorno hidroelectrolítico que se presenta en un 25% de los pacientes con pancreatitis aguda:",
+     "r": "Hipocalcemia"
+    },
+    {
+     "p": "¿Cuál de los siguientes tipos de bebidas alcohólicas está asociado con más alta incidencia de carcinoma epidermoide de esófago?",
+     "r": "Whisky"
+    },
+    {
+     "p": "Metaplasia cilíndrica especializada que sustituye la mucosa plana normal del esófago distal en personas con reflujo gastroesofágico:",
+     "r": "Esófago de Barret"
+    },
+    {
+     "p": "Femenina de 78 años, con antecedentes mórbidos conocidos de cirrosis hepática por alcohol, acude a la emergencia por presentar mucho sueño, dificultad para despertarse y afectación del estado mental, la misma presenta niveles de hemoglobina disminuidos; amonio y urea elevados, ¿Con cuál complicación de su estado hepático está cursando esta paciente?",
+     "r": "Encefalopatía hepática"
+    },
+    {
+     "p": "Enfermedad infecciosa que se caracteriza por la necroinflamación hepática. Tras la infección tiene lugar un período de incubación de días a semanas que se caracteriza por elevación marcada de la aminotransferasa.",
+     "r": "Hepatitis viral aguda"
+    },
+    {
+     "p": "¿Cuál de estos hallazgos físicos es más característico de la cirrosis hepática?",
+     "r": "Ictericia"
+    }
+   ]
+  },
+  {
+   "id": "digestivo-02",
+   "nombre": "Enfermedad péptica acida",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definiciones",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La úlcera péptica es la causa más frecuente de hemorragia digestiva alta.",
+     "preguntas": [
+      "2016-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las úlceras duodenales son más frecuentes en la primera porción del duodeno.",
+     "preguntas": [
+      "2017-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor epigástrico quemante que mejora al comer = úlcera péptica.",
+     "preguntas": [
+      "2018-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La úlcera péptica es un defecto excavado de la mucosa gástrica o duodenal por inflamación activa.",
+     "preguntas": [
+      "2021-067"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Helicobacter pylori y AINE son las dos causas principales de úlcera.",
+      "Úlcera duodenal: dolor que mejora al comer; más frecuente. Gástrica: dolor que empeora con la comida; biopsiar para descartar cáncer.",
+      "Zollinger-Ellison: gastrinoma con úlceras múltiples y diarrea."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico de H. pylori",
+     "puntos": [
+      "No invasivos: test del aliento con urea y antígeno en heces.",
+      "Invasivos: biopsia con test de ureasa, histología, cultivo.",
+      "Suspender IBP 2 semanas y antibióticos 4 antes de la prueba para evitar falsos negativos."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Hemorragia: la más frecuente; endoscopia precoz e IBP intravenoso.",
+      "Perforación: dolor brusco y neumoperitoneo; cirugía.",
+      "Estenosis pilórica: vómitos de retención."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACG 2024 recomienda 14 días de cuádruple terapia con bismuto como primera opción y desaconseja la triple terapia con claritromicina por resistencias.",
+     "fuente": "ACG 2024 · Guía de tratamiento de Helicobacter pylori",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39626064/",
+     "anio": 2024
+    },
+    {
+     "texto": "Como alternativa sin alergia a penicilina, admite vonoprazán con amoxicilina 14 días.",
+     "fuente": "ACG 2024 · Resumen de pautas",
+     "url": "https://mediacdn.gi.org/giorgcdn/wp-content/uploads/2025/01/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Causa más frecuente de hemorragia digestiva alta:",
+     "r": "Ulcera péptica"
+    },
+    {
+     "p": "¿ En qué lugar son más frecuentes las ulceras duodenales?",
+     "r": "1ra porción del duodeno"
+    },
+    {
+     "p": "El dolor epigástrico quemante, exacerbado por el ayuno y que mejora con la alimentación; es un complejo sintomático que caracteriza a la:",
+     "r": "Ulcera péptica"
+    },
+    {
+     "p": "Paciente masculino de 42 años que es llevado a la emergencia con datos sugestivos de pérdida de la integridad de la mucosa del estómago o el duodeno, que produce un defecto local o excavación a causa de inflamación activa. ¿A cuál de las siguientes patologías corresponde su diagnóstico?",
+     "r": "Ulcera péptica"
+    }
+   ]
+  },
+  {
+   "id": "digestivo-03",
+   "nombre": "Enfermedad inflamatoria intestinal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Colitis ulcerosa",
+     "puntos": [
+      "Afecta solo a la mucosa, del recto hacia arriba, de forma continua.",
+      "Diarrea con sangre, tenesmo. Riesgo de megacolon tóxico.",
+      "Asociada a colangitis esclerosante primaria; el tabaco protege."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Crohn",
+     "puntos": [
+      "Transmural, de boca a ano, con lesiones salteadas; más en íleon terminal.",
+      "Granulomas no caseificantes, fístulas, estenosis, enfermedad perianal.",
+      "El tabaco la empeora."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Leve-moderada en colitis: mesalazina (5-ASA).",
+      "Brotes: corticoides (no para mantenimiento).",
+      "Mantenimiento: azatioprina, biológicos (anti-TNF, vedolizumab, ustekinumab) y moléculas orales.",
+      "Cirugía: colectomía cura la colitis ulcerosa; en Crohn se reseca lo mínimo.",
+      "Cribado de cáncer colorrectal a los 8 años de evolución."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía viva de la AGA (2024) aconseja empezar pronto los tratamientos avanzados en la colitis ulcerosa moderada-grave, en vez de ir subiendo escalones.",
+     "fuente": "AGA 2024 · Guía viva de colitis ulcerosa moderada-grave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/12162142/",
+     "anio": 2024
+    },
+    {
+     "texto": "El ACG actualizó en 2025 su guía de colitis ulcerosa en adultos, con mesalazina rectal 1 g al día para la proctitis leve-moderada.",
+     "fuente": "ACG 2025 · Guía de colitis ulcerosa (resumen EBGI)",
+     "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-064": "digestivo-02",
+  "2016-069": "digestivo-01",
+  "2017-067": "digestivo-01",
+  "2017-075": "digestivo-02",
+  "2018-069": "digestivo-02",
+  "2018-071": "digestivo-01",
+  "2021-067": "digestivo-02",
+  "2021-068": "digestivo-01",
+  "2021-069": "digestivo-01",
+  "2022-061": "digestivo-01",
+  "2022-164": "digestivo-01",
+  "2022-179": "digestivo-01",
+  "2022-279": "digestivo-01",
+  "2023-067": "digestivo-01",
+  "2023-074": "digestivo-01",
+  "2023-075": "digestivo-01",
+  "2023-077": "digestivo-01",
+  "2023-080": "digestivo-01",
+  "2024-065": "digestivo-01",
+  "2024-071": "digestivo-01",
+  "2024-073": "digestivo-01",
+  "2024-074": "digestivo-01",
+  "2025-064": "digestivo-01",
+  "2026-077": "digestivo-01"
+ }
+}

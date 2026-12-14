@@ -1,0 +1,4556 @@
+[
+{
+"linea": 106,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Generalidades y conceptos básicos sobre genética",
+"puntos": [
+"Definición",
+"Concepto de gen, cromosoma, locus, genotipo y fenotipo",
+"Alelos, homocigoto y heterocigoto",
+"Carácter dominante y carácter recesivo"
+],
+"asig": "genetica",
+"id": "genetica-01"
+},
+{
+"linea": 111,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Leyes de Mendel",
+"puntos": [
+"Primera ley de Mendel",
+"Segunda ley de Mendel"
+],
+"asig": "genetica",
+"id": "genetica-02"
+},
+{
+"linea": 114,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Ciclo celular",
+"puntos": [
+"Fases de división celular",
+"Mitosis",
+"Meiosis",
+"Gametogénesis"
+],
+"asig": "genetica",
+"id": "genetica-03"
+},
+{
+"linea": 119,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Genética molecular",
+"puntos": [
+"ADN y ARN",
+"Replicación",
+"Transcripción",
+"Traducción",
+"Mecanismos de control genético",
+"Mutación"
+],
+"asig": "genetica",
+"id": "genetica-04"
+},
+{
+"linea": 126,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Herencia mendeliana",
+"puntos": [
+"Herencia autosómica dominante",
+"Herencia autosómica recesiva",
+"Herencia autosómica con limitación sexual",
+"Herencia ligada al cromosoma X, dominante y recesiva",
+"Árbol genealógico, simbología, construcción e interpretación"
+],
+"asig": "genetica",
+"id": "genetica-05"
+},
+{
+"linea": 132,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Herencia multifactorial",
+"puntos": [
+"Malformaciones congénitas",
+"Enfermedades sistémicas",
+"Dermatoglifos"
+],
+"asig": "genetica",
+"id": "genetica-06"
+},
+{
+"linea": 136,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Citogenética",
+"puntos": [
+"Aspectos generales",
+"Clasificación de los cromosomas",
+"Cariotipo",
+"Cromosomopatías numéricas",
+"Síndrome de Down",
+"Síndrome de Edwards",
+"Síndrome de Patau",
+"Trisomía 8",
+"Trisomía 22",
+"Cromosomopatías estructurales",
+"Síndrome de Du cri du chat",
+"Síndrome de Wolf",
+"Cromosomopatías sexuales",
+"Síndrome de Turner",
+"Síndrome de Klinefelter",
+"Trisomía X",
+"Síndrome de XYY",
+"Cromatina X, generalidades, hipótesis de Mary Lyon"
+],
+"asig": "genetica",
+"id": "genetica-07"
+},
+{
+"linea": 158,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Estados intersexuales",
+"puntos": [
+"Clasificación de Krebs",
+"Clasificación de los intersexos",
+"Síndrome de feminización testicular",
+"Síndrome adrenogenital congénito",
+"Hipospadias perineo-escrotal pseudovaginal"
+],
+"asig": "genetica",
+"id": "genetica-08"
+},
+{
+"linea": 164,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Genética de los grupos sanguíneos",
+"puntos": [
+"Sistema ABO",
+"Sistema Rh",
+"Subgrupos sanguíneos"
+],
+"asig": "genetica",
+"id": "genetica-09"
+},
+{
+"linea": 168,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Asesoramiento genético",
+"puntos": [
+"Definición y principios"
+],
+"asig": "genetica",
+"id": "genetica-10"
+},
+{
+"linea": 170,
+"b": "TEMAS DE GENÉTICA",
+"nombre": "Diagnósticos prenatales",
+"puntos": [
+"Amniocentesis",
+"Ecografía",
+"AFP sérica materna",
+"DNA fetal libre"
+],
+"asig": "genetica",
+"id": "genetica-11"
+},
+{
+"linea": 183,
+"b": "EMBRIO",
+"nombre": "Embriología molecular",
+"puntos": [
+"Organos reproductores masculinos y femeninos",
+"Ovulo y espermatozoo,ovogénesis y espermatogénesis",
+"Celula germinativa primordial",
+"Anormalidad en los gametos",
+"Fecundación humana",
+"Tipos de terapia reproductiva asistida además de especial"
+],
+"asig": "embrio",
+"id": "embrio-01"
+},
+{
+"linea": 190,
+"b": "EMBRIO",
+"nombre": "Primera semana de desarrollo",
+"puntos": [
+"Modificaciones del aparato genital femenino, ciclo ovárico, ciclo uterino",
+"Fases de la menstruación",
+"Fecundación y gametogénesis",
+"Determinación del sexo, cromosomas X y Y",
+"Segmentación",
+"Formación de blastocitos",
+"Sitios anormales de implantación",
+"Modificaciones del cigoto",
+"Trompas uterinas",
+"Utero",
+"Morula",
+"Cigoto"
+],
+"asig": "embrio",
+"id": "embrio-02"
+},
+{
+"linea": 203,
+"b": "EMBRIO",
+"nombre": "Segunda y tercera semanas de desarrollo",
+"puntos": [
+"Desarrollo del trofoblasto",
+"Endodermo",
+"Saco vitelino primitivo y secundario",
+"Formación del celoma y el mesodermo",
+"Formación de la notocorda",
+"Linea primitiva",
+"Nudo de Hender",
+"Amnios",
+"Corión",
+"Alantoides",
+"Vellosidades coriales primitivas, secundarias y anormales",
+"Formación del disco germinativo bilaminar",
+"Embrión ante la segunda semana del embarazo por día",
+"Tercera semana del embarazo discco germinativo trilaminar",
+"Linea primitiva",
+"Gastrulación de las hojas embrionarias",
+"Deferenciación de los solitas",
+"Formación del tubo neural"
+],
+"asig": "embrio",
+"id": "embrio-03"
+},
+{
+"linea": 222,
+"b": "EMBRIO",
+"nombre": "Cuarta, quinta, sexta, séptima y octava semanas de desarrollo",
+"puntos": [
+"Período embrionario",
+"Hojas germinativas",
+"Derivados de las hojas germinativas",
+"Aspectos externos del embrión durante el segundo mes de desarrollo"
+],
+"asig": "embrio",
+"id": "embrio-04"
+},
+{
+"linea": 230,
+"b": "EMBRIO",
+"nombre": "Novena a cuadragesima semana de desarrollo",
+"puntos": [
+"Periodo fetal",
+"El cordón umbilical",
+"Tipos de placentas",
+"Funciones de la placenta",
+"Longitud y peso del feto durante el período fetal",
+"Diferentes etapas del desarrollo fetal",
+"Enfermedades que alteran al feto",
+"Bajo peso, líquido amniótico, excesos o disminución"
+],
+"asig": "embrio",
+"id": "embrio-05"
+},
+{
+"linea": 239,
+"b": "EMBRIO",
+"nombre": "Consideraciones generales sobre las malformaciones congénitas",
+"puntos": [
+"Etiologías",
+"Relación de las malformaciones con los genes y los cromosomas",
+"Diagnóstico prenatal"
+],
+"asig": "embrio",
+"id": "embrio-06"
+},
+{
+"linea": 243,
+"b": "EMBRIO",
+"nombre": "Manifestaciones de las malformaciones congénitas en los distintos aparatos y sistemas",
+"puntos": [
+"Aparato digestivo",
+"Aparato respiratorio",
+"Aparato cardiovascular",
+"Aparato génito urinario",
+"Sistema nervioso",
+"Sistema esquelético y muscular",
+"Origen embrionario de los huesos y tipos de células",
+"Desarrollo del riñon definitivo",
+"Malformación de las gónadas"
+],
+"asig": "embrio",
+"id": "embrio-07"
+},
+{
+"linea": 254,
+"b": "EMBRIO",
+"nombre": "Otros",
+"puntos": [
+"Formación de cavidades corporales",
+"Desarrollo de cabeza y cuello",
+"Formación de neurocraneo, cara, arcos braquiales, faringes, lengua, tiroides, paratiroides",
+"Desarrollo del aparato circulatorio, venas, arterias, corazón",
+"Desarrollo oídos , ojos , piel",
+"Desarrollo embriológico del sistema nervioso y principales malformaciones"
+],
+"asig": "embrio",
+"id": "embrio-08"
+},
+{
+"linea": 268,
+"b": "ANATOMIA",
+"nombre": "Constitución del sistema de vida de relación",
+"puntos": [
+"Definición",
+"Esqueleto de la cabeza",
+"Esqueleto del tórax",
+"Esqueleto de los miembros superiores",
+"Esqueleto de la pelvis",
+"Esqueleto de los miembros inferiores"
+],
+"asig": "anatomia",
+"id": "anatomia-01"
+},
+{
+"linea": 275,
+"b": "ANATOMIA",
+"nombre": "Articulaciones",
+"puntos": [
+"Tipos de articulaciones",
+"Anfiartrosis",
+"Sinartrosis",
+"Diartrosis"
+],
+"asig": "anatomia",
+"id": "anatomia-02"
+},
+{
+"linea": 280,
+"b": "ANATOMIA",
+"nombre": "Sistema muscular",
+"puntos": [
+"Clasificación de los músculos según su función",
+"Características de los músculos",
+"Músculos de la cabeza y el cuello",
+"Músculos del tronco",
+"Músculos de las extremidades superiores",
+"Músculos de las extremidades inferiores"
+],
+"asig": "anatomia",
+"id": "anatomia-03"
+},
+{
+"linea": 287,
+"b": "ANATOMIA",
+"nombre": "Órganos de los sentidos",
+"puntos": [
+"Órganos de la visión",
+"Órganos de la audición",
+"Órganos del olfato",
+"Órganos del gusto",
+"Órganos del tacto: piel"
+],
+"asig": "anatomia",
+"id": "anatomia-04"
+},
+{
+"linea": 293,
+"b": "ANATOMIA",
+"nombre": "Sistema Nervioso",
+"puntos": [
+"Sistema nervioso central",
+"Sistema nervioso periférico",
+"Sistemas nerviosos simpático y parasimpático"
+],
+"asig": "anatomia",
+"id": "anatomia-05"
+},
+{
+"linea": 297,
+"b": "ANATOMIA",
+"nombre": "Aparato digestivo",
+"puntos": [
+"Cavidad oral y faringe; relaciones, división, irrigación",
+"Esófago; partes, histología, inervación e irrigación",
+"Estómago y duodeno; relaciones, división, irrigación e inervación",
+"Intestino delgado; relaciones, división, irrigación",
+"Colon y recto; relaciones, división, irrigación e inervación",
+"Peritoneo parietal y peritoneo visceral",
+"Glándulas anexas al aparato digestivo: glándulas salivales, hígado, páncreas; relaciones, irrigación."
+],
+"asig": "anatomia",
+"id": "anatomia-06"
+},
+{
+"linea": 309,
+"b": "ANATOMIA",
+"nombre": "Aparato respiratorio",
+"puntos": [
+"Vías respiratorias superiores: nariz, laringe, tráquea",
+"Vías respiratorias inferiores: bronquios, bronquiolos, alvéolos",
+"Pulmones y pleura; relaciones, irrigación"
+],
+"asig": "anatomia",
+"id": "anatomia-07"
+},
+{
+"linea": 313,
+"b": "ANATOMIA",
+"nombre": "Aparato circulatorio",
+"puntos": [
+"Arterias; origen y terminación, ramas colaterales y terminales, capilares arteriales",
+"Venas: origen y terminación, afluentes, capilares venosos",
+"Vasos linfáticos, Gran Conducto Torácico, grupos ganglionares",
+"Corazón, cavidades, válvulas, sistema coronario",
+"Pericardio"
+],
+"asig": "anatomia",
+"id": "anatomia-08"
+},
+{
+"linea": 320,
+"b": "ANATOMIA",
+"nombre": "Aparato urinario",
+"puntos": [
+"Riñones; estructura, relaciones, irrigación, sistema tubular",
+"Sistema pielocalicial, uréteres",
+"Vejiga, relaciones",
+"Uretra masculina y uretra femenina, Aparato genital.",
+"Órganos genitales masculinos internos y externos",
+"Órganos genitales femeninos internos y externos"
+],
+"asig": "anatomia",
+"id": "anatomia-09"
+},
+{
+"linea": 332,
+"b": "FISIO",
+"nombre": "Homeostasis y señalización celular",
+"puntos": [
+"Bases de la regulación fisiológica",
+"Tipos de comunicación y señalización",
+"Bases moleculares de la señalización celular"
+],
+"asig": "fisio",
+"id": "fisio-01"
+},
+{
+"linea": 337,
+"b": "FISIO",
+"nombre": "Transporte de membrana y potencial de membrana en reposo",
+"puntos": [
+"Estructura de la membrana plasmática",
+"Mecanismos de transporte de solutos",
+"Movimientos del agua através de la membrana plasmática"
+],
+"asig": "fisio",
+"id": "fisio-02"
+},
+{
+"linea": 341,
+"b": "FISIO",
+"nombre": "Potencial de acción, transmisión sináptica y mantenimiento de la función nervioso",
+"puntos": [
+"Estructura neuronal",
+"Potenciales de acción",
+"Transmisión sináptica",
+"Neurotransmisión"
+],
+"asig": "fisio",
+"id": "fisio-03"
+},
+{
+"linea": 349,
+"b": "FISIO",
+"nombre": "Fisiología Sensitiva",
+"puntos": [
+"Sistema Sensitivo",
+"Sistema somatosensitivo",
+"Sistema Visual",
+"Sistema auditivo",
+"Sistema Vestibular",
+"Sistema gustativo y olfativo"
+],
+"asig": "fisio",
+"id": "fisio-04"
+},
+{
+"linea": 356,
+"b": "FISIO",
+"nombre": "Sistema motor",
+"puntos": [
+"El esqueleto como estructura para el movimiento",
+"Función Vestibular",
+"Elementos del sistema nervioso para el control del movimiento",
+"Médula espinal en el control del movimiento",
+"Influencias supraespinales en el control motor",
+"Función de la corteza cerebral en el control motor",
+"Ganglios basales y control del movimiento",
+"El cerebro en el control del movimiento"
+],
+"asig": "fisio",
+"id": "fisio-05"
+},
+{
+"linea": 365,
+"b": "FISIO",
+"nombre": "Sistema nervioso autónomo",
+"puntos": [
+"Sistema nervioso simpático",
+"Sistema nervioso parasimpático",
+"Control del sistema nervioso autónomo"
+],
+"asig": "fisio",
+"id": "fisio-06"
+},
+{
+"linea": 369,
+"b": "FISIO",
+"nombre": "Funciones integradoras del sistema nervioso central",
+"puntos": [
+"Hipátalamo",
+"Actividad eléctrica cerebral",
+"Elementos funcionales del prosencéfalo",
+"Capacidades cognitivas superiores"
+],
+"asig": "fisio",
+"id": "fisio-07"
+},
+{
+"linea": 374,
+"b": "FISIO",
+"nombre": "Musculo esquelético y liso",
+"puntos": [
+"Musculo esqueletico",
+"Moto neuronas y acoplamientos excitación-contracción en el músculo esquélético",
+"Mecánica de la contracción del musculo esquélético",
+"Músculo liso"
+],
+"asig": "fisio",
+"id": "fisio-08"
+},
+{
+"linea": 380,
+"b": "FISIO",
+"nombre": "Componentes de la sangre",
+"puntos": [
+"Funciones hematológicas",
+"Hemoderivados solubles y pruebas",
+"Elementos de la hematopoyesis y pruebas",
+"Eritrocitos",
+"Leucocitos",
+"Hematopoyesis",
+"Coagulación Sanguínea"
+],
+"asig": "fisio",
+"id": "fisio-09"
+},
+{
+"linea": 389,
+"b": "FISIO",
+"nombre": "Inmunología, interacción entre órganos y homeostasis",
+"puntos": [
+"Elementos del Sistema inmunitario",
+"Activación del Sistema inmunitario",
+"Detección del Sistema inmunitario",
+"Defensas del Sistema inmunitario",
+"Respuesta celular y humoral",
+"Inflamacioión aguda y cronica",
+"Inflamación crônica",
+"Trastornos inmunitarios",
+"Neuroendoinmunología"
+],
+"asig": "inmuno",
+"id": "inmuno-01"
+},
+{
+"linea": 403,
+"b": "FISIO",
+"nombre": "Aparato cardiovascular y hemodinámica",
+"puntos": [
+"Organización funcional",
+"Física de la contención y el movimiento sanguíneo",
+"Dinámica física del flujo sanguíneo",
+"Distribución de la presión, flujo, la velocidad, y el volumen sanguíneo"
+],
+"asig": "fisio",
+"id": "fisio-10"
+},
+{
+"linea": 408,
+"b": "FISIO",
+"nombre": "Actividad eléctrica del corazón",
+"puntos": [
+"Electrofisiología del músculo cardiaco",
+"Electrocardiograma"
+],
+"asig": "fisio",
+"id": "fisio-11"
+},
+{
+"linea": 411,
+"b": "FISIO",
+"nombre": "Mecánica del músculo cardíaco y la bomba cardíaca",
+"puntos": [
+"Acoplamiento de la excitación y la contracción cardíaca",
+"Ciclo cardíaco",
+"Factores determinantes del rendimiento miocárdico",
+"Gasto cardiaco",
+"Determinación del gasto cardíaco",
+"Técnicas de diagnóstico por la imagen para determinar estructuras cardiacas, volúmenes, circulación sanguínea y gasto cardíaco"
+],
+"asig": "fisio",
+"id": "fisio-12"
+},
+{
+"linea": 419,
+"b": "FISIO",
+"nombre": "Circulación sistémica",
+"puntos": [
+"Factores determinantes de las presiones arteriales",
+"Determinación de la presión arterial",
+"Volumen sanguíneo periférico y central",
+"Acoplamiento de las funciones vascular y cardíaca"
+],
+"asig": "fisio",
+"id": "fisio-13"
+},
+{
+"linea": 424,
+"b": "FISIO",
+"nombre": "Microcirculación y sistema linfático",
+"puntos": [
+"Elementos del Sistema capilar",
+"Sistema linfático",
+"Intercambio de materiales entre la vasculatura y los tejidos",
+"Regulación de la resistencia del sistema capilar"
+],
+"asig": "fisio",
+"id": "fisio-14"
+},
+{
+"linea": 429,
+"b": "FISIO",
+"nombre": "Circulaciones especiales",
+"puntos": [
+"Circulación coronaria",
+"Circulación cerebral",
+"Circulación del intestino delgado",
+"Circulación hepática",
+"Circulación del musculo esquelético",
+"Circulación cutánea",
+"Circulaciones fetal y placentaria"
+],
+"asig": "fisio",
+"id": "fisio-15"
+},
+{
+"linea": 437,
+"b": "FISIO",
+"nombre": "Mecanismo de control en la función circulatoria",
+"puntos": [
+"Control neurovegetativo del aparato circulatorio",
+"Control hormonal del aparato cardiovascular"
+],
+"asig": "fisio",
+"id": "fisio-16"
+},
+{
+"linea": 444,
+"b": "FISIO",
+"nombre": "Ventilación y mecánica de la respiración",
+"puntos": [
+"Relaciones funcionales y estructurales del pulmón",
+"Presiones pulmonares y flujo de aire en la respiración",
+"Espirometría y volúmenes pulmonares",
+"Propiedades mecánicas de los pulmones y la pared torácica",
+"Flujo de aire y trabajo respiratorio"
+],
+"asig": "fisio",
+"id": "fisio-17"
+},
+{
+"linea": 450,
+"b": "FISIO",
+"nombre": "Transferencia y transporte de gases",
+"puntos": [
+"Difusión de gases y absorción",
+"Capacidad de difusión",
+"Transporte de gases por la sangre",
+"Causas respiratorias de la hipoxemia"
+],
+"asig": "fisio",
+"id": "fisio-18"
+},
+{
+"linea": 455,
+"b": "FISIO",
+"nombre": "Circulación pulmonar y ventilación/perfusión",
+"puntos": [
+"Organización funcional",
+"Características hemodinámicas",
+"Intercambio de líquidos en los capilares pulmonares",
+"Distribución del flujo sanguíneo en los pulmones",
+"Anastomosis y mezcla venosa",
+"Circulación bronquial"
+],
+"asig": "fisio",
+"id": "fisio-19"
+},
+{
+"linea": 462,
+"b": "FISIO",
+"nombre": "Control de la ventilación",
+"puntos": [
+"Generación del patrón respiratorio",
+"Reflejos pulmonares y de la pared torácica",
+"Control de la respiración por retroalimentación",
+"Quimio respuestas a las alteraciones de oxígeno y dióxido de carbono",
+"Control de la respiración durante el sueño",
+"Control de la respiración en ambientes inusuales"
+],
+"asig": "fisio",
+"id": "fisio-20"
+},
+{
+"linea": 470,
+"b": "FISIO",
+"nombre": "Función renal",
+"puntos": [
+"Estructura y función: generalidades",
+"Formación de la orina",
+"Flujo sanguíneo renal",
+"Filtración glomerular",
+"Transporte en el túbulo proximal",
+"Transporte tubular en el asa de Henle",
+"Transporte tubular en la nefrona distal",
+"Concentración y dilución urinarias",
+"Defectos hereditarios en las células epiteliales del túbulo renal"
+],
+"asig": "fisio",
+"id": "fisio-21"
+},
+{
+"linea": 480,
+"b": "FISIO",
+"nombre": "Regulación de líquidos y equilibrio hidroelectrolítico",
+"puntos": [
+"Compartimentos de líquidos corporales",
+"Equilibrio de fluidos",
+"Equilibrio del sodio",
+"Equilibrio de potasio",
+"Equilibrio del calcio",
+"Equilibrio del magnesio",
+"Equilibrio del fosfato",
+"Vías urinarias"
+],
+"asig": "fisio",
+"id": "fisio-22"
+},
+{
+"linea": 492,
+"b": "FISIO",
+"nombre": "Homeostasis acidobásica",
+"puntos": [
+"Principios básicos de la química acidobásica",
+"Producción de ácidos",
+"Regulación del pH sanguíneo",
+"Regulación del pH intracelular",
+"Alteraciones del equilibrio acido básico"
+],
+"asig": "fisio",
+"id": "fisio-23"
+},
+{
+"linea": 499,
+"b": "FISIO",
+"nombre": "Neurogastroenterologia y motilidad",
+"puntos": [
+"Musculatura del aparato digestivo",
+"Control neuronal de las funciones digestivas",
+"Transmisión sináptica en el sistema nervioso entérico",
+"Motoneuronas entéricas",
+"Patrones de motilidad gastrointestinal",
+"Motilidad esofágica",
+"Motilidad gástrica",
+"Motilidad del intestino delgado",
+"Motilidad del intestino grueso"
+],
+"asig": "fisio",
+"id": "fisio-24"
+},
+{
+"linea": 509,
+"b": "FISIO",
+"nombre": "Secreción, digestión y absorción gastrointestinales",
+"puntos": [
+"Secreción de saliva",
+"Secreción gástrica",
+"Secreción pancreática",
+"Secreción biliar",
+"Secreción intestinal",
+"Digestión y absorción de carbohidratos",
+"Digestión y absorción de lípidos",
+"Digestión y absorción de proteínas",
+"Absorción de vitaminas",
+"Absorción de electrolitos y minerales",
+"Absorción de agua"
+],
+"asig": "fisio",
+"id": "fisio-25"
+},
+{
+"linea": 521,
+"b": "FISIO",
+"nombre": "Fisiología hepática",
+"puntos": [
+"Estructura y función hepáticas",
+"Metabolismo de los fármacos en el hígado",
+"Metabolismo energético en el hígado",
+"Metabolismo de las proteínas y de los aminoácidos en el hígado",
+"El hígado como órgano de almacenamiento",
+"Funciones endócrinas del hígado"
+],
+"asig": "fisio",
+"id": "fisio-26"
+},
+{
+"linea": 529,
+"b": "FISIO",
+"nombre": "Regulación de la temperatura corporal",
+"puntos": [
+"Temperatura corporal y transferencia de calor",
+"Equilibrio entre producción y pérdida de calor",
+"Índice metabólico y producción de calor en reposo",
+"Disipación de calor",
+"Control termorregulador",
+"Respuestas termorreguladoras durante el ejercicio",
+"Aclimatación al calor",
+"Respuestas al frío",
+"Aspectos clínicos de la termorregulación"
+],
+"asig": "fisio",
+"id": "fisio-27"
+},
+{
+"linea": 542,
+"b": "FISIO",
+"nombre": "Fisiología del ejercicio",
+"puntos": [
+"Absorción de oxígeno y ejercicio",
+"Respuestas cardiovasculares al ejercicio",
+"Respuestas respiratorias al ejercicio",
+"Respuestas del músculo esquelético y de los huesos al ejercicio",
+"Respuestas gastrointestinales, metabólicas y endocrinas al ejercicio",
+"Edad y respuestas inmunitarias al ejercicio"
+],
+"asig": "fisio",
+"id": "fisio-28"
+},
+{
+"linea": 550,
+"b": "FISIO",
+"nombre": "Mecanismos de control endocrino",
+"puntos": [
+"Conceptos generales del control endocrino",
+"Clases de hormonas",
+"Mecanismos de acción hormonales"
+],
+"asig": "fisio",
+"id": "fisio-29"
+},
+{
+"linea": 554,
+"b": "FISIO",
+"nombre": "Hipotálamo e hipófisis",
+"puntos": [
+"Eje hipotálamo-hipofisario",
+"Hormonas de la neurohipófisis",
+"Hormonas de la adenohipófisis"
+],
+"asig": "fisio",
+"id": "fisio-30"
+},
+{
+"linea": 558,
+"b": "FISIO",
+"nombre": "Glándula tiroides",
+"puntos": [
+"Anatomía funcional",
+"Síntesis, secreción y metabolismo de las hormonas tiroideas",
+"Mecanismo de acción de las hormonas tiroideas",
+"Función de las hormonas tiroideas"
+],
+"asig": "fisio",
+"id": "fisio-31"
+},
+{
+"linea": 563,
+"b": "FISIO",
+"nombre": "Glándulas suprarrenales",
+"puntos": [
+"Anatomía funcional",
+"Metabolismo de las hormonas de la corteza suprarrenal",
+"Hormonas de la médula suprarrenal"
+],
+"asig": "fisio",
+"id": "fisio-32"
+},
+{
+"linea": 567,
+"b": "FISIO",
+"nombre": "Páncreas endocrino",
+"puntos": [
+"Islotes de Langerhans",
+"Influencia de la insulina y el glucagón en los combustibles metabólicos"
+],
+"asig": "fisio",
+"id": "fisio-33"
+},
+{
+"linea": 570,
+"b": "FISIO",
+"nombre": "Regulación endocrina del calcio, el fosfato y la homeostasis ósea",
+"puntos": [
+"Visión general del calcio y el fosfato en el organismo",
+"Metabolismo del calcio y el fosfato",
+"Regulación del calcio y el fosfato plasmáticos"
+],
+"asig": "fisio",
+"id": "fisio-34"
+},
+{
+"linea": 580,
+"b": "PARASITO",
+"nombre": "Amebiasis intestinal",
+"puntos": [
+"Conccepto general",
+"Diagnóstico y tratamiento",
+"Pronóstico",
+"Absceso hepático amebiano"
+],
+"asig": "micro",
+"id": "micro-01"
+},
+{
+"linea": 588,
+"b": "PARASITO",
+"nombre": "Giardiásis intestinal",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-02"
+},
+{
+"linea": 591,
+"b": "PARASITO",
+"nombre": "Coccidiosis intestinal",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-03"
+},
+{
+"linea": 594,
+"b": "PARASITO",
+"nombre": "Toxoplasmosis",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento",
+"Toxoplasmosis y embarazo",
+"Toxoplasmosis congénita"
+],
+"asig": "micro",
+"id": "micro-04"
+},
+{
+"linea": 599,
+"b": "PARASITO",
+"nombre": "Filariosis",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-05"
+},
+{
+"linea": 602,
+"b": "PARASITO",
+"nombre": "Paludismo y malaria",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento",
+"Paludismo y transfusiones"
+],
+"asig": "micro",
+"id": "micro-06"
+},
+{
+"linea": 606,
+"b": "PARASITO",
+"nombre": "Criptoporidiasis",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-07"
+},
+{
+"linea": 609,
+"b": "PARASITO",
+"nombre": "Blastocitosis",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-08"
+},
+{
+"linea": 612,
+"b": "PARASITO",
+"nombre": "Nematodos (ascarisis , tricocefalosis, uncinariasis)",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-09"
+},
+{
+"linea": 615,
+"b": "PARASITO",
+"nombre": "Enterobiosis ( oxiuriasis)",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-10"
+},
+{
+"linea": 619,
+"b": "PARASITO",
+"nombre": "Tenia solium y tenia saginata",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-11"
+},
+{
+"linea": 625,
+"b": "PARASITO",
+"nombre": "Cestodiasis tisulares (cisticercosis)",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento",
+"Sanchez Vega JT Parasitologia médica. 1 a ed. Ciudad Mexico: Mendez Editores,"
+],
+"asig": "micro",
+"id": "micro-12"
+},
+{
+"linea": 633,
+"b": "BIOQ",
+"nombre": "Conceptos fundamentales de la Bioquímica",
+"puntos": [
+"Bioquímica y medicina",
+"Agua y pH."
+],
+"asig": "bioquimica",
+"id": "bioquimica-01"
+},
+{
+"linea": 637,
+"b": "BIOQ",
+"nombre": "Estructura y funciones de proteínas y enzimas",
+"puntos": [
+"Aminoácidos y péptidos"
+],
+"asig": "bioquimica",
+"id": "bioquimica-02"
+},
+{
+"linea": 639,
+"b": "BIOQ",
+"nombre": "Proteínas: determinación de la estructura primaria",
+"puntos": [
+"Ordenes de estructuras superiores",
+"Mioglobina y hemoglobina",
+"Enzimas: Mecanismos de acción",
+"Cinética y regulación de actividades"
+],
+"asig": "bioquimica",
+"id": "bioquimica-03"
+},
+{
+"linea": 645,
+"b": "BIOQ",
+"nombre": "El metabolismo",
+"puntos": [
+"Las biomoléculas, composición",
+"Síntesis y degradación de las biomoléculas",
+"El metabolismo, anabolismo y catabolismo",
+"El ATP y su importancia en los procesos metabólicos"
+],
+"asig": "bioquimica",
+"id": "bioquimica-04"
+},
+{
+"linea": 650,
+"b": "BIOQ",
+"nombre": "Respiración celular",
+"puntos": [
+"Definición",
+"Importancia de la respiración celular",
+"Productos de la respiración celular",
+"Las mitocondrias, estructura general y función"
+],
+"asig": "bioquimica",
+"id": "bioquimica-05"
+},
+{
+"linea": 655,
+"b": "BIOQ",
+"nombre": "El ciclo de Krebs",
+"puntos": [
+"Carácter anfibiótico del ciclo de Krebs",
+"Insumos del ciclo de Krebs",
+"Ubicación celular del ciclo de Krebs",
+"Enzimas y co-factores que participan en el ciclo de Krebs",
+"Distintos momentos del ciclo de Krebs",
+"Liberación de CO2 en el ciclo de Krebs",
+"Balance de materia y energía en la oxidación de la acetil CoA hasta la producción",
+"de CO2 y H2O"
+],
+"asig": "bioquimica",
+"id": "bioquimica-06"
+},
+{
+"linea": 668,
+"b": "BIOQ",
+"nombre": "La cadena respiratoria",
+"puntos": [
+"Objetivo",
+"El transporte de electrones, transportadores",
+"Bloqueo de la cadena respiratoria"
+],
+"asig": "bioquimica",
+"id": "bioquimica-07"
+},
+{
+"linea": 672,
+"b": "BIOQ",
+"nombre": "La fosforilación",
+"puntos": [
+"Definición de la fosforilación oxidativa",
+"Condiciones generales para la fosforilación oxidativa",
+"Inhibidores y desacoplantes de la fosforilación oxidativa"
+],
+"asig": "bioquimica",
+"id": "bioquimica-08"
+},
+{
+"linea": 676,
+"b": "BIOQ",
+"nombre": "Ciclos anaeróbicos",
+"puntos": [
+"Ciclo de Embder-Meyerhoff",
+"Ciclo de Cori o del ácido láctico"
+],
+"asig": "bioquimica",
+"id": "bioquimica-09"
+},
+{
+"linea": 679,
+"b": "BIOQ",
+"nombre": "Metabolismo de los carbohidratos",
+"puntos": [
+"Principales carbohidratos en la dieta del humano",
+"Monosacáridos, disacáridos y polisacáridos",
+"Digestión y absorción de los carbohidratos",
+"Glucogénesis y glucogenólisis",
+"Defectos enzimáticos del metabolismo de los carbohidratos, galactosemia, intolerancia a la fructosa",
+"Diabetes mellitus"
+],
+"asig": "bioquimica",
+"id": "bioquimica-10"
+},
+{
+"linea": 687,
+"b": "BIOQ",
+"nombre": "Metabolismo de los lípidos",
+"puntos": [
+"Principales lípidos en la dieta del humano",
+"Grasas simples y grasas complejas",
+"Los ácidos grasos esenciales y no-esenciales",
+"Lipogénesis y lipolisis",
+"Oxidación de los ácidos grasos, beta-oxidación",
+"Síntesis de los esteroides, el colesterol",
+"Transporte de los lípidos, lipoproteínas",
+"Principales alteraciones del metabolismo de los lípidos"
+],
+"asig": "bioquimica",
+"id": "bioquimica-11"
+},
+{
+"linea": 696,
+"b": "BIOQ",
+"nombre": "Metabolismo de las proteínas",
+"puntos": [
+"Principales proteínas en la dieta del humano",
+"Monopéptidos, dipéptidos, polipéptidos",
+"Los aminoácidos esenciales y no esenciales",
+"Síntesis y degradación de los compuestos nitrogenados",
+"Digestión y absorción de las proteínas, enzimas proteolíticas",
+"Transaminación, desaminación oxidativa",
+"Función de las proteínas, hormonas, proteínas estructurales"
+],
+"asig": "bioquimica",
+"id": "bioquimica-12"
+},
+{
+"linea": 707,
+"b": "BIOQ",
+"nombre": "Metabolismo de los nucleótidos",
+"puntos": [
+"Bases isoaloxazínicas, purínicas y pirimidínicas (nucleótidos)",
+"Funciones de las bases nitrogenadas",
+"Síntesis de los nucleótidos",
+"Síntesis de los ácidos nucleicos, ADN y ARN",
+"Principales alteraciones del metabolismo de los nucleótidos"
+],
+"asig": "bioquimica",
+"id": "bioquimica-13"
+},
+{
+"linea": 717,
+"b": "HISTO",
+"nombre": "Los tejidos básicos",
+"puntos": [
+"Tejido epitelial, funciones: absorción, digestión, protección, excreción, secreción, sensitiva",
+"Tejido conectivo",
+"Tejido adiposo, abundante en los neonatos",
+"Tejido cartilaginoso",
+"Tejido óseo, matriz ósea,",
+"Tejido muscular",
+"Tejido nervioso",
+"Hormonas que regulan el crecimiento óseo",
+"Contracción muscular, electrolitos que actúan",
+"Función de los pericitos y células madres adulta",
+"Placa epifisiaria",
+"Unión musculotendinosa",
+"Glándulas endocrinas y exocrinas"
+],
+"asig": "histo",
+"id": "histo-01"
+},
+{
+"linea": 732,
+"b": "HISTO",
+"nombre": "Vasos sanguíneos",
+"puntos": [
+"Gemación",
+"Capas tisulares de los vasos sanguíneos, función",
+"Sistema de conducción del corazón, marcapaso natural"
+],
+"asig": "histo",
+"id": "histo-02"
+},
+{
+"linea": 736,
+"b": "HISTO",
+"nombre": "Piel",
+"puntos": [
+"Capas de la piel",
+"Anexos cutáneos",
+"Glándulas apócrinas"
+],
+"asig": "histo",
+"id": "histo-03"
+},
+{
+"linea": 740,
+"b": "HISTO",
+"nombre": "Órganos linfáticos",
+"puntos": [
+"Ganglios",
+"El bazo",
+"Vasos linfáticos, estructura",
+"Timocitos y subfunción"
+],
+"asig": "histo",
+"id": "histo-04"
+},
+{
+"linea": 748,
+"b": "HISTO",
+"nombre": "Aparato digestivo",
+"puntos": [
+"Capas histológicas del aparato digestivo, cuál de ellas forma esfínteres",
+"Glándulas anexas al aparato digestivo",
+"Hígado",
+"Vesícula biliar",
+"Páncreas exócrino y endocrino"
+],
+"asig": "histo",
+"id": "histo-05"
+},
+{
+"linea": 754,
+"b": "HISTO",
+"nombre": "Aparato respiratorio",
+"puntos": [
+"Capas histológicas del aparato respiratorio",
+"Histología alvéolo-capilar, agente tensoactivo",
+"Regiones de la cavidad nasal y epitelio respiratorio",
+"Establecer diferencia entre pliegue vocal y vestibular"
+],
+"asig": "histo",
+"id": "histo-06"
+},
+{
+"linea": 759,
+"b": "HISTO",
+"nombre": "Aparato urinario",
+"puntos": [
+"Capas histológicas del aparato urinario",
+"Histología del riñón",
+"Histología de la vejiga urinaria",
+"Segmentos de la neurona",
+"Mesangio y función",
+"Aparato Yuxtaglomerular",
+"Función tubular renal"
+],
+"asig": "histo",
+"id": "histo-07"
+},
+{
+"linea": 767,
+"b": "HISTO",
+"nombre": "Aparato genital",
+"puntos": [
+"Histología del aparato genital masculino",
+"Testículo, estructura del espermatozoide maduro",
+"Barrera Hematotesticular",
+"Células de Sertoli",
+"Histología del aparato genital femenino",
+"Útero, ciclo ovarico",
+"Ovarios",
+"Próstata",
+"Ovulación",
+"Cervix"
+],
+"asig": "histo",
+"id": "histo-08"
+},
+{
+"linea": 778,
+"b": "HISTO",
+"nombre": "Sistema Nervioso",
+"puntos": [
+"Histología de los órganos del sistema nervioso central",
+"Histología del tejido nervioso periférico"
+],
+"asig": "histo",
+"id": "histo-09"
+},
+{
+"linea": 788,
+"b": "PATO",
+"nombre": "Lesión y muerte celular",
+"puntos": [
+"Adaptación celular",
+"Reparación celular",
+"Inflamación",
+"Lesión por radicales libres",
+"Respuestas celulares al estrés y agresiones tóxicas:",
+"Lesiones virales",
+"Acumulaciones intracelulares",
+"Adaptación al crecimiento"
+],
+"asig": "patologia",
+"id": "patologia-01"
+},
+{
+"linea": 797,
+"b": "PATO",
+"nombre": "Lesiones tisulares",
+"puntos": [
+"La célula como unidad de salud y enfermedad",
+"Mantenimiento de las poblaciones celulares",
+"Edema",
+"Metaplasia",
+"Anaplasia",
+"Necrosis"
+],
+"asig": "patologia",
+"id": "patologia-02"
+},
+{
+"linea": 804,
+"b": "PATO",
+"nombre": "Inflamación y reparación",
+"puntos": [
+"Inflamación aguda",
+"Inflamación crónica",
+"Efectos sistémicos de la inflamación",
+"Reparación de tejidos"
+],
+"asig": "patologia",
+"id": "patologia-03"
+},
+{
+"linea": 809,
+"b": "PATO",
+"nombre": "Neoplasias",
+"puntos": [
+"Concepto y clasificación de neoplasias",
+"Diagnóstico diferencial entre neoplasias benignas y malignas",
+"Sistema TMN",
+"Uso práctico de técnicas diagnósticas"
+],
+"asig": "patologia",
+"id": "patologia-04"
+},
+{
+"linea": 814,
+"b": "PATO",
+"nombre": "Trastornos hemodinámicos",
+"puntos": [
+"Edema",
+"Trastornos hemorrágicos y trombosis",
+"Embolias",
+""
+],
+"asig": "patologia",
+"id": "patologia-05"
+},
+{
+"linea": 819,
+"b": "PATO",
+"nombre": "Aparato cardiovascular",
+"puntos": [
+"Enfermedad vascular hipertensiva",
+"Infarto Arteriosclerosis",
+"Cardiopatías isquémicas",
+"Cardiopatías valvulares"
+],
+"asig": "patologia",
+"id": "patologia-06"
+},
+{
+"linea": 827,
+"b": "PATO",
+"nombre": "Aparato respiratorio",
+"puntos": [
+"Enfermedades Obstructivas pulmonares",
+"Neumonías vírales y bacteriana",
+"Asma bronquial",
+"Tuberculosis",
+"Neoplasias pulmonares"
+],
+"asig": "patologia",
+"id": "patologia-07"
+},
+{
+"linea": 833,
+"b": "PATO",
+"nombre": "Aparato digestivo y órganos anexos",
+"puntos": [
+"Lesiones esofágicas",
+"Gastritis, úlcera gástrica, neoplasias",
+"Hepatitis, cirrosis",
+"Neoplasias hepáticas",
+"Colecistitis crónica, colecistitis aguda",
+"Úlcera duodenal",
+"Pólipos colon",
+"Enteritis regional",
+"Pancreatitis aguda, pancreatitis crónica, Neoplasias pancreáticas",
+"Neoplasias de colon y recto",
+"Mala absorción y diarrea, enterocolitis",
+"Diabetes",
+"Lesiones hepaticas inducidas por fármacos y tóxicas",
+"irrosis hepatica",
+"Hepatopatía alcohólica",
+"Síndrome poliposos digestivos",
+"Hepatitis viricas"
+],
+"asig": "patologia",
+"id": "patologia-08"
+},
+{
+"linea": 851,
+"b": "PATO",
+"nombre": "Aparato urinario",
+"puntos": [
+"Glomerulonefritis",
+"Pielonefritis",
+"Hidronefrosis",
+"Tumor de Wilms",
+"Neoplasias renales",
+"Neoplasias ureterales",
+"Neoplasias vesicales"
+],
+"asig": "patologia",
+"id": "patologia-09"
+},
+{
+"linea": 859,
+"b": "PATO",
+"nombre": "Aparato genital masculino",
+"puntos": [
+"Lesiones del pene",
+"Lesiones de la próstata, hiperplasia y cáncer de próstata",
+"Lesiones de los testículos, neoplasias",
+"Lesiones de enfermedades de transmisión sexual"
+],
+"asig": "patologia",
+"id": "patologia-10"
+},
+{
+"linea": 867,
+"b": "PATO",
+"nombre": "Aparato genital femenino",
+"puntos": [
+"Lesiones de la vulva",
+"Cuello uterino, citología",
+"Lesiones por HPV",
+"Lesiones del endometrio",
+"Lesiones de los ovarios",
+"Detección y prevención del cáncer cervical",
+"Lesiones premalignas y malignas del cuello uterino",
+"Enfermedad trofoblástica de la gestación"
+],
+"asig": "patologia",
+"id": "patologia-11"
+},
+{
+"linea": 876,
+"b": "PATO",
+"nombre": "Mamas",
+"puntos": [
+"Fibroadenoma de mama",
+"Lesiones inflamatorias",
+"Necrosis grasa",
+"Neoplasias benignas de la mama",
+"Adenocarcinoma mamario"
+],
+"asig": "patologia",
+"id": "patologia-12"
+},
+{
+"linea": 882,
+"b": "PATO",
+"nombre": "Sistema nervioso (SNC)",
+"puntos": [
+"Neoplasias del SNC",
+"Parkinson Alzheimer",
+"Neurofibomas"
+],
+"asig": "patologia",
+"id": "patologia-13"
+},
+{
+"linea": 889,
+"b": "MICRO",
+"nombre": "Fisiología microbiana",
+"puntos": [
+"Bacterias",
+"Virus",
+"Rickettsia • Hongos"
+],
+"asig": "micro",
+"id": "micro-13"
+},
+{
+"linea": 893,
+"b": "MICRO",
+"nombre": "Interacción huésped-microbio",
+"puntos": [
+"Resistencia natural a la enfermedad",
+"Virulencia microbiana",
+"Factores predisponentes a la infección",
+"Conceptos fundamentales sobre inmunidad"
+],
+"asig": "micro",
+"id": "micro-14"
+},
+{
+"linea": 898,
+"b": "MICRO",
+"nombre": "Control microbiológico ambiental",
+"puntos": [
+"Esterilización",
+"Desinfección",
+"Asepsia y antisepsia"
+],
+"asig": "micro",
+"id": "micro-15"
+},
+{
+"linea": 905,
+"b": "MICRO",
+"nombre": "Quimioterapia",
+"puntos": [
+"Sensibilidad y resistencia",
+"Mecanismo de acción de los principales antibióticos",
+"Bacterias Gram + y Gram –",
+"Toxicidad antibiótica",
+"Quimioterapia antibacteriana",
+"Quimioterapia antiviral",
+"Quimioterapia antimicótica"
+],
+"asig": "micro",
+"id": "micro-16"
+},
+{
+"linea": 913,
+"b": "MICRO",
+"nombre": "Diagnóstico de laboratorio de las infecciones",
+"puntos": [
+"Antibiograma",
+"Cultivo viral",
+"Determinaciones indirectas"
+],
+"asig": "micro",
+"id": "micro-17"
+},
+{
+"linea": 917,
+"b": "MICRO",
+"nombre": "Características de las infecciones bacterianas",
+"puntos": [
+"Neisseria",
+"Enterobaterias",
+"Vibrión cólera",
+"Helicobacter pylori",
+"Clamidia",
+"Bacterias anaeróbicas",
+"Treponema Borrelia",
+"Leptospiras",
+"Mycobacterium tuberculosis"
+],
+"asig": "micro",
+"id": "micro-18"
+},
+{
+"linea": 927,
+"b": "MICRO",
+"nombre": "Enfermedades micóticas",
+"puntos": [
+"Micosis superficiales",
+"Micosis profundas"
+],
+"asig": "micro",
+"id": "micro-19"
+},
+{
+"linea": 930,
+"b": "MICRO",
+"nombre": "Infecciones virales",
+"puntos": [
+"Hepatitis, A, B y C",
+"Hepatitis no-A, no-B yno-C",
+"Herpes humano",
+"Virus de la Inmunodeficiencia Humana",
+"Virus del Papiloma Humano",
+"Coronavirus"
+],
+"asig": "micro",
+"id": "micro-20"
+},
+{
+"linea": 937,
+"b": "MICRO",
+"nombre": "Enterobiosis (oxiuriasis)",
+"puntos": [
+"Concepto general",
+"Diagnóstico y tratamiento."
+],
+"asig": "micro",
+"id": "micro-21"
+},
+{
+"linea": 943,
+"b": "MICRO",
+"nombre": "Teniasis",
+"puntos": [
+"Tenia solium y Tenia saginata",
+"Diagnóstico y tratamiento"
+],
+"asig": "micro",
+"id": "micro-22"
+},
+{
+"linea": 947,
+"b": "FARMACO",
+"nombre": "Principios generales de la Farmacología",
+"puntos": [
+"Farmacocinética, absorción y eliminación de los fármacos",
+"Mecanismos de acción de los fármacos",
+"Relación entre la concentración y el efecto de los fármacos",
+"Principios de terapéutica",
+"Principios de toxicología, la intoxicación"
+],
+"asig": "farmaco",
+"id": "farmaco-01"
+},
+{
+"linea": 953,
+"b": "FARMACO",
+"nombre": "Fármacos que actúan en las uniones sinápticas",
+"puntos": [
+"Neurotransmisión",
+"Antagonistas de los receptores muscarínicos",
+"Anticolinesterasas"
+],
+"asig": "farmaco",
+"id": "farmaco-02"
+},
+{
+"linea": 957,
+"b": "FARMACO",
+"nombre": "Fármacos que actúan en la unión neuromuscular",
+"puntos": [
+"Agonistas de los receptores de la 5-hidroxitriptamina",
+"Antagonistas de los receptores de la 5-hidroxitriptamina"
+],
+"asig": "farmaco",
+"id": "farmaco-03"
+},
+{
+"linea": 960,
+"b": "FARMACO",
+"nombre": "Fármacos que actúan en el sistema nervioso central",
+"puntos": [
+"Anestésicos generales",
+"Gases terapéuticos, O2, CO2, NO2",
+"Hipnóticos sedantes",
+"Fármacos de uso psiquiátrico, anti-bipolares",
+"Antiepilépticos",
+"Antimigrañosos",
+"Analgésicos opiáceos y sus antagonistas",
+"Adicción y abuso de sustancias adictivas"
+],
+"asig": "farmaco",
+"id": "farmaco-04"
+},
+{
+"linea": 969,
+"b": "FARMACO",
+"nombre": "Fármacos anti-inflamatorios",
+"puntos": [
+"Antagonistas de la histamina y la bradicinina",
+"Eicosanoides, factores activadores de las plaquetas",
+"Analgésicos-antipiréticos-antiinflamatorios",
+"Fármacos anti gotosos"
+],
+"asig": "farmaco",
+"id": "farmaco-05"
+},
+{
+"linea": 974,
+"b": "FARMACO",
+"nombre": "Fármacos que inciden en la función renal y cardiovascular",
+"puntos": [
+"Diuréticos",
+"Vasopresina",
+"Renina y angiotensina",
+"Fármacos anti isquémicos cardíacos",
+"Antihipertensivos",
+"Fármacos contra la insuficiencia cardíaca",
+"Anti arrítmicos",
+"Fármacos hipolipidémicos"
+],
+"asig": "farmaco",
+"id": "farmaco-06"
+},
+{
+"linea": 986,
+"b": "FARMACO",
+"nombre": "Fármacos que inciden en la función gastrointestinal",
+"puntos": [
+"Antiácidos",
+"Bloqueadores H2",
+"Inhibidores de la bomba de protones",
+"Fármacos que inciden en la motilidad gastrointestinal",
+"Enzimas digestivas"
+],
+"asig": "farmaco",
+"id": "farmaco-07"
+},
+{
+"linea": 992,
+"b": "FARMACO",
+"nombre": "Fármacos que inciden en la motilidad uterina",
+"puntos": [
+"Inhibidores de la motilidad uterina",
+"Estimuladores de la motilidad uterina"
+],
+"asig": "farmaco",
+"id": "farmaco-08"
+},
+{
+"linea": 995,
+"b": "FARMACO",
+"nombre": "Quimioterapia de las parasitosis",
+"puntos": [
+"Fármacos anti protozoarios",
+"Tratamiento farmacológico del paludismo, la leishmaniasis, la tripanosomiasis, la amebiasis, giardiasis, tricomoniasis",
+"Fármacos antihelmínticos"
+],
+"asig": "farmaco",
+"id": "farmaco-09"
+},
+{
+"linea": 1001,
+"b": "FARMACO",
+"nombre": "Fármacos antibacterianos",
+"puntos": [
+"Consideraciones generales",
+"Sulfonamidas, trimetroprim-sulfametoxazol",
+"Quinolonas",
+"Betalactámicos, penicilina, cefalosporinas",
+"Amino glucósidos",
+"Tetraciclinas, cloranfenicol, eritromicina",
+"Fármacos antituberculosos"
+],
+"asig": "farmaco",
+"id": "farmaco-10"
+},
+{
+"linea": 1009,
+"b": "FARMACO",
+"nombre": "Otros fármacos antimicrobianos",
+"puntos": [
+"Antimicóticos",
+"Antivirales"
+],
+"asig": "farmaco",
+"id": "farmaco-11"
+},
+{
+"linea": 1012,
+"b": "FARMACO",
+"nombre": "Fármacos con acción hematopoyética",
+"puntos": [
+"Cianocobalamina",
+"Ácido fólico",
+"Hierro",
+"Hormonas hipofisarias",
+"Hormonas tiroideas, fármacos antitiroideos",
+"Estrógenos y progestágenos",
+"Andrógenos",
+"Glucocorticoides",
+"Mineralocorticoides",
+"Inhibidores supra-adrenocorticales",
+"Insulina, hipoglucemiantes orales"
+],
+"asig": "farmaco",
+"id": "farmaco-12"
+},
+{
+"linea": 1027,
+"b": "FARMACO",
+"nombre": "Fármacos que inciden en el metabolismo del calcio",
+"puntos": [
+"Calcio y fosfato",
+"Colecalciferol",
+"arathormona",
+"Calcitonina"
+],
+"asig": "farmaco",
+"id": "farmaco-13"
+},
+{
+"linea": 1033,
+"b": "SALUD PUBLICA",
+"nombre": "La salud pública",
+"puntos": [
+"Concepto general",
+"Importancia",
+"Funciones",
+"Rectoría y atención"
+],
+"asig": "preventiva",
+"id": "preventiva-01"
+},
+{
+"linea": 1038,
+"b": "SALUD PUBLICA",
+"nombre": "Atención primaria en salud",
+"puntos": [
+"Definición",
+"Historia",
+"Elementos conceptuales de la atención primaria en salud",
+"Organización de las actividades en atención primaria",
+"Promoción de la salud",
+"Prevención de las enfermedades",
+"El equipo de atención primaria"
+],
+"asig": "preventiva",
+"id": "preventiva-02"
+},
+{
+"linea": 1046,
+"b": "SALUD PUBLICA",
+"nombre": "Epidemiología",
+"puntos": [
+"Definición",
+"Utilidad",
+"Categorías epidemiológicas",
+"Objeto de la epidemiología",
+"Técnicas y ciencias auxiliares"
+],
+"asig": "preventiva",
+"id": "preventiva-03"
+},
+{
+"linea": 1052,
+"b": "SALUD PUBLICA",
+"nombre": "El binomio salud enfermedad como hecho social",
+"puntos": [
+"Reproducción social, categorías",
+"Perfil epidemiológico",
+"Valores, elementos que potencian la salud",
+"Mediaciones"
+],
+"asig": "preventiva",
+"id": "preventiva-04"
+},
+{
+"linea": 1057,
+"b": "SALUD PUBLICA",
+"nombre": "Indicadores de salud",
+"puntos": [
+"Principales indicadores",
+"Indicadores más utilizados",
+"Selección de los indicadores"
+],
+"asig": "preventiva",
+"id": "preventiva-05"
+},
+{
+"linea": 1061,
+"b": "SALUD PUBLICA",
+"nombre": "Factores asociados a la enfermedad",
+"puntos": [
+"Agente causal",
+"Variantes del agente causal",
+"Huésped",
+"Fundamentos de la tríada ecológica"
+],
+"asig": "preventiva",
+"id": "preventiva-06"
+},
+{
+"linea": 1069,
+"b": "SALUD PUBLICA",
+"nombre": "Vigilancia epidemiológica",
+"puntos": [
+"Fundamentos e importancia de un sistema epidemiológico",
+"Componentes y actividades de un sistema epidemiológico",
+"Tipos de vigilancia epidemiológica",
+"Patologías objeto de vigilancia en la R.D.",
+"Pandemia por coronavirus."
+],
+"asig": "preventiva",
+"id": "preventiva-07"
+},
+{
+"linea": 1075,
+"b": "SALUD PUBLICA",
+"nombre": "Sistema dominicano de seguridad social",
+"puntos": [
+"Descripción",
+"Regímenes de SDSS",
+"Cobertura",
+"Forma de financiamiento",
+"Modalidades de ofertas y/o prestación de servicios",
+"Cobertura del Seguro de Riesgo Laborales."
+],
+"asig": "preventiva",
+"id": "preventiva-08"
+},
+{
+"linea": 1152,
+"b": "PEDIATRIA",
+"nombre": "Recién nacido",
+"puntos": [
+"Recién nacido normal",
+"Visión global sobre mortalidad y morbilidad",
+"Vínculo entre el lactante y sus progenitores",
+"Prematuridad y bajo peso",
+"Sepsis neonatal",
+"Infecciones congénitas (complejo TORCH)"
+],
+"asig": "pedia_neo",
+"id": "pedia_neo-01"
+},
+{
+"linea": 1159,
+"b": "PEDIATRIA",
+"nombre": "Hiperbilirrubinemia neonatal",
+"puntos": [
+"Definición",
+"Etiología",
+"diagnóstico",
+"Manifestaciones clínicas y tratamiento",
+"Ictericia fisiológica (neonatal)",
+"Kerniterus"
+],
+"asig": "pedia_neo",
+"id": "pedia_neo-02"
+},
+{
+"linea": 1166,
+"b": "PEDIATRIA",
+"nombre": "Hijo de madre diabética",
+"puntos": [
+"Definición",
+"Etiología",
+"Fisiolopatología",
+"Manifestaciones clínicas",
+"Pronóstico",
+"Tratamiento"
+],
+"asig": "pedia_neo",
+"id": "pedia_neo-03"
+},
+{
+"linea": 1173,
+"b": "PEDIATRIA",
+"nombre": "Hipoglucemia neonatal",
+"puntos": [
+"Definición",
+"Etiología",
+"Fisiolopatología",
+"Manifestaciones clinícas",
+"Pronóstico",
+"Tratamiento"
+],
+"asig": "pedia_neo",
+"id": "pedia_neo-04"
+},
+{
+"linea": 1180,
+"b": "PEDIATRIA",
+"nombre": "Lactancia materna",
+"puntos": [
+"Anatomía y fisiología de las mamas",
+"Coposición de la leche materna",
+"Calostro",
+"Ventajas, beneficios",
+"Técnicas de amamantamiento o latancia",
+"Preparación de la futura madre",
+"Determinación del aporte de leche adecuado",
+"Ablactación, destete,alimentación complemetaria",
+"Ictericia secundaria a lactancia materna"
+],
+"asig": "pedia_des",
+"id": "pedia_des-01"
+},
+{
+"linea": 1193,
+"b": "PEDIATRIA",
+"nombre": "Motivos que interfieren con la lactancia materna",
+"puntos": [
+"Pezón plano",
+"Pezón invertido",
+"Dolor de pezón",
+"Regurgitación",
+"Mastitis"
+],
+"asig": "pedia_des",
+"id": "pedia_des-02"
+},
+{
+"linea": 1199,
+"b": "PEDIATRIA",
+"nombre": "Patrón general de crecimiento, desarrollo y conducta",
+"puntos": [
+"característica del crecimiento: período prenatal, período de lactancia (neonatal, lactante menor, mayor) primera infancia (presescolar , escolar ) final infancia",
+"adolescencia temprana, media , tardía",
+"crecimiento en el primer año de vida ( velocidad de crecimiento)",
+"hitos del desarrollo durante los dos primeros años de vida",
+"interpretación de las curvas de crecimiento"
+],
+"asig": "pedia_des",
+"id": "pedia_des-03"
+},
+{
+"linea": 1206,
+"b": "PEDIATRIA",
+"nombre": "Inmunización",
+"puntos": [
+"Normas- programa ampliado de inmunización PAI ( ministerio de salud publica",
+"Inmunización pasiva",
+"Inmunización activa",
+"Seguimiento de la seguridad de las vacunas",
+"Calendario o ezquema de inmunización recomendado",
+"Precauciones y contraindicaciones"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-01"
+},
+{
+"linea": 1213,
+"b": "PEDIATRIA",
+"nombre": "Malnutrición proteica caloría y proteica normocalorica",
+"puntos": [
+"Definición",
+"Etiología",
+"Manifestaciones clínicas",
+"Datos de laboratorio",
+"Diagnóstico diferencial",
+"Complicación",
+"Tratamiento",
+"Prevención",
+"Obesidad y sobrepeso",
+"Definición",
+"Epidemiología",
+"Etiología",
+"Manifestaciones clínicas",
+"Datos de laboratorio",
+"Diagnóstico diferencial",
+"Complicación",
+"Tratamiento",
+"Prevención"
+],
+"asig": "pedia_des",
+"id": "pedia_des-04"
+},
+{
+"linea": 1232,
+"b": "PEDIATRIA",
+"nombre": "Infecciones respiratorias",
+"puntos": [
+"Neumonía",
+"Asma",
+"Bronquiolitis (virus sincitial respiratorio"
+],
+"asig": "pedia_resp",
+"id": "pedia_resp-01"
+},
+{
+"linea": 1239,
+"b": "PEDIATRIA",
+"nombre": "Parasitosis malaria, leptospirosis, toxoplasmosis, filariasis, amebiasis, ascaris, giardiasis",
+"puntos": [
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-02"
+},
+{
+"linea": 1248,
+"b": "PEDIATRIA",
+"nombre": "Infecciones sistémicas en pediatría",
+"puntos": [
+"Meningitis bacteriana aguda",
+"Neumonía",
+"Otitis media",
+"Faringoamigdalitis",
+"Sepsis",
+"VIH",
+"Tuberculosis"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-03"
+},
+{
+"linea": 1256,
+"b": "PEDIATRIA",
+"nombre": "Enfermedades prevenibles por vacunas",
+"puntos": [
+"Tetanos ( clostridium tetani)",
+"Difteria",
+"Rabia-hidrofobia",
+"Tuberculosis (microbacteriun tuberculosis)",
+"Sífilis",
+"Sarampión",
+"Rubeola",
+"Parotiditis",
+"Tosferiana",
+"Varicela",
+"Influenza A y B",
+"Virus del herpes simple",
+"Rotavirus"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-04"
+},
+{
+"linea": 1270,
+"b": "PEDIATRIA",
+"nombre": "Dengue",
+"puntos": [
+"Definición",
+"Etiología",
+"Clasificación",
+"Diagnóstico",
+"Pruebas de laboratorio",
+"Tratamiento",
+"Complicaciones",
+"Pronóstico",
+"Prevención",
+"Diagnóstico diferencial"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-05"
+},
+{
+"linea": 1284,
+"b": "PEDIATRIA",
+"nombre": "Estafilococos (del grupo A y grupo B)",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-06"
+},
+{
+"linea": 1293,
+"b": "PEDIATRIA",
+"nombre": "EDA ( Gastroenteritis )",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiologia",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-07"
+},
+{
+"linea": 1302,
+"b": "PEDIATRIA",
+"nombre": "Amebiasis",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-08"
+},
+{
+"linea": 1311,
+"b": "PEDIATRIA",
+"nombre": "Shigella",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-09"
+},
+{
+"linea": 1320,
+"b": "PEDIATRIA",
+"nombre": "Salmonella",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-10"
+},
+{
+"linea": 1332,
+"b": "PEDIATRIA",
+"nombre": "Cólera",
+"puntos": [
+"Definición",
+"Etioloíia",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-11"
+},
+{
+"linea": 1341,
+"b": "PEDIATRIA",
+"nombre": "Escherichia Coli",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-12"
+},
+{
+"linea": 1350,
+"b": "PEDIATRIA",
+"nombre": "Anemia ferropenica",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia",
+"id": "pedia-01"
+},
+{
+"linea": 1359,
+"b": "PEDIATRIA",
+"nombre": "Hipotiroidismo",
+"puntos": [
+"Hipotiroidismo congénito",
+"Definición",
+"Etiología",
+"Defectos transporte de yodo",
+"Yodo radioctivo",
+"Manifestaciones clínicas",
+"Datos de laboratorio",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Pronóstico"
+],
+"asig": "pedia",
+"id": "pedia-02"
+},
+{
+"linea": 1371,
+"b": "PEDIATRIA",
+"nombre": "Crisis comiciales en la infancia",
+"puntos": [
+"Definición",
+"Etiología",
+"Manifestaciones clínicas",
+"Clasificación de las crisis convulsivas",
+"Crisis parciales",
+"Crisis ausencia",
+"Crisis febriles",
+"Mecanismos de crisis epilépticas",
+"Tratamiento de la epilepsia",
+"Diagnóstico",
+"Complicaciones",
+"Pronóstico"
+],
+"asig": "pedia",
+"id": "pedia-03"
+},
+{
+"linea": 1387,
+"b": "PEDIATRIA",
+"nombre": "Virus de Inmunodeiciencia Humana (HIV)",
+"puntos": [
+"Definición",
+"Etiología",
+"Epidemiología",
+"Clasificación de virus",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención",
+"Pronóstico"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-13"
+},
+{
+"linea": 1398,
+"b": "PEDIATRIA",
+"nombre": "Hepatitis viral",
+"puntos": [
+"Diagnóstico diferencial",
+"Hepatitis A,B, C",
+"Etiología",
+"Epidemiología",
+"Patogenia",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-14"
+},
+{
+"linea": 1409,
+"b": "PEDIATRIA",
+"nombre": "Estreptococo del grupo A",
+"puntos": [
+"Definición",
+"Etiología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Complicaciones",
+"Prevención"
+],
+"asig": "pedia_inf",
+"id": "pedia_inf-15"
+},
+{
+"linea": 1417,
+"b": "PEDIATRIA",
+"nombre": "Urgencias pediátricas",
+"puntos": [
+"RCP pediatría",
+"Anafilaxia",
+"Convulsiones",
+"Deshidratación",
+"Crisis asmática",
+"Intoxicaciones",
+"Alteraciones hidro electrolíticas",
+"Sepsis, septicemia , shock séptico",
+"Trauma y quemaduras"
+],
+"asig": "pedia",
+"id": "pedia-04"
+},
+{
+"linea": 1436,
+"b": "OYG",
+"nombre": "Aspectos generales de la obstetricia",
+"puntos": [
+"Estadísticas vitales",
+"Indicadores de la atención obstétrica",
+"Temas de actualidad en obstetricia"
+],
+"asig": "obste",
+"id": "obste-01"
+},
+{
+"linea": 1440,
+"b": "OYG",
+"nombre": "Asesoramiento preconcepcional",
+"puntos": [
+"Sesión de asesoramiento",
+"Historia clínica",
+"Enfermedades Genéticas",
+"Antecedentes Reproductivos",
+"Edad de los Padres",
+"Antecedentes Personales no Patológicos",
+"Pruebas de Detección"
+],
+"asig": "obste",
+"id": "obste-02"
+},
+{
+"linea": 1448,
+"b": "OYG",
+"nombre": "Atención prenatal",
+"puntos": [
+"Diagnóstico de embarazo",
+"Valoración prenatal inicial",
+"Consultas prenatales subsiguientes",
+"Nutrición",
+"Preocupaciones frecuentes"
+],
+"asig": "obste",
+"id": "obste-03"
+},
+{
+"linea": 1454,
+"b": "OYG",
+"nombre": "Líquido amniótico",
+"puntos": [
+"Volumen normal del líquido amniótico",
+"Fisiología",
+"Valoración ecográfica",
+"Polihidramnios",
+"Oligoamnios"
+],
+"asig": "obste",
+"id": "obste-04"
+},
+{
+"linea": 1460,
+"b": "OYG",
+"nombre": "Teratología, teratógenos y agentes fetotóxicos",
+"puntos": [
+"Teratología",
+"Criterios para establecer la teratogenicidad",
+"Asesoría para la exposición a teratógeno",
+"Teratógenos conocidos y sospechosos."
+],
+"asig": "obste",
+"id": "obste-05"
+},
+{
+"linea": 1465,
+"b": "OYG",
+"nombre": "Trastornos fetales",
+"puntos": [
+"Anemia fetal",
+"Trombocitopenia fetal",
+"Hidropesía fetal"
+],
+"asig": "obste",
+"id": "obste-06"
+},
+{
+"linea": 1472,
+"b": "OYG",
+"nombre": "Valoración prenatal",
+"puntos": [
+"Movimientos fetales",
+"Respiración fetal",
+"Perfil biofísico",
+"Volumen de líquido amniótico"
+],
+"asig": "obste",
+"id": "obste-07"
+},
+{
+"linea": 1477,
+"b": "OYG",
+"nombre": "Complicaciones al principio del embarazo",
+"puntos": [
+"Nomenclatura",
+"Aborto espontáneo del primer trimestre",
+"Aborto recurrente",
+"Aborto del segundo trimestre",
+"Técnicas para el aborto",
+"Consecuencias del aborto electivo"
+],
+"asig": "obste",
+"id": "obste-08"
+},
+{
+"linea": 1484,
+"b": "OYG",
+"nombre": "Embarazo ectópico",
+"puntos": [
+"Embarazo tubárico",
+"Embarazo intersticial"
+],
+"asig": "obste",
+"id": "obste-09"
+},
+{
+"linea": 1487,
+"b": "OYG",
+"nombre": "Enfermedad trofoblástica gestacional",
+"puntos": [
+"Mola hidatiforme",
+"Neoplasia trofoblástica gestacional",
+"Embarazos futuros"
+],
+"asig": "obste",
+"id": "obste-10"
+},
+{
+"linea": 1491,
+"b": "OYG",
+"nombre": "Fisiología del trabajo de parto",
+"puntos": [
+"Fases del parto",
+"Procesos fisiológicos y bioquímicos que regulan el parto"
+],
+"asig": "obste",
+"id": "obste-11"
+},
+{
+"linea": 1494,
+"b": "OYG",
+"nombre": "Trabajo de parto normal",
+"puntos": [
+"Mecanismo del trabajo de parto",
+"Características del trabajo de parto normal",
+"Atención del trabajo de parto normal",
+"Protocolos de atención para el trabajo de parto normal"
+],
+"asig": "obste",
+"id": "obste-12"
+},
+{
+"linea": 1499,
+"b": "OYG",
+"nombre": "Valoración durante el parto",
+"puntos": [
+"Sufrimiento fetal",
+"Vigilancia de la actividad uterina"
+],
+"asig": "obste",
+"id": "obste-13"
+},
+{
+"linea": 1502,
+"b": "OYG",
+"nombre": "Parto vaginal",
+"puntos": [
+"Tipo de parto",
+"Preparación para el parto",
+"Posición occípito anterior",
+"Posición occípito posterior persistente",
+"Posición occípito transversa",
+"Distocia de hombros",
+"Tercera fase del trabajo de parto"
+],
+"asig": "obste",
+"id": "obste-14"
+},
+{
+"linea": 1513,
+"b": "OYG",
+"nombre": "Muerte fetal",
+"puntos": [
+"Definición de muerte fetal",
+"Causas de muerte fetal",
+"Factores de riesgo de la muerte fetal",
+"Valoración del mortinato",
+"Aspectos psicológicos",
+"Tratamiento de mujeres con antecedente de mortinato"
+],
+"asig": "obste",
+"id": "obste-15"
+},
+{
+"linea": 1520,
+"b": "OYG",
+"nombre": "Puerperio",
+"puntos": [
+"Involución del aparato reproductor",
+"Vías urinarias",
+"Peritoneo y pared abdominal",
+"Parámetros hematológicos e hipervolemia del embarazo",
+"Mamas y lactancia",
+"Atención de la madre durante el puerperio",
+"Atención domiciliaria"
+],
+"asig": "obste",
+"id": "obste-16"
+},
+{
+"linea": 1528,
+"b": "OYG",
+"nombre": "Complicaciones puerperales",
+"puntos": [
+"Fiebre puerperal",
+"Infección urinaria",
+"Infecciones de las incisiones abdominales",
+"Abscesos de los anexos y peritonitis",
+"Flemón parametrial",
+"Tromboflebitis pélvica aséptica",
+"Infecciones perineales",
+"Síndrome de choque toxico",
+"Infecciones mamarias"
+],
+"asig": "obste",
+"id": "obste-17"
+},
+{
+"linea": 1538,
+"b": "OYG",
+"nombre": "Anticoncepción",
+"puntos": [
+"Grupo de anticonceptivos que solo contienen progestágenos",
+"Anticonceptivos hormonales",
+"Métodos de barrera",
+"Métodos basados en el conocimiento de la fecundidad",
+"Espermicidas",
+"Anticoncepción de urgencia",
+"Anticoncepción puerperal"
+],
+"asig": "obste",
+"id": "obste-18"
+},
+{
+"linea": 1546,
+"b": "OYG",
+"nombre": "Trastornos hipertensivos",
+"puntos": [
+"Terminología y diagnóstico",
+"Incidencia y factores de riesgo",
+"Etiopatogenia",
+"Fisiopatología",
+"Predicción y prevención",
+"Tratamiento",
+"Consecuencias a largo plano"
+],
+"asig": "obste",
+"id": "obste-19"
+},
+{
+"linea": 1554,
+"b": "OYG",
+"nombre": "Hemorragia obstétrica",
+"puntos": [
+"Consideraciones generales",
+"Causas de hemorragia obstétrica",
+"Coagulopatía de consumo",
+"Tratamiento de la hemorragia"
+],
+"asig": "obste",
+"id": "obste-20"
+},
+{
+"linea": 1562,
+"b": "OYG",
+"nombre": "Trabajo de parto prematuro",
+"puntos": [
+"Definición de prematuro",
+"Causas de parto prematuro",
+"Diagnóstico",
+"Prevención de parto prematuro"
+],
+"asig": "obste",
+"id": "obste-21"
+},
+{
+"linea": 1567,
+"b": "OYG",
+"nombre": "Embarazo postérmino",
+"puntos": [
+"Cálculo de la edad gestacional mediante la fecha de la última menstruación",
+"Incidencia",
+"Mortalidad perinatal",
+"Fisiopatología",
+"Complicaciones",
+"Tratamiento"
+],
+"asig": "obste",
+"id": "obste-22"
+},
+{
+"linea": 1574,
+"b": "OYG",
+"nombre": "Embarazo múltiple",
+"puntos": [
+"Mecanismo de la gestación múltiple",
+"Diagnóstico de la gestación múltiple",
+"Complicaciones del embarazo",
+"Complicaciones fetales singulares",
+"Desigualdad de crecimiento en fetos gemelos",
+"Muerte fetal",
+"Cuidado prenatal y atención preparto."
+],
+"asig": "obste",
+"id": "obste-23"
+},
+{
+"linea": 1582,
+"b": "OYG",
+"nombre": "Enfermedades cardiovasculares",
+"puntos": [
+"Consideraciones fisiológicas del embarazo",
+"Diagnóstico de cardiopatía",
+"Consideraciones de manejo preparto",
+"Valvulopatía cardiaca",
+"Cardiopatía congénita",
+"Hipertensión pulmonar",
+"Insuficiencia cardiaca",
+"Endocarditis infecciosa."
+],
+"asig": "obste",
+"id": "obste-24"
+},
+{
+"linea": 1591,
+"b": "OYG",
+"nombre": "Hipertensión crónica",
+"puntos": [
+"Consideraciones generales",
+"Diagnóstico y valoración durante el embarazo",
+"Efectos secundarios en el embarazo",
+"Fármacos antihipertensivos",
+"Tratamiento hipertensivo durante el embarazo",
+"Hipertensión agravada por el embarazo o preeclampsia superpuesta",
+"Valoración fetal",
+"Parto",
+"Hipertensión posparto"
+],
+"asig": "obste",
+"id": "obste-25"
+},
+{
+"linea": 1601,
+"b": "OYG",
+"nombre": "Trastornos pulmonares",
+"puntos": [
+"Asma",
+"Bronquitis aguda",
+"Neumonía",
+"Tuberculosis"
+],
+"asig": "obste",
+"id": "obste-26"
+},
+{
+"linea": 1609,
+"b": "OYG",
+"nombre": "Nefropatías y uropatías",
+"puntos": [
+"Cambios del aparato urinario causados por el embarazo",
+"Infecciones urinarias",
+"Nefrolitiasis",
+"Lesiones de vías urinarias bajas"
+],
+"asig": "obste",
+"id": "obste-27"
+},
+{
+"linea": 1614,
+"b": "OYG",
+"nombre": "Enfermedades hematológicas",
+"puntos": [
+"Anemia ferropénica",
+"Anemia de las enfermedades crónicas",
+"Anemia megaloblástica",
+"Anemia hemolítica",
+"Anemia aplásica e hipoplásica",
+"Hemoglobinopatías"
+],
+"asig": "obste",
+"id": "obste-28"
+},
+{
+"linea": 1621,
+"b": "OYG",
+"nombre": "Diabetes mellitus",
+"puntos": [
+"Tipos de diabetes",
+"Diabetes pregestacional",
+"Diabetes gestacional",
+"Detección y diagnóstico",
+"Efectos sobre la madre y el feto",
+"Tratamiento"
+],
+"asig": "obste",
+"id": "obste-29"
+},
+{
+"linea": 1628,
+"b": "OYG",
+"nombre": "Infecciones de transmisión sexual",
+"puntos": [
+"Sífilis",
+"Gonorrea",
+"Infecciones por chlamydia",
+"Virus del herpes simple",
+"Cancroide",
+"Virus del papiloma humano",
+"Vaginitis",
+"Virus de inmunodeficiencia humana"
+],
+"asig": "gine",
+"id": "gine-01"
+},
+{
+"linea": 1637,
+"b": "OYG",
+"nombre": "Enfermedades benignas del aparato reproductor femenino",
+"puntos": [
+"Edad prepuberal",
+"Edad adolescentes",
+"Edad reproductiva",
+"Edad posmenopáusica"
+],
+"asig": "gine",
+"id": "gine-02"
+},
+{
+"linea": 1642,
+"b": "OYG",
+"nombre": "Miomas uterinos (LEIOMIOMAS)",
+"puntos": [
+"Orígenes de los miomas uterinos",
+"Síntomas",
+"Diagnóstico",
+"Fecundidad",
+"Miomas y embarazo",
+"Tratamiento"
+],
+"asig": "gine",
+"id": "gine-03"
+},
+{
+"linea": 1652,
+"b": "OYG",
+"nombre": "Dolor pélvico y dismenorrea",
+"puntos": [
+"Definiciones",
+"dolor agudo",
+"Dolor cíclico: dismenorrea primaria y secundaria",
+"Endometriosis",
+"Dolor pélvico crónico"
+],
+"asig": "gine",
+"id": "gine-04"
+},
+{
+"linea": 1658,
+"b": "OYG",
+"nombre": "Enfermedad intraepitelial del cuello uterino, la vagina y la vulva",
+"puntos": [
+"Neoplasia cervical intraepitelial",
+"Neoplasia vaginal intraepitelial",
+"Enfermedad intraepitelial de la vulva"
+],
+"asig": "gine",
+"id": "gine-05"
+},
+{
+"linea": 1662,
+"b": "OYG",
+"nombre": "Enfermedad benigna de la mama",
+"puntos": [
+"Detección",
+"Estudio de tejido mamario: histología y citología",
+"Trastornos benignos de la mama",
+"Situaciones mamarias que requieren estudio"
+],
+"asig": "gine",
+"id": "gine-06"
+},
+{
+"linea": 1667,
+"b": "OYG",
+"nombre": "Trastornos de las vías urinarias inferiores",
+"puntos": [
+"Fisiología de la misión",
+"Incontinencia urinaria",
+"Trastornos de la micción y síndromes dolorosos vesicales"
+],
+"asig": "gine",
+"id": "gine-07"
+},
+{
+"linea": 1671,
+"b": "OYG",
+"nombre": "Pubertad",
+"puntos": [
+"Desarrollo puberal normal",
+"Alteraciones del desarrollo puberal",
+"Genitales ambiguos al nacer"
+],
+"asig": "gine",
+"id": "gine-08"
+},
+{
+"linea": 1675,
+"b": "OYG",
+"nombre": "Amenorrea",
+"puntos": [
+"Amenorrea sin caracteres sexuales secundarios",
+"Amenorrea con caracteres sexuales secundarios y alteraciones en la anatomía pélvica",
+"Amenorrea con caracteres sexuales secundarios y anatomía pélvica normal"
+],
+"asig": "gine",
+"id": "gine-09"
+},
+{
+"linea": 1680,
+"b": "OYG",
+"nombre": "Menopausia",
+"puntos": [
+"Aspecto de la salud tras la menopausia",
+"Uso del tratamiento hormonal",
+"Disfunción sexual"
+],
+"asig": "gine",
+"id": "gine-10"
+},
+{
+"linea": 1684,
+"b": "OYG",
+"nombre": "Cáncer de cuello uterino y de vagina",
+"puntos": [
+"Cáncer de cuello uterino",
+"Carcinoma de vagina"
+],
+"asig": "gine",
+"id": "gine-11"
+},
+{
+"linea": 1690,
+"b": "OYG",
+"nombre": "Cáncer de mama",
+"puntos": [
+"Factores predisponentes",
+"Diagnóstico",
+"Anatomía patológica y evolución natural",
+"Cáncer de mama especiales",
+"Cáncer de mama en el embarazo"
+],
+"asig": "gine",
+"id": "gine-12"
+},
+{
+"linea": 1705,
+"b": "MI",
+"nombre": "Temas generales de medicina interna",
+"puntos": [
+"Dolor",
+"Generalidades",
+"Sistema sensitivo del dolor",
+"Mecanismos periféricos",
+"Sensibilización",
+"Vías centrales del dolor",
+"Mecanismos del dolor",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-01"
+},
+{
+"linea": 1716,
+"b": "MI",
+"nombre": "Alteración de la temperatura corporal",
+"puntos": [
+"Fiebre",
+"Generalidades",
+"Fiebre e hipertermia",
+"Patogenia de la fiebre",
+"Pruebas de laboratorio",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-01"
+},
+{
+"linea": 1725,
+"b": "MI",
+"nombre": "Fiebre de origen desconocido",
+"puntos": [
+"Definición",
+"Etiología y epidemiología",
+"Diagnóstico diferencial",
+"Estudio del paciente",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-02"
+},
+{
+"linea": 1734,
+"b": "MI",
+"nombre": "Principios de inmunología e inflamación",
+"puntos": [
+"Sistema inmunitario innato",
+"Sistema inmunitario adaptativo"
+],
+"asig": "reuma",
+"id": "reuma-01"
+},
+{
+"linea": 1742,
+"b": "MI",
+"nombre": "Enfermedades cardiovasculares",
+"puntos": [
+"Insuficiencia cardíaca:",
+"Definición",
+"Etiología",
+"Generalidades",
+"Patogenia",
+"Mecanismos básicos",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-02"
+},
+{
+"linea": 1753,
+"b": "MI",
+"nombre": "Enfermedades del endocardio y miocardio",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Miocarditis",
+"Definición",
+"Biopatologia",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Miocardiopatía dilatada",
+"Definición",
+"Fisiopatología",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-03"
+},
+{
+"linea": 1769,
+"b": "MI",
+"nombre": "Hipertensión arterial",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-04"
+},
+{
+"linea": 1775,
+"b": "MI",
+"nombre": "Síndrome coronario agudo: Angina inestable e IAM sin elevación ST",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Ruptura de la placa",
+"Formación del trombo",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-05"
+},
+{
+"linea": 1787,
+"b": "MI",
+"nombre": "IAM con elevación ST",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento."
+],
+"asig": "cardio",
+"id": "cardio-06"
+},
+{
+"linea": 1794,
+"b": "MI",
+"nombre": "Endocarditis infecciosa",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "cardio",
+"id": "cardio-07"
+},
+{
+"linea": 1801,
+"b": "MI",
+"nombre": "Enfermedades del aparato respiratorio",
+"puntos": [
+"Asma",
+"Definición",
+"Mediadores de la respuesta asmática aguda",
+"Cambios fisiológicos en el asma",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "neumo",
+"id": "neumo-01"
+},
+{
+"linea": 1810,
+"b": "MI",
+"nombre": "Epoc",
+"puntos": [
+"Definición",
+"Tabaquismo",
+"Otras exposiciones ambientales",
+"Fisiopatología (Enfisema, bronquitis y bronquiolitis crónica)",
+"Patogenia",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "neumo",
+"id": "neumo-02"
+},
+{
+"linea": 1820,
+"b": "MI",
+"nombre": "Perspectiva general de la neumonía",
+"puntos": [
+"Definición",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "neumo",
+"id": "neumo-03"
+},
+{
+"linea": 1830,
+"b": "MI",
+"nombre": "Embolia pulmonar",
+"puntos": [
+"Definición",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Prevención",
+"Tratamiento"
+],
+"asig": "neumo",
+"id": "neumo-04"
+},
+{
+"linea": 1838,
+"b": "MI",
+"nombre": "Adaptación del riñón a la lesión",
+"puntos": [
+"Lesión renal aguda:",
+"Definición",
+"Lesión renal aguda intrínseca",
+"Lesión renal aguda postrenal",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "nefro",
+"id": "nefro-01"
+},
+{
+"linea": 1850,
+"b": "MI",
+"nombre": "Glomerulopatías/Síndrome nefrótico",
+"puntos": [
+"Definición",
+"Biopatología",
+"Patogenia de las glomerulopatías",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "nefro",
+"id": "nefro-02"
+},
+{
+"linea": 1858,
+"b": "MI",
+"nombre": "Insuficiencia renal crónica",
+"puntos": [
+"Definición",
+"Biopatología",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "nefro",
+"id": "nefro-03"
+},
+{
+"linea": 1866,
+"b": "MI",
+"nombre": "Enfermedades gastrointestinales",
+"puntos": [
+"Hemorragia digestiva alta y baja",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "digestivo",
+"id": "digestivo-01"
+},
+{
+"linea": 1872,
+"b": "MI",
+"nombre": "Enfermedad péptica acida",
+"puntos": [
+"Definiciones",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "digestivo",
+"id": "digestivo-02"
+},
+{
+"linea": 1879,
+"b": "MI",
+"nombre": "Enfermedad inflamatoria intestinal",
+"puntos": [
+"Definición",
+"Biopatología",
+"Fisiopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "digestivo",
+"id": "digestivo-03"
+},
+{
+"linea": 1890,
+"b": "MI",
+"nombre": "Enfermedades hematológicas",
+"puntos": [
+"Aproximación de las anemias",
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Anemias microciticas e hipocromicas",
+"Anemia ferropénica",
+"Generalidades",
+"Epidemiologia",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "hemato",
+"id": "hemato-01"
+},
+{
+"linea": 1905,
+"b": "MI",
+"nombre": "Drepanocitosis y otras hemoglobinopatías",
+"puntos": [
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"PP.1063-1070 Goldman-Cecil Tratado de Medicina Interna"
+],
+"asig": "hemato",
+"id": "hemato-02"
+},
+{
+"linea": 1912,
+"b": "MI",
+"nombre": "Anemias megaloblásticas",
+"puntos": [
+"Definición",
+"Biopatologia",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"PP:1071-1079 Goldman-Cecil Tratado de Medicina Interna"
+],
+"asig": "hemato",
+"id": "hemato-03"
+},
+{
+"linea": 1919,
+"b": "MI",
+"nombre": "Oncología",
+"puntos": [
+"Síndromes mielodisplásicos",
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "hemato",
+"id": "hemato-04"
+},
+{
+"linea": 1927,
+"b": "MI",
+"nombre": "Leucemia mieloide aguda y crónica",
+"puntos": [
+"Definición",
+"Determinantes",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "hemato",
+"id": "hemato-05"
+},
+{
+"linea": 1939,
+"b": "MI",
+"nombre": "Desnutrición proteico-calórica",
+"puntos": [
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-01"
+},
+{
+"linea": 1946,
+"b": "MI",
+"nombre": "Trastornos de la alimentación",
+"puntos": [
+"Definición",
+"Anorexia nerviosa",
+"Bulimia nerviosa",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-02"
+},
+{
+"linea": 1955,
+"b": "MI",
+"nombre": "Obesidad",
+"puntos": [
+"Definición",
+"Biopatología",
+"Fisiopatología",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-03"
+},
+{
+"linea": 1962,
+"b": "MI",
+"nombre": "Enfermedades endocrinas",
+"puntos": [
+"Diabetes insípida",
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-04"
+},
+{
+"linea": 1970,
+"b": "MI",
+"nombre": "Hipotiroidismo",
+"puntos": [
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico y tratamiento",
+""
+],
+"asig": "endocrino",
+"id": "endocrino-05"
+},
+{
+"linea": 1980,
+"b": "MI",
+"nombre": "Tirotoxicosis",
+"puntos": [
+"Generalidades",
+"Patogenia",
+"Manifestaciones clínicas",
+"Estudios de laboratorio",
+"Diagnóstico diferencial"
+],
+"asig": "endocrino",
+"id": "endocrino-06"
+},
+{
+"linea": 1986,
+"b": "MI",
+"nombre": "Exceso de glucocorticoides: Síndrome de Cushing",
+"puntos": [
+"Generalidades",
+"Manifestaciones clínicas",
+"Diagnóstico Diferencial",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-07"
+},
+{
+"linea": 1992,
+"b": "MI",
+"nombre": "Diabetes Mellitus",
+"puntos": [
+"Definición",
+"Biopatología de la diabetes",
+"Manifestaciones clínicas diabetes tipo 1 y 2",
+"Tratamiento"
+],
+"asig": "endocrino",
+"id": "endocrino-08"
+},
+{
+"linea": 1998,
+"b": "MI",
+"nombre": "Enfermedades de la alergia e inmunología clínica",
+"puntos": [
+"Anafilaxia sistémica",
+"Definición",
+"Biopatología",
+"Fisiopatología",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "reuma",
+"id": "reuma-02"
+},
+{
+"linea": 2006,
+"b": "MI",
+"nombre": "Enfermedades reumáticas",
+"puntos": [
+"Artrosis",
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "reuma",
+"id": "reuma-03"
+},
+{
+"linea": 2014,
+"b": "MI",
+"nombre": "Artritis reumatoide",
+"puntos": [
+"Definición",
+"Etiología",
+"Patogenia",
+"Manifestaciones clínicas",
+"Diagnóstico"
+],
+"asig": "reuma",
+"id": "reuma-04"
+},
+{
+"linea": 2025,
+"b": "MI",
+"nombre": "Lupus eritematoso sistémico",
+"puntos": [
+"Definición",
+"Biopatología",
+"Desencadenantes ambientales, inmunitarios",
+"Autoanticuerpos",
+"Inmunocomplejos y complemento",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "reuma",
+"id": "reuma-05"
+},
+{
+"linea": 2035,
+"b": "MI",
+"nombre": "Enfermedades infecciosas",
+"puntos": [
+"Tétanos",
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Prevención",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-03"
+},
+{
+"linea": 2045,
+"b": "MI",
+"nombre": "Cólera y otras infecciones por Vibrio",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-04"
+},
+{
+"linea": 2053,
+"b": "MI",
+"nombre": "Sífilis",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-05"
+},
+{
+"linea": 2061,
+"b": "MI",
+"nombre": "Leptospirosis",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-06"
+},
+{
+"linea": 2072,
+"b": "MI",
+"nombre": "Tuberculosis",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-07"
+},
+{
+"linea": 2080,
+"b": "MI",
+"nombre": "Paludismo",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Epidemiologia",
+"Biopatología"
+],
+"asig": "infecciosas",
+"id": "infecciosas-08"
+},
+{
+"linea": 2085,
+"b": "MI",
+"nombre": "Rasgos patogénicos de los parásitos del paludismo",
+"puntos": [
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-09"
+},
+{
+"linea": 2090,
+"b": "MI",
+"nombre": "Toxoplasmosis",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-10"
+},
+{
+"linea": 2098,
+"b": "MI",
+"nombre": "Arbovirus causantes de síndromes febriles y exantemáticos (Dengue)",
+"puntos": [
+"Definición",
+"Organismo patógeno",
+"Epidemiologia",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "infecciosas",
+"id": "infecciosas-11"
+},
+{
+"linea": 2107,
+"b": "MI",
+"nombre": "Infecciones por Coronavirus",
+"puntos": [
+"COVID 19"
+],
+"asig": "infecciosas",
+"id": "infecciosas-12"
+},
+{
+"linea": 2113,
+"b": "MI",
+"nombre": "Neurología",
+"puntos": [
+"Enfermedad cerebrovascular isquémica",
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico / Tiempo Cerebro conceptualización",
+"Tratamiento"
+],
+"asig": "neuro",
+"id": "neuro-01"
+},
+{
+"linea": 2121,
+"b": "MI",
+"nombre": "Enfermedad cerebrovascular hemorrágica",
+"puntos": [
+"Definición",
+"Epidemiologia y Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "neuro",
+"id": "neuro-02"
+},
+{
+"linea": 2128,
+"b": "MI",
+"nombre": "Meningitis bacteriana, viral y otras",
+"puntos": [
+"Definición",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento",
+"Absceso cerebral",
+"Definición",
+"Epidemiologia",
+"Biopatología",
+"Manifestaciones clínicas",
+"Diagnóstico",
+"Tratamiento"
+],
+"asig": "neuro",
+"id": "neuro-03"
+},
+{
+"linea": 2146,
+"b": "PSIQ",
+"nombre": "Trastorno del Estado de Ánimo",
+"puntos": [
+"Biología de los Trastornos psiquiatricos",
+"Trastorno Depresivo mayor",
+"Episodio Maniaco",
+"Episodio Mixto",
+"Trastorno depresivo inducido por sustancia / medicamentos",
+"Trastornos Depresivo por Enfermedad Medica"
+],
+"asig": "psiq",
+"id": "psiq-01"
+},
+{
+"linea": 2153,
+"b": "PSIQ",
+"nombre": "Trastornos Psicóticos",
+"puntos": [
+"Definición",
+"Esquizofrenia",
+"Trastornos psicóticos por Enfermedad Medica",
+"Trastornos psicóticos inducido por sustancias",
+"Trastornos Delirante"
+],
+"asig": "psiq",
+"id": "psiq-02"
+},
+{
+"linea": 2159,
+"b": "PSIQ",
+"nombre": "Trastornos de Ansiedad",
+"puntos": [
+"Definición",
+"Trastornos de ansiedad generalizado",
+"Trastorno de Pánico",
+"Trastornos Somatomorfos",
+"Trastornos de ansiedad debido a otra afección medica"
+],
+"asig": "psiq",
+"id": "psiq-03"
+},
+{
+"linea": 2165,
+"b": "PSIQ",
+"nombre": "Trastorno obsesivo- compulsivo",
+"puntos": [
+"Definición",
+"Trastorno Dismórfico Corporal",
+"Trastorno de estrés postraumático"
+],
+"asig": "psiq",
+"id": "psiq-04"
+},
+{
+"linea": 2191,
+"b": "CIRUGIA",
+"nombre": "Shock, electrolitos y liquidos",
+"puntos": [
+"Fisiología del shock",
+"Reanimación",
+"Electrolitos"
+],
+"lectura": [
+"Sabiston. Capítulo 4. Pág. 44 a 62",
+"Schwartz. Capítulo 5. Pág. 141 a 151"
+],
+"asig": "anestesia",
+"id": "anestesia-01"
+},
+{
+"linea": 2197,
+"b": "CIRUGIA",
+"nombre": "Cicatrización de las heridas",
+"puntos": [
+"Lesión y respuesta de los tejidos",
+"Fase de la cicatrización",
+"Cicatrizaciones anómalas",
+"Relación entre la inmunidad y la cicatrización",
+"Apósitos de heridas"
+],
+"lectura": [
+"Sabiston. Capítulo 6. Pág. 119 a 137",
+"Schwartz. Capítulo 9. Pág. 272 a 294"
+],
+"asig": "cirgen",
+"id": "cirgen-01"
+},
+{
+"linea": 2205,
+"b": "CIRUGIA",
+"nombre": "Complicaciones quirúrgicas",
+"puntos": [
+"Complicaciones de la herida",
+"Regulación térmica",
+"Complicaciones respiratorias",
+"Complicaciones cardiacas",
+"Complicaciones renales"
+],
+"lectura": [
+"Sabiston. Capítulo 12. Pág. 238 a 259",
+"Schwartz. Capítulo 6. Pág. 169 a 177"
+],
+"asig": "anestesia",
+"id": "anestesia-02"
+},
+{
+"linea": 2216,
+"b": "CIRUGIA",
+"nombre": "Tratamiento de los traumatismos agudos",
+"puntos": [
+"Valoración de las lesiones",
+"Atención prehospitalaria de los traumatismos",
+"Valoración inicial y tratamiento",
+"Tratamiento de lesiones especificas"
+],
+"lectura": [
+"Sabiston. Capítulo 18. Pág. 388 a 425",
+"Schwartz. Capitulo. 7. Pág. 183 a 225"
+],
+"asig": "anestesia",
+"id": "anestesia-03"
+},
+{
+"linea": 2223,
+"b": "CIRUGIA",
+"nombre": "Atención de urgencia de las lesiones músculo-esqueléticas",
+"puntos": [
+"Epidemiologia de lesiones ortopédicas",
+"Evaluación del paciente",
+"Lesiones ortopédicas dependientes del tiempo",
+"Síndrome compartimental agudo",
+"Disrupción del anillo pélvico",
+"Lesiones espinales",
+"Luxaciones",
+"Lesiones vasculares",
+"Fracturas comunes de los huesos largos"
+],
+"lectura": [
+"Sabiston. Capítulo 19. Pág. 440 a 476",
+"Schwartz. Capitulo. 7. Pág. 234 a 240"
+],
+"asig": "trauma",
+"id": "trauma-01"
+},
+{
+"linea": 2235,
+"b": "CIRUGIA",
+"nombre": "Quemaduras",
+"puntos": [
+"Fisiopatología de las quemaduras",
+"Tratamiento inicial de las quemaduras",
+"Lesiones por inhalación",
+"Cuidados de las heridas",
+"Quemaduras eléctricas y químicas"
+],
+"lectura": [
+"Sabiston. Capítulo 20. Pág. 484 a 502",
+"Schwartz. Capítulo 8. Pág. 251 a 260"
+],
+"asig": "cirgen",
+"id": "cirgen-02"
+},
+{
+"linea": 2246,
+"b": "CIRUGIA",
+"nombre": "Melanomas y neoplasias malignas cutáneas",
+"puntos": [
+"Melanoma cutáneo",
+"Canceres de piel distintos del melanoma"
+],
+"lectura": [
+"Sabiston. Capítulo 31. Pág. 705 a 731",
+"Schwartz. Capítulo 16. Pág. 530 a 536"
+],
+"asig": "cirgen",
+"id": "cirgen-03"
+},
+{
+"linea": 2251,
+"b": "CIRUGIA",
+"nombre": "Sarcoma de tejidos blandos",
+"puntos": [
+"Sarcoma del tronco y las extremidades",
+"Sarcomas retroperitoneales y viscerales"
+],
+"lectura": [
+"Sabiston. Capítulo 32. Pág. 734 a 750",
+"Schwartz. Capítulo 16. Pág. 535 a 536"
+],
+"asig": "trauma",
+"id": "trauma-02"
+},
+{
+"linea": 2256,
+"b": "CIRUGIA",
+"nombre": "Tumores óseos",
+"puntos": [
+"Tumores óseos benignos",
+"Sarcomas esqueléticos",
+"Metástasis esquelética"
+],
+"lectura": [
+"Sabiston. Capítulo 33. Pag. 754 a 767",
+"Schwartz. Capítulo 43. Pag. 1910 a 1914"
+],
+"asig": "trauma",
+"id": "trauma-03"
+},
+{
+"linea": 2262,
+"b": "CIRUGIA",
+"nombre": "Cabeza y cuello",
+"puntos": [
+"Cuello",
+"Cavidad oral",
+"Orofaringe",
+"Hipofaringe",
+"Laringe",
+"Glándulas salivales",
+"Cavidad nasal y senos pafranasales",
+"Oído y hueso temporal"
+],
+"lectura": [
+"Sabiston. Capítulo 34. Pag. 778 a 797",
+"Schwartz. Capítulo 18. Pag. 613 a 653"
+],
+"asig": "orl",
+"id": "orl-01"
+},
+{
+"linea": 2276,
+"b": "CIRUGIA",
+"nombre": "Enfermedades de la mama",
+"puntos": [
+"Anatomía",
+"Desarrollo y fisiología de la mama",
+"Diagnósticos de las enfermedades",
+"Pruebas de imagen",
+"Pacientes de altos riesgos",
+"Tumores benignos de la mama",
+"Epidemiologia y Anatomía patológica del cáncer de mama",
+"Interpretación de los resultados de estudios clínicos"
+],
+"lectura": [
+"Sabiston. Capítulo 35. Pág. 809 a 834",
+"Schwartz. Capítulo 17. Pág. 541 a 567"
+],
+"asig": "cirgen",
+"id": "cirgen-04"
+},
+{
+"linea": 2287,
+"b": "CIRUGIA",
+"nombre": "Tiroides",
+"puntos": [
+"Anatomía",
+"Fisiología de la glándula tiroides",
+"Pruebas de diagnóstico por imágenes en la patología tiroidea",
+"Trastornos del metabolismo",
+"Enfermedad tiroidea benigna",
+"Cáncer de tiroides",
+"tiroidectomia"
+],
+"lectura": [
+"Sabiston. Capítulo 37. Pág. 875 a 910",
+"Schwartz. Capítulo 38. Pag. 1625 a 1645"
+],
+"asig": "cirgen",
+"id": "cirgen-05"
+},
+{
+"linea": 2297,
+"b": "CIRUGIA",
+"nombre": "Glándulas paratiroideas",
+"puntos": [
+"Anatomía quirúrgica de la glándula paratiroidea",
+"Fisiología paratiroidea",
+"Hipoparatiroidismo",
+"Hiperparatiroidismo primario, secundario y terciario",
+"Enfermedades hereditarias",
+"Cáncer paratiroideo"
+],
+"lectura": [
+"Sabiston. Capítulo 38. Pág. 924 a 937",
+"Schwartz. Capítulo 38. Pág. 11663 a 1681"
+],
+"asig": "cirgen",
+"id": "cirgen-06"
+},
+{
+"linea": 2309,
+"b": "CIRUGIA",
+"nombre": "Esófago",
+"puntos": [
+"Anatomía",
+"Fisiología",
+"Diagnostico y tratamiento de los trastornos de la motilidad esofágica",
+"Trastornos diverticulares",
+"Enfermedad de reflujo gastroesofágico",
+"Trastornos benignos adquiridos del esófago",
+"Tumores benignos del esófago",
+"Cáncer de esófago"
+],
+"lectura": [
+"Sabiston. Capítulo 42. Pág. 1014 a 1040",
+"Schwartz. Capítulo 25. Pág. 947 a 1018"
+],
+"asig": "cirugia",
+"id": "cirugia-01"
+},
+{
+"linea": 2320,
+"b": "CIRUGIA",
+"nombre": "Enfermedades por reflujo gastroesofágico y hernia del hiato",
+"puntos": [
+"Enfermedad por reflujo.",
+"Fisiopatología",
+"Presentación clínica",
+"Pruebas diagnosticas",
+"Endoscopia",
+"Hernias paraesofágicas"
+],
+"lectura": [
+"Sabiston. Capítulo 43. Pág. 1056 a 1064",
+"Schwartz. Capítulo 25. Pág. 1015 a 1088"
+],
+"asig": "cirugia",
+"id": "cirugia-02"
+},
+{
+"linea": 2330,
+"b": "CIRUGIA",
+"nombre": "Pared abdominal, ombligo, peritoneo, mesenterio, epiplón y retroperitoneo",
+"puntos": [
+"Pared abdominal y ombligo",
+"Peritoneo y cavidad peritoneal",
+"Mesenterio y epiplón",
+"Retroperitoneo"
+],
+"lectura": [
+"Sabiston. Capítulo 44 Pág. 1080 a 1101",
+"Schwartz. Capítulo 35 Pág. 1549 a 1562"
+],
+"asig": "cirugia",
+"id": "cirugia-03"
+},
+{
+"linea": 2340,
+"b": "CIRUGIA",
+"nombre": "Hernias",
+"puntos": [
+"Hernias inguinales",
+"Hernias femorales",
+"Problemas especiales",
+"Complicaciones y resultados",
+"Hernias ventrales",
+"Hernias inusuales"
+],
+"lectura": [
+"Sabiston. Capítulo 45. Pág. 1105 a 1130",
+"Schwartz. Capítulo 37. Pág. 1599 a 1621"
+],
+"asig": "cirugia",
+"id": "cirugia-04"
+},
+{
+"linea": 2349,
+"b": "CIRUGIA",
+"nombre": "Abdomen agudo",
+"puntos": [
+"Anatomía y fisiología",
+"Anamnesis",
+"Exploración física",
+"Pruebas analíticas",
+"Pruebas de diagnóstico por imágenes",
+"Diagnostico diferencial"
+],
+"lectura": [
+"Sabiston Capítulo 46. Pág. 1134 a 1143",
+"Schwartz. Capítulo. Distribuidos por temas"
+],
+"asig": "cirugia",
+"id": "cirugia-05"
+},
+{
+"linea": 2362,
+"b": "CIRUGIA",
+"nombre": "Hemorragia digestiva aguda",
+"puntos": [
+"Tratamiento agudo de los pacientes con una hemorragia digestiva",
+"Causas especificas de hemorragia digestiva alta",
+"Hemorragia digestiva baja aguda"
+],
+"lectura": [
+"Sabiston. Capítulo 47. Pág. 1150 a 1164",
+"Schwartz. Capítulo 26. Pág. 1120 a 1136"
+],
+"asig": "cirugia",
+"id": "cirugia-06"
+},
+{
+"linea": 2371,
+"b": "CIRUGIA",
+"nombre": "Estómago",
+"puntos": [
+"Anatomía",
+"Fisiología",
+"Enfermedades por ulceras pépticas",
+"Gastritis por estrés",
+"Síndrome pos gastrectomía",
+"Cáncer gástrico",
+"Otras lesiones gástricas"
+],
+"lectura": [
+"Sabiston. Capítulo 49. Pág. 1196 a 1237",
+"Schwartz. Capítulo 26. Pág. 1115 a 1155"
+],
+"asig": "cirugia",
+"id": "cirugia-07"
+},
+{
+"linea": 2381,
+"b": "CIRUGIA",
+"nombre": "Intestino delgado",
+"puntos": [
+"Anatomía",
+"Fisiología",
+"Motilidad",
+"Función endocrina",
+"Función inmunitaria",
+"Obstrucción",
+"Enfermedades inflamatorias e infecciosas",
+"Neoplasias",
+"Enfermedades diverticulares",
+"Síndrome de intestin corto"
+],
+"lectura": [
+"Sabiston. Capítulo 50. Pág. 1240 a 1296",
+"Schwartz. Capítulo 28. Pág. 1122 a 1155"
+],
+"asig": "cirugia",
+"id": "cirugia-08"
+},
+{
+"linea": 2394,
+"b": "CIRUGIA",
+"nombre": "Apéndice",
+"puntos": [
+"Anatomía",
+"Apendicitis",
+"Tratamiento de la apendicitis",
+"Tratamiento no quirúrgico de la apendicitis",
+"Apendicitis en problemas especiales",
+"Neoplasias del apéndice"
+],
+"lectura": [
+"Sabiston. Capítulo 51. Pág. 1301 a 1315",
+"Schwartz. Capítulo 30. Pág. 1332 a 1340"
+],
+"asig": "cirugia",
+"id": "cirugia-09"
+},
+{
+"linea": 2406,
+"b": "CIRUGIA",
+"nombre": "Colon y recto",
+"puntos": [
+"Anatomía del colon, recto y suelo de la pelvis",
+"Fisiología del colon",
+"Enfermedad diverticular",
+"Obstrucciones del intestino grueso",
+"Enfermedad inflamatoria intestinal",
+"Colitis infecciosas",
+"Colitis isquémica",
+"Colitis ulcerativa",
+"Neoplasias",
+"Pólipos colorrectales",
+"Cáncer rectal",
+"Trastorno del suelo pélvico y estreñimiento"
+],
+"lectura": [
+"Sabiston. Capítulo 52. Pág. 1320 a 1392",
+"Schwartz. Capítulo 29. Pág. 1264 a 1309"
+],
+"asig": "cirugia",
+"id": "cirugia-10"
+},
+{
+"linea": 2421,
+"b": "CIRUGIA",
+"nombre": "Ano",
+"puntos": [
+"Anatomía",
+"Trastornos benignos frecuentes del ano",
+"Neoplasias"
+],
+"lectura": [
+"Sabiston. Capítulo 53. Pág. 1401 a 1422",
+"Schwartz. Capítulo 29. Pag. 1310 a 1323"
+],
+"asig": "cirugia",
+"id": "cirugia-11"
+},
+{
+"linea": 2427,
+"b": "CIRUGIA",
+"nombre": "Hígado",
+"puntos": [
+"Anatomía y fisiología",
+"Hipertensión portal",
+"Enfermedades infecciosas",
+"Neoplasias",
+"Hemobilia",
+"Hepatitis viral y el cirujano"
+],
+"lectura": [
+"Sabiston. Capítulo 54. Pág. 1425 a 1486",
+"Schwartz. Capítulo 31. Pág. 1346 a 1379"
+],
+"asig": "cirugia",
+"id": "cirugia-12"
+},
+{
+"linea": 2439,
+"b": "CIRUGIA",
+"nombre": "Vías biliares",
+"puntos": [
+"Anatomía y fisiología",
+"Fisiopatología del árbol biliar",
+"Enfermedad biliar benigna",
+"Enfermedad biliar maligna",
+"Tumores metástasis"
+],
+"lectura": [
+"Sabiston. Capítulo 55. Pág. 1489 a 1523",
+"Schwartz. Capítulo 32. Pág. 1393 a 1421"
+],
+"asig": "cirugia",
+"id": "cirugia-13"
+},
+{
+"linea": 2447,
+"b": "CIRUGIA",
+"nombre": "Páncreas exocrino",
+"puntos": [
+"Neoplasias quísticas del páncreas",
+"Adenocarcinoma del páncreas exocrino",
+"Traumatismo pancreático"
+],
+"lectura": [
+"Sabiston. Capítulo 56. Pág. 1528 a 1563",
+"Schwartz. Capítulo 33. Pág. 1435 a 1483"
+],
+"asig": "cirugia",
+"id": "cirugia-14"
+},
+{
+"linea": 2453,
+"b": "CIRUGIA",
+"nombre": "Bazo",
+"puntos": [
+"Anatomía esplénica",
+"Funciones esplénicas",
+"Esplenectomía",
+"Neoplasias malignas",
+"Trastornos benignos diversos",
+"Traumatismo esplénico"
+],
+"lectura": [
+"Sabiston. Capítulo 57. Pág. 1566 a 1579",
+"Schwartz. Capítulo 34. Pág. 1522a 1541"
+],
+"asig": "cirugia",
+"id": "cirugia-15"
+},
+{
+"linea": 2465,
+"b": "CIRUGIA",
+"nombre": "Pulmón, pared torácica, pleura, y mediastino",
+"puntos": [
+"Anatomía",
+"Pulmón",
+"Cáncer pulmonar",
+"Tráquea",
+"Infecciones pulmonares",
+"Hemoptisis masiva",
+"Enfisema y neumopatia masiva",
+"Metástasis pulmonar",
+"Tumores pulmonares diversos",
+"Pared torácica",
+"Pleura",
+"Síndrome de la abertura torácica superior",
+"Mediastino"
+],
+"lectura": [
+"Sabiston Capítulo 58. Pág. 1584 a 1637",
+"Schwartz. Capítulo 19. Pág. 661 a 743"
+],
+"asig": "torax",
+"id": "torax-01"
+},
+{
+"linea": 2481,
+"b": "CIRUGIA",
+"nombre": "Aorta",
+"puntos": [
+"Síndromes aórticos agudos",
+"Patologia, tratamento y resultados",
+"Traumatismo cerrados de aorta torácica"
+],
+"lectura": [
+"Sabiston. Capítulo 62. Pág. 1747 a 1754",
+"Schwartz. Capítulo 22. Pág. 853 a 881"
+],
+"asig": "torax",
+"id": "torax-02"
+},
+{
+"linea": 2487,
+"b": "CIRUGIA",
+"nombre": "Enfermedad arterial periférica",
+"puntos": [
+"Epidemiologia",
+"Presentaciones e história clínica del paciente",
+"Fisiopatologia y anatomia",
+"Evaluacion del paciente com uma enfermedad periférica.",
+"Tratamento médico"
+],
+"lectura": [
+"Sabiston. Capítulo 63. Pág. 1767 a 1770",
+"Schwartz. Capítulo 23. Pág. 898 a 969"
+],
+"asig": "torax",
+"id": "torax-03"
+},
+{
+"linea": 2498,
+"b": "CIRUGIA",
+"nombre": "Traumatismos vasculares",
+"puntos": [
+"Mecanismo de lesión",
+"Manifestaciones clínica",
+"Diagnostico",
+"Lesión vascular mínima y tratamiento conservador"
+],
+"lectura": [
+"Sabiston. Capítulo 64. Pag. 1792 a 1795",
+"Schwartz. Capítulo 7. Pág. 183"
+],
+"asig": "torax",
+"id": "torax-04"
+},
+{
+"linea": 2505,
+"b": "CIRUGIA",
+"nombre": "Enfermedades venosas",
+"puntos": [
+"Anatomia",
+"Insuficiência venosa",
+"Trombosis venosa profunda",
+"Tromboflebites superficial"
+],
+"lectura": [
+"Sabiston. Capítulo 65. Pag. 1812 a 1831",
+"Schwartz. Capítulo 24. Pág. 981 a 1002"
+],
+"asig": "torax",
+"id": "torax-05"
+},
+{
+"linea": 2512,
+"b": "CIRUGIA",
+"nombre": "Sistema linfático",
+"puntos": [
+"Embriologia y anatomia",
+"Funcion y estrutura",
+"Fisiopatologia",
+"Diagnostico diferencial",
+"Clasificacion",
+"Pruebas diagnostica",
+"Tratamiento",
+"Quilotorax",
+"Quiloperitoneo",
+"Tumores del sistema linfático"
+],
+"lectura": [
+"Sabiston. Capítulo 66. Pag. 1834 a 1841",
+"Schwartz. Capítulo 24. Pág. 1001 a 1003"
+],
+"asig": "cirgen",
+"id": "cirgen-07"
+},
+{
+"linea": 2528,
+"b": "CIRUGIA",
+"nombre": "Cirugia pediátrica",
+"puntos": [
+"Fisiologia neonatal",
+"Líquido, eletrólitos y nutricion",
+"Lesiones de cabeza y cuello",
+"Afecciones diafragmática",
+"Anomalia bronco pulmonares",
+"Afecciones del tubo digestivo",
+"Afecciones hepatopancreatobiliares",
+"Afecciones de la pared abdominal",
+"Deformidades de La pared torácica",
+"Afecciones de la via genitourinario",
+"Tumores sólidos pediátricos",
+"Traumatismo pediátricos"
+],
+"lectura": [
+"Sabiston. Capítulo 67. Pag. 1844 a 1879",
+"Schwartz. Capítulo 39. Pág. 1710 a 1752"
+],
+"asig": "cirgen",
+"id": "cirgen-08"
+},
+{
+"linea": 2543,
+"b": "CIRUGIA",
+"nombre": "Neurocirugía",
+"puntos": [
+"Dinâmica intracraneal",
+"Transtorno cerebrovasculares",
+"Tumores del sistema nervioso central",
+"Tumores cerebrales primários",
+"Lesiones cerebrales traumáticas",
+"Trastornos degenerativos de la Columna vertebral",
+"Hidrocefalia",
+"Infeciones Del sistema nervioso central"
+],
+"lectura": [
+"Sabiston. Capítulo 68. Pág. 1883 a 1909",
+"Schwartz. Capítulo 42. Pág. 1831 a 1872"
+],
+"asig": "cirgen",
+"id": "cirgen-09"
+},
+{
+"linea": 2554,
+"b": "CIRUGIA",
+"nombre": "Cirugia urológica",
+"puntos": [
+"Enfermedades infecciosas urológicas",
+"Disfuncion miccional",
+"Hiperplasia prostática",
+"Disfuncion reprodutiva y sexual",
+"Urolitiasis",
+"Traumatismo urológicos",
+"Oncologia urológica"
+],
+"lectura": [
+"Sabiston. Capítulo 74. Pág. 2061 a 2095",
+"Schwartz. Capítulo 40. Pág. 1761 a 1776"
+],
+"asig": "uro",
+"id": "uro-01"
+},
+{
+"linea": 0,
+"b": "BASICAS",
+"nombre": "Semiología e imagen básica",
+"puntos": [
+"Exploración física y signos",
+"Elección de la prueba de imagen"
+],
+"asig": "semio",
+"id": "semio-01"
+}
+]

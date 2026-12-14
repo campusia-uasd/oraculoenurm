@@ -1,0 +1,1300 @@
+# Pregunta | tema de la Guía Temática 2026 | hecho que fija la respuesta publicada | nota (opcional)
+2024-001|embrio-07|La espina bífida es la fusión imperfecta o ausente de los arcos vertebrales.
+2024-002|anatomia-05|El nervio maxilar (V2) da la sensibilidad de la mejilla, el párpado inferior, el ala de la nariz y el labio superior.
+2024-003|anatomia-05|La sección del nervio oculomotor produce midriasis homolateral (pierde la inervación parasimpática de la pupila).
+2024-004|farmaco-10|Para el acné vulgar, el antimicrobiano de elección que da el examen es la tetraciclina.
+2024-005|farmaco-01|La barrera hematoencefálica la forma el endotelio capilar cerebral, con uniones estrechas entre sus células.
+2024-006|farmaco-10|La amoxicilina se absorbe mejor por vía oral que la ampicilina.
+2024-007|embrio-05|Al final del embarazo, el volumen normal de líquido amniótico es de unos 800 a 1000 ml.
+2024-008|bioquimica-10|La deficiencia de glucosa-6-fosfatasa (enfermedad de von Gierke) da hipoglucemia intensa y debilidad muscular.
+2024-009|fisio-02|El potencial de membrana en reposo depende sobre todo del gradiente de potasio (K+).
+2024-010|fisio-12|El primer ruido cardiaco corresponde al cierre de las válvulas auriculoventriculares.
+2024-011|fisio-22|La insulina desplaza el potasio al interior de las células y baja el potasio plasmático.
+2024-012|fisio-13|Las venas son los vasos con mayor distensibilidad.
+2024-013|preventiva-03|La investigación científica es el conjunto de procesos sistemáticos, críticos y empíricos que estudian un fenómeno.
+2024-014|anatomia-05|Una hernia discal L4-L5 que da dolor y debilidad en la pierna afecta al nervio ciático, según el examen.
+2024-015|micro-20|El VIH es un retrovirus.
+2024-016|inmuno-01|La inmunoglobulina más abundante en el plasma es la IgG.
+2024-017|inmuno-01|Los ganglios linfáticos son órganos linfoides secundarios de la respuesta inmune específica.
+2024-018|genetica-05|En la drepanocitosis (herencia autosómica recesiva), si los dos padres son portadores, cada hijo tiene un 25 % de probabilidad de estar enfermo.
+2024-019|embrio-07|Un lactante de 2 meses con ictericia, coluria y acolia sugiere atresia biliar extrahepática.
+2024-020|genetica-07|Según el examen, el síndrome de Turner (45,X) es la alteración cromosómica más frecuente en los abortos.|Muchas fuentes citan como más frecuente la trisomía 16 entre las trisomías y el 45,X como la monosomía más frecuente. El examen dio por buena «Síndrome de Turner».
+2024-021|pedia_resp-01|La epiglotitis es una emergencia por el riesgo de obstrucción súbita de la vía aérea.
+2024-022|pedia_resp-01|Ante la sospecha de epiglotitis: asegurar la vía aérea (intubación) y dar antibiótico.
+2024-023|pedia_resp-01|Según el examen, los senos maxilares se neumatizan hacia los 4 años.
+2024-024|pedia_resp-01|El resfriado común es el principal factor predisponente de la sinusitis a cualquier edad.
+2024-025|pedia_inf-04|La prevención primaria de la rabia es vacunar a todos los animales domésticos.
+2024-026|pedia_inf-05|Muchas muertes por dengue grave se deben a la sobrehidratación.
+2024-027|pedia_inf-03|La infección bacteriana grave más común entre 1 y 3 meses es la pielonefritis (infección urinaria).
+2024-028|pedia_inf-01|La vacuna conjugada con toxoide tetánico se pone a los 2, 4, 6 y 12-15 meses.
+2024-029|pedia_resp-01|El virus respiratorio sincitial es la primera causa de bronquiolitis en lactantes.
+2024-030|pedia-04|La dermatitis del pañal infectada se debe con más frecuencia a Candida.
+2024-031|pedia_resp-01|Las complicaciones más frecuentes de la gripe en niños pequeños son la otitis media y la neumonía.
+2024-032|pedia_des-03|Los síntomas del trastorno del espectro autista suelen reconocerse durante los primeros 24 meses.
+2024-033|pedia_neo-01|Los trastornos respiratorios son la causa más frecuente de ingreso en cuidados intensivos neonatales.
+2024-034|pedia_neo-02|La ictericia que aparece por primera vez al 2.º o 3.er día suele ser fisiológica.
+2024-035|pedia_inf-11|El cólera se transmite sobre todo por agua contaminada.
+2024-036|pedia_inf-11|El signo distintivo del cólera son las heces profusas en «agua de arroz» con olor a pescado.
+2024-037|pedia_inf-05|El periodo de incubación del dengue es de 1 a 7 días, según el examen.|Otras fuentes dan de 3 a 14 días (habitualmente 4-7).
+2024-038|pedia_inf-05|En el dengue, la sobrehidratación puede causar insuficiencia cardiaca.
+2024-039|pedia_neo-02|La ictericia fisiológica se debe a la destrucción de hematíes fetales y a la conjugación hepática aún limitada.
+2024-040|pedia_inf-02|La malaria se diagnostica viendo el parásito en el frotis de sangre periférica.
+2024-041|obste-12|La segunda fase del parto va de la dilatación completa a la expulsión del feto.
+2024-042|obste-16|El puerperio es el periodo en que los cambios del embarazo vuelven al estado previo.
+2024-043|obste-10|Útero mayor que la amenorrea con hCG muy alta sugiere embarazo molar.
+2024-044|obste-09|El lugar más frecuente del embarazo ectópico es la trompa de Falopio.
+2024-045|obste-14|Tras salir la cabeza, la restitución (rotación externa) facilita la salida de los hombros.
+2024-046|obste-08|El aborto habitual son 3 o más pérdidas consecutivas de 20 semanas o menos.
+2024-047|obste-12|Según el examen, esa etapa empieza con la dilatación completa y termina con la salida del feto.|El enunciado habla de la «segunda etapa de la 3.ª fase del parto»: la terminología es confusa; la respuesta describe el periodo expulsivo.
+2024-048|obste-24|La estenosis mitral es la valvulopatía reumática más frecuente en la mujer.
+2024-049|obste-01|La arteria ovárica derecha nace de la aorta abdominal.
+2024-050|obste-08|Sangrado escaso con cérvix cerrado y ecografía normal = amenaza de aborto.
+2024-051|obste-07|Una progesterona de 20 ng/ml o más indica, según el examen, un embarazo viable.
+2024-052|obste-08|Sangrado con expulsión de membranas y orificio abierto con restos = aborto incompleto.
+2024-053|obste-08|La dilatación cervical indolora en el 2.º trimestre con expulsión del producto es la insuficiencia cervical.
+2024-054|gine-01|El cuello uterino «en fresa» es típico de la tricomoniasis.|El agente es Trichomonas vaginalis; el examen escribió «Tricomona hominis».
+2024-055|gine-10|La FSH es la hormona más elevada en la posmenopausia.
+2024-056|obste-12|El conjugado obstétrico es la menor distancia entre el promontorio y la sínfisis púbica.
+2024-057|obste-29|En el embarazo normal hay hipoglucemia leve en ayunas, hiperglucemia posprandial e hiperinsulinemia.
+2024-058|obste-03|Regla de Naegele: primer día de la última regla + 7 días − 3 meses.
+2024-059|obste-10|Sangrado del primer trimestre con náuseas y vómitos intensos sugiere embarazo molar.
+2024-060|obste-12|Con dilatación completa, la paciente está en la segunda etapa del parto.
+2024-061|cardio-02|Extremidades frías y húmedas con choque indican choque por gasto cardiaco bajo.
+2024-062|hemato-04|Adenopatías cervicales múltiples de crecimiento lento en un anciano sugieren linfoma folicular.
+2024-063|infecciosas-03|La erisipela es una inflamación roja brillante de inicio súbito con bordes indurados y bien delimitados.
+2024-064|reuma-03|La fiebre reumática es una reacción autoinmune tras infección por estreptococo del grupo A (carditis, artritis, nódulos).
+2024-065|digestivo-01|La hipocalcemia aparece en un 25 % de las pancreatitis agudas.
+2024-066|cardio-02|El péptido natriurético tipo B ayuda al diagnóstico de insuficiencia cardiaca.
+2024-067|infecciosas-05|La sífilis temprana se trata con penicilina G benzatina 2,4 millones UI en dosis única.
+2024-068|hemato-03|Una prueba de Schilling alterada indica mala absorción de cobalamina (vitamina B12).
+2024-069|neuro-01|Hemiplejia izquierda brusca en un hipertenso: territorio de la arteria cerebral media derecha.
+2024-070|hemato-04|La edad es el factor de riesgo más importante para el cáncer.
+2024-071|digestivo-01|Según el examen, el whisky es la bebida alcohólica más asociada al carcinoma epidermoide de esófago.
+2024-072|nefro-03|La nefropatía diabética es la causa más frecuente de enfermedad renal crónica.
+2024-073|digestivo-01|El esófago de Barrett es la metaplasia cilíndrica del esófago distal por reflujo.
+2024-074|digestivo-01|Somnolencia y confusión en un cirrótico sugieren encefalopatía hepática.
+2024-075|neuro-01|La levodopa es el tratamiento principal de la enfermedad de Parkinson.
+2024-076|neumo-01|La bronquiectasia es la dilatación irreversible de la vía aérea.
+2024-077|neumo-02|El enfisema es la destrucción y ensanchamiento de los alvéolos con agrandamiento del espacio aéreo.
+2024-078|neumo-02|El tabaquismo es el principal factor de riesgo de la EPOC.
+2024-079|cardio-03|El mixoma es el tumor cardiaco primario benigno más frecuente.
+2024-080|reuma-03|La uveítis anterior aguda es la manifestación extraarticular más común de la espondilitis anquilosante.
+2024-081|cirugia-13|El tratamiento inicial de la colecistitis aguda incluye antibióticos, según el examen.
+2024-082|cirugia-10|La TC de abdomen y pelvis confirma el diagnóstico de diverticulitis.
+2024-083|cirugia-10|Dolor abdominal y cambio del ritmo intestinal en un paciente de 64 años: sospechar cáncer colorrectal.
+2024-084|cirugia-09|Dolor periumbilical que migra a fosa ilíaca derecha con Blumberg positivo = apendicitis aguda.
+2024-085|cirugia-13|Ante una lesión del conducto cístico en la colecistectomía, el examen indica hacer colangiografía intraoperatoria.
+2024-086|cirugia-10|La diverticulitis aguda no complicada se trata, según el examen, con hospitalización y antibióticos intravenosos.|Las guías actuales permiten tratar ambulatoriamente y sin antibiótico a muchos pacientes con diverticulitis no complicada.
+2024-087|cirugia-11|Las hemorroides internas de grado III que no responden al tratamiento conservador pueden tratarse con ligadura con banda elástica.
+2024-088|orl-01|Una masa parotídea indolora de crecimiento lento suele ser un adenoma pleomorfo.
+2024-089|cirgen-04|Un nódulo mamario firme, móvil e indoloro en una mujer joven sugiere fibroadenoma.
+2024-090|torax-01|La TC es la prueba que estudia en detalle nódulos y masas pulmonares.
+2024-091|torax-01|La lobectomía extirpa un lóbulo pulmonar completo.
+2024-092|torax-01|En personas que nunca han fumado, el factor de riesgo de cáncer de pulmón más frecuente, según el examen, es el humo de tabaco ambiental.
+2024-093|cirugia-08|La función principal del intestino delgado es la absorción de nutrientes.
+2024-094|cirugia-10|La función principal del intestino grueso es absorber agua y electrolitos.
+2024-095|cirugia-08|La enfermedad de Crohn puede afectar el intestino delgado y causar malabsorción.
+2024-096|cirugia-10|El envejecimiento es un factor de riesgo conocido de cáncer de colon.
+2024-097|cirugia-10|El pólipo adenomatoso es precanceroso.
+2024-098|cirugia-10|La sangre en las heces es un síntoma común del cáncer de colon avanzado.
+2024-099|cirugia-15|Según el examen, el traumatismo es la indicación más frecuente de esplenectomía.
+2024-100|cirugia-13|Dolor en hipocondrio derecho tras comidas grasas, sin fiebre: colelitiasis sintomática.
+2025-001|anatomia-05|El nervio trigémino (rama mandibular) es el principal nervio de la masticación.
+2025-002|fisio-22|El líquido intracelular es el compartimento con más agua del cuerpo.
+2025-003|preventiva-01|La promoción de la salud da a los pueblos los medios para mejorar su salud y controlarla.
+2025-004|patologia-04|El tumor glómico es una tumoración subungueal dolorosa derivada de células musculares lisas modificadas.
+2025-005|farmaco-07|La famotidina es un antagonista del receptor H2.
+2025-006|farmaco-08|Los anticonceptivos subcutáneos de acción prolongada contienen un progestágeno.
+2025-007|bioquimica-11|Los ácidos grasos son los constituyentes más abundantes de grasas y aceites.
+2025-008|embrio-07|El onfalocele se debe a que las asas intestinales no vuelven a la cavidad abdominal.
+2025-009|inmuno-01|La inflamación está mediada sobre todo por la desgranulación de los mastocitos, según el examen.
+2025-010|semio-01|La radiografía de tórax convencional es la técnica más adecuada para detectar un neumotórax en urgencias.
+2025-011|genetica-03|La profase es la primera fase de la mitosis.
+2025-012|histo-01|El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.
+2025-013|fisio-09|La deficiencia del factor VIII produce la hemofilia A.
+2025-014|preventiva-02|La unidad de atención primaria es la unidad básica y la puerta de entrada al sistema nacional de salud.
+2025-015|patologia-06|Las células de Anitschkow aparecen en la fiebre reumática.
+2025-016|micro-18|Staphylococcus aureus es el agente más probable del cuadro de la pierna descrito.
+2025-017|fisio-22|La osmolaridad son los osmoles por litro de solución.
+2025-018|farmaco-03|La piridostigmina se usa en el tratamiento sintomático de la miastenia gravis.
+2025-019|bioquimica-09|En anaerobiosis, el piruvato de la glucólisis se convierte en lactato.
+2025-020|anatomia-08|La aurícula derecha recibe la sangre desoxigenada del cuerpo.
+2025-021|pedia_des-03|El volumen cerebral se duplica en el primer año y aumenta un 15 % más en el segundo.
+2025-022|pedia_resp-01|La secreción nasal anterior purulenta es un criterio mayor de sinusitis aguda en niños.
+2025-023|pedia_inf-15|El estreptococo beta hemolítico del grupo A es la bacteria más común en la faringitis bacteriana.
+2025-024|pedia_inf-04|Fiebre, tos, conjuntivitis, enantema y exantema céfalo-caudal = sarampión: medidas de soporte y vitamina A.
+2025-025|pedia_inf-02|La toxoplasmosis aguda adquirida se manifiesta sobre todo con adenopatías.
+2025-026|pedia_inf-02|La incubación de la leptospirosis es de 7 a 12 días, según el examen.
+2025-027|pedia_des-03|Según el examen, el control de esfínteres comienza hacia los 5 años y antes en las niñas.|La mayoría de los niños controla los esfínteres de día entre los 2 y los 4 años; lo que sí es constante es que las niñas lo logran antes.
+2025-028|pedia_neo-01|El reflejo de Moro está presente al nacer y desaparece hacia los 5-6 meses.
+2025-029|pedia_des-03|En el varón, el primer signo puberal (Tanner) es el aumento del tamaño testicular.
+2025-030|pedia_resp-01|La neumonía es la principal causa de muerte en menores de 5 años en el mundo.
+2025-031|pedia_neo-01|Según el examen, perder un 10-12 % del peso en la primera semana es un hallazgo normal del recién nacido.|Muchas fuentes consideran normal hasta un 7-10 %; una pérdida mayor del 10 % obliga a revisar la alimentación.
+2025-032|pedia_inf-11|En el cólera grave las pérdidas fecales pueden llegar a 500-1000 ml por hora.
+2025-033|pedia_inf-04|La panencefalitis esclerosante subaguda es una complicación tardía del sarampión con deterioro neurológico progresivo.
+2025-034|pedia_resp-01|Tos perruna nocturna en un niño de 3 años = laringotraqueobronquitis (crup).
+2025-035|pedia-01|En la anemia drepanocítica la HbS puede llegar al 90 % de la hemoglobina total.
+2025-036|pedia_inf-03|La punción lumbar es el paso clave del diagnóstico de meningitis.
+2025-037|pedia_des-03|El reflejo de paracaídas es un requisito previo para caminar.
+2025-038|pedia_inf-03|Streptococcus pneumoniae es el agente más frecuente de la meningitis bacteriana.
+2025-039|pedia_neo-01|El citomegalovirus puede transmitirse en el periodo perinatal por la leche materna.
+2025-040|pedia_resp-01|La inmunodepresión indica ingreso en un niño menor de 6 meses con neumonía.
+2025-041|gine-12|El antecedente familiar de cáncer de mama aumenta el riesgo.
+2025-042|obste-12|Tras la rotación interna, el siguiente movimiento del parto es la extensión.
+2025-043|obste-16|En el puerperio inmediato, la presión arterial y el pulso se controlan cada 15 minutos.
+2025-044|obste-24|La insuficiencia mitral tiende a mejorar en el embarazo porque bajan las resistencias periféricas.
+2025-045|gine-01|Secreción con olor a pescado tras el coito = vaginosis bacteriana.
+2025-046|gine-01|La sífilis latente de más de un año o de duración desconocida se trata con 3 dosis semanales de penicilina benzatina 2,4 millones UI.
+2025-047|obste-23|Un gemelar monocigoto dicoriónico diamniótico se divide en las primeras 72 horas tras la fecundación.
+2025-048|obste-03|El cultivo vaginal y rectal para estreptococo del grupo B se hace entre las semanas 35 y 37.|Las guías ACOG desde 2020 recomiendan hacerlo entre las semanas 36 0/7 y 37 6/7.
+2025-049|gine-05|El VPH 16 es el más común en el cáncer invasivo de cuello uterino.
+2025-050|obste-16|Los loquios son la secreción del puerperio con eritrocitos, decidua, células epiteliales y bacterias.
+2025-051|obste-19|Una preeclampsia que aparece antes de las 34 semanas se clasifica como temprana.
+2025-052|obste-18|El DIU posparto se coloca idealmente a las 6-8 semanas para reducir la expulsión y la perforación.
+2025-053|obste-20|La placenta de implantación baja se inserta en el segmento inferior y su borde no llega al orificio cervical interno.
+2025-054|gine-04|En la endometriosis, suprimir la función ovárica reduce el dolor.
+2025-055|obste-19|Con sulfato de magnesio, el reflejo rotuliano desaparece con niveles en torno a 10 mEq/L.
+2025-056|obste-08|La dilatación cervical indolora en el 2.º trimestre con expulsión del producto es la incompetencia ístmico-cervical.
+2025-057|obste-12|Las contracciones con dilatación cervical marcan el umbral del trabajo de parto activo.
+2025-058|obste-24|La muerte por una cardiopatía previa agravada por el embarazo es una muerte materna indirecta.
+2025-059|obste-03|Un embarazo de 41 0/7 a 41 6/7 semanas es «de término tardío».
+2025-060|obste-02|La vacuna de la gripe (inactivada) no está contraindicada en el embarazo.|El enunciado habla de «virus vivos atenuados», pero la vacuna antigripal que se pone en el embarazo es inactivada.
+2025-061|neuro-01|Bradicinesia, rigidez, temblor de reposo e inestabilidad postural = parkinsonismo (enfermedad de Parkinson).
+2025-062|neuro-01|Dolor paroxístico punzante en labios, encías y mentón = neuralgia del trigémino.
+2025-063|cardio-02|La fibrilación auricular es la arritmia sostenida más común.
+2025-064|digestivo-01|La hepatitis viral aguda es la necroinflamación hepática tras un periodo de incubación.
+2025-065|neumo-02|Un fumador de 65 años con disnea y obstrucción espirométrica moderada tiene una EPOC moderada.
+2025-066|cardio-02|El intervalo QT representa la despolarización y la repolarización ventriculares.
+2025-067|psiq-01|La inatención con dificultad para mantener y cambiar la atención es propia del delirio.
+2025-068|cardio-04|El caso clínico corresponde a hipertensión arterial en etapa 2.
+2025-069|cardio-02|El síncope es la pérdida de conciencia brusca y transitoria, a veces por arritmia o causa neurocardiogénica.
+2025-070|cardio-07|Un ecocardiograma positivo con insuficiencia valvular nueva es criterio mayor de endocarditis.
+2025-071|neuro-01|La fibrilación auricular no reumática es la causa más frecuente de ictus cardioembólico.
+2025-072|neumo-01|La hipoventilación alveolar causa cianosis central.
+2025-073|infecciosas-07|La tuberculosis es una enfermedad granulomatosa necrosante crónica por bacilo ácido-alcohol resistente.
+2025-074|cardio-04|Las cardiopatías son la causa más frecuente de muerte en hipertensos.
+2025-075|infecciosas-12|Los coronavirus infectan animales y humanos; los murciélagos albergan la mayor variedad.
+2025-076|psiq-01|La depresión mayor puede simular una enfermedad de Alzheimer (pseudodemencia).
+2025-077|hemato-01|La neutropenia se debe a menor producción medular, marginación o secuestro, o destrucción periférica.
+2025-078|psiq-03|La intoxicación por cocaína con agitación y convulsiones se trata con diazepam.
+2025-079|hemato-04|El adenocarcinoma es un cáncer de pulmón no microcítico.
+2025-080|neuro-02|La penumbra isquémica es tejido con disfunción reversible alrededor del núcleo del infarto.
+2025-081|anestesia-01|El shock es la incapacidad del organismo para cubrir las necesidades metabólicas de las células.
+2025-082|cirgen-02|La sulfadiazina argéntica es el antimicrobiano tópico de uso común en quemaduras.
+2025-083|cirugia-09|Áscaris puede asociarse a apendicitis aguda.
+2025-084|cirugia-11|La fístula anal es la comunicación persistente entre el canal anal y la piel perianal.
+2025-085|cirugia-01|Disfagia progresiva a sólidos y pérdida de peso en un fumador: carcinoma de esófago.
+2025-086|cirgen-03|El cáncer de piel es el cáncer más frecuente.
+2025-087|cirugia-01|El leiomioma es el tumor benigno más frecuente del esófago.
+2025-088|cirgen-05|La tiroiditis de Hashimoto es la causa más frecuente de hipotiroidismo donde no falta yodo.
+2025-089|cirugia-04|La hernia de Grynfeltt se limita por la 12.ª costilla, el oblicuo interno y los músculos paravertebrales.
+2025-090|orl-01|La infección por virus del papiloma humano es la principal causa de carcinoma orofaríngeo.
+2025-091|cirgen-04|La edad es el factor de riesgo más importante del cáncer de mama.
+2025-092|cirugia-04|La hernia inguinal directa sale medial a los vasos epigástricos inferiores, por el triángulo de Hesselbach.
+2025-093|cirgen-05|La deficiencia de yodo es la causa de hipotiroidismo en los países en desarrollo.
+2025-094|anestesia-03|Traumatismo abdominal cerrado con shock hipovolémico: sospechar rotura esplénica.
+2025-095|cirugia-09|El absceso periapendicular es la secuela más común de la apendicitis perforada.
+2025-096|cirugia-10|El signo del «grano de café» en la radiografía indica vólvulo de sigma.
+2025-097|cirgen-07|El estadio II de Hodgkin son dos o más regiones ganglionares al mismo lado del diafragma.
+2025-098|cirgen-07|La ciclosporina fue el primer fármaco anti linfocito T que impulsó los trasplantes.
+2025-099|torax-02|Masa abdominal pulsátil en un fumador de 50 años: aneurisma de aorta abdominal.
+2025-100|cirugia-03|La presión intraabdominal normal es de 5 a 7 mmHg.
+2016-001|preventiva-03|El huésped es la persona o animal vivo que, en condiciones naturales, aloja a un agente infeccioso.
+2016-002|fisio-25|La anemia perniciosa es el trastorno más frecuente por déficit de cobalamina.
+2016-003|micro-20|El VIH es un retrovirus.
+2016-004|fisio-06|La estimulación del nervio neumogástrico (vago) baja la frecuencia cardiaca.
+2016-005|farmaco-01|La dosis de saturación (de carga) alcanza pronto la concentración deseada al inicio del tratamiento.
+2016-006|embrio-07|La anencefalia es un defecto del tubo neural.
+2016-007|embrio-07|La dextrocardia se debe a que el asa cardiaca se forma hacia la izquierda.
+2016-008|bioquimica-11|Los ácidos grasos omega 3 proceden sobre todo del pescado y de semillas como el lino.
+2016-009|bioquimica-11|Unas HDL altas se asocian a menor riesgo cardiovascular.
+2016-010|patologia-08|Epitelio cilíndrico con glándulas gástricas en el esófago (Barrett) se asocia, según el examen, a hernia hiatal con reflujo.
+2016-011|anatomia-08|El esófago está en el mediastino posterior.
+2016-012|anatomia-06|El duodeno está en íntima relación con el páncreas.
+2016-013|anatomia-05|El surco basilar está en la cara anterior del puente (protuberancia).
+2016-014|preventiva-03|El periodo de incubación va de la infección a la aparición de los síntomas.
+2016-015|histo-01|El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.
+2016-016|fisio-09|Menos de 150 000 plaquetas/mm³ es trombocitopenia.
+2016-017|farmaco-01|La vía intramuscular sirve para volúmenes moderados, vehículos oleosos y algunas sustancias irritantes.
+2016-018|fisio-18|La anhidrasa carbónica del eritrocito forma ácido carbónico.
+2016-019|bioquimica-02|Las proteínas contienen carbono, hidrógeno, oxígeno y nitrógeno.
+2016-020|anatomia-03|El nervio frénico inerva el diafragma.
+2016-021|pedia_neo-01|El cefalohematoma es una hemorragia subperióstica que no sobrepasa las suturas.
+2016-022|pedia_neo-01|La enfermedad de membrana hialina afecta sobre todo a prematuros por déficit de surfactante.
+2016-023|pedia_neo-01|Distensión abdominal, heces con sangre y neumatosis intestinal en un neonato = enterocolitis necrotizante.
+2016-024|pedia_inf-15|La fiebre reumática sigue a una infección por estreptococo beta hemolítico del grupo A.
+2016-025|pedia_inf-13|En pediatría, el VIH se adquiere sobre todo por transmisión vertical de madre a hijo.
+2016-026|pedia_inf-01|Al recién nacido se le pone la vacuna de la hepatitis B.
+2016-027|pedia_inf-04|Bordetella pertussis produce la tos ferina.
+2016-028|pedia_inf-11|Diarrea profusa sin fiebre con olor a pescado en una niña = cólera.
+2016-029|pedia_inf-12|Escherichia coli es el germen más frecuente de la infección urinaria en pediatría.
+2016-030|pedia_inf-02|Fiebre alta, cefalea, ictericia, mialgias y orina oscura y escasa = leptospirosis.
+2016-031|pedia_des-03|A los 10 meses el niño dice sílabas repetidas tipo «papá, mamá».
+2016-032|pedia-04|El ahogamiento es, según el examen, la segunda causa de muerte accidental en menores de 5 años.
+2016-033|pedia-04|La insuficiencia respiratoria es el factor que más a menudo precipita la inestabilidad cardiaca en niños.
+2016-034|pedia_inf-08|La amebiasis en niños se diagnostica con el examen coprológico.
+2016-035|pedia_inf-02|La toxoplasmosis congénita se transmite por vía transplacentaria.
+2016-036|pedia_inf-03|La meningitis piógena se confirma con el análisis del líquido cefalorraquídeo.
+2016-037|pedia-04|Vómitos en proyectil con lactante hambriento tras vomitar = estenosis hipertrófica del píloro.
+2016-038|pedia_inf-07|Giardia lamblia se transmite sobre todo por agua contaminada.
+2016-039|pedia-04|Diferencia de presión arterial entre brazos y piernas = coartación de aorta.
+2016-040|pedia-04|La enfermedad de Hirschsprung es la causa más frecuente de obstrucción intestinal baja en el recién nacido.
+2016-041|obste-10|Útero mayor que la amenorrea y hCG elevada = embarazo molar.
+2016-042|gine-02|Ascitis con CA-125 elevado en una mujer sugiere cáncer de ovario.
+2016-043|gine-05|Ante un Papanicolau previo NIC 2, se indican colposcopia, biopsia y legrado.
+2016-044|gine-01|Fiebre, leucocitosis con neutrofilia y dolor pélvico = enfermedad inflamatoria pélvica.
+2016-045|obste-20|Hemorragia vaginal brusca con dolor e hipertonía uterina = desprendimiento prematuro de placenta.
+2016-046|obste-25|La hipertensión que persiste más de 12 semanas tras el parto es hipertensión crónica.
+2016-047|obste-19|El sulfato de magnesio es el fármaco de elección para prevenir y tratar las convulsiones de la eclampsia.
+2016-048|obste-12|La presentación fetal es la parte del feto que ocupa el estrecho superior de la pelvis.
+2016-049|obste-07|En la ecografía, el latido cardiaco fetal se ve a partir de las 6 semanas tras la última regla.
+2016-050|gine-05|Los VPH 16 y 18 son los más relacionados con el cáncer invasivo de cuello uterino.
+2016-051|gine-06|El fibroadenoma es el tumor benigno más común de la mama.
+2016-052|gine-09|Anovulación con ovarios grandes y muchos folículos periféricos = síndrome de ovario poliquístico.
+2016-053|obste-01|El cordón umbilical mide de media 50-60 cm.
+2016-054|obste-01|En su pico, la hCG se produce casi toda en el sincitiotrofoblasto.
+2016-055|obste-03|La fecha de la última regla se usa porque la mayoría de las mujeres la recuerdan.
+2016-056|obste-03|El punto medio del embarazo contado desde la última regla son las 20 semanas.
+2016-057|obste-18|Los anticonceptivos orales actúan sobre todo inhibiendo la ovulación.
+2016-058|obste-21|La rotura de membranas antes del trabajo de parto es la rotura prematura de membranas.
+2016-059|gine-01|Neisseria gonorrhoeae produce a menudo la inflamación de las trompas en la enfermedad inflamatoria pélvica.
+2016-060|gine-02|El cáncer de ovario es más frecuente hacia los 60 años.
+2016-061|infecciosas-05|La sífilis secundaria se trata con penicilina G benzatina 2,4 millones UI en dosis única.
+2016-062|infecciosas-07|El cultivo en Löwenstein-Jensen da el diagnóstico definitivo de tuberculosis.
+2016-063|hemato-01|Las personas AB Rh positivo son receptores universales.
+2016-064|digestivo-02|La úlcera péptica es la causa más frecuente de hemorragia digestiva alta.
+2016-065|endocrino-08|En la cetoacidosis diabética aparece la respiración de Kussmaul.
+2016-066|infecciosas-11|Fiebre, cefalea y poliartralgias intensas = chikungunya.
+2016-067|infecciosas-03|Una herida infectada en un dedo con el cuadro descrito sugiere tétanos, según el examen.
+2016-068|endocrino-01|El déficit de tiamina es frecuente en el alcoholismo.
+2016-069|digestivo-01|Dolor abdominal tras alcohol con amilasa y lipasa altas = pancreatitis aguda.
+2016-070|neumo-01|En la crisis asmática grave se usan agonistas beta-2, según el examen por vía intravenosa.|En la práctica actual los agonistas beta-2 se dan sobre todo inhalados o nebulizados; la vía intravenosa es excepcional.
+2016-071|infecciosas-07|Los ganglios linfáticos son la localización más frecuente de la tuberculosis extrapulmonar.
+2016-072|neuro-02|La TC de cráneo diferencia el ictus isquémico del hemorrágico.
+2016-073|infecciosas-03|Las excoriaciones son erosiones lineales por rascado.
+2016-074|endocrino-08|La cetoacidosis es la complicación aguda más frecuente de la diabetes tipo 1.
+2016-075|cardio-04|Las cardiopatías son la causa más común de muerte en hipertensos.
+2016-076|cardio-04|El 80-95 % de las hipertensiones son esenciales.
+2016-077|cardio-02|Pierna edematosa, febril y dolorosa en una mujer con anticonceptivos = tromboflebitis.
+2016-078|cardio-02|El síncope es la pérdida de conciencia breve con recuperación espontánea por hipoperfusión cerebral global.
+2016-079|infecciosas-04|Las heces en «agua de arroz» son típicas del cólera.
+2016-080|infecciosas-11|Fiebre súbita, dolor retroorbitario, mialgias intensas y exantema = dengue.
+2016-081|cirugia-09|La obstrucción de la luz por fecalitos es la causa principal de apendicitis en adultos.
+2016-082|cirgen-08|Masa «en salchicha» en cuadrante inferior derecho en un niño = intususcepción.
+2016-083|cirugia-04|Una hernia con compromiso vascular del contenido es una hernia estrangulada.
+2016-084|cirgen-05|La tiroiditis de Hashimoto es autoinmune y cursa con hipotiroidismo.
+2016-085|anestesia-03|Traumatismo facial grave con dificultad respiratoria: vía aérea quirúrgica (cricotiroidotomía).
+2016-086|uro-01|Fiebre, dolor lumbar y puñopercusión positiva = pielonefritis aguda.
+2016-087|cirugia-08|Distensión asimétrica y niveles hidroaéreos en paciente no operado: vólvulo intestinal.
+2016-088|cirugia-05|Dolor abdominal intenso con abdomen blando y sin irritación peritoneal sugiere embolia mesentérica.
+2016-089|cirugia-04|La hernia inguinal directa sale a través de la fascia transversalis.
+2016-090|cirugia-05|La radiografía de tórax de pie (neumoperitoneo) confirma la úlcera péptica perforada.
+2016-091|cirgen-07|El higroma quístico es una malformación linfática del lactante.
+2016-092|cirgen-02|La sulfadiazina argéntica es el antimicrobiano tópico ideal en las primeras horas de una quemadura.
+2016-093|cirgen-08|La adenitis mesentérica es lo que más se confunde con apendicitis en niños.
+2016-094|cirgen-08|El divertículo de Meckel es la anomalía más común por persistencia del conducto onfalomesentérico.
+2016-095|cirugia-10|El carcinoma colorrectal es la neoplasia maligna más común del tubo digestivo.
+2016-096|cirugia-11|Una fístula es la comunicación anómala entre dos superficies epitelizadas.
+2016-097|torax-03|La arteriosclerosis es la causa más frecuente de insuficiencia arterial periférica.
+2016-098|torax-01|Los sarcomas son los tumores malignos primarios más comunes de la pared torácica.
+2016-099|cirgen-08|La hernia más frecuente en niños es la inguinal indirecta.
+2016-100|cirugia-11|Las hemorroides que prolapsan y se reducen manualmente son de tercer grado.
+2017-001|preventiva-02|La unidad de atención primaria es la unidad básica y la puerta de entrada al sistema nacional de salud.
+2017-002|anatomia-01|El pisiforme pertenece a la fila proximal del carpo.
+2017-003|genetica-01|Los genes son las unidades elementales de la herencia y están formados por ADN.
+2017-004|fisio-12|Disnea y fatiga son los síntomas cardinales de la insuficiencia cardiaca.
+2017-005|inmuno-01|La médula ósea es un órgano linfoide primario.
+2017-006|embrio-03|Las células germinales primordiales se forman en el epiblasto en la segunda semana, según el examen.|Langman sitúa la formación de las células germinales primordiales en el epiblasto durante la segunda semana y su migración durante la gastrulación (tercera semana).
+2017-007|patologia-11|Nódulo doloroso en la cicatriz de cesárea que aumenta con la regla = endometriosis.
+2017-008|embrio-02|La ovogénesis es la diferenciación de ovogonias en ovocitos maduros.
+2017-009|inmuno-01|La opsonización es el recubrimiento del patógeno por anticuerpos para facilitar la fagocitosis.
+2017-010|patologia-12|Nódulo subareolar con secreción por el pezón y prolactina normal = papiloma de conductos grandes.
+2017-011|anatomia-06|El colédoco se forma por la unión del hepático común y el cístico.
+2017-012|farmaco-02|La acetilcolina produce vasodilatación.
+2017-013|genetica-04|Los genes estructurales codifican proteínas o ARN.
+2017-014|histo-01|El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.
+2017-015|fisio-12|Un soplo diastólico en foco aórtico corresponde a insuficiencia aórtica.
+2017-016|preventiva-03|La investigación científica es el conjunto de acciones planificadas para resolver un problema científico.
+2017-017|farmaco-01|La farmacodinamia estudia los efectos bioquímicos y fisiológicos de los fármacos y su mecanismo de acción.
+2017-018|histo-05|Las placas de Peyer abundan en el íleon.
+2017-019|fisio-04|Los cuerpos geniculados mediales son auditivos.
+2017-020|fisio-11|El nódulo sinusal está en la parte posterosuperior de la aurícula derecha.
+2017-021|pedia_inf-04|Las manchas de Koplik son características del sarampión.
+2017-022|pedia_des-04|Los signos más específicos del déficit de vitamina A son las lesiones oculares.
+2017-023|pedia_neo-01|La vitamina K 1 mg intramuscular al nacer previene la enfermedad hemorrágica del recién nacido.
+2017-024|pedia_inf-02|Coriorretinitis, hidrocefalia y calcificaciones cerebrales forman la tríada de la toxoplasmosis congénita.
+2017-025|pedia_des-04|El marasmo es la desnutrición no edematosa por déficit de energía y proteínas.
+2017-026|pedia_des-04|La dermatitis simétrica es lo más llamativo del déficit de niacina (pelagra).
+2017-027|pedia-04|Proteinuria intensa, hipoalbuminemia y C3 normal en un niño = síndrome nefrótico.
+2017-028|pedia_inf-08|Diarrea con sangre y tenesmo en un niño: Entamoeba histolytica, según el examen.
+2017-029|pedia_neo-01|Taquipnea con quejido que cede con poco oxígeno en un neonato = taquipnea transitoria del recién nacido.
+2017-030|pedia_neo-02|La ictericia del 2.º o 3.er día suele ser fisiológica.
+2017-031|pedia_des-04|La prevención de la obesidad infantil es un objetivo de salud pública.
+2017-032|pedia_des-01|La leche materna protege frente a la diarrea.
+2017-033|pedia-04|La causa más frecuente de vulvovaginitis en niñas prepúberes es, según el examen, la higiene excesiva.|La mayoría de los textos citan la higiene deficiente y los irritantes locales como causa más frecuente.
+2017-034|pedia_neo-01|La anemia fisiológica del recién nacido a término no necesita tratamiento.
+2017-035|pedia_inf-03|Fiebre, letargo y petequias en un niño sugieren meningitis aguda.
+2017-036|pedia_inf-02|Trichuris trichiura puede causar prolapso rectal en niños.
+2017-037|pedia_inf-11|Fontanela y ojos hundidos, sin lágrimas, pulso filiforme = cólera grave (deshidratación grave).
+2017-038|pedia_resp-01|La tos seca y las sibilancias intermitentes son lo más común del asma.
+2017-039|pedia_inf-03|La falta de control prenatal es un factor de riesgo frecuente de sífilis congénita.
+2017-040|pedia-04|En la apendicitis del niño lo fundamental es evitar las complicaciones.
+2017-041|gine-08|La vulva son las estructuras externas desde el pubis hasta el periné.
+2017-042|gine-01|Neisseria gonorrhoeae y Chlamydia trachomatis son los agentes más comunes de la enfermedad pélvica inflamatoria.
+2017-043|gine-06|Los quistes mamarios se diagnostican sobre todo entre los 25 y 40 años.
+2017-044|gine-06|Según el examen, la mama completa su desarrollo después del primer hijo.
+2017-045|gine-08|La FSH predomina en la fase folicular.
+2017-046|obste-03|La percepción de movimientos fetales (por el examinador) es un signo de certeza de embarazo.
+2017-047|obste-09|El embarazo ectópico es más frecuente en la porción ampular de la trompa.
+2017-048|obste-10|La enfermedad trofoblástica se sigue con niveles de hCG.
+2017-049|gine-02|Para el sangrado anormal en una mujer en edad fértil, la ecografía transvaginal define la causa probable.
+2017-050|gine-05|Una citología ASC-US en la gestante lleva, según el examen, a colposcopia y biopsia.|En embarazadas con ASC-US las guías permiten repetir la citología o hacer prueba de VPH y aplazar la colposcopia; la biopsia se reserva para lesiones sospechosas.
+2017-051|gine-10|La enfermedad hepática activa contraindica la terapia hormonal de reemplazo.
+2017-052|obste-29|La diabetes tipo 1 materna aumenta la frecuencia de aborto espontáneo.
+2017-053|obste-16|La IgA secretora del calostro protege al lactante frente a infecciones intestinales.
+2017-054|gine-10|Amenorrea de 2 meses con beta-hCG negativa en la edad típica = premenopausia.
+2017-055|gine-11|Las múltiples parejas sexuales son factor de riesgo de cáncer de cérvix.
+2017-056|obste-27|La bacteriuria asintomática en la gestante predispone a pielonefritis aguda.
+2017-057|obste-09|Una progesterona por debajo de 5 ng/ml indica un embarazo no viable.
+2017-058|gine-01|Una secreción blanquecina adherente a la pared vaginal es criterio de vaginosis bacteriana.
+2017-059|gine-05|Una lesión intraepitelial de alto grado obliga a colposcopia y biopsia.
+2017-060|obste-20|La placenta previa total es indicación absoluta de cesárea.
+2017-061|infecciosas-03|El aumento de la producción de grasa sebácea permite la expresión del acné en la adolescencia.
+2017-062|hemato-01|Las plaquetas se renuevan cada 7 a 10 días.
+2017-063|neumo-01|El seno maxilar es el que más se afecta en la sinusitis.
+2017-064|nefro-01|La mayoría de los cálculos renales son de sales de calcio.
+2017-065|endocrino-08|Poliuria, polidipsia, polifagia y pérdida de peso en un joven = diabetes tipo 1.
+2017-066|endocrino-04|El feocromocitoma produce hipertensión secundaria con crisis; su extirpación las evita.
+2017-067|digestivo-01|La bilirrubina no conjugada es la indirecta: insoluble en agua y unida a la albúmina.
+2017-068|cardio-05|Si no se tolera la aspirina en la cardiopatía isquémica, se usa clopidogrel 75 mg/día.
+2017-069|cardio-05|El cateterismo cardiaco es la evaluación invasiva de la enfermedad coronaria.
+2017-070|infecciosas-05|La respuesta al tratamiento de la sífilis se vigila con el VDRL.
+2017-071|cardio-02|El primer ruido corresponde al cierre de las válvulas mitral y tricúspide.
+2017-072|cardio-02|Estertores húmedos bilaterales y edemas en miembros inferiores = insuficiencia cardiaca.
+2017-073|cardio-04|La hipertensión se diagnostica con el promedio de dos o más lecturas en dos o más visitas.
+2017-074|cardio-04|Según el examen, el tratamiento farmacológico se inicia con presión mayor de 140/90 mmHg.
+2017-075|digestivo-02|Las úlceras duodenales son más frecuentes en la primera porción del duodeno.
+2017-076|infecciosas-11|Fiebre con mialgias intensas y exantema al ceder la fiebre = dengue.
+2017-077|infecciosas-06|La profilaxis de la leptospirosis es doxiciclina 200 mg por vía oral una vez por semana.
+2017-078|nefro-01|Escherichia coli causa el 75-90 % de las cistitis no complicadas.
+2017-079|nefro-01|El riñón (orina) elimina el 90 % del exceso de potasio.
+2017-080|reuma-03|La fiebre reumática es más frecuente entre los 5 y 15 años y sigue a una infección por estreptococo del grupo A.
+2017-081|orl-01|El carcinoma mucoepidermoide es la neoplasia maligna epitelial más común de las glándulas salivales mayores.
+2017-082|torax-01|La lesión del conducto torácico produce quilotórax.
+2017-083|cirgen-04|La amastia es la ausencia de tejido mamario.
+2017-084|anestesia-02|Una herida contaminada abre vías respiratorias, digestivas o genitourinarias con fuga no controlada.
+2017-085|cirgen-01|La cicatrización es la cascada que repara la integridad y la función de los tejidos.
+2017-086|cirugia-04|La hernia femoral sale por el anillo y el canal femoral.
+2017-087|cirugia-13|Ictericia con bilirrubina directa y fosfatasa alcalina altas sugiere coledocolitiasis.
+2017-088|anestesia-01|El shock hipovolémico es el más común en el paciente quirúrgico o traumatizado.
+2017-089|cirgen-02|Las quemaduras de tercer grado son duras e indoloras.
+2017-090|cirgen-01|La úlcera por decúbito es necrosis por compresión entre hueso y una superficie externa.
+2017-091|cirugia-08|La invaginación es la entrada de un segmento de intestino en otro.
+2017-092|uro-01|La criptorquidia es la falta de descenso del testículo al escroto.
+2017-093|cirugia-08|La radiografía de abdomen confirma la obstrucción del intestino delgado, según el examen.
+2017-094|cirgen-01|La primera fase de la cicatrización es la hemostasia con inflamación.
+2017-095|anestesia-01|La reanimación con líquidos es el tratamiento inicial del shock.
+2017-096|cirugia-05|La radiografía de tórax de pie confirma la úlcera péptica perforada (neumoperitoneo).
+2017-097|cirugia-10|Diverticulosis son divertículos sin inflamación.
+2017-098|cirugia-08|Los adenomas son la neoplasia benigna más común del intestino delgado, según el examen.
+2017-099|cirugia-09|La apendicitis aguda es la patología extrauterina quirúrgica más frecuente en el embarazo.
+2017-100|cirugia-04|Una hernia que no se reduce es una hernia incarcerada.
+2018-001|fisio-06|La activación parasimpática aumenta las secreciones de las glándulas digestivas.
+2018-002|semio-01|Los tejidos radiopacos absorben los rayos X y dejan la placa sin velar (blanca).
+2018-003|anatomia-08|La válvula auriculoventricular derecha es la tricúspide.
+2018-004|inmuno-01|La IgG es la inmunoglobulina de mayor concentración en sangre.
+2018-005|inmuno-01|Los linfocitos NK destruyen células neoplásicas.
+2018-006|bioquimica-10|Los hidratos de carbono contienen carbono, hidrógeno y oxígeno.
+2018-007|farmaco-01|Los agonistas se unen al receptor y reproducen el efecto de la señal endógena.
+2018-008|farmaco-01|Los aceptores fijan el fármaco sin respuesta directa pero alteran su farmacocinética.
+2018-009|fisio-09|La hipoxia (bajas concentraciones de oxígeno) es el principal estímulo de la eritropoyesis.
+2018-010|inmuno-01|La fagocitosis es un mecanismo de la inmunidad innata.
+2018-011|semio-01|Una imagen radiopaca corresponde a tejidos que absorben los rayos X.
+2018-012|anatomia-07|La pleura es la serosa que recubre los pulmones.
+2018-013|histo-06|La barrera hematogaseosa está en los tabiques alveolares.
+2018-014|histo-05|La absorción de los productos de la digestión se hace sobre todo en las vellosidades intestinales.
+2018-015|patologia-01|El infarto produce necrosis por coagulación.
+2018-016|patologia-13|El meduloblastoma se localiza sobre todo en el cerebelo, según el examen en los hemisferios cerebelosos.|En niños el meduloblastoma suele estar en el vermis cerebeloso; en adultos es más frecuente en los hemisferios.
+2018-017|embrio-04|La hernia umbilical fisiológica aparece hacia la 6.ª semana.
+2018-018|embrio-04|El periodo embrionario (organogénesis) va de la 3.ª a la 8.ª semana.
+2018-019|anatomia-05|El nervio facial atraviesa la glándula parótida.
+2018-020|anatomia-07|La epiglotis cierra la entrada de la laringe al deglutir.
+2018-021|pedia_inf-04|Fiebre alta y exantema rosado en el tronco al ceder la fiebre = exantema súbito.
+2018-022|pedia_des-01|La leche materna contiene concentraciones elevadas de IgA secretora.
+2018-023|pedia_des-04|El raquitismo se debe a déficit de vitamina D.
+2018-024|pedia-04|Según el examen, las quemaduras son la principal causa de muerte accidental en niños.
+2018-025|pedia_neo-01|Dificultad respiratoria, quejido, distensión, rechazo de tomas e ictericia en un neonato = sepsis neonatal.
+2018-026|pedia_inf-06|El impétigo es una infección cutánea vesiculosa que evoluciona a costra, sobre todo en niños.
+2018-027|pedia_neo-02|La ictericia neonatal se ve con bilirrubina por encima de 5 mg/dl.
+2018-028|pedia_inf-03|Fiebre, adenopatías cervicales y membranas blanquecinas amigdalares = mononucleosis infecciosa.
+2018-029|pedia_des-03|A los 24 meses el niño corre, sube escalones de uno en uno y salta.
+2018-030|pedia_des-02|La mastitis se diagnostica con la exploración de las mamas.
+2018-031|pedia_inf-08|La amebiasis se adquiere al ingerir quistes de E. histolytica.
+2018-032|pedia_des-03|Hacia los 6 meses el lactante manipula objetos con las manos.
+2018-033|pedia_des-03|La gráfica de crecimiento es el instrumento para valorar el crecimiento.
+2018-034|pedia_des-01|El éxito de la lactancia depende de la educación y el apoyo familiar.
+2018-035|pedia_inf-04|La rabia afecta sobre todo a jóvenes pobres.
+2018-036|pedia_inf-02|Las leptospiras entran por heridas de la piel o por las mucosas.
+2018-037|pedia-04|La cardiopatía reumática es la causa más frecuente de cardiopatía adquirida en niños.
+2018-038|pedia_inf-11|El control del cólera se basa en agua segura y saneamiento.
+2018-039|pedia_inf-01|La reacción anafiláctica previa contraindica cualquier vacuna.
+2018-040|pedia_resp-01|Los virus del resfriado se transmiten por contacto directo.
+2018-041|obste-01|El cuerpo lúteo produce la progesterona de las primeras 8 semanas.
+2018-042|obste-01|De la fecundación a la 8.ª semana es el periodo embrionario.
+2018-043|obste-03|La madre percibe los movimientos fetales hacia la 16.ª semana.
+2018-044|gine-04|Los inhibidores de prostaglandinas para la dismenorrea se toman 1-3 días antes de la regla.
+2018-045|gine-02|Estroma y glándulas endometriales en el miometrio = adenomiosis.
+2018-046|obste-01|La tasa de fecundidad son los nacidos vivos por 1000 mujeres de 15 a 49 años.
+2018-047|obste-12|El conjugado obstétrico es la menor distancia entre promontorio y sínfisis.
+2018-048|obste-14|El pubococcígeo es el músculo que más se desgarra en el parto vaginal.
+2018-049|gine-08|El estradiol regenera el endometrio tras la menstruación.
+2018-050|gine-08|El pico de LH ocurre 10-12 horas antes de la ovulación.
+2018-051|obste-03|Con última regla el 5-7-2017, la fecha probable de parto es el 12-4-2018 (Naegele).
+2018-052|obste-13|La frecuencia cardiaca fetal normal es de 120-160 latidos por minuto.|Las guías actuales (ACOG, NICE) sitúan la línea de base normal en 110-160 lpm.
+2018-053|obste-14|El anillo de Bandl indica rotura uterina inminente.
+2018-054|obste-01|A término, las suprarrenales fetales producen 100-200 mg/día de esteroides.
+2018-055|obste-10|Útero mayor que la amenorrea, sin signos fetales e imagen «en panal» = mola hidatiforme.
+2018-056|obste-29|Ante la diabetes gestacional recién diagnosticada, el primer paso es orientar sobre nutrición y actividad física.
+2018-057|obste-19|Según el examen, la hipertensión desde las 20 semanas que persiste más de 12 semanas posparto es preeclampsia.|Por definición, la hipertensión que persiste más de 12 semanas tras el parto se considera hipertensión crónica, no preeclampsia (compárese con 2016·46).
+2018-058|obste-20|La adherencia anormal de la placenta que impide su separación es la placenta acreta.
+2018-059|obste-01|La implantación es el anidamiento del blastocisto en el endometrio.
+2018-060|obste-16|El puerperio inmediato es el periodo de mayor riesgo de hemorragia y shock.
+2018-061|infecciosas-03|La inflamación de los párpados es la blefaritis.
+2018-062|infecciosas-08|El examen microscópico de sangre periférica diagnostica rápidamente el paludismo.
+2018-063|infecciosas-06|Fiebre, mialgias con dolor a la palpación muscular y afectación pulmonar = leptospirosis.
+2018-064|cardio-01|La medicina basada en evidencias fundamenta las decisiones en datos de estudios comparativos.
+2018-065|reuma-02|Pápulas poligonales, planas, pruriginosas y violáceas con estrías blancas = liquen plano.
+2018-066|endocrino-08|Glucemia de 215 mg/dl a los 120 minutos de una sobrecarga de 75 g = diabetes mellitus.
+2018-067|psiq-01|La depresión es el trastorno afectivo más frecuente en el dolor crónico.
+2018-068|cardio-04|Las cardiopatías son la causa más común de muerte en hipertensos.
+2018-069|digestivo-02|Dolor epigástrico quemante que mejora al comer = úlcera péptica.
+2018-070|endocrino-08|Confusión, sudoración, palidez y taquicardia en un diabético = hipoglucemia.
+2018-071|digestivo-01|Estreñimiento y diarrea alternantes de años, sin sangre ni anemia = síndrome del intestino irritable.
+2018-072|neumo-01|El asma se diagnostica sobre todo con la historia clínica y la exploración (más la espirometría).
+2018-073|cardio-02|La ingurgitación yugular y los edemas son signos de presión alta en cavidades derechas.
+2018-074|infecciosas-03|El dolor neuropático (neuralgia posherpética) es la complicación más debilitante del herpes zóster.
+2018-075|psiq-03|El miedo intenso y persistente a un objeto o situación concreta es una fobia.
+2018-076|neuro-03|LCR con muchos polimorfonucleares y glucosa baja = meningitis bacteriana.
+2018-077|hemato-01|Las personas AB Rh positivo son receptores universales.
+2018-078|hemato-02|La electroforesis de hemoglobina confirma la drepanocitosis.
+2018-079|neumo-01|Según el examen, la otitis media aguda es la causa más frecuente de disfunción de la trompa de Eustaquio.
+2018-080|hemato-01|La anemia hemolítica se debe a mayor destrucción de eritrocitos.
+2018-081|cirugia-09|La apendicitis típica comienza con dolor periumbilical.
+2018-082|cirugia-04|Una hernia que contiene un divertículo de Meckel es una hernia de Littré.
+2018-083|torax-02|El aneurisma de aorta es más frecuente en la aorta infrarrenal.
+2018-084|cirugia-10|El cáncer colorrectal es la principal causa de obstrucción del intestino grueso.
+2018-085|torax-01|El timoma es el tumor más frecuente del mediastino anterior.
+2018-086|uro-01|La hematuria es el síntoma inicial más frecuente del cáncer de vejiga.
+2018-087|cirgen-08|La salivación excesiva es el signo inicial de la atresia esofágica.
+2018-088|cirugia-07|La anemia perniciosa aumenta el riesgo de cáncer gástrico.
+2018-089|cirgen-04|La menopausia tardía aumenta el riesgo de cáncer de mama.
+2018-090|anestesia-01|La pérdida del tono vasomotor periférico produce shock neurogénico.
+2018-091|anestesia-03|La arritmia es la consecuencia más común del traumatismo cardiaco cerrado.
+2018-092|cirgen-02|La llama es la causa más común de quemadura.
+2018-093|orl-01|La sialolitiasis afecta sobre todo a la glándula submandibular.
+2018-094|cirugia-14|El insulinoma es el tumor endocrino más común del páncreas.
+2018-095|cirgen-02|Una extremidad inferior supone el 18 % de la superficie corporal del adulto.
+2018-096|cirgen-08|La biopsia rectal da el diagnóstico definitivo de la enfermedad de Hirschsprung.
+2018-097|cirgen-05|El bocio endémico se asocia a ingesta insuficiente de yodo.
+2018-098|torax-01|Plétora facial y derrame pleural en un fumador sugieren cáncer de pulmón (síndrome de vena cava superior).
+2018-099|cirugia-12|Ascitis y «cabeza de medusa» con hemorragia: várices esofágicas sangrantes por hipertensión portal.
+2018-100|torax-05|Edema asimétrico y dolor en la pantorrilla a la dorsiflexión (Homans) = trombosis venosa profunda.
+2021-001|anatomia-05|Tras una tiroidectomía, la voz débil e incapaz de llegar a tonos altos sugiere lesión del nervio laríngeo superior.
+2021-002|histo-05|El 85 % de las neoplasias de glándulas salivales se originan en la parótida.
+2021-003|patologia-07|Lesión pulmonar única, bien circunscrita, de 3 cm o menos, rodeada de pulmón normal = nódulo pulmonar solitario.
+2021-004|anatomia-08|Herida torácica con hipotensión y murmullo vesicular conservado sugiere taponamiento cardiaco.
+2021-005|inmuno-01|La lactancia materna da inmunidad pasiva.
+2021-006|genetica-07|El síndrome de Down es la principal causa genética de discapacidad intelectual moderada.
+2021-007|patologia-05|El déficit de cobalamina y ácido fólico es la causa más común de anemia megaloblástica.
+2021-008|semio-01|Dolor en fosa ilíaca derecha al palpar la izquierda = signo de Rovsing.
+2021-009|inmuno-01|La inmunoglobulina anti-D (RhoGam) se pone a la madre Rh negativa en las 72 horas tras el parto.|La respuesta publicada dice «si el niño es Rh negativo», pero la anti-D posparto se indica cuando el recién nacido es Rh positivo.
+2021-010|inmuno-01|El riñón es el trasplante de órgano sólido más frecuente.
+2021-011|bioquimica-12|La transferrina transporta el hierro en el plasma.
+2021-012|histo-01|El eosinófilo tiene núcleo bilobulado.
+2021-013|patologia-08|Anemia ferropénica en un varón adulto sin causa aparente sugiere hemorragia digestiva.
+2021-014|genetica-05|La anemia falciforme aumenta la rigidez del eritrocito, la viscosidad y la deshidratación celular.
+2021-015|patologia-12|Los papilomas intraductales solitarios son la causa de secreción por el pezón ligada a neoplasia.
+2021-016|farmaco-01|Categoría A de la FDA: estudios en embarazadas sin aumento del riesgo de anomalías en el primer trimestre.
+2021-017|semio-01|La TC es el estudio de imagen para el diagnóstico y manejo de la diverticulitis.
+2021-018|semio-01|La radiografía de tórax de pie confirma la úlcera perforada (neumoperitoneo).
+2021-019|inmuno-01|La antigenicidad variable de los antígenos es un factor protector frente a la aloinmunización eritrocitaria fetal.
+2021-020|fisio-26|Las transaminasas elevadas orientan a lesión temprana de vías biliares, según el examen.
+2021-021|pedia_inf-03|La forma más eficaz de prevenir la tuberculosis del recién nacido es tratar bien a la madre.
+2021-022|pedia_des-03|El lactante se sienta sin apoyo hacia los 6 meses.
+2021-023|pedia_des-03|Hacia los 10 meses permanece sentado solo, con la espalda recta.|Este examen da 6 meses (2021·22) y 10 meses (2021·23) para hitos parecidos; Nelson sitúa la sedestación estable sin apoyo hacia los 7-9 meses.
+2021-024|pedia_des-03|Hacia los 6 meses el lactante manipula objetos con las manos.
+2021-025|pedia_des-03|Las primeras palabras aparecen hacia los 10 meses, según el examen.
+2021-026|pedia_des-04|Las lesiones oculares son los signos más específicos del déficit de vitamina A.
+2021-027|pedia-04|Accidentes de tráfico y ahogamiento son causas principales de muerte y discapacidad en niños.
+2021-028|pedia_neo-01|Las causas identificables de parto pretérmino son fetales y placentarias.
+2021-029|pedia_neo-01|El líquido amniótico teñido de meconio puede ser signo de sufrimiento fetal.
+2021-030|pedia_neo-01|Los trastornos respiratorios son la causa más frecuente de ingreso en cuidados intensivos neonatales.
+2021-031|pedia_neo-02|El kernícterus es el depósito de bilirrubina no conjugada en los ganglios basales.
+2021-032|pedia_inf-03|La tinción de Gram del LCR es positiva en la mayoría de las meningitis bacterianas.
+2021-033|pedia_des-04|Mala absorción con neuropatía periférica en un niño: déficit de vitamina B12.
+2021-034|pedia_inf-01|El prematuro se vacuna a la edad cronológica, salvo la dosis de hepatitis B al nacer (según su peso).
+2021-035|pedia_inf-01|La mayoría de los países en desarrollo siguen el calendario de la OMS.
+2021-036|pedia_resp-01|Ir a guardería multiplica por 2-3 el riesgo de otitis media.
+2021-037|pedia_inf-07|Las infecciones gastrointestinales se transmiten por vía fecal-oral.
+2021-038|pedia_inf-15|El impétigo en guarderías lo produce sobre todo el estreptococo del grupo A, según el examen.
+2021-039|pedia_resp-01|Sibilancias, roncus y atrapamiento aéreo bilateral en un lactante = bronquiolitis.
+2021-040|pedia_des-04|La xeroftalmía y las manchas de Bitot indican déficit de vitamina A.
+2021-041|gine-01|Secreción endocervical purulenta amarillo-verdosa = cervicitis.
+2021-042|gine-05|El VPH 16 es el que más se asocia a cáncer cervical invasor y CIN 2-3.
+2021-043|gine-06|Forma lisa y redondeada en la ecografía caracteriza el quiste mamario simple.
+2021-044|obste-26|La fase de continuación del tratamiento de la tuberculosis son 4 meses de isoniazida y rifampicina.
+2021-045|gine-09|Amenorrea primaria: sin regla a los 13 años sin caracteres sexuales secundarios (o a los 15 con ellos).
+2021-046|gine-03|Tras suspender los análogos de GnRH, la regla vuelve en 4-8 semanas.
+2021-047|gine-10|En mujeres sanas con sofocos se usan estrógenos con dosis bajas de progestágeno (si tienen útero).
+2021-048|gine-11|El carcinoma estrictamente confinado al cuello uterino es el estadio I de la FIGO.
+2021-049|obste-12|La actividad uterina normal en el parto es de 5 o menos contracciones en 10 minutos (promedio de 30 minutos).
+2021-050|gine-08|La pérdida media de sangre por regla es de unos 35 ml.
+2021-051|gine-12|El cáncer de mama es más frecuente en el cuadrante superior externo.
+2021-052|obste-03|La hepatoesplenomegalia es una manifestación precoz de la sífilis congénita.
+2021-053|obste-01|La hCG alcanza su pico hacia los 60-70 días.
+2021-054|obste-07|En el segundo trimestre, el diámetro biparietal refleja mejor la edad gestacional.
+2021-055|obste-04|La displasia renal multiquística se asocia a oligohidramnios.
+2021-056|obste-07|Un perfil biofísico de 10 indica un feto normal (sin asfixia).
+2021-057|obste-04|Un índice de líquido amniótico menor de 5 cm es oligohidramnios.
+2021-058|obste-29|Si la dieta no controla la diabetes gestacional, el tratamiento farmacológico de elección es la insulina.
+2021-059|obste-13|La frecuencia cardiaca fetal basal normal es de 120 a 160 lpm, según el examen.|Las guías actuales sitúan la línea de base normal en 110-160 lpm.
+2021-060|obste-14|Punto guía mentón: presentación de cara.
+2021-061|hemato-02|Dolor torácico, fiebre, tos y desaturación en la anemia falciforme = síndrome torácico agudo.
+2021-062|cardio-02|El QRS representa la despolarización ventricular.
+2021-063|cardio-06|La cara inferior se ve en DII, DIII y aVF.
+2021-064|cardio-02|La insuficiencia cardiaca da disnea, fatiga, edemas y estertores.
+2021-065|cardio-03|La miocardiopatía hipertrófica es una hipertrofia ventricular izquierda sin causa que la explique.
+2021-066|cardio-05|El cuadro descrito corresponde a cardiopatía isquémica.
+2021-067|digestivo-02|La úlcera péptica es un defecto excavado de la mucosa gástrica o duodenal por inflamación activa.
+2021-068|digestivo-01|Cambios del hábito intestinal con dolor, sin alteraciones estructurales = síndrome del colon irritable.
+2021-069|digestivo-01|La cirrosis es la hepatopatía crónica más frecuente, según el examen.
+2021-070|endocrino-05|Infiltrado linfocitario con metaplasia oxífila en la punción tiroidea = tiroiditis de Hashimoto.
+2021-071|endocrino-04|El carcinoma papilar es el cáncer de tiroides más frecuente (70-90 %).
+2021-072|endocrino-04|Feocromocitoma y paraganglioma son tumores productores de catecolaminas y pueden formar parte del MEN2.
+2021-073|endocrino-08|La diabetes mellitus agrupa trastornos metabólicos con hiperglucemia.
+2021-074|endocrino-08|El déficit de insulina con exceso de hormonas contrarreguladoras produce cetoacidosis diabética.
+2021-075|neuro-01|Una convulsión es un episodio paroxístico por descargas neuronales anormales y sincrónicas.
+2021-076|neuro-01|La crisis focal se origina en una red neuronal de un solo hemisferio.
+2021-077|neuro-01|La crisis generalizada empieza en un punto y se extiende enseguida a ambos hemisferios.
+2021-078|neuro-02|La oclusión brusca de un vaso intracraneal produce un ictus isquémico.
+2021-079|neuro-01|La parálisis de Bell es la forma más común de parálisis facial.
+2021-080|neuro-01|Bradicinesia con rigidez o temblor = síndrome parkinsoniano.
+2021-081|cirugia-13|Colangitis con cálculo en colédoco distal: CPRE.
+2021-082|cirugia-04|Un divertículo de Meckel en un saco herniario es una hernia de Littré.
+2021-083|cirugia-11|Dolor anal con la defecación e hipertonía del esfínter = fisura anal.
+2021-084|cirugia-03|Ascitis con más de 100 leucocitos/ml y un solo germen sin perforación = peritonitis primaria.
+2021-085|anestesia-03|Ante un politraumatizado, lo primero es la vía aérea con control cervical.
+2021-086|anestesia-03|Traumatismo con hemorragia retroperitoneal de zona 1 e inestabilidad: exploración quirúrgica.
+2021-087|anestesia-02|Herida eritematosa con pus y sangre tras laparotomía: fístula enterocutánea, según el examen.
+2021-088|cirugia-11|El rectocele es la protrusión sacular de la cara anterior del recto.
+2021-089|anestesia-01|El shock séptico es un shock distributivo.
+2021-090|cirugia-04|Hernia que empuja la punta del dedo desde atrás (dorso) con Valsalva = hernia directa.
+2021-091|cirugia-08|La gammagrafía con tecnecio-99m es la prueba más precisa para el divertículo de Meckel.
+2021-092|anestesia-02|La profilaxis antibiótica reduce la infección del sitio quirúrgico.
+2021-093|cirugia-12|Lesión hepática tabicada en el lóbulo derecho con el cuadro descrito = absceso hepático amebiano.
+2021-094|cirugia-12|El absceso hepático amebiano se trata con metronidazol 750 mg cada 8 horas 10 días.
+2021-095|cirugia-04|La hernia femoral aparece por debajo del ligamento inguinal.
+2021-096|cirugia-01|El esófago de Barrett puede degenerar en adenocarcinoma.
+2021-097|cirugia-13|Sangrado digestivo con ictericia tras manipular la vía biliar = hemobilia.
+2021-098|cirugia-13|La angiografía arterial confirma la hemobilia.
+2021-099|cirugia-13|La embolización transarterial es la primera línea de tratamiento de la hemobilia grave.
+2021-100|cirugia-14|Los tumores de la segunda porción del duodeno se tratan con duodenopancreatectomía (Whipple).
+2021-101|semio-01|En la apendicitis sospechada en la embarazada, si la ecografía no aclara, se hace resonancia magnética.
+2021-102|anatomia-07|La traqueostomía se hace entre el segundo y el cuarto anillo traqueal.
+2021-103|fisio-23|En la gestante, el bicarbonato baja de 26 a 22 mmol/L para compensar la alcalosis respiratoria.
+2021-104|embrio-04|El periodo embrionario dura hasta la 8.ª semana.
+2021-105|semio-01|La resonancia magnética define mejor el número, tamaño y posición de los miomas.
+2021-106|fisio-22|Para excluir una pseudohiponatremia se mide la osmolaridad plasmática.
+2021-107|anatomia-05|Según el examen, el territorio descrito es el de la arteria cerebral posterior.
+2021-108|fisio-23|La cetoacidosis diabética eleva el anión gap.
+2021-109|fisio-09|La hipoxia es el principal estímulo de la eritropoyesis.
+2021-110|anatomia-07|La pleura recubre los pulmones.
+2021-111|patologia-07|Los sarcomas son los tumores malignos más comunes de la pared torácica.
+2021-112|semio-01|Un derrame pleural es radiopaco.
+2021-113|farmaco-04|El alcanfor es tóxico a dosis bajas en menores de 6 años y causa convulsiones.
+2021-114|inmuno-01|El déficit selectivo de IgA se asocia a diarrea por Giardia.
+2021-115|fisio-26|La colestasis neonatal es la hiperbilirrubinemia (conjugada) que persiste más allá de los 14 días.
+2021-116|semio-01|Ante sospecha de fuga biliar, se empieza por la ecografía abdominal.
+2021-117|semio-01|El estudio pedido es el examen del líquido cefalorraquídeo.
+2021-118|farmaco-04|La morfina reduce la secreción ácida, relaja el esfínter esofágico inferior y reduce la secreción intestinal.
+2021-119|patologia-08|La enfermedad inflamatoria intestinal tiene manifestaciones extracolónicas en hígado, vía biliar, articulaciones, piel y ojos.
+2021-120|patologia-08|El adenoma velloso es el pólipo con más riesgo de malignizar.
+2021-121|pedia_des-04|En la desnutrición aguda grave, el primer paso es tratar la hipoglucemia.
+2021-122|pedia_des-03|Según el examen, cuándo se reconocen los síntomas del autismo depende de si hay un retraso grave del desarrollo.|En 2024·32 el examen dio «durante los primeros 24 meses»; Nelson indica que los síntomas suelen reconocerse en los dos primeros años.
+2021-123|pedia_neo-01|El parto prematuro es el que ocurre antes de las 37 semanas.
+2021-124|pedia_neo-01|Según el examen, el bajo peso extremo es por debajo de 1500 g.|La clasificación habitual es: muy bajo peso menos de 1500 g y extremado bajo peso menos de 1000 g.
+2021-125|pedia_des-03|El volumen cerebral se duplica en el primer año.
+2021-126|pedia-04|La adenitis mesentérica es diagnóstico diferencial de la apendicitis en niños.
+2021-127|pedia_inf-13|El síndrome de reconstitución inmune en niños con VIH da fiebre, tos y nuevas lesiones cutáneas.
+2021-128|pedia_neo-01|La caída de hemoglobina a las 6-8 semanas es la anemia fisiológica del lactante.
+2021-129|pedia_resp-01|Haemophilus influenzae tipo b se ha vuelto raro como causa de neumonía gracias a la vacuna.
+2021-130|pedia_des-04|La pelagra (diarrea, dermatitis fotoexpuesta, síntomas neurológicos) se debe a déficit de niacina.
+2021-131|pedia_resp-01|El neumococo es la causa bacteriana más frecuente de neumonía en niños.
+2021-132|pedia-04|El hemangioma es la lesión vascular más frecuente en la infancia.
+2021-133|pedia-04|Vómitos en proyectil con lactante hambriento y una sola burbuja gástrica = estenosis hipertrófica del píloro.
+2021-134|pedia-04|Cloruro alto en el sudor = fibrosis quística.
+2021-135|pedia_resp-01|El signo de la aguja (punta de lápiz) en la radiografía de cuello = crup.
+2021-136|pedia-04|Glomerulonefritis postestreptocócica con edema e hipertensión: el manejo inicial es furosemida.
+2021-137|pedia_des-03|Hiperactividad, impulsividad y falta de atención = TDAH.
+2021-138|pedia_neo-01|Dificultad respiratoria progresiva con vidrio esmerilado y volumen pulmonar bajo = síndrome de distrés respiratorio del recién nacido.
+2021-139|pedia-02|TSH baja con T3 y T4 altas = hipertiroidismo.
+2021-140|pedia_neo-01|Infiltrados gruesos con atrapamiento aéreo y atelectasias en el neonato = aspiración de meconio.
+2021-141|obste-22|El embarazo prolongado supone que la ovulación ocurrió unas 2 semanas tras la última regla.
+2021-142|obste-23|Si el cigoto se divide entre los días 4 y 8, el gemelar es monocorial biamniótico.
+2021-143|gine-01|Prurito vulvar con cuello «en fresa» = vaginitis por Trichomonas.
+2021-144|obste-24|La cardiopatía es la principal causa de muerte materna indirecta.
+2021-145|obste-03|El soplo sistólico funcional es un cambio fisiológico del embarazo.
+2021-146|obste-24|Fatiga, palpitaciones y disnea con la actividad ordinaria = clase II de la NYHA.
+2021-147|obste-25|La hidralazina es un vasodilatador para la hipertensión crónica del embarazo.
+2021-148|obste-14|Según el examen, ese músculo del periné profundo es el «ilíaco».|La descripción (rafe anococcígeo, fascia del obturador) corresponde al iliococcígeo del elevador del ano.
+2021-149|obste-02|La vacuna antigripal en el embarazo protege a un tercio (33 %) de los lactantes durante 6 meses, según el examen.
+2021-150|obste-27|La bacteriuria asintomática es la infección bacteriana más frecuente del embarazo.
+2021-151|obste-27|La bacteriuria asintomática recurrente en el embarazo se trata con nitrofurantoína 100 mg (supresión) durante 21 días, según el examen.
+2021-152|obste-28|La anemia ferropénica es microcítica e hipocrómica.
+2021-153|obste-02|El requerimiento diario de ácido fólico en la gestante es de 400 µg.
+2021-154|obste-29|La diabetes es la complicación médica más frecuente del embarazo, según el examen.
+2021-155|gine-01|Parches mucosos y condilomas planos perianales = sífilis secundaria.
+2021-156|gine-01|La penicilina es el tratamiento de elección de la sífilis en el embarazo.
+2021-157|gine-04|La lactancia es un factor protector frente a la endometriosis.
+2021-158|obste-03|La fecha probable de parto se calcula con la regla de Naegele.
+2021-159|obste-01|Según el examen, la cresta pectínea separa la pelvis falsa de la verdadera.|El límite es la línea innominada (estrecho superior), de la que forma parte la cresta pectínea.
+2021-160|gine-03|El embarazo reduce la incidencia y el número de miomas.
+2021-161|reuma-04|La artritis reumatoide es una poliartritis simétrica periférica crónica.
+2021-162|reuma-03|Infiltración linfocítica de glándulas exocrinas con boca y ojos secos = síndrome de Sjögren.
+2021-163|reuma-03|Vasculitis granulomatosa de vías respiratorias con glomerulonefritis = granulomatosis con poliangitis (Wegener).
+2021-164|neumo-03|El absceso pulmonar es una infección con necrosis y cavitación.
+2021-165|neumo-01|Bronquios muy dilatados en la TC = bronquiectasias.
+2021-166|neumo-01|Granulomas no caseificantes en dos o más órganos = sarcoidosis.
+2021-167|reuma-03|La fiebre reumática es una reacción autoinmune tras estreptococo del grupo A (carditis, artritis, nódulos, eritema, corea).
+2021-168|neumo-01|Mejora del FEV1 de 12 % y 200 ml tras broncodilatador = asma.
+2021-169|infecciosas-03|Infiltrados pulmonares con eosinofilia por paso larvario de Ancylostoma = síndrome de Löffler.
+2021-170|neumo-01|Si el asma necesita rescate más de 3 veces por semana, se añade un corticoide inhalado como controlador.
+2021-171|neumo-01|El neumotórax es aire en la cavidad pleural.
+2021-172|cardio-02|La muerte súbita cardiaca es inesperada en su momento y mecanismo.
+2021-173|neumo-01|La insuficiencia cardiaca izquierda es la causa más común de derrame pleural.
+2021-174|neumo-01|Patrón reticular bibasal = enfermedad pulmonar intersticial crónica.
+2021-175|infecciosas-03|Convulsiones con proglótides de Taenia solium = neurocisticercosis.
+2021-176|infecciosas-03|La teniasis por Taenia solium se trata con praziquantel 10 mg/kg en dosis única.
+2021-177|cardio-02|La adenosina es el fármaco de elección en la taquicardia por reentrada intranodal.
+2021-178|infecciosas-03|Wuchereria bancrofti causa filariasis en zonas tropicales, incluido el Caribe.
+2021-179|hemato-01|La uncinariasis crónica produce sobre todo déficit de hierro.
+2021-180|reuma-03|Inflamación de cartílagos del oído, nariz y tráquea con escleritis = policondritis recidivante.
+2021-181|cirugia-08|Dolor abdominal intenso con fibrilación auricular y asas edematosas = isquemia mesentérica.
+2021-182|cirugia-08|La embolia arterial es la causa más frecuente de isquemia mesentérica aguda.
+2021-183|cirugia-10|Cambio del ritmo intestinal, pérdida de peso y rectorragia a los 70 años: la exploración de elección es la colonoscopia.
+2021-184|cirugia-08|Según el examen, los adenomas son la neoplasia benigna más común del intestino delgado.
+2021-185|cirgen-04|Nódulo mamario indoloro, móvil y lobulado = fibroadenoma.
+2021-186|torax-01|El adenocarcinoma es el cáncer de pulmón más frecuente.
+2021-187|torax-01|El tiempo de crecimiento ayuda a distinguir lesiones benignas y malignas.
+2021-188|torax-01|En el derrame pleural de causa desconocida se hace toracocentesis y análisis del líquido.
+2021-189|cirugia-07|H. pylori es la causa principal de úlcera gástrica y duodenal.
+2021-190|torax-01|La rotura de una bulla subpleural apical causa la mayoría de los neumotórax espontáneos.
+2021-191|cirugia-01|Esfínter esofágico inferior hipertónico que no se relaja = acalasia.
+2021-192|cirugia-08|La enfermedad de Crohn puede afectar todo el tubo digestivo, de la boca al ano.
+2021-193|cirugia-06|Desgarro en la unión esofagogástrica tras vómitos = síndrome de Mallory-Weiss.
+2021-194|cirugia-10|Según el examen, úlceras profundas serpiginosas y fístulas corresponden a colitis ulcerosa.|Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn.
+2021-195|cirugia-10|El carcinoma colorrectal es la neoplasia maligna más frecuente del tubo digestivo.
+2021-196|cirugia-15|El traumatismo (o la lesión yatrógena) del bazo es la causa más frecuente de esplenectomía.
+2021-197|cirugia-14|Los cálculos biliares y el alcohol son las causas más frecuentes de pancreatitis aguda.
+2021-198|cirugia-08|El íleo paralítico se trata limitando la ingesta oral y corrigiendo la causa.
+2021-199|cirugia-10|Diarrea tras antibióticos = colitis por Clostridioides difficile.
+2021-200|cirugia-07|Las úlceras gástricas son más frecuentes en la curvatura menor.
+2021-201|patologia-08|Dolor brusco en hipocondrio derecho, fiebre y leucocitosis = colecistitis aguda.
+2021-202|patologia-13|El meduloblastoma se localiza en el cerebelo (según el examen, en los hemisferios).
+2021-203|histo-05|Las vellosidades son la principal estructura de absorción intestinal.
+2021-204|farmaco-10|La sulfadiazina argéntica es el tópico de elección en las primeras horas de una quemadura.
+2021-205|fisio-13|La presión arterial depende del gasto cardiaco y de la resistencia vascular periférica.
+2021-206|inmuno-01|La fagocitosis es un mecanismo de la inmunidad innata.
+2021-207|preventiva-03|El periodo de incubación va de la infección a los síntomas.
+2021-208|anatomia-09|Dolor testicular brusco con reflejo cremastérico ausente y Prehn negativo = torsión testicular.
+2021-209|fisio-22|El sodio es el catión más abundante del líquido extracelular.
+2021-210|fisio-24|En la obstrucción del colon distal, el ciego es lo que más tiende a perforarse.
+2021-211|patologia-07|Los tumores neurogénicos son la masa más frecuente del mediastino posterior.
+2021-212|fisio-17|En la embarazada disminuye la capacidad residual funcional.
+2021-213|farmaco-08|La oxitocina es el fármaco de primera línea en el manejo activo del alumbramiento.
+2021-214|fisio-22|La diarrea es la causa más frecuente de deshidratación en niños.
+2021-215|embrio-04|El páncreas se forma de dos esbozos (ventral y dorsal).
+2021-216|bioquimica-12|La protoporfirina eritrocitaria se eleva en la ferropenia y en la intoxicación por plomo.
+2021-217|fisio-25|El transportador de metales divalentes (DMT1) absorbe el hierro en el duodeno.
+2021-218|patologia-05|Las anemias hipoproliferativas son las más frecuentes en la práctica.
+2021-219|patologia-06|La vegetación es la lesión típica de la endocarditis: plaquetas, fibrina y microorganismos.
+2021-220|fisio-25|El factor intrínseco lo producen las células parietales gástricas.
+2021-221|pedia_inf-05|Hepatomegalia dolorosa con signos de fuga plasmática en un niño febril = dengue grave (fiebre hemorrágica).
+2021-222|pedia_inf-05|En el dengue con shock, el tratamiento es la reposición rápida de líquidos intravenosos.
+2021-223|pedia_inf-05|El dengue se previene evitando el almacenamiento de agua (criaderos del Aedes).
+2021-224|pedia_resp-01|Streptococcus pneumoniae es la causa más frecuente de otitis media.
+2021-225|pedia_inf-15|El estreptococo del grupo A es causa frecuente de faringitis.
+2021-226|pedia_neo-01|El estreptococo del grupo B es una causa principal de sepsis neonatal.
+2021-227|pedia_inf-11|Los únicos huéspedes conocidos del cólera son los seres humanos.
+2021-228|pedia_inf-04|Faringitis con pseudomembranas nasales o faríngeas = difteria.
+2021-229|pedia_inf-11|La hipoglucemia es común en niños con cólera.
+2021-230|pedia_inf-11|La rehidratación es el pilar del tratamiento del cólera porque reduce la mortalidad.
+2021-231|pedia_inf-11|Las instalaciones sanitarias son clave para prevenir el cólera.
+2021-232|pedia_inf-03|La tuberculosis es, según el examen, la segunda causa de muerte por enfermedad infecciosa en el mundo.
+2021-233|pedia-04|Fiebre, adenopatías, exantema, conjuntivitis y lengua aframbuesada = enfermedad de Kawasaki.
+2021-234|pedia_inf-03|El acceso limitado a recursos (control prenatal) es el factor materno más asociado a sífilis congénita.
+2021-235|pedia_inf-03|La sífilis no tratada en el embarazo se transmite al feto en casi el 100 % de los casos (sífilis precoz).
+2021-236|pedia_inf-03|Prevenir la sífilis en mujeres fértiles evita la sífilis congénita.
+2021-237|pedia_resp-01|Fiebre, mialgias, escalofríos, cefalea y coriza = gripe.
+2021-238|pedia_resp-01|La gripe se trata con antivirales en los casos indicados.
+2021-239|pedia_resp-01|La gripe se previene con la vacuna.
+2021-240|pedia_resp-01|La otitis media es la complicación más frecuente de la gripe en niños pequeños.
+2021-241|obste-18|Categoría 2 de los criterios de elegibilidad de la OMS: las ventajas superan los riesgos.
+2021-242|obste-10|La atipia trofoblástica marcada apoya el diagnóstico de mola completa.
+2021-243|obste-12|La situación fetal es la relación entre el eje longitudinal del feto y el de la madre.
+2021-244|obste-07|La primera maniobra de Leopold identifica el polo fetal en el fondo uterino.
+2021-245|obste-12|El encajamiento es el paso del diámetro biparietal por el estrecho superior.
+2021-246|gine-01|En la gestante con clamidia, el examen da eritromicina 500 mg cada 6 horas 7 días.|Las guías actuales (CDC 2021) prefieren azitromicina 1 g en dosis única en el embarazo; la eritromicina es alternativa.
+2021-247|obste-14|La implantación anormal de la placenta (previa) contraindica la inducción del parto.
+2021-248|obste-14|El índice de Bishop se calcula sumando dilatación, borramiento, consistencia, posición y estación.
+2021-249|obste-20|Sangrado indoloro en el tercer trimestre con feto bien = placenta previa.
+2021-250|obste-16|La madre lactante produce unos 600 ml de leche madura al día, según el examen.
+2021-251|obste-16|La vitamina K prácticamente falta en la leche humana.
+2021-252|obste-17|Staphylococcus aureus es el germen más frecuente de la mastitis puerperal.
+2021-253|obste-18|En la lactancia se prefieren los anticonceptivos de solo progestágeno.
+2021-254|obste-18|El cáncer de mama activo contraindica los anticonceptivos de solo progestágeno.
+2021-255|obste-19|Hipertensión desde las 20 semanas sin proteinuria = hipertensión gestacional.
+2021-256|obste-19|Los trastornos visuales son signo de gravedad en los trastornos hipertensivos del embarazo.
+2021-257|obste-20|La atonía uterina es la causa más frecuente de hemorragia obstétrica.
+2021-258|obste-20|Hemorragia con útero bien contraído = desgarros del canal del parto.
+2021-259|obste-21|La infección intrauterina es la principal causa de rotura prematura de membranas.
+2021-260|obste-27|Fiebre alta con dolor lumbar en la gestante sin trabajo de parto = pielonefritis.
+2021-261|endocrino-08|Una glucemia al azar mayor de 200 mg/dl con síntomas diagnostica diabetes.
+2021-262|reuma-03|La fractura de pelvis es la que más se asocia a shock hipovolémico en el politraumatizado.
+2021-263|infecciosas-03|Diarrea acuosa tras antibióticos = Clostridioides difficile.
+2021-264|infecciosas-03|Staphylococcus aureus es la causa más común de funiculitis (onfalitis) localizada.
+2021-265|infecciosas-03|Placa roja brillante de bordes indurados bien definidos = erisipela.
+2021-266|infecciosas-03|La celulitis es una infección de la piel con dolor, eritema, inflamación y calor.
+2021-267|cardio-02|La fibrilación auricular es la arritmia sostenida más frecuente.
+2021-268|infecciosas-03|Los estreptococos forman cadenas en medio líquido y son anaerobios facultativos.
+2021-269|infecciosas-03|El tétanos lo causa la neurotoxina de Clostridium tetani y se previene con la vacuna.
+2021-270|nefro-01|La lesión renal aguda es la caída brusca de la función renal con retención nitrogenada.
+2021-271|nefro-01|La obstrucción al flujo urinario produce lesión renal aguda posrenal.
+2021-272|nefro-02|Hipertensión, hematuria con cilindros hemáticos y proteinuria moderada = síndrome nefrítico.
+2021-273|nefro-02|Proteinuria intensa, hipoalbuminemia, hipercolesterolemia y edema = síndrome nefrótico.
+2021-274|nefro-03|La nefropatía diabética explica el 45 % de los pacientes que llegan a trasplante renal.
+2021-275|nefro-02|Hematuria persistente aislada sin proteinuria ni HTA = enfermedad de membrana basal delgada.
+2021-277|nefro-02|La enfermedad de cambios mínimos causa solo el 10-15 % de los síndromes nefróticos del adulto.
+2021-278|nefro-02|Lesiones esclerosantes en algunos glomérulos con proteinuria = glomeruloesclerosis focal y segmentaria.
+2021-279|reuma-05|El síndrome antifosfolípido causa trombosis recurrentes y morbilidad obstétrica.
+2021-280|infecciosas-03|La osmielitis tras cirugía o traumatismo es más frecuente en los huesos largos.
+2021-281|cirgen-01|Los fibroblastos actúan en la fase proliferativa de la cicatrización.
+2021-282|anestesia-02|La evaluación preoperatoria identifica comorbilidades que afectan al resultado quirúrgico.
+2021-283|cirugia-04|Bulto inguinal doloroso que no se reduce con dolor abdominal = hernia encarcelada.
+2021-284|anestesia-03|Dolor torácico y dificultad respiratoria tras traumatismo, con murmullo conservado = fracturas costales.
+2021-285|cirugia-09|La obstrucción en asa cerrada es el denominador común de la apendicitis.
+2021-286|cirugia-09|Escherichia coli es el anaerobio facultativo más aislado en la apendicitis.
+2021-287|cirugia-04|La hernia inguinal indirecta recorre oblicuamente el conducto del anillo interno al externo.
+2021-289|cirgen-07|El higroma quístico es una malformación linfática del lactante.
+2021-290|cirugia-11|Hemorroides que prolapsan y se reducen manualmente = tercer grado.
+2021-291|anestesia-01|La presión arterial y la frecuencia cardiaca indican shock pero son poco sensibles.
+2021-292|anestesia-03|El movimiento paradójico de un segmento del tórax = tórax inestable (volet costal).
+2021-293|anestesia-02|Los anticoagulantes deben suspenderse antes de una cirugía electiva.
+2021-294|anestesia-03|La equimosis periumbilical en un traumatizado sugiere lesión de un órgano retroperitoneal.
+2021-295|cirgen-08|Masa «en salchicha» en el cuadrante inferior derecho de un niño = intususcepción.
+2021-296|anestesia-03|Opacidad pulmonar por hemorragia y edema tras traumatismo = contusión pulmonar.
+2021-297|anestesia-02|Los estafilococos infectan con más frecuencia las heridas quirúrgicas limpias.
+2021-298|anestesia-02|El estafilococo coagulasa negativo es el germen más frecuente de los dispositivos.
+2021-299|torax-02|Masa abdominal pulsátil en un fumador = aneurisma de aorta abdominal.
+2021-300|anestesia-03|En el traumatizado con shock cardiogénico, el examen da como causa el embolismo aéreo.
+2022-001|anatomia-03|La fractura de la diáfisis humeral con caída de los dedos lesiona el nervio radial.
+2022-002|farmaco-10|La sulfadiazina argéntica es el tópico de elección en las primeras horas de una quemadura.
+2022-003|fisio-09|La hipoxia es el principal estímulo de la eritropoyesis.
+2022-004|inmuno-01|La fagocitosis es un mecanismo de la inmunidad innata.
+2022-005|embrio-07|La anencefalia es un defecto del tubo neural.
+2022-006|histo-01|El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.
+2022-007|patologia-02|La psoriasis es una enfermedad inflamatoria crónica inmune de piel y articulaciones.
+2022-008|patologia-05|El déficit de B12 o folato da eritrocitos grandes (macrocitosis).
+2022-009|farmaco-07|Úlcera duodenal con H. pylori: omeprazol, claritromicina y amoxicilina 14 días.|Donde la resistencia a claritromicina es alta, las guías actuales (Maastricht VI, ACG 2024) prefieren la cuádruple con bismuto.
+2022-010|patologia-08|H. pylori se asocia al adenocarcinoma gástrico.
+2022-011|patologia-08|La peritonitis bacteriana espontánea se diagnostica con 250 o más polimorfonucleares/µl en la ascitis.
+2022-012|patologia-08|El alto consumo de nitratos aumenta el riesgo de adenocarcinoma gástrico.
+2022-013|bioquimica-12|Mala absorción con neuropatía periférica en un niño: déficit de vitamina B12.
+2022-014|fisio-08|Debilidad proximal y bulbar que empeora con el ejercicio = lesión de la unión neuromuscular.
+2022-015|embrio-07|Masa cervical en la línea media que se mueve al deglutir = quiste del conducto tirogloso.
+2022-016|farmaco-06|La empagliflozina (inhibidor de SGLT2) baja la glucemia aumentando la glucosuria.
+2022-017|patologia-06|La vegetación es la lesión típica de la endocarditis.
+2022-018|preventiva-07|Un brote es el aumento súbito y localizado de casos relacionados.
+2022-019|patologia-04|Una PAAF de tiroides con lesión folicular lleva, según el examen, a tiroidectomía total.|Las guías actuales (Bethesda IV) suelen indicar lobectomía diagnóstica o pruebas moleculares, no tiroidectomía total de entrada.
+2022-020|embrio-07|El ácido fólico previene los defectos del tubo neural.
+2022-021|pedia_inf-03|La sífilis no tratada en el embarazo se transmite al feto en casi el 100 % (sífilis precoz).
+2022-022|pedia_resp-01|Rinorrea, tos, odinofagia, cefalea y fiebre en un lactante: el examen da infección por coronavirus.
+2022-023|pedia_inf-05|En el dengue hemorrágico son frecuentes las petequias en frente y extremidades.
+2022-024|pedia_inf-13|El VIH puede transmitirse verticalmente por la lactancia materna.
+2022-025|pedia_inf-13|Según el examen, el VIH puede evitarse con fármacos profilácticos.|No existe vacuna eficaz contra el VIH; la prevención es farmacológica (profilaxis) y conductual.
+2022-026|pedia_inf-08|La amebiasis se contagia sobre todo por alimentos o agua contaminados.
+2022-027|pedia_inf-02|La giardiasis se relaciona con retraso del crecimiento.
+2022-028|pedia_inf-02|La malaria se diagnostica viendo el parásito en el frotis de sangre periférica.
+2022-029|pedia_inf-02|Ascaris se transmite sobre todo por vía mano-boca.
+2022-030|pedia_inf-02|Las uncinarias causan anemia y desnutrición proteica en niños.
+2022-031|pedia_inf-02|Trichuris trichiura puede causar prolapso rectal.
+2022-032|pedia_inf-01|La vacuna de la gripe se empieza a los 6 meses.
+2022-033|pedia-04|Tras aspirar hidrocarburos, los cambios radiográficos aparecen en 2-8 horas, con máximo a las 48-72 horas.
+2022-034|pedia_neo-01|La clamidia adquirida en el parto causa con más frecuencia conjuntivitis.
+2022-035|pedia_inf-03|Tratar pronto la infección meningocócica previene secuelas graves.
+2022-036|pedia_neo-01|Identificar pronto a los recién nacidos de riesgo reduce la mortalidad y la morbilidad neonatales.
+2022-037|pedia_neo-01|El síndrome de dificultad respiratoria afecta a prematuros.
+2022-038|pedia_neo-01|Las infecciones nosocomiales causan morbimortalidad neonatal tardía.
+2022-039|pedia_inf-03|La tinción de Gram del LCR es positiva en la mayoría de las meningitis bacterianas.
+2022-040|pedia_neo-01|La caída progresiva de la hemoglobina tras el nacimiento produce la anemia fisiológica del lactante.
+2022-041|obste-01|El cuerpo amarillo produce la progesterona en las primeras semanas.
+2022-042|obste-01|Multípara es la mujer que ha completado dos o más embarazos de 20 semanas o más (ACOG).
+2022-043|obste-20|Tener menos de 19 años es el factor de menor incidencia de placenta previa.
+2022-044|obste-08|Sangrado con dolor suprapúbico y orificio cervical cerrado = amenaza de aborto.
+2022-045|obste-08|La amenaza de aborto aumenta la probabilidad de parto pretérmino.
+2022-046|obste-10|Masa uterina con aspecto en «tormenta de nieve» = mola hidatiforme.
+2022-047|obste-12|La primera fase del parto termina con la dilatación cervical completa.
+2022-048|obste-12|La situación es la relación entre el eje longitudinal fetal y el materno.
+2022-049|obste-12|En la presentación de vértice, el punto de referencia es la fontanela posterior.
+2022-050|obste-07|La cuarta maniobra de Leopold presiona hacia la entrada pélvica para valorar el encajamiento.
+2022-051|obste-12|El umbral del parto activo se sitúa en 3-5 cm de dilatación con contracciones, según el examen.|ACOG y la OMS sitúan hoy el inicio de la fase activa en torno a 5-6 cm.
+2022-052|obste-13|La frecuencia cardiaca fetal basal normal es de 120-160 lpm, según el examen.|Las guías actuales sitúan la línea de base normal en 110-160 lpm.
+2022-053|obste-13|Una frecuencia cardiaca fetal basal mayor de 160 lpm es taquicardia fetal.
+2022-054|obste-12|La actividad uterina normal son 5 o menos contracciones en 10 minutos, de media en 30 minutos.
+2022-055|obste-16|El calostro es un líquido amarillo limón.
+2022-056|obste-16|La lactancia materna exclusiva es solo pecho durante al menos 6 meses.
+2022-057|obste-17|Según el examen, la infección pélvica posparto grave tras rotura prematura de membranas la causa el estreptococo del grupo A.
+2022-058|obste-17|La fiebre es el criterio más importante de metritis puerperal.
+2022-059|obste-18|El DIU tiene la menor tasa de fracaso el primer año entre las opciones dadas.
+2022-060|obste-19|En la preeclampsia es frecuente el aumento de la poscarga.
+2022-061|digestivo-01|La atresia esofágica es la anomalía esofágica congénita más común (1 de cada 5000 nacidos).
+2022-062|nefro-01|La obstrucción del flujo urinario produce lesión renal aguda posrenal.
+2022-063|neuro-01|El ictus de la arteria cerebral media da debilidad facial y braquial contralateral y hemianopsia homónima.
+2022-064|neuro-01|Afectación de motoneurona superior e inferior = esclerosis lateral amiotrófica.
+2022-065|cardio-03|En la insuficiencia aórtica el pulso amplio y de colapso rápido es el pulso en martillo de agua.
+2022-066|hemato-01|Anemia ferropénica en un varón sin causa aparente sugiere hemorragia digestiva.
+2022-067|infecciosas-07|Los ganglios linfáticos son la localización más frecuente de la tuberculosis extrapulmonar.
+2022-068|neuro-02|El putamen es la localización más común de la hemorragia cerebral hipertensiva.
+2022-069|neumo-01|Bronquios muy dilatados en la TC = bronquiectasias.
+2022-070|infecciosas-03|Infiltrados pulmonares con eosinofilia por paso larvario de uncinarias = síndrome de Löffler.
+2022-071|neumo-03|Mycoplasma pneumoniae es un germen «atípico» de neumonía.
+2022-072|nefro-03|Necrosis cutánea dolorosa en muslos y abdomen en diálisis con alteración del calcio y fósforo = calcifilaxis.
+2022-073|neumo-01|El examen da que esos resfriados estacionales suponen el 15 a 35 %.
+2022-074|psiq-01|El duelo es la reacción adaptativa que afecta lo psicológico, la conducta y el estado físico (también en una pandemia).
+2022-075|neumo-01|Cloruro alto en el sudor = fibrosis quística.
+2022-076|nefro-03|La hipotensión es la complicación aguda más frecuente de la hemodiálisis.
+2022-077|infecciosas-12|Según el examen, la variante Delta del SARS-CoV-2 fue la más agresiva.
+2022-078|cardio-04|El examen da 140/90 mmHg como punto de corte de emergencia y urgencia hipertensiva.|Las crisis hipertensivas (urgencia y emergencia) se definen con cifras de 180/120 mmHg o más; 140/90 es el umbral diagnóstico de hipertensión.
+2022-079|cardio-04|Pregunta sobre el umbral para iniciar fármacos antihipertensivos (la respuesta publicada no se lee).
+2022-080|cardio-06|La trombólisis se usa en el infarto con elevación del ST.
+2022-081|anestesia-03|La escala de Glasgow estadifica la gravedad del traumatismo craneoencefálico.
+2022-082|torax-01|Dolor torácico súbito con menos ruidos respiratorios: sospecha de neumotórax espontáneo.
+2022-083|uro-01|Masa abdominal en un niño con aniridia = tumor de Wilms.
+2022-084|torax-05|La úlcera por estasis (síndrome postrombótico) es la secuela tardía más frecuente de la trombosis venosa profunda.
+2022-085|torax-05|El eco-Doppler es el estudio para la sospecha de trombosis venosa.
+2022-086|torax-01|La penicilina G es una de las primeras opciones en el absceso pulmonar, según el examen.|Las guías actuales prefieren amoxicilina-clavulánico o clindamicina por la frecuencia de anaerobios productores de betalactamasa.
+2022-087|torax-01|El derrame pleural maligno sintomático se trata con tubo de tórax y pleurodesis.
+2022-088|cirugia-01|La instrumentación (endoscopia) es la causa más frecuente de perforación esofágica.
+2022-089|cirgen-04|La hiperplasia atípica es la lesión mamaria con mayor riesgo de cáncer.
+2022-090|cirgen-05|El bocio multinodular no tóxico con compresión traqueal se trata con cirugía.
+2022-091|cirugia-13|El signo de Murphy es positivo en la mayoría de las colecistitis agudas.
+2022-092|cirgen-04|El carcinoma ductal infiltrante es el cáncer de mama más frecuente.
+2022-093|anestesia-03|La equimosis periumbilical en un traumatizado sugiere lesión retroperitoneal.
+2022-094|anestesia-03|Traumatizado hipotenso con tórax claro: ecografía FAST.
+2022-095|torax-03|La mayoría de las claudicaciones se manejan sin cirugía.
+2022-096|torax-01|En el mediastino posterior predominan los tumores neurogénicos.
+2022-097|cirugia-08|Las bridas o adherencias son la causa más frecuente de obstrucción intestinal.
+2022-098|cirugia-13|La ecografía es el estudio de elección para la litiasis vesicular.
+2022-099|cirugia-08|El íleo es la causa más frecuente de retraso del alta tras cirugía abdominal.
+2022-100|cirugia-10|Según el examen, úlceras profundas serpiginosas y fístulas corresponden a colitis ulcerosa.|Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn.
+2022-101|patologia-08|Hemorroides que prolapsan y se reducen manualmente = tercer grado.
+2022-102|farmaco-10|Para infecciones por anaerobios productores de betalactamasa: clindamicina y metronidazol.
+2022-103|genetica-07|El síndrome de Down es la principal causa genética de discapacidad intelectual moderada.
+2022-104|micro-20|El VIH es un retrovirus.
+2022-105|inmuno-01|La lactancia da inmunidad pasiva.
+2022-106|patologia-08|La esofagitis eosinofílica requiere más de 15 eosinófilos por campo de gran aumento.
+2022-107|fisio-16|Bradicardia, hipertensión y respiración irregular por hipertensión intracraneal = respuesta (tríada) de Cushing.
+2022-108|fisio-26|En la hepatitis alcohólica predomina la elevación de la AST.
+2022-109|patologia-02|Una fístula es la comunicación anómala entre dos superficies epitelizadas.
+2022-110|histo-06|Los neumocitos tipo II son precursores de los tipo I.
+2022-111|micro-06|El vector de la malaria es el mosquito Anopheles.
+2022-112|patologia-04|Tabaco y alcohol son los factores prevenibles más comunes del cáncer de cabeza y cuello.
+2022-113|patologia-09|La enfermedad de cambios mínimos causa el 70-90 % del síndrome nefrótico infantil y el 10-15 % del adulto.
+2022-114|patologia-03|Placa roja brillante de bordes indurados bien definidos = erisipela.
+2022-115|patologia-03|La celulitis es una infección cutánea con dolor, eritema, inflamación y calor.
+2022-116|fisio-18|Síntomas neurológicos tras un incendio con oximetría normal o alta = intoxicación por monóxido de carbono.
+2022-117|fisio-18|La intoxicación por CO se confirma midiendo la carboxihemoglobina.
+2022-118|patologia-08|Ascitis infectada con más de 100 leucocitos/ml y un germen sin perforación = peritonitis primaria.
+2022-119|anatomia-07|Ante un politraumatizado, lo primero es la vía aérea con control cervical.
+2022-120|anatomia-06|Hematoma retroperitoneal de zona 1 con inestabilidad: exploración quirúrgica.
+2022-121|pedia-01|La palidez palmar es el signo más importante de ferropenia en niños.
+2022-122|pedia-01|Dactilitis (manos y pies) con anemia y reticulocitosis = anemia falciforme.
+2022-123|pedia_des-04|El raquitismo se debe principalmente a déficit de vitamina D.
+2022-124|pedia_neo-01|El peso al nacer y la edad gestacional son los principales indicadores de riesgo de mortalidad neonatal.
+2022-125|pedia_inf-11|La rehidratación en el cólera disminuye la mortalidad.
+2022-126|pedia_resp-01|El VRS es la primera causa de bronquiolitis y neumonía viral en menores de 1 año.
+2022-127|pedia_inf-04|La prevención primaria de la rabia es vacunar a todos los animales domésticos.
+2022-128|pedia_inf-13|Casi todo el VIH infantil se debe a transmisión vertical.
+2022-129|pedia_inf-02|La malaria puede pasar al feto a través de la placenta.
+2022-130|pedia_inf-02|Ictericia, insuficiencia renal, anemia y trombopenia tras exposición = síndrome de Weil (leptospirosis grave).
+2022-131|pedia_inf-07|Las infecciones gastrointestinales se transmiten por vía fecal-oral.
+2022-132|pedia_inf-02|La leptospirosis la causan bacterias del género Leptospira.
+2022-133|pedia_resp-01|La neumonía con empiema se trata con antibióticos y drenaje con tubo de tórax.
+2022-134|pedia_des-04|Las lesiones oculares son los signos más específicos del déficit de vitamina A.
+2022-135|pedia_inf-01|La mayoría de los países en desarrollo siguen el calendario de la OMS.
+2022-136|pedia_inf-07|En la diarrea secretora, agua y electrolitos pasan a la luz intestinal.
+2022-137|pedia_resp-01|Streptococcus pneumoniae es un agente destacado de la sinusitis bacteriana aguda.
+2022-138|pedia_inf-15|El estreptococo del grupo A es la causa más frecuente de faringitis bacteriana.
+2022-139|pedia_inf-15|Tratar la faringitis estreptocócica con penicilina previene la fiebre reumática.
+2022-140|pedia_resp-01|Para prevenir otitis externas recurrentes, el examen da evitar la natación.
+2022-141|obste-20|La atonía uterina es la causa más frecuente de hemorragia obstétrica.
+2022-142|obste-21|La rotura prematura de membranas es la rotura espontánea antes del inicio del trabajo de parto (y si es antes de las 37 semanas, pretérmino).
+2022-143|obste-22|El embarazo prolongado dura 42 semanas o más desde la última regla.
+2022-144|obste-06|La nutrición materna deficiente es un factor de riesgo de alteración del crecimiento fetal.
+2022-145|gine-06|El fibroadenoma es el tumor benigno de mama más frecuente.
+2022-146|gine-08|La menstruación de las adolescentes dura de media 4,7 días.
+2022-147|gine-08|El ciclo normal en adolescentes dura 21-45 días.
+2022-148|gine-02|Masa ovárica grande multilocular con tabiques y más flujo vascular: el examen da quiste de ovario.|Una masa multilocular con tabiques y aumento del flujo vascular es sospechosa de malignidad y obliga a descartar neoplasia ovárica.
+2022-149|gine-03|La nuliparidad se asocia a miomatosis uterina.
+2022-150|gine-01|Los lactobacilos de la flora vaginal producen peróxido de hidrógeno.
+2022-151|gine-01|El pH vaginal normal es menor de 4,5.
+2022-152|gine-01|Células clave y prueba de KOH positiva = vaginosis bacteriana.
+2022-153|gine-01|La vaginosis bacteriana se trata con metronidazol.
+2022-154|gine-05|Las vacunas del VPH bivalente y tetravalente tienen eficacia cercana al 100 % con 3 dosis frente a los tipos vacunales.
+2022-155|gine-07|El rectocele es la protrusión del recto hacia la vagina.
+2022-156|gine-08|Sin tejido mamario palpable y areola menor de 2 cm = estadio de Tanner 1.
+2022-157|gine-01|Neisseria gonorrhoeae infecta solo el epitelio glandular del endocérvix.
+2022-158|gine-09|Anovulación con ovarios grandes y folículos periféricos = síndrome de ovario poliquístico.
+2022-159|obste-20|Hemorragia brusca con dolor e hipertonía uterina = desprendimiento prematuro de placenta normoinserta.
+2022-160|obste-06|En la restricción simétrica del crecimiento, la relación perímetro cefálico/abdominal es proporcionada.
+2022-161|cardio-02|La tríada de Beck es hipotensión, ruidos cardiacos apagados e ingurgitación yugular.
+2022-162|endocrino-05|El hipotiroidismo primario cursa con TSH alta y T4 libre baja.
+2022-163|neuro-01|Bradicinesia con rigidez o temblor = síndrome parkinsoniano.
+2022-164|digestivo-01|La hipocalcemia aparece en un 25 % de las pancreatitis agudas.
+2022-165|hemato-01|La protoporfirina eritrocitaria se eleva en la ferropenia y en la intoxicación por plomo.
+2022-166|hemato-02|Dolor torácico, fiebre, tos y desaturación en la anemia falciforme = síndrome torácico agudo.
+2022-167|reuma-03|La púrpura de Schönlein-Henoch afecta piel, articulaciones, tubo digestivo y riñón.
+2022-168|infecciosas-12|Según el examen, ese virus persiste en las vías respiratorias 2 a 3 semanas.
+2022-169|psiq-03|El aislamiento social de la pandemia puede causar un trastorno adaptativo.
+2022-170|cardio-04|Presión no controlada pese a tres fármacos a dosis plenas = hipertensión resistente.
+2022-171|endocrino-08|Un pH arterial menor de 7,3 es criterio de cetoacidosis diabética.
+2022-172|reuma-03|La fiebre reumática sigue a la infección por estreptococo del grupo A (carditis, artritis, nódulos, eritema, corea).
+2022-173|nefro-03|La albuminuria seriada valora la lesión renal y la respuesta al tratamiento en la ERC.
+2022-174|nefro-03|La anemia de la ERC es normocítica normocrómica.
+2022-175|endocrino-08|La diabetes tipo 2 es un grupo heterogéneo con resistencia a la insulina y secreción alterada.
+2022-176|hemato-01|Hemólisis intravascular crónica con exacerbaciones = hemoglobinuria paroxística nocturna.
+2022-177|cardio-06|El infarto tipo 3 es la muerte con sospecha de infarto antes de disponer de biomarcadores.
+2022-178|endocrino-08|La cetoacidosis diabética eleva el anión gap.
+2022-179|digestivo-01|Desgarro en la unión esofagogástrica tras vómitos = Mallory-Weiss.
+2022-180|infecciosas-03|Los enterovirus causan exantemas, miocarditis, pericarditis y la enfermedad mano-pie-boca.
+2022-181|cirugia-13|La fosfatasa alcalina se eleva en la obstrucción de los canalículos biliares.
+2022-182|cirugia-01|Disfagia, regurgitación, halitosis y ruidos cervicales = divertículo de Zenker.
+2022-183|cirugia-13|Ictericia con acolia y coluria = coledocolitiasis.
+2022-184|torax-01|Las metástasis pulmonares se resecan por toracotomía o por VATS.
+2022-185|torax-01|Los derrames pleurales se clasifican en trasudados y exudados.
+2022-186|cirugia-15|El traumatismo (o la lesión yatrógena) del bazo es la indicación más frecuente de esplenectomía.
+2022-187|cirugia-14|El insulinoma es la neoplasia endocrina pancreática más común (tríada de Whipple).
+2022-188|cirugia-11|Hemorroides que prolapsan y se reducen manualmente = tercer grado.
+2022-189|cirugia-01|La acalasia es la relajación incompleta del esfínter esofágico inferior.
+2022-190|cirugia-01|La esofagomiotomía es el tratamiento más eficaz a largo plazo de la acalasia.
+2022-191|cirugia-01|El esófago torácico está en el mediastino posterior.
+2022-192|anestesia-03|Ojos espontáneos (4), confuso (4) y localiza el dolor (5) = Glasgow 13.
+2022-193|cirgen-09|La oclusión brusca de una arteria intracraneal causa un ictus isquémico.
+2022-194|cirgen-04|Según el examen, la mamografía de cribado se hace cada 12 meses a partir de los 40 años.|Las recomendaciones varían: la USPSTF 2024 aconseja mamografía cada 2 años de los 40 a los 74.
+2022-195|anestesia-02|Herida con pus y sangre tras laparotomía: el examen da fístula enterocutánea.
+2022-196|cirugia-12|Los abscesos hepáticos piógenos son más frecuentes en el lóbulo derecho.
+2022-197|cirugia-14|El duodeno está en íntima relación con la cabeza del páncreas.
+2022-198|cirugia-09|Signo de Dunphy: el dolor en fosa ilíaca derecha aumenta al toser.
+2022-199|cirugia-08|Pregunta de dolor abdominal con datos incompletos en el documento.
+2022-200|patologia-08|El estreñimiento crónico es una manifestación del cuadro descrito.
+2022-201|patologia-08|La coledocolitiasis es la causa más frecuente de colestasis extrahepática.
+2022-202|fisio-25|Una prueba de Schilling alterada indica mala absorción de cobalamina.
+2022-203|patologia-04|El tiempo de crecimiento ayuda a distinguir lesiones benignas y malignas.
+2022-204|anatomia-07|El derrame pleural es la acumulación significativa de líquido en la cavidad pleural.
+2022-205|fisio-34|La hipocalcemia se define con calcio sérico total menor de 8 mg/dl.
+2022-206|fisio-03|Un fenómeno paroxístico por descargas neuronales anormales = convulsiones.
+2022-207|patologia-07|La neumonía necrosante es la causa primaria de absceso pulmonar.
+2022-208|micro-09|La uncinariasis crónica produce sobre todo déficit de hierro.
+2022-209|semio-01|La radiografía de tórax de pie confirma la úlcera perforada.
+2022-210|genetica-09|La madre Rh negativa recibe la anti-D antes de las 72 horas tras el parto.
+2022-211|micro-18|Los estafilococos son cocos grampositivos en racimos y catalasa positivos.
+2022-212|patologia-11|La degeneración hialina es la más frecuente en los miomas.
+2022-213|anatomia-06|Masa «en salchicha» en el cuadrante inferior derecho de un niño = intususcepción.
+2022-214|fisio-16|Presión 170/110 con trombocitopenia, transaminasas altas y proteinuria = preeclampsia grave.
+2022-215|fisio-16|El shock es la incapacidad para cubrir las necesidades metabólicas celulares.
+2022-216|fisio-16|El shock hipovolémico hemorrágico se trata con reposición de volumen con hemoderivados.
+2022-217|fisio-25|El factor intrínseco lo producen las células parietales del fondo y cuerpo gástricos.
+2022-218|genetica-05|En la drepanocitosis la valina sustituye al ácido glutámico de la globina beta.
+2022-219|fisio-11|La taquicardia sinusal es fisiológica cuando responde adecuadamente al estrés.
+2022-220|pedia_neo-01|El pinzamiento precoz del cordón aumenta el riesgo de ferropenia en el lactante.
+2022-221|pedia-04|Hematuria, edema facial, oliguria e hipertensión en un niño = glomerulonefritis.
+2022-222|pedia_inf-04|Bordetella pertussis produce la tos ferina.
+2022-223|pedia_neo-01|Staphylococcus aureus es causa importante de infección neonatal.
+2022-224|pedia_inf-03|Los niños con anemia falciforme tienen el mayor riesgo de infección neumocócica.
+2022-225|pedia_inf-15|El cultivo faríngeo da el diagnóstico de certeza de la faringitis estreptocócica.
+2022-226|pedia_neo-01|La sepsis precoz por estreptococo del grupo B se asocia a rotura prolongada de membranas.
+2022-227|pedia_inf-03|La causa más común de fiebre aguda en pediatría es infecciosa.
+2022-228|pedia_inf-03|Haemophilus influenzae se transmite sobre todo por contacto directo (gotas).
+2022-229|pedia_des-03|El crecimiento se valora midiendo peso, talla y perímetro craneal.
+2022-230|pedia_resp-01|La inmunodepresión indica ingreso en un niño con neumonía.
+2022-231|pedia-04|La hemorragia cerebral es la consecuencia más devastadora de la hipernatremia no tratada.
+2022-232|pedia_inf-03|Fiebre de 3 semanas sin causa tras estudio = fiebre de origen desconocido.
+2022-233|pedia_resp-01|Neumonía con criterios de gravedad: ingreso y antibiótico.
+2022-234|pedia_neo-01|Según el examen, el nivel de escolaridad puede clasificar el embarazo como de alto riesgo.
+2022-235|pedia_des-02|El dolor en el pezón al lactar se debe a mala posición y mal agarre.
+2022-236|pedia-04|Los traumatismos son la principal causa de morbimortalidad infantil (en mayores de 1 año).
+2022-237|pedia_inf-07|La diarrea es la causa más frecuente de shock hipovolémico en niños en el mundo.
+2022-238|pedia-04|La presión positiva no invasiva es útil en la insuficiencia respiratoria hipoxémica.
+2022-239|pedia_inf-12|En países en desarrollo, Escherichia coli enteropatógena es causa importante de diarrea aguda.
+2022-240|obste-27|La bacteriuria asintomática es la infección bacteriana más frecuente del embarazo.
+2022-241|obste-28|La anemia ferropénica del embarazo es microcítica e hipocrómica.
+2022-242|obste-10|Útero mayor que la amenorrea con hCG alta = embarazo molar.
+2022-243|obste-03|Según el examen, la giardiasis en la gestante se trata con paromomicina.
+2022-244|obste-19|Los escotomas son síntoma premonitorio de eclampsia.
+2022-245|obste-19|Tras la convulsión eclámptica aparece acidosis láctica.
+2022-246|obste-19|Los reflejos rotulianos desaparecen con magnesio sérico en torno a 10 mEq/L.
+2022-247|obste-20|Si la hemorragia persiste pese a masaje y uterotónicos, se hace compresión bimanual del útero.
+2022-248|obste-06|En la fase de hipertrofia celular el feto acumula grasa y glucógeno.
+2022-249|obste-03|Úlcera indolora con adenopatía no purulenta que pasa inadvertida = sífilis primaria.
+2022-250|gine-01|El exantema macular difuso es propio de la sífilis secundaria.
+2022-251|gine-01|El FTA-ABS es una prueba treponémica.
+2022-252|obste-03|La PCR detecta específicamente Treponema pallidum en el líquido amniótico.
+2022-253|obste-03|La sífilis en el embarazo se trata con penicilina G benzatina.
+2022-254|gine-01|Los condilomas en la gestante se tratan con ácido tricloroacético.
+2022-255|gine-01|El ácido tricloroacético se aplica al 80-90 % una vez por semana.
+2022-256|obste-07|La primera maniobra de Leopold identifica el polo fetal del fondo uterino.
+2022-257|obste-19|La preeclampsia es hipertensión con proteinuria (o daño de órgano) después de las 20 semanas.
+2022-258|obste-09|La trompa de Falopio es el lugar más frecuente del embarazo ectópico.
+2022-259|gine-05|NIC II-III es la lesión cervical de alto riesgo de malignidad.
+2022-260|infecciosas-03|Diarrea acuosa con fiebre y deshidratación: el examen da rotavirus.
+2022-261|cardio-03|Trypanosoma cruzi (enfermedad de Chagas) es la causa infecciosa de miocarditis más asociada en Centro y Sudamérica.
+2022-262|infecciosas-12|La base frente al SARS-CoV-2 fueron mascarilla, distanciamiento, vacunas y soporte.
+2022-263|psiq-03|El insomnio es una consecuencia psicosocial frecuente en los brotes de SARS-CoV.
+2022-264|cardio-04|En la insuficiencia cardiaca con FE reducida, la amlodipina baja la presión sin empeorar la morbimortalidad.
+2022-265|nefro-03|La nefropatía diabética explica el 45 % de los trasplantes renales.
+2022-266|infecciosas-03|El tétanos lo causa la toxina de Clostridium tetani y se previene con la vacuna.
+2022-267|neumo-04|Patrón S1Q3T3 (T invertida en DIII) sugiere tromboembolismo pulmonar.
+2022-268|cardio-03|La estenosis mitral es la lesión más frecuente de la cardiopatía reumática crónica.
+2022-269|nefro-01|El pH arterial normal es 7,35-7,45.
+2022-270|hemato-01|El déficit de vitamina K alarga el TTPa y el tiempo de protrombina.
+2022-271|neumo-01|El patrón intersticial en la radiografía se asocia a fibrosis pulmonar difusa.
+2022-272|cardio-02|El síncope es la pérdida de conciencia transitoria por hipoperfusión cerebral global.
+2022-273|cardio-06|Una presión diastólica mayor de 110 mmHg es criterio de exclusión de la fibrinólisis.
+2022-274|cardio-03|La miocardiopatía hipertrófica produce insuficiencia cardiaca con FE conservada.
+2022-275|reuma-03|Mujer joven con anemia, VSG alta e ictus por arteritis = enfermedad de Takayasu.
+2022-276|cardio-02|El shock hipovolémico es el más frecuente.
+2022-277|cardio-02|La taquicardia disminuye la precarga (menor llenado diastólico).
+2022-278|cardio-02|La hipercalcemia acorta el intervalo QT.
+2022-279|digestivo-01|Dolor cólico, vómitos, distensión y ausencia de gases y heces = obstrucción intestinal.
+2022-280|cirugia-04|Masa inguinal indolora de meses en un adulto: el examen da hernia inguinal directa.
+2022-281|cirugia-10|Anemia y masa en el lado derecho del colon en un adulto mayor = cáncer de colon derecho.
+2022-282|anestesia-03|Herida torácica con hipotensión y murmullo conservado = taponamiento cardiaco.
+2022-283|cirgen-02|Con la regla de los nueves, 2/3 del brazo y 1/2 del tronco anterior suman en torno al 24 % de superficie quemada.
+2022-284|cirugia-08|Distensión abdominal asimétrica de 48 horas: el examen da vólvulo intestinal.
+2022-285|cirugia-09|Dolor pélvico brusco con náuseas en mitad de ciclo, sin fiebre: el examen da torsión de ovario.
+2022-286|cirugia-11|Dolor anal al defecar con hipertonía esfinteriana = fisura anal.
+2022-287|cirgen-08|Neonato de semanas con vómitos de todo lo que toma = estenosis hipertrófica del píloro.
+2022-288|cirugia-01|Disfagia, regurgitación, pérdida de peso y halitosis: el examen da acalasia.
+2022-289|anestesia-03|Dolor torácico al respirar tras un golpe, con murmullo conservado y estable = fractura de costillas.
+2022-290|uro-01|Dolor testicular brusco con reflejo cremastérico ausente y Prehn negativo = torsión testicular.
+2022-291|cirugia-09|En el embarazo el apéndice asciende y el dolor puede localizarse en el flanco derecho.
+2022-292|cirugia-09|La adenitis mesentérica es lo que más se confunde con apendicitis en niños.
+2022-293|cirugia-14|Masa epigástrica tras pancreatitis crónica = seudoquiste pancreático.
+2022-294|cirgen-09|La rotura de un aneurisma es la causa más frecuente de hemorragia subaracnoidea espontánea.
+2022-295|torax-03|El dolor es el síntoma que lleva a urgencias en la oclusión arterial aguda.
+2022-296|cirugia-08|Los vómitos son el síntoma dominante de la obstrucción intestinal proximal.
+2022-297|torax-01|Hemotórax residual organizado sin drenaje: toracotomía (o VATS), evacuación y decorticación.
+2022-298|cirgen-04|La mamografía es el estudio más usado de la glándula mamaria.
+2022-299|cirugia-14|El alcohol y los cálculos biliares son las causas principales de pancreatitis aguda.
+2022-380|cirugia-11|Dolor anal al defecar: el examen da fisura anal.
+2022-381|cirgen-05|El nervio laríngeo recurrente puede lesionarse en la tiroidectomía.
+2023-001|embrio-07|La enfermedad de Hirschsprung es un megacolon agangliónico congénito.
+2023-002|histo-03|Las glándulas de Montgomery están en la areola.
+2023-003|embrio-07|La espina bífida es el fallo de fusión de los arcos vertebrales.
+2023-004|anatomia-05|Las ramas infraorbitarias proceden del nervio maxilar.
+2023-005|anatomia-08|La vena safena mayor drena en la vena femoral común.
+2023-006|anatomia-05|Un tumor hipofisario que comprime el quiasma da hemianopsia bitemporal.
+2023-007|fisio-02|El potasio es el catión intracelular más abundante.
+2023-008|fisio-05|La sustancia gris medular integra los reflejos medulares.
+2023-009|genetica-05|La herencia autosómica dominante se expresa con un solo progenitor afectado.
+2023-010|genetica-01|El código genético traduce la secuencia de nucleótidos del ARNm a proteínas.
+2023-011|patologia-04|Según el examen, el síndrome crónico de aglutininas frías es una gammapatía monoclonal benigna.
+2023-012|farmaco-03|La intoxicación por anticolinesterásicos se trata con atropina y pralidoxima.
+2023-013|farmaco-01|Según el examen, un 25-30 % de los fármacos se excretan inalterados por el riñón.
+2023-014|preventiva-01|La investigación científica es el conjunto de procesos sistemáticos, críticos y empíricos aplicados a un problema.
+2023-015|genetica-05|La acondroplasia es la displasia ósea hereditaria más frecuente.
+2023-016|farmaco-01|La intoxicación por hierro se trata cuanto antes con deferoxamina.
+2023-017|fisio-09|El factor VII depende de la vitamina K.
+2023-018|embrio-04|Según el examen, el 60 % de las células hepáticas son hematopoyéticas entre las semanas 7 y 15.
+2023-019|anatomia-05|La piel de la frente la inerva el nervio oftálmico.
+2023-020|fisio-25|La gastrina interviene en el vaciamiento del estómago.
+2023-021|pedia_resp-01|La laringotraqueomalacia es la causa más frecuente de estridor congénito.
+2023-022|pedia_des-02|Si el recién nacido no succiona bien y llora de hambre, hay que examinar los pezones de la madre.
+2023-023|pedia_des-04|El raquitismo se debe al déficit de vitamina D.
+2023-024|pedia_neo-03|La hipoglucemia es la complicación más frecuente del hijo de madre diabética.
+2023-025|pedia_des-02|La lactancia debe iniciarse inmediatamente después del nacimiento.
+2023-026|pedia_des-03|La primera erupción dentaria ocurre hacia los 6,5 meses.
+2023-027|pedia_inf-07|Los virus son la causa más frecuente de diarrea en menores de 2 años.
+2023-028|pedia_inf-02|La ascariasis es la helmintiasis más frecuente en zonas tropicales.
+2023-029|pedia_inf-03|Ante sospecha de tuberculosis materna activa, se separa al recién nacido hasta descartarla.
+2023-030|pedia_inf-01|La DTP se pone a los 2, 4, 6 y 15-18 meses, con refuerzo a los 4-6 años.
+2023-031|pedia_inf-07|La diarrea del destete aparece hacia los 6 meses.
+2023-032|pedia_resp-01|La otitis media es la complicación más frecuente de la gripe en niños pequeños.
+2023-033|pedia_des-03|A los 3 años mojar la cama en el sueño profundo es normal para la edad (la enuresis se diagnostica a partir de los 5).
+2023-034|pedia_des-04|La emaciación grave es un peso para la talla por debajo de −3 DE de la OMS.
+2023-035|pedia-01|La ferropenia es la causa más frecuente de anemia infantil, sobre todo entre 6 y 24 meses.
+2023-036|pedia_neo-01|La anencefalia es un defecto del tubo neural.
+2023-037|pedia_inf-11|El cólera tiende a producir brotes.
+2023-038|pedia_inf-11|El cólera se controla con agua segura y mejor higiene.
+2023-039|pedia_inf-05|Muchas muertes por dengue grave se deben a la sobrehidratación.
+2023-040|pedia_des-03|La mayoría de los niños caminan solos entre los 12 y 15 meses.
+2023-041|gine-08|La menstruación se produce por la caída de progesterona y estrógenos.
+2023-042|obste-06|El muestreo de sangre fetal no forma parte del tratamiento inmediato del caso.
+2023-043|obste-03|Con última regla el 5 de marzo de 2023, la regla de Naegele da parto el 12 de diciembre de 2023.
+2023-044|gine-08|La disgenesia gonadal causa amenorrea primaria.
+2023-045|gine-02|La arteria ovárica derecha nace de la aorta abdominal.
+2023-046|obste-28|La anemia por hemodilución es la expansión del plasma sin aumento proporcional de la hemoglobina; el examen da ferropénica.|La definición describe la anemia fisiológica dilucional del embarazo, no la ferropénica.
+2023-047|gine-05|La coilocitosis se asocia al virus del papiloma humano.
+2023-048|obste-21|El cerclaje no está indicado con trabajo de parto activo y 6 cm de dilatación.
+2023-049|obste-13|Un pH de calota fetal de 7,17 indica hipoxia fetal intraparto.
+2023-050|obste-17|Fallo de lactancia, amenorrea, pérdida de vello e insuficiencia hipofisaria tras hemorragia posparto = síndrome de Sheehan.
+2023-051|gine-09|El aumento de la libido no corresponde a un prolactinoma.
+2023-052|obste-24|La estenosis mitral reumática es la valvulopatía más frecuente en la embarazada.
+2023-053|obste-08|Sangrado con orificio cervical cerrado al inicio del embarazo = amenaza de aborto.
+2023-054|gine-01|El examen da metronidazol oral; el pH mayor de 4,5 sin olor a aminas encaja con tricomoniasis o vaginosis.
+2023-055|obste-18|Los anticonceptivos de solo progestágeno no se asocian a riesgo de trombosis.
+2023-056|gine-09|El SOP es la causa más frecuente de hiperandrogenismo, hirsutismo y esterilidad anovulatoria.
+2023-057|obste-12|La implantación anormal de la placenta contraindica la inducción del parto.
+2023-058|obste-19|Preeclampsia tras las 20 semanas sobre una hipertensión crónica = preeclampsia sobreañadida.
+2023-059|obste-21|El sulfato de magnesio inhibe el útero desplazando el calcio.
+2023-060|obste-07|La tercera maniobra de Leopold identifica la presentación sobre la pelvis.
+2023-061|cardio-01|El melanoma cutáneo es más prevalente en personas de raza blanca.
+2023-062|cardio-07|El ecocardiograma transesofágico es la prueba de preferencia para diagnosticar endocarditis.
+2023-063|neuro-03|La tríada clásica de la meningitis es fiebre, cefalea y rigidez de nuca.
+2023-064|cardio-02|La ausencia de pulso aparece la última en la isquemia arterial aguda e indica más gravedad.
+2023-065|neumo-01|La OMS divide el cáncer de pulmón en microcítico y no microcítico.
+2023-066|cardio-02|El péptido natriurético tipo B ayuda a diagnosticar insuficiencia cardiaca.
+2023-067|digestivo-01|El esófago de Barrett se relaciona con el adenocarcinoma.
+2023-068|infecciosas-07|Los ganglios linfáticos son la localización extrapulmonar más frecuente de la tuberculosis.
+2023-069|cardio-02|Disnea, diaforesis y esputo sanguinolento-espumoso: el examen da edema agudo de pulmón.
+2023-070|nefro-03|La anemia de la ERC es normocítica normocrómica.
+2023-071|infecciosas-05|La sífilis temprana se trata con penicilina G benzatina 2,4 MU en dosis única.
+2023-072|infecciosas-11|Fiebre, mialgias y exantema al ceder la fiebre = dengue.
+2023-073|infecciosas-08|Fiebre, palidez y esplenomegalia en zona rural = malaria.
+2023-074|digestivo-01|En adultos jóvenes la hemorragia baja se debe sobre todo a hemorroides y fisuras.
+2023-075|digestivo-01|En mayores de 70 años la hemorragia de colon se debe a divertículos y ectasias vasculares.
+2023-076|infecciosas-07|La tuberculosis es la causa más común de hemoptisis en el mundo.
+2023-077|digestivo-01|La coledocolitiasis es la causa más frecuente de ictericia obstructiva.
+2023-078|nefro-03|La hipotensión es la complicación aguda más frecuente de la hemodiálisis.
+2023-079|cardio-05|Náuseas y molestias epigástricas son equivalentes anginosos.
+2023-080|digestivo-01|Ante sospecha de enfermedad de Wilson, lo primero es medir la ceruloplasmina.
+2023-081|anestesia-01|El grupo O Rh negativo es el donante universal.
+2023-082|cirgen-02|La quemadura de segundo grado es muy dolorosa y forma ampollas.
+2023-083|cirgen-01|La cicatriz hipertrófica no sobrepasa los límites de la herida.
+2023-084|cirugia-05|Rebote positivo con aire subdiafragmático = úlcera péptica perforada.
+2023-085|cirgen-06|Signo de Chvostek tras cirugía cervical = lesión de las paratiroides (hipocalcemia).
+2023-086|cirugia-09|La obstrucción de la luz es el factor etiológico principal de la apendicitis.
+2023-087|anestesia-02|Según el examen, el estreptococo betahemolítico del grupo A se aísla con más frecuencia de las prótesis.|En las infecciones de prótesis predominan los estafilococos (S. aureus y coagulasa negativos).
+2023-088|torax-01|El condroma de la pared torácica es indoloro y aparece en la unión costocondral.
+2023-089|cirugia-01|La enfermedad por reflujo causa la mayoría de las esofagitis y el esófago de Barrett.
+2023-090|cirugia-10|En la obstrucción de colon distal no tratada, el ciego es lo que se perfora.
+2023-091|cirgen-05|El quiste del conducto tirogloso deriva del descenso del tiroides desde el agujero ciego.
+2023-092|cirugia-09|El signo de Blumberg es dolor a la descompresión brusca en el punto de McBurney.
+2023-093|cirgen-09|El ependimoma es uno de los tumores intramedulares más frecuentes en adultos.
+2023-094|trauma-01|La fractura intertrocantérea de cadera es del fémur.
+2023-095|trauma-01|La rotación tridimensional de la columna es la escoliosis.
+2023-096|anestesia-01|El halotano puede producir depresión cardiaca, arritmias y necrosis hepática.
+2023-097|torax-01|Hemotórax residual organizado: toracotomía, evacuación y decorticación.
+2023-098|cirgen-05|El diagnóstico diferencial de una masa cervical depende de su localización y la edad.
+2023-099|cirgen-01|La cicatrización por primera intención es el cierre con sutura de una herida limpia.
+2023-100|cirgen-06|Los signos de Trousseau y Chvostek aparecen en la hipocalcemia.
+2026-001|anatomia-08|La válvula semilunar derecha es la pulmonar.
+2026-002|anatomia-06|Isquemia del colon ascendente y 2/3 del transverso = arterias cólica derecha y cólica media.
+2026-003|anatomia-05|La duramadre es la meninge más externa.
+2026-004|embrio-03|La falta de cierre del neuroporo anterior produce anencefalia.
+2026-005|patologia-04|La metástasis distingue un tumor maligno de uno benigno.
+2026-006|inmuno-01|El timo es órgano linfoide primario (según el examen, de la respuesta primaria y específica).
+2026-007|fisio-31|La tiroglobulina es la forma de almacenamiento de las hormonas tiroideas.
+2026-008|preventiva-04|La influenza es una enfermedad estacional prevenible por vacuna.
+2026-009|bioquimica-12|La vitamina K interviene en la carboxilación de los factores II, VII, IX y X.
+2026-010|farmaco-04|La lidocaína puede combinarse con adrenalina para reducir su absorción.
+2026-011|histo-01|El núcleo controla el crecimiento, la replicación y la muerte celular.
+2026-012|fisio-23|El riñón regula el equilibrio ácido-base sobre todo reabsorbiendo bicarbonato.
+2026-013|patologia-01|La necrosis coagulativa conserva la arquitectura tisular con células eosinófilas sin núcleo.
+2026-014|genetica-05|La herencia autosómica dominante se expresa con un solo progenitor afectado.
+2026-015|farmaco-09|El metronidazol actúa en la luz y en los tejidos frente a la amebiasis.
+2026-016|semio-01|La radiografía simple es la técnica inicial más usada para el tórax.
+2026-017|semio-01|La resonancia magnética da la mayor resolución de contraste en la vía hepatobiliar.
+2026-018|micro-06|Trofozoítos en anillo dentro de los eritrocitos en el frotis = malaria.
+2026-019|micro-17|Cuello uterino «en fresa» con flujo amarillo-verdoso = Trichomonas vaginalis.
+2026-020|fisio-09|Los esquistocitos son eritrocitos fragmentados de la hemólisis mecánica.
+2026-021|pedia_inf-15|El estreptococo del grupo A causa la fiebre reumática.
+2026-022|pedia_neo-01|A todo recién nacido se le da vitamina K para prevenir la enfermedad hemorrágica.
+2026-023|pedia_des-01|La alimentación complementaria se inicia a los 6 meses.
+2026-024|pedia_neo-01|La vía intravenosa (umbilical) es la preferida en la reanimación neonatal.
+2026-025|pedia_inf-04|Febrícula, conjuntivitis, dolor faríngeo y adenopatías cervicales = rubéola, según el examen.
+2026-026|pedia_neo-01|El síndrome de dificultad respiratoria da imagen en vidrio esmerilado.
+2026-027|pedia-04|La invaginación intestinal es la urgencia abdominal más frecuente en menores de 3 años.
+2026-028|pedia_neo-01|Al recibir al neonato: calor, secado y estímulo táctil.
+2026-029|pedia_neo-01|El cordón umbilical contiene dos arterias y una vena.
+2026-030|pedia_des-01|El factor de crecimiento nervioso de la leche materna favorece el desarrollo neurológico.
+2026-031|pedia_resp-01|El virus respiratorio sincitial es la primera causa de bronquiolitis en menores de 1 año.
+2026-032|pedia_resp-01|El asma es una enfermedad pulmonar crónica de etiología variable.
+2026-033|pedia_resp-01|La taquipnea es el signo más habitual de neumonía en niños.
+2026-034|pedia-01|La hemofilia A es el déficit de factor VIII.
+2026-035|pedia_inf-07|El megacolon congénito no produce diarrea (produce estreñimiento).
+2026-036|pedia_des-04|La obesidad infantil es un IMC igual o mayor al percentil 95.
+2026-037|pedia_inf-03|La hiperpirexia es una temperatura mayor de 41 °C.
+2026-038|pedia_neo-01|Cianosis (0-1), pulso menor de 100 (1), mueca (1), flexión (2) y llanto débil (1): Apgar en torno a 5.
+2026-039|pedia_neo-01|Dificultad respiratoria con vidrio esmerilado en el prematuro = enfermedad de membrana hialina.
+2026-040|pedia_neo-02|Ictericia moderada al 2.º día, indirecta y bilirrubina menor de 15 mg/dl = ictericia fisiológica.
+2026-041|obste-10|La mola completa muestra vellosidades anormales como masa de vesículas claras.
+2026-042|gine-02|Cáncer de ovario con extensión pélvica = estadio II.
+2026-043|gine-02|Glándulas redondeadas con más glándulas que estroma, sin apiñamiento ni atipia = hiperplasia simple.
+2026-044|obste-26|El oseltamivir trata la gripe en la embarazada.
+2026-045|obste-29|En la diabetes gestacional con insulina, 2/3 de la dosis por la mañana y 1/3 por la noche.
+2026-046|obste-12|Según el examen, la pérdida en el parto vaginal normal es de 500-600 ml.
+2026-047|obste-12|La episiotomía se hace cuando la cabeza es visible en la vulva durante una contracción.
+2026-048|obste-09|Una masa anexial separada del ovario es el criterio ecográfico del ectópico.
+2026-049|obste-20|La atonía uterina es la causa más frecuente de hemorragia posparto.
+2026-050|obste-24|La muerte por estenosis mitral agravada por el embarazo es muerte materna indirecta.
+2026-051|gine-09|La anovulación es un criterio mayor del SOP.
+2026-052|obste-03|La ecografía transvaginal es lo más preciso para la edad gestacional en el primer trimestre.
+2026-053|obste-03|La progesterona mantiene el embarazo en el primer trimestre.
+2026-054|obste-19|El sulfato de magnesio previene las convulsiones en la preeclampsia grave.
+2026-055|obste-17|La mastitis puerperal se trata con cultivo y antibiótico.
+2026-056|obste-08|Sangrado leve con cuello cerrado a las 10 semanas = amenaza de aborto.
+2026-057|obste-27|La pielonefritis aguda es la complicación médica no obstétrica más grave del embarazo.
+2026-058|obste-06|La incompatibilidad ABO es la causa más frecuente de enfermedad hemolítica del recién nacido.
+2026-059|obste-20|Sangrado indoloro con placenta sobre el orificio cervical interno = placenta previa.
+2026-060|gine-05|El VPH se asocia al cáncer de cérvix.
+2026-061|cardio-02|Los betabloqueantes como el metoprolol reducen la mortalidad en la insuficiencia cardiaca con FE reducida.
+2026-062|endocrino-06|TSH suprimida, T4 alta y captación baja = tiroiditis subaguda.
+2026-063|endocrino-04|Hipertensión con renina suprimida = sospecha de hiperaldosteronismo primario.
+2026-064|neuro-01|El AIT es disfunción neurológica breve por isquemia sin lesión tisular.
+2026-065|neuro-01|La fibrilación auricular es la causa más frecuente de ictus cardioembólico.
+2026-066|infecciosas-07|La tuberculosis sigue siendo la principal causa infecciosa de muerte en el mundo.
+2026-067|cardio-02|La amiodarona es un antiarrítmico de clase III.
+2026-068|nefro-01|El 75-85 % de los cálculos renales son de calcio.
+2026-069|cardio-01|El segundo ruido es el cierre de las válvulas aórtica y pulmonar.
+2026-070|cardio-01|La rinorrea es típica de la abstinencia de opiáceos.
+2026-071|cardio-01|El delirium tremens es la forma más grave de abstinencia alcohólica.
+2026-072|neuro-01|Confusión y ataxia en un alcohólico = síndrome de Wernicke.
+2026-073|cardio-07|Staphylococcus aureus es la causa más común de endocarditis infecciosa.
+2026-074|cardio-05|La hipertensión es el principal factor de riesgo coronario modificable.
+2026-075|hemato-01|La ferropenia es la causa más común de anemia microcítica.
+2026-076|reuma-03|La colchicina trata la gota aguda (también AINE o corticoides).
+2026-077|digestivo-01|La ictericia es un hallazgo característico de la cirrosis, según el examen.
+2026-078|neumo-01|La disnea progresiva de esfuerzo es el síntoma más común de la enfermedad pulmonar intersticial.
+2026-079|endocrino-04|Mialgia, debilidad, dolor óseo y raquitismo = déficit de vitamina D.
+2026-080|endocrino-05|La hormona tiroidea regula la diferenciación en el desarrollo y el equilibrio térmico.
+2026-081|anestesia-01|La respuesta inflamatoria masiva cumpliendo criterios = SIRS.
+2026-082|cirgen-02|Según la regla de los nueves del examen, toda la pierna derecha = 9 %.|La regla de los nueves asigna 18 % a cada extremidad inferior completa (9 % la cara anterior).
+2026-083|anestesia-03|Disnea, hipotensión y tráquea desviada al lado sano tras trauma = neumotórax a tensión.
+2026-084|cirgen-04|Con axila clínicamente negativa, la biopsia de ganglio centinela estadifica los ganglios.
+2026-085|cirugia-08|Dolor abdominal desproporcionado a la exploración en un vasculópata = isquemia mesentérica aguda.
+2026-086|uro-01|Testículo doloroso y elevado: hay que descartar torsión testicular.
+2026-087|cirgen-01|La cicatrización empieza por la fase inflamatoria.
+2026-088|uro-01|Tras una lesión de uretra bulbar, lo más probable es la estenosis uretral.
+2026-089|anestesia-01|El shock hipovolémico es el más frecuente en traumatizados y operados.
+2026-090|cirugia-08|Los adenomas son la neoplasia benigna más común del intestino delgado.
+2026-091|cirugia-01|El ardor retroesternal que asciende y empeora con comidas = pirosis.
+2026-092|cirugia-09|El dolor apendicular inicial periumbilical se debe a la inflamación del peritoneo visceral.
+2026-093|cirugia-13|Los cálculos biliares son la causa más común de obstrucción en la colangitis.
+2026-094|cirugia-12|La hemorragia por varices esofágicas es la principal causa de muerte por hipertensión portal.
+2026-095|cirgen-03|El carcinoma basocelular es el cáncer de piel más común.
+2026-096|cirugia-08|La arteria mesentérica superior es la más afectada en la isquemia mesentérica aguda.
+2026-097|cirugia-06|La hemorragia es la causa más frecuente de muerte por úlcera péptica.
+2026-098|cirugia-08|El signo del grano de café es característico del vólvulo.
+2026-099|cirugia-08|El íleon terminal es el sitio más afectado en la enfermedad de Crohn.
+2026-100|anestesia-03|En el trauma abdominal cerrado, según el examen, el hígado es la víscera sólida más lesionada.|Muchas series dan el bazo como la víscera más lesionada en el trauma cerrado; el hígado lo es en el penetrante.

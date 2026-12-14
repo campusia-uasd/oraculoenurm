@@ -1,0 +1,1887 @@
+{
+ "asig": "fisio",
+ "temas": [
+  {
+   "id": "fisio-01",
+   "nombre": "Homeostasis y señalización celular",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Bases de la regulación fisiológica",
+    "Tipos de comunicación y señalización",
+    "Bases moleculares de la señalización celular"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Homeostasis",
+     "puntos": [
+      "Mantener constante el medio interno (Claude Bernard, Cannon).",
+      "Retroalimentación negativa: la más frecuente (temperatura, glucemia, presión).",
+      "Retroalimentación positiva: parto (oxitocina), pico de LH, coagulación."
+     ]
+    },
+    {
+     "titulo": "Señalización",
+     "puntos": [
+      "Endocrina, paracrina, autocrina, nerviosa.",
+      "Receptores de membrana: acoplados a proteína G (AMPc, IP3/calcio), tirosina cinasa (insulina), canales iónicos.",
+      "Receptores intracelulares: esteroides y hormona tiroidea (actúan sobre el ADN)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-02",
+   "nombre": "Transporte de membrana y potencial de membrana en reposo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Estructura de la membrana plasmática",
+    "Mecanismos de transporte de solutos",
+    "Movimientos del agua através de la membrana plasmática"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El potencial de membrana en reposo depende sobre todo del gradiente de potasio (K+).",
+     "preguntas": [
+      "2024-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potasio es el catión intracelular más abundante.",
+     "preguntas": [
+      "2023-007"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Transporte",
+     "puntos": [
+      "Pasivo: difusión simple, facilitada (GLUT), ósmosis.",
+      "Activo primario: bomba Na+/K+ ATPasa (saca 3 Na+, mete 2 K+).",
+      "Activo secundario: cotransporte (SGLT con sodio) y contratransporte.",
+      "Endocitosis y exocitosis."
+     ]
+    },
+    {
+     "titulo": "Potencial de reposo",
+     "puntos": [
+      "Unos −70 a −90 mV; lo determina sobre todo el potasio (membrana más permeable).",
+      "Ecuación de Nernst (un ion) y de Goldman (varios).",
+      "Hiperpotasemia despolariza; hipopotasemia hiperpolariza."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "El catión más abundante en el medio intracelular es el:",
+     "r": "Potasio."
+    },
+    {
+     "p": "¿De cuál de los siguientes iones depende principalmente el gradiente de concentración del potencial en reposo de una fibra nerviosa mielinizada?",
+     "r": "K+"
+    }
+   ]
+  },
+  {
+   "id": "fisio-03",
+   "nombre": "Potencial de acción, transmisión sináptica y mantenimiento de la función nervioso",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Estructura neuronal",
+    "Potenciales de acción",
+    "Transmisión sináptica",
+    "Neurotransmisión"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Un fenómeno paroxístico por descargas neuronales anormales = convulsiones.",
+     "preguntas": [
+      "2022-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Potencial de acción",
+     "puntos": [
+      "Despolarización por entrada de sodio (canales dependientes de voltaje).",
+      "Repolarización por salida de potasio.",
+      "Todo o nada; periodo refractario absoluto y relativo.",
+      "Conducción saltatoria en fibras mielinizadas (nodos de Ranvier): más rápida."
+     ]
+    },
+    {
+     "titulo": "Sinapsis",
+     "puntos": [
+      "Química: el calcio entra en la terminal y libera el neurotransmisor.",
+      "Neurotransmisores: acetilcolina, noradrenalina, dopamina, serotonina, GABA (inhibidor), glutamato (excitador).",
+      "Potenciales postsinápticos excitadores e inhibidores; sumación temporal y espacial."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Usted está de servicio en un hospital de II Nivel de atención y llega un paciente con un fenómeno paroxístico, producido por descargas anormales excesivas o actividad sincrónica en el cerebro. ¿Cuál sería su posible diagnóstico?",
+     "r": "Convulsiones"
+    }
+   ]
+  },
+  {
+   "id": "fisio-04",
+   "nombre": "Fisiología Sensitiva",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Sistema Sensitivo",
+    "Sistema somatosensitivo",
+    "Sistema Visual",
+    "Sistema auditivo",
+    "Sistema Vestibular",
+    "Sistema gustativo y olfativo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los cuerpos geniculados mediales son auditivos.",
+     "preguntas": [
+      "2017-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Receptores",
+     "puntos": [
+      "Mecanorreceptores (Meissner, Pacini, Merkel, Ruffini), termorreceptores, nociceptores, quimiorreceptores.",
+      "Adaptación rápida o lenta."
+     ]
+    },
+    {
+     "titulo": "Vías",
+     "puntos": [
+      "Columna dorsal-lemnisco medial: tacto fino, vibración, propiocepción; cruza en el bulbo.",
+      "Espinotalámica: dolor y temperatura; cruza en la médula.",
+      "Sentidos especiales: visión (conos y bastones), audición (células ciliadas de Corti), gusto, olfato."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Los cuerpos geniculados mediales (internos) estan relacionados con funciones:",
+     "r": "Auditivas"
+    }
+   ]
+  },
+  {
+   "id": "fisio-05",
+   "nombre": "Sistema motor",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "El esqueleto como estructura para el movimiento",
+    "Función Vestibular",
+    "Elementos del sistema nervioso para el control del movimiento",
+    "Médula espinal en el control del movimiento",
+    "Influencias supraespinales en el control motor",
+    "Función de la corteza cerebral en el control motor",
+    "Ganglios basales y control del movimiento",
+    "El cerebro en el control del movimiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La sustancia gris medular integra los reflejos medulares.",
+     "preguntas": [
+      "2023-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control motor",
+     "puntos": [
+      "Corteza motora primaria (homúnculo), vía corticoespinal: cruza en las pirámides bulbares.",
+      "Primera motoneurona: espasticidad, hiperreflexia, Babinski.",
+      "Segunda motoneurona: flacidez, atrofia, fasciculaciones, arreflexia."
+     ]
+    },
+    {
+     "titulo": "Moduladores",
+     "puntos": [
+      "Ganglios basales: inicio del movimiento (Parkinson, Huntington).",
+      "Cerebelo: coordinación (dismetría, ataxia, temblor intencional, hipotonía ipsilateral).",
+      "Reflejo miotático: huso muscular, fibras Ia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es el área integradora de los reflejos medulares:",
+     "r": "Sustancia gris medular"
+    }
+   ]
+  },
+  {
+   "id": "fisio-06",
+   "nombre": "Sistema nervioso autónomo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Sistema nervioso simpático",
+    "Sistema nervioso parasimpático",
+    "Control del sistema nervioso autónomo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La estimulación del nervio neumogástrico (vago) baja la frecuencia cardiaca.",
+     "preguntas": [
+      "2016-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación parasimpática aumenta las secreciones de las glándulas digestivas.",
+     "preguntas": [
+      "2018-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Simpático",
+     "puntos": [
+      "Toracolumbar; ganglios cerca de la médula.",
+      "Preganglionar colinérgica (nicotínica); posganglionar noradrenérgica (excepto glándulas sudoríparas: colinérgica).",
+      "Médula suprarrenal: libera adrenalina.",
+      "Efectos: taquicardia, broncodilatación, midriasis, glucogenólisis."
+     ]
+    },
+    {
+     "titulo": "Parasimpático",
+     "puntos": [
+      "Craneosacro (III, VII, IX, X y S2-S4).",
+      "Posganglionar colinérgica muscarínica.",
+      "Efectos: bradicardia, miosis, secreción, motilidad digestiva, micción."
+     ]
+    },
+    {
+     "titulo": "Receptores",
+     "puntos": [
+      "Alfa-1: vasoconstricción. Alfa-2: inhibe liberación. Beta-1: corazón. Beta-2: bronquios, vasos musculares. M2: corazón. M3: glándulas y músculo liso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de estos nervios al ser estimulado a nivel cardíaco puede generar una disminución de la frecuencia cardíaca de entre 20 a 40 latidos por minutos?",
+     "r": "Neumogástrico"
+    },
+    {
+     "p": "Una activación del sistema nervioso parasimpático produce lo siguiente:",
+     "r": "Aumento en la secreciones de las glándulas del tubo digestivo"
+    }
+   ]
+  },
+  {
+   "id": "fisio-07",
+   "nombre": "Funciones integradoras del sistema nervioso central",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Hipátalamo",
+    "Actividad eléctrica cerebral",
+    "Elementos funcionales del prosencéfalo",
+    "Capacidades cognitivas superiores"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Funciones superiores",
+     "puntos": [
+      "Lenguaje: área de Broca (expresión, frontal) y Wernicke (comprensión, temporal), en el hemisferio dominante (izquierdo).",
+      "Memoria: hipocampo (memoria reciente); amígdala (emoción).",
+      "Lóbulo frontal: funciones ejecutivas y personalidad."
+     ]
+    },
+    {
+     "titulo": "Sueño",
+     "puntos": [
+      "Fases NREM (N1-N3, ondas lentas) y REM (sueño paradójico, ensueños, atonía).",
+      "Ritmo circadiano: núcleo supraquiasmático, melatonina.",
+      "EEG: alfa (reposo con ojos cerrados), beta (vigilia activa), theta y delta (sueño)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-08",
+   "nombre": "Musculo esquelético y liso",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Musculo esqueletico",
+    "Moto neuronas y acoplamientos excitación-contracción en el músculo esquélético",
+    "Mecánica de la contracción del musculo esquélético",
+    "Músculo liso"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Debilidad proximal y bulbar que empeora con el ejercicio = lesión de la unión neuromuscular.",
+     "preguntas": [
+      "2022-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Músculo esquelético",
+     "puntos": [
+      "Sarcómero: actina y miosina; teoría del deslizamiento.",
+      "Acoplamiento excitación-contracción: túbulos T, receptor de dihidropiridina, rianodina; calcio del retículo sarcoplásmico se une a la troponina C.",
+      "Fibras tipo I (lentas, oxidativas) y tipo II (rápidas, glucolíticas)."
+     ]
+    },
+    {
+     "titulo": "Músculo liso",
+     "puntos": [
+      "Calcio se une a la calmodulina, que activa la cinasa de la cadena ligera de miosina.",
+      "Unitario (vísceras) y multiunitario.",
+      "Contracción lenta y sostenida («latch»)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La debilidad que incluye cara (ptosis, diplopía, disfagia) y zona proximal de las extremidades y empeoramiento de dichos síntomas con el ejercicio sugiere lesión en: ¿Cuál de estas localizaciones?",
+     "r": "Unión neuromuscular"
+    }
+   ]
+  },
+  {
+   "id": "fisio-09",
+   "nombre": "Componentes de la sangre",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Funciones hematológicas",
+    "Hemoderivados solubles y pruebas",
+    "Elementos de la hematopoyesis y pruebas",
+    "Eritrocitos",
+    "Leucocitos",
+    "Hematopoyesis",
+    "Coagulación Sanguínea"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La deficiencia del factor VIII produce la hemofilia A.",
+     "preguntas": [
+      "2025-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Menos de 150 000 plaquetas/mm³ es trombocitopenia.",
+     "preguntas": [
+      "2016-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxia (bajas concentraciones de oxígeno) es el principal estímulo de la eritropoyesis.",
+     "preguntas": [
+      "2018-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxia es el principal estímulo de la eritropoyesis.",
+     "preguntas": [
+      "2021-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxia es el principal estímulo de la eritropoyesis.",
+     "preguntas": [
+      "2022-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor VII depende de la vitamina K.",
+     "preguntas": [
+      "2023-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los esquistocitos son eritrocitos fragmentados de la hemólisis mecánica.",
+     "preguntas": [
+      "2026-020"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Eritrocitos",
+     "puntos": [
+      "Eritropoyetina renal; el estímulo principal es la hipoxia.",
+      "Vida de 120 días; destrucción en el bazo.",
+      "Esquistocitos: fragmentados por hemólisis mecánica (microangiopatía, válvulas)."
+     ]
+    },
+    {
+     "titulo": "Leucocitos y plaquetas",
+     "puntos": [
+      "Neutrófilos (los más numerosos), linfocitos, monocitos, eosinófilos (parásitos, alergia), basófilos.",
+      "Plaquetas: 150 000-450 000/mm³; menos de 150 000 es trombocitopenia; viven 7-10 días."
+     ]
+    },
+    {
+     "titulo": "Coagulación",
+     "puntos": [
+      "Vía extrínseca: factor VII (TP). Intrínseca: XII, XI, IX, VIII (TTPa). Común: X, V, II, fibrinógeno.",
+      "Factores dependientes de vitamina K: II, VII, IX, X, proteína C y S.",
+      "Hemofilia A: déficit de factor VIII; B: IX.",
+      "Fibrinólisis: plasmina; dímero D."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuando la cifra de plaquetas está por debajo de 150,000 mil mm3 nos indica una:",
+     "r": "Trombocitopenia"
+    },
+    {
+     "p": "¿Cuál es el principal factor que estimula la producción de los eritrocitos?",
+     "r": "Exposición a bajas concentraciones de"
+    },
+    {
+     "p": "¿Cuál es el principal factor que estimula la producción de los eritrocitos?",
+     "r": "Exposición a baja concentraciones de Oxigeno"
+    },
+    {
+     "p": "¿Cuál es el principal factor que estimula la producción de los eritrocitos?",
+     "r": "Exposición a baja concentraciones de Oxigeno"
+    },
+    {
+     "p": "¿Cuál de los siguientes factores de coagulación es dependiente de la vitamina K?",
+     "r": "Factor VII"
+    },
+    {
+     "p": "¿Cuál de los siguientes factores de la coagulación al estar deficiente produce hemofilia A?",
+     "r": "Factor VIII"
+    },
+    {
+     "p": "Son eritrocitos rotos o fragmentados de formas diversas que suelen observarse en anémias hemolíticas de origen mecánico.",
+     "r": "Esquistocitos"
+    }
+   ]
+  },
+  {
+   "id": "fisio-10",
+   "nombre": "Aparato cardiovascular y hemodinámica",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Organización funcional",
+    "Física de la contención y el movimiento sanguíneo",
+    "Dinámica física del flujo sanguíneo",
+    "Distribución de la presión, flujo, la velocidad, y el volumen sanguíneo"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemodinámica",
+     "puntos": [
+      "Flujo = presión / resistencia.",
+      "Resistencia (Poiseuille): inversamente proporcional al radio a la cuarta potencia.",
+      "Flujo laminar y turbulento (soplos, número de Reynolds).",
+      "Presión arterial = gasto cardiaco × resistencias periféricas.",
+      "Presión arterial media = diastólica + 1/3 de la diferencial."
+     ]
+    },
+    {
+     "titulo": "Distribución",
+     "puntos": [
+      "Arteriolas: principal resistencia.",
+      "Venas: vasos de capacitancia (la mayor parte del volumen sanguíneo).",
+      "Capilares: mayor área total, menor velocidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-11",
+   "nombre": "Actividad eléctrica del corazón",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Electrofisiología del músculo cardiaco",
+    "Electrocardiograma"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El nódulo sinusal está en la parte posterosuperior de la aurícula derecha.",
+     "preguntas": [
+      "2017-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La taquicardia sinusal es fisiológica cuando responde adecuadamente al estrés.",
+     "preguntas": [
+      "2022-219"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema de conducción",
+     "puntos": [
+      "Nodo sinusal (marcapasos, 60-100 lpm), nodo AV (retraso), haz de His, ramas, Purkinje.",
+      "Marcapasos: corriente If (funny) de entrada de sodio en la fase 4."
+     ]
+    },
+    {
+     "titulo": "Potencial de acción ventricular",
+     "puntos": [
+      "Fase 0: entrada de sodio. Fase 1: salida transitoria de potasio. Fase 2 (meseta): entrada de calcio. Fase 3: salida de potasio. Fase 4: reposo."
+     ]
+    },
+    {
+     "titulo": "ECG",
+     "puntos": [
+      "P: despolarización auricular. QRS: ventricular. T: repolarización ventricular.",
+      "PR normal 0,12-0,20 s; QRS menor de 0,12 s.",
+      "Hiperpotasemia: T picudas. Hipopotasemia: ondas U. Hipocalcemia: QT largo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es una pequeña y aplanada banda de músculos cardiaco especializado que se encuentra en la parte posterolateral y superior de la aurícula derecha:",
+     "r": "Nódulo sinusal"
+    },
+    {
+     "p": "¿Cuándo se considera que la taquicardia es sinusal y fisiológica?",
+     "r": "Cuando se da como reacción apropiada al estrés"
+    }
+   ]
+  },
+  {
+   "id": "fisio-12",
+   "nombre": "Mecánica del músculo cardíaco y la bomba cardíaca",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Acoplamiento de la excitación y la contracción cardíaca",
+    "Ciclo cardíaco",
+    "Factores determinantes del rendimiento miocárdico",
+    "Gasto cardiaco",
+    "Determinación del gasto cardíaco",
+    "Técnicas de diagnóstico por la imagen para determinar estructuras cardiacas, volúmenes, circulación sanguínea y gasto cardíaco"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El primer ruido cardiaco corresponde al cierre de las válvulas auriculoventriculares.",
+     "preguntas": [
+      "2024-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disnea y fatiga son los síntomas cardinales de la insuficiencia cardiaca.",
+     "preguntas": [
+      "2017-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un soplo diastólico en foco aórtico corresponde a insuficiencia aórtica.",
+     "preguntas": [
+      "2017-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo cardiaco",
+     "puntos": [
+      "Primer ruido: cierre de las válvulas auriculoventriculares (inicio de la sístole).",
+      "Segundo ruido: cierre de aórtica y pulmonar.",
+      "Tercer ruido: llenado rápido (insuficiencia cardiaca). Cuarto: contracción auricular contra ventrículo rígido.",
+      "Soplo diastólico en foco aórtico: insuficiencia aórtica. Sistólico eyectivo: estenosis aórtica."
+     ]
+    },
+    {
+     "titulo": "Gasto cardiaco",
+     "puntos": [
+      "Gasto = volumen sistólico × frecuencia.",
+      "Determinantes del volumen sistólico: precarga (Frank-Starling), poscarga, contractilidad.",
+      "Fracción de eyección normal 55-70 %.",
+      "Insuficiencia cardiaca: disnea y fatiga son los síntomas cardinales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Los síntomas cardinales de la insuficiencia cardíaca son:",
+     "r": "Disnea y fatiga"
+    },
+    {
+     "p": "Un soplo diastólico que se ausculta en el foco aórtico corresponde a:",
+     "r": "Insuficiencia aórtica"
+    },
+    {
+     "p": "¿Qué suceso se asocia con el primer tono cardiaco?",
+     "r": "Cierre de las válvulas AV"
+    }
+   ]
+  },
+  {
+   "id": "fisio-13",
+   "nombre": "Circulación sistémica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Factores determinantes de las presiones arteriales",
+    "Determinación de la presión arterial",
+    "Volumen sanguíneo periférico y central",
+    "Acoplamiento de las funciones vascular y cardíaca"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las venas son los vasos con mayor distensibilidad.",
+     "preguntas": [
+      "2024-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión arterial depende del gasto cardiaco y de la resistencia vascular periférica.",
+     "preguntas": [
+      "2021-205"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Circulación sistémica",
+     "puntos": [
+      "Presión arterial: sistólica, diastólica, diferencial.",
+      "Retorno venoso: bomba muscular, presión intratorácica negativa, válvulas.",
+      "Distensibilidad: las arterias pierden elasticidad con la edad (hipertensión sistólica aislada).",
+      "Pulso: onda de presión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuáles factores determinantes?",
+     "r": "Gasto cardiaco y resistencia vascular periférica"
+    },
+    {
+     "p": "¿Cuál de estos vasos sanguíneos tiene mayor distensibilidad?",
+     "r": "Venas"
+    }
+   ]
+  },
+  {
+   "id": "fisio-14",
+   "nombre": "Microcirculación y sistema linfático",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Elementos del Sistema capilar",
+    "Sistema linfático",
+    "Intercambio de materiales entre la vasculatura y los tejidos",
+    "Regulación de la resistencia del sistema capilar"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Intercambio capilar",
+     "puntos": [
+      "Fuerzas de Starling: presión hidrostática capilar e intersticial, presión oncótica capilar e intersticial.",
+      "Edema: aumento de presión hidrostática (insuficiencia cardiaca), descenso de oncótica (hipoalbuminemia), aumento de permeabilidad (inflamación) u obstrucción linfática."
+     ]
+    },
+    {
+     "titulo": "Linfáticos",
+     "puntos": [
+      "Devuelven líquido y proteínas al torrente; conducto torácico.",
+      "Absorben grasas (quilomicrones) en el intestino."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-15",
+   "nombre": "Circulaciones especiales",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Circulación coronaria",
+    "Circulación cerebral",
+    "Circulación del intestino delgado",
+    "Circulación hepática",
+    "Circulación del musculo esquelético",
+    "Circulación cutánea",
+    "Circulaciones fetal y placentaria"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coronaria",
+     "puntos": [
+      "Flujo sobre todo en diástole (ventrículo izquierdo).",
+      "Alta extracción de oxígeno: aumentar el aporte exige más flujo; autorregulación por adenosina."
+     ]
+    },
+    {
+     "titulo": "Cerebral",
+     "puntos": [
+      "Autorregulación entre PAM 60-150 mmHg.",
+      "La PaCO2 es el principal regulador: la hipercapnia vasodilata.",
+      "Presión de perfusión cerebral = PAM − presión intracraneal."
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "puntos": [
+      "Pulmonar: la hipoxia vasoconstriñe (al contrario que en el resto).",
+      "Renal: autorregulación miogénica y retroalimentación tubuloglomerular.",
+      "Cutánea: termorregulación. Muscular: metabólica en ejercicio.",
+      "Fetal: foramen oval, ductus, conducto venoso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-16",
+   "nombre": "Mecanismo de control en la función circulatoria",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Control neurovegetativo del aparato circulatorio",
+    "Control hormonal del aparato cardiovascular"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Bradicardia, hipertensión y respiración irregular por hipertensión intracraneal = respuesta (tríada) de Cushing.",
+     "preguntas": [
+      "2022-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión 170/110 con trombocitopenia, transaminasas altas y proteinuria = preeclampsia grave.",
+     "preguntas": [
+      "2022-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock es la incapacidad para cubrir las necesidades metabólicas celulares.",
+     "preguntas": [
+      "2022-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock hipovolémico hemorrágico se trata con reposición de volumen con hemoderivados.",
+     "preguntas": [
+      "2022-216"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control a corto plazo",
+     "puntos": [
+      "Barorreceptores carotídeos (IX) y aórticos (X): ante hipotensión, aumentan simpático.",
+      "Quimiorreceptores.",
+      "Respuesta de Cushing: hipertensión, bradicardia y respiración irregular por hipertensión intracraneal."
+     ]
+    },
+    {
+     "titulo": "Control a medio y largo plazo",
+     "puntos": [
+      "Sistema renina-angiotensina-aldosterona.",
+      "ADH (vasopresina) y péptidos natriuréticos.",
+      "Riñón: natriuresis por presión (control a largo plazo)."
+     ]
+    },
+    {
+     "titulo": "Aplicaciones",
+     "puntos": [
+      "Shock: hipoperfusión; el hemorrágico se repone con hemoderivados.",
+      "Preeclampsia grave: hipertensión de 160/110 o más con daño de órgano (plaquetas bajas, transaminasas altas)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Triada caracterizada por bradicardia, hipertensión y respiraciones irregulares que se presentan con frecuencia en la complicación de aumento de la presión intracraneal en la meningitis bacteriana es?",
+     "r": "Síndrome de Cushing"
+    },
+    {
+     "p": "Paciente primigesta de 19 años, cursando embarazo de 30 semanas, es llevada a la emergencia por presentar un cuadro caracterizado por cefalea de pocas horas de aparición y trastornos visuales. La evaluación clínica y los estudios complementarios reportan los siguientes resultados: tensión sistólica y diastólica 170/110 milímetros de mercurio, respectivamente; trombocitopenia, aumento de transaminasa sérica y proteinuria positiva. ¿Cuál es el diagnóstico?",
+     "r": "Preeclampsia severa"
+    },
+    {
+     "p": "Es la incapacidad del organismo para cubrir las necesidades metabólicas de las células.",
+     "r": "Estado de shock"
+    },
+    {
+     "p": "Nos llega un paciente a la emergencia en estado de shock hipovolémico ¿Cuál es la base de manejo principal del estado de shock? hipovolémico:",
+     "r": "Reanimación de volumen con hemoderivados"
+    }
+   ]
+  },
+  {
+   "id": "fisio-17",
+   "nombre": "Ventilación y mecánica de la respiración",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Relaciones funcionales y estructurales del pulmón",
+    "Presiones pulmonares y flujo de aire en la respiración",
+    "Espirometría y volúmenes pulmonares",
+    "Propiedades mecánicas de los pulmones y la pared torácica",
+    "Flujo de aire y trabajo respiratorio"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la embarazada disminuye la capacidad residual funcional.",
+     "preguntas": [
+      "2021-212"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecánica",
+     "puntos": [
+      "Inspiración activa (diafragma); espiración pasiva en reposo.",
+      "Distensibilidad (compliance): baja en fibrosis, alta en enfisema.",
+      "Surfactante (neumocitos tipo II): reduce la tensión superficial.",
+      "Resistencia de la vía aérea: máxima en bronquios medianos."
+     ]
+    },
+    {
+     "titulo": "Volúmenes",
+     "puntos": [
+      "Volumen corriente (~500 ml), reserva inspiratoria y espiratoria, residual.",
+      "Capacidad vital, capacidad funcional residual, capacidad pulmonar total.",
+      "Espacio muerto anatómico (~150 ml).",
+      "Obstructivo: FEV1/FVC bajo. Restrictivo: capacidad pulmonar total baja."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "De los siguientes indicadores de la función pulmonar, ¿Cuál se encuentra disminuido en una paciente embarazada, en condiciones basal?",
+     "r": "Capacidad funcional residual"
+    }
+   ]
+  },
+  {
+   "id": "fisio-18",
+   "nombre": "Transferencia y transporte de gases",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Difusión de gases y absorción",
+    "Capacidad de difusión",
+    "Transporte de gases por la sangre",
+    "Causas respiratorias de la hipoxemia"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La anhidrasa carbónica del eritrocito forma ácido carbónico.",
+     "preguntas": [
+      "2016-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síntomas neurológicos tras un incendio con oximetría normal o alta = intoxicación por monóxido de carbono.",
+     "preguntas": [
+      "2022-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación por CO se confirma midiendo la carboxihemoglobina.",
+     "preguntas": [
+      "2022-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Difusión",
+     "puntos": [
+      "Ley de Fick: depende del área, grosor y gradiente.",
+      "El CO2 difunde unas 20 veces mejor que el O2.",
+      "DLCO baja en enfisema y fibrosis."
+     ]
+    },
+    {
+     "titulo": "Transporte de O2",
+     "puntos": [
+      "Unido a hemoglobina (98 %); curva de disociación sigmoidea.",
+      "Desplazan a la derecha (menos afinidad): acidosis, CO2, temperatura, 2,3-DPG.",
+      "Monóxido de carbono: gran afinidad por la hemoglobina; la pulsioximetría es normal o alta; medir carboxihemoglobina; oxígeno al 100 % o hiperbárico."
+     ]
+    },
+    {
+     "titulo": "Transporte de CO2",
+     "puntos": [
+      "Sobre todo como bicarbonato (anhidrasa carbónica del hematíe).",
+      "Efecto Haldane."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La enzima proteica que permite la formación del ácido carbónico a nivel eritrocitario es:",
+     "r": "Anhidrasa carbónica"
+    },
+    {
+     "p": "Te llega a emergencia un masculino de 35 año de edad con ampolla por quemadura en el lado izquierdo de la cara, historia de haber estado dentro de su habitación mientras la casa se incendiaba y que fue recatado por lo bombero y el 911. Mientras le realiza el examen físico el paciente presenta signos neurológicos y una oximetría de pulso elevada. Tomando en cuenta lo hallazgos, ¿Cuál de estos diagnósticos podría estar presente en este paciente?",
+     "r": "Intoxicación por monóxido de carbono"
+    },
+    {
+     "p": "Con relacion al caso anterior. ¿Qué estudio es el más adecuado en este paciente?",
+     "r": "Medición de carboxihemoglobina arterial"
+    }
+   ]
+  },
+  {
+   "id": "fisio-19",
+   "nombre": "Circulación pulmonar y ventilación/perfusión",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Organización funcional",
+    "Características hemodinámicas",
+    "Intercambio de líquidos en los capilares pulmonares",
+    "Distribución del flujo sanguíneo en los pulmones",
+    "Anastomosis y mezcla venosa",
+    "Circulación bronquial"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Circulación pulmonar",
+     "puntos": [
+      "Baja presión y resistencia.",
+      "Vasoconstricción hipóxica: deriva sangre a zonas ventiladas."
+     ]
+    },
+    {
+     "titulo": "Ventilación/perfusión",
+     "puntos": [
+      "Zonas de West: el vértice ventila más que perfunde (V/Q alto); la base al revés.",
+      "Espacio muerto (V/Q infinito): embolia pulmonar.",
+      "Shunt (V/Q 0): no mejora con oxígeno (atelectasia, SDRA).",
+      "Gradiente alveolo-arterial normal en hipoventilación; elevado en alteraciones V/Q, shunt y difusión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-20",
+   "nombre": "Control de la ventilación",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Generación del patrón respiratorio",
+    "Reflejos pulmonares y de la pared torácica",
+    "Control de la respiración por retroalimentación",
+    "Quimio respuestas a las alteraciones de oxígeno y dióxido de carbono",
+    "Control de la respiración durante el sueño",
+    "Control de la respiración en ambientes inusuales"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Centros respiratorios",
+     "puntos": [
+      "Bulbo (ritmo), protuberancia (neumotáxico).",
+      "Quimiorreceptores centrales: responden al CO2 (vía H+ en el LCR); el principal estímulo.",
+      "Periféricos (carotídeos y aórticos): responden a la hipoxemia (PaO2 menor de 60).",
+      "En EPOC con hipercapnia crónica, el estímulo hipóxico gana peso: oxígeno controlado."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-21",
+   "nombre": "Función renal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Estructura y función: generalidades",
+    "Formación de la orina",
+    "Flujo sanguíneo renal",
+    "Filtración glomerular",
+    "Transporte en el túbulo proximal",
+    "Transporte tubular en el asa de Henle",
+    "Transporte tubular en la nefrona distal",
+    "Concentración y dilución urinarias",
+    "Defectos hereditarios en las células epiteliales del túbulo renal"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Filtración",
+     "puntos": [
+      "Filtrado glomerular ~125 ml/min; depende de presiones de Starling glomerulares.",
+      "Arteriola aferente (dilatada por prostaglandinas) y eferente (contraída por angiotensina II).",
+      "Aclaramiento de creatinina estima el filtrado."
+     ]
+    },
+    {
+     "titulo": "Túbulo",
+     "puntos": [
+      "Proximal: reabsorbe el 65 % del sodio y agua, toda la glucosa (umbral ~180 mg/dl), bicarbonato.",
+      "Asa de Henle: multiplicador contracorriente (cotransportador Na-K-2Cl en la rama ascendente gruesa).",
+      "Distal: cotransportador Na-Cl (tiazidas); regulación del calcio por PTH.",
+      "Colector: aldosterona (sodio y potasio), ADH (acuaporina 2)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-22",
+   "nombre": "Regulación de líquidos y equilibrio hidroelectrolítico",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Compartimentos de líquidos corporales",
+    "Equilibrio de fluidos",
+    "Equilibrio del sodio",
+    "Equilibrio de potasio",
+    "Equilibrio del calcio",
+    "Equilibrio del magnesio",
+    "Equilibrio del fosfato",
+    "Vías urinarias"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La insulina desplaza el potasio al interior de las células y baja el potasio plasmático.",
+     "preguntas": [
+      "2024-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El líquido intracelular es el compartimento con más agua del cuerpo.",
+     "preguntas": [
+      "2025-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osmolaridad son los osmoles por litro de solución.",
+     "preguntas": [
+      "2025-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para excluir una pseudohiponatremia se mide la osmolaridad plasmática.",
+     "preguntas": [
+      "2021-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio es el catión más abundante del líquido extracelular.",
+     "preguntas": [
+      "2021-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diarrea es la causa más frecuente de deshidratación en niños.",
+     "preguntas": [
+      "2021-214"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Compartimentos",
+     "puntos": [
+      "Agua corporal ~60 % del peso: 2/3 intracelular (el mayor) y 1/3 extracelular.",
+      "Sodio: principal catión extracelular. Potasio: principal intracelular.",
+      "Osmolaridad plasmática ~285-295 mOsm/l (2 × Na + glucosa/18 + urea/2,8)."
+     ]
+    },
+    {
+     "titulo": "Trastornos",
+     "puntos": [
+      "Hiponatremia: medir osmolaridad para excluir pseudohiponatremia.",
+      "Diarrea: la causa más frecuente de deshidratación en niños.",
+      "La insulina y los beta-2 meten potasio en la célula.",
+      "SIADH: hiponatremia euvolémica con orina concentrada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Las investigaciones de laboratorio de un paciente con Hiponatremia, para excluir pseudo hiponatremia, incluye:",
+     "r": "Osmolaridad plasmática"
+    },
+    {
+     "p": "¿Cuál es el catión más abundante en el líquido extracelular?",
+     "r": "Sodio"
+    },
+    {
+     "p": "La acidosis metabólica es un desequilibrio ácido-base, en pacientes pediátricos se ve como complicación de enfermedad moderada o grave. ¿Cuál de los de los siguientes es la causa más frecuente de la misma?",
+     "r": "Diarrea"
+    },
+    {
+     "p": "¿Qué tendería a reducir la concentración plasmática de potasio al provocar un desplazamiento del potasio desde el líquido extracelular hacia el interior de las células?",
+     "r": "Exceso de insulina"
+    },
+    {
+     "p": "¿Qué compartimiento contiene la mayor cantidad de agua en el cuerpo humano?",
+     "r": "Liquido intracelular"
+    },
+    {
+     "p": "El termino de osmolaridad se refiere a:",
+     "r": "Osmoles por litro de solución"
+    }
+   ]
+  },
+  {
+   "id": "fisio-23",
+   "nombre": "Homeostasis acidobásica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Principios básicos de la química acidobásica",
+    "Producción de ácidos",
+    "Regulación del pH sanguíneo",
+    "Regulación del pH intracelular",
+    "Alteraciones del equilibrio acido básico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la gestante, el bicarbonato baja de 26 a 22 mmol/L para compensar la alcalosis respiratoria.",
+     "preguntas": [
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cetoacidosis diabética eleva el anión gap.",
+     "preguntas": [
+      "2021-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riñón regula el equilibrio ácido-base sobre todo reabsorbiendo bicarbonato.",
+     "preguntas": [
+      "2026-012"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistemas tampón",
+     "puntos": [
+      "Bicarbonato/CO2 (el principal), fosfato, proteínas, hemoglobina.",
+      "Henderson-Hasselbalch.",
+      "El riñón reabsorbe bicarbonato y excreta H+ (amonio, acidez titulable)."
+     ]
+    },
+    {
+     "titulo": "Trastornos",
+     "puntos": [
+      "Acidosis metabólica con anión gap alto: cetoacidosis, láctica, renal, tóxicos (metanol, etilenglicol, salicilatos).",
+      "Con anión gap normal: diarrea, acidosis tubular renal.",
+      "Alcalosis metabólica: vómitos, diuréticos.",
+      "Respiratorias: hipoventilación (acidosis) e hiperventilación (alcalosis).",
+      "Embarazo: alcalosis respiratoria compensada (bicarbonato baja a ~22)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Para compensar la alcalosis respiratoria resultante de la disminución del Pco ₂ por el aumento de la ventilación pulmonar en la gestante, ¿Cuál es el comportamiento de los niveles plasmáticos del bicarbonato?",
+     "r": "Disminuir de 26 mmol/L. a 22 mmol/L"
+    },
+    {
+     "p": "¿En cuál de las siguientes complicaciones de Diabetes Mellitus II, está más amentado El Anión Gap (Brecha aniónica o Anión Gap)?",
+     "r": "Cetoacidosis diabética"
+    },
+    {
+     "p": "¿Cuál es la principal función del riñón en la regulación del equilibrio ácido-base?",
+     "r": "Reabsorción de bicarbonato"
+    }
+   ]
+  },
+  {
+   "id": "fisio-24",
+   "nombre": "Neurogastroenterologia y motilidad",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Musculatura del aparato digestivo",
+    "Control neuronal de las funciones digestivas",
+    "Transmisión sináptica en el sistema nervioso entérico",
+    "Motoneuronas entéricas",
+    "Patrones de motilidad gastrointestinal",
+    "Motilidad esofágica",
+    "Motilidad gástrica",
+    "Motilidad del intestino delgado",
+    "Motilidad del intestino grueso"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la obstrucción del colon distal, el ciego es lo que más tiende a perforarse.",
+     "preguntas": [
+      "2021-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema nervioso entérico",
+     "puntos": [
+      "Plexo mientérico (Auerbach): motilidad. Submucoso (Meissner): secreción.",
+      "Células intersticiales de Cajal: marcapasos (ondas lentas)."
+     ]
+    },
+    {
+     "titulo": "Motilidad",
+     "puntos": [
+      "Peristaltismo; complejo motor migratorio en ayuno (motilina).",
+      "Deglución: esfínter esofágico inferior.",
+      "Vaciamiento gástrico regulado por duodeno (CCK, secretina).",
+      "Reflejo gastrocólico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "En caso de obstrucción intestinal no tratada a nivel de colon distal, la porción del tracto intestinal que se espera a perforarse es:",
+     "r": "Ciego"
+    }
+   ]
+  },
+  {
+   "id": "fisio-25",
+   "nombre": "Secreción, digestión y absorción gastrointestinales",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Secreción de saliva",
+    "Secreción gástrica",
+    "Secreción pancreática",
+    "Secreción biliar",
+    "Secreción intestinal",
+    "Digestión y absorción de carbohidratos",
+    "Digestión y absorción de lípidos",
+    "Digestión y absorción de proteínas",
+    "Absorción de vitaminas",
+    "Absorción de electrolitos y minerales",
+    "Absorción de agua"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La anemia perniciosa es el trastorno más frecuente por déficit de cobalamina.",
+     "preguntas": [
+      "2016-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transportador de metales divalentes (DMT1) absorbe el hierro en el duodeno.",
+     "preguntas": [
+      "2021-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor intrínseco lo producen las células parietales gástricas.",
+     "preguntas": [
+      "2021-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una prueba de Schilling alterada indica mala absorción de cobalamina.",
+     "preguntas": [
+      "2022-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor intrínseco lo producen las células parietales del fondo y cuerpo gástricos.",
+     "preguntas": [
+      "2022-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gastrina interviene en el vaciamiento del estómago.",
+     "preguntas": [
+      "2023-020"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estómago",
+     "puntos": [
+      "Células parietales: HCl y factor intrínseco. Principales: pepsinógeno. G: gastrina.",
+      "Gastrina, histamina y acetilcolina estimulan el ácido; somatostatina inhibe."
+     ]
+    },
+    {
+     "titulo": "Páncreas y vesícula",
+     "puntos": [
+      "Secretina: bicarbonato pancreático. CCK: enzimas y contracción vesicular."
+     ]
+    },
+    {
+     "titulo": "Absorción",
+     "puntos": [
+      "Hierro: duodeno (DMT1), forma ferrosa.",
+      "B12: íleon terminal unida al factor intrínseco. Anemia perniciosa: la causa más frecuente de déficit. Prueba de Schilling (histórica).",
+      "Folato: yeyuno. Calcio: duodeno (vitamina D).",
+      "Sales biliares: íleon terminal (circulación enterohepática).",
+      "Grasas: micelas y quilomicrones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Trastorno más frecuente en la deficiencia de cobalamina:",
+     "r": "Anemia perniciosa"
+    },
+    {
+     "p": "Es el transportador responsable de la absorción del hierro en el tubo digestivo",
+     "r": "Transportador de metales divalentes en el borde en cepillo de las primeras porciones del duodeno"
+    },
+    {
+     "p": "¿Glucoproteína que se produce en las células parietales gástricas del fondo y cuerpo gástricos y su secreción es paralela a la del ácido clorhídrico?",
+     "r": "Factor intrínseco de castle"
+    },
+    {
+     "p": "Un paciente llego a consulta con anemia, se le realizo la prueba de Schilling, que reporto positivo, por lo que se determinó que la causa es por una absorción deficiente de:",
+     "r": "Cobalamina"
+    },
+    {
+     "p": "¿Glucoproteína que se produce en las células parietales gástricas del fondo y cuerpo gástricos y su secreción es paralela a la del ácido clorhídrico?",
+     "r": "Factor intrínseco de castle"
+    },
+    {
+     "p": "¿En el vaciamiento de cuál de estos órganos interviene la gastrina?",
+     "r": "Estomago"
+    }
+   ]
+  },
+  {
+   "id": "fisio-26",
+   "nombre": "Fisiología hepática",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Estructura y función hepáticas",
+    "Metabolismo de los fármacos en el hígado",
+    "Metabolismo energético en el hígado",
+    "Metabolismo de las proteínas y de los aminoácidos en el hígado",
+    "El hígado como órgano de almacenamiento",
+    "Funciones endócrinas del hígado"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las transaminasas elevadas orientan a lesión temprana de vías biliares, según el examen.",
+     "preguntas": [
+      "2021-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colestasis neonatal es la hiperbilirrubinemia (conjugada) que persiste más allá de los 14 días.",
+     "preguntas": [
+      "2021-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hepatitis alcohólica predomina la elevación de la AST.",
+     "preguntas": [
+      "2022-108"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Funciones",
+     "puntos": [
+      "Síntesis de albúmina y factores de coagulación; metabolismo de glucosa, lípidos y fármacos.",
+      "Conjugación y excreción de bilirrubina."
+     ]
+    },
+    {
+     "titulo": "Pruebas",
+     "puntos": [
+      "ALT más específica del hígado; AST/ALT mayor de 2 en hepatitis alcohólica.",
+      "Fosfatasa alcalina y GGT: colestasis.",
+      "Albúmina y tiempo de protrombina: función de síntesis.",
+      "Colestasis neonatal: bilirrubina conjugada alta más allá de 2 semanas; descartar atresia biliar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de los siguientes hallazgos es el que te hace pensar en lesión de vías biliares en etapa temprana?",
+     "r": "Transaminasas elevadas"
+    },
+    {
+     "p": "Se define desde el punto de vista bioquímico como elevación prolongada de la concentración de bilirrubina pasados los primeros 14 días de vida.",
+     "r": "Colestasis neonatal"
+    },
+    {
+     "p": "A la emergencia nos llega un paciente con hepatitis alcohólica. De las siguientes enzimas hepáticas. ¿Cuál se encuentra elevada?",
+     "r": "Aspartato aminotransferasa"
+    }
+   ]
+  },
+  {
+   "id": "fisio-27",
+   "nombre": "Regulación de la temperatura corporal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Temperatura corporal y transferencia de calor",
+    "Equilibrio entre producción y pérdida de calor",
+    "Índice metabólico y producción de calor en reposo",
+    "Disipación de calor",
+    "Control termorregulador",
+    "Respuestas termorreguladoras durante el ejercicio",
+    "Aclimatación al calor",
+    "Respuestas al frío",
+    "Aspectos clínicos de la termorregulación"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Termorregulación",
+     "puntos": [
+      "Centro en el hipotálamo (anterior: pérdida de calor; posterior: conservación).",
+      "Pérdida de calor: radiación (la principal en reposo), conducción, convección, evaporación (la principal en calor o ejercicio).",
+      "Producción: metabolismo, tiritona, termogénesis sin tiritona (grasa parda en neonatos).",
+      "Fiebre: subida del punto de ajuste por prostaglandina E2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-28",
+   "nombre": "Fisiología del ejercicio",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Absorción de oxígeno y ejercicio",
+    "Respuestas cardiovasculares al ejercicio",
+    "Respuestas respiratorias al ejercicio",
+    "Respuestas del músculo esquelético y de los huesos al ejercicio",
+    "Respuestas gastrointestinales, metabólicas y endocrinas al ejercicio",
+    "Edad y respuestas inmunitarias al ejercicio"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ejercicio",
+     "puntos": [
+      "Gasto cardiaco aumenta hasta 5 veces (frecuencia y volumen sistólico).",
+      "Vasodilatación muscular, vasoconstricción esplácnica.",
+      "Ventilación aumenta; el umbral anaeróbico marca la acumulación de lactato.",
+      "VO2 máx: capacidad aeróbica.",
+      "Fuentes de energía: fosfocreatina, glucólisis anaerobia, oxidación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-29",
+   "nombre": "Mecanismos de control endocrino",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Conceptos generales del control endocrino",
+    "Clases de hormonas",
+    "Mecanismos de acción hormonales"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hormonas",
+     "puntos": [
+      "Peptídicas: receptores de membrana; segundos mensajeros.",
+      "Esteroideas y tiroideas: liposolubles, transportadas por proteínas, receptores intracelulares.",
+      "Catecolaminas: membrana."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Ejes hipotálamo-hipófisis-glándula con retroalimentación negativa.",
+      "Ritmos: cortisol con pico matutino; GH en sueño profundo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-30",
+   "nombre": "Hipotálamo e hipófisis",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Eje hipotálamo-hipofisario",
+    "Hormonas de la neurohipófisis",
+    "Hormonas de la adenohipófisis"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipófisis anterior",
+     "puntos": [
+      "GH, prolactina, ACTH, TSH, FSH, LH.",
+      "La dopamina hipotalámica inhibe la prolactina (por eso aumenta al seccionar el tallo).",
+      "GH: actúa vía IGF-1 hepático."
+     ]
+    },
+    {
+     "titulo": "Hipófisis posterior",
+     "puntos": [
+      "ADH y oxitocina; se sintetizan en núcleos supraóptico y paraventricular.",
+      "ADH: inserta acuaporina 2 en el colector.",
+      "Oxitocina: contracción uterina y eyección láctea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-31",
+   "nombre": "Glándula tiroides",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Anatomía funcional",
+    "Síntesis, secreción y metabolismo de las hormonas tiroideas",
+    "Mecanismo de acción de las hormonas tiroideas",
+    "Función de las hormonas tiroideas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La tiroglobulina es la forma de almacenamiento de las hormonas tiroideas.",
+     "preguntas": [
+      "2026-007"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis",
+     "puntos": [
+      "Captación de yoduro (simportador Na/I), organificación por peroxidasa (TPO), acoplamiento en la tiroglobulina.",
+      "Secreta sobre todo T4; la T3 (activa) se forma en tejidos por desyodasas.",
+      "Transporte unido a TBG."
+     ]
+    },
+    {
+     "titulo": "Acciones",
+     "puntos": [
+      "Aumenta el metabolismo basal, la termogénesis y la sensibilidad a catecolaminas.",
+      "Imprescindible para el desarrollo del SNC (cretinismo)."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "TRH, TSH y retroalimentación de T4 y T3."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cúal es la forma de almacenamiento inactiva de las hormonas tiroideas?",
+     "r": "Tiroglobulina"
+    }
+   ]
+  },
+  {
+   "id": "fisio-32",
+   "nombre": "Glándulas suprarrenales",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Anatomía funcional",
+    "Metabolismo de las hormonas de la corteza suprarrenal",
+    "Hormonas de la médula suprarrenal"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Corteza",
+     "puntos": [
+      "Glomerular: aldosterona (renina-angiotensina y potasio).",
+      "Fascicular: cortisol (ACTH).",
+      "Reticular: andrógenos.",
+      "Cortisol: hiperglucemia, catabolismo proteico, antiinflamatorio, ritmo circadiano."
+     ]
+    },
+    {
+     "titulo": "Médula",
+     "puntos": [
+      "Células cromafines (cresta neural): adrenalina y noradrenalina.",
+      "Feocromocitoma."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-33",
+   "nombre": "Páncreas endocrino",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Islotes de Langerhans",
+    "Influencia de la insulina y el glucagón en los combustibles metabólicos"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Islotes",
+     "puntos": [
+      "Beta: insulina. Alfa: glucagón. Delta: somatostatina.",
+      "Secreción de insulina: la glucosa entra por GLUT2, aumenta el ATP, cierra canales de potasio, despolariza y entra calcio.",
+      "Péptido C: marca la insulina endógena."
+     ]
+    },
+    {
+     "titulo": "Acciones",
+     "puntos": [
+      "Insulina: anabólica; capta glucosa en músculo y grasa (GLUT4), glucogénesis, lipogénesis; mete potasio.",
+      "Glucagón: glucogenólisis, gluconeogénesis, cetogénesis.",
+      "Incretinas (GLP-1, GIP): potencian la secreción de insulina con la ingesta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "fisio-34",
+   "nombre": "Regulación endocrina del calcio, el fosfato y la homeostasis ósea",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Visión general del calcio y el fosfato en el organismo",
+    "Metabolismo del calcio y el fosfato",
+    "Regulación del calcio y el fosfato plasmáticos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La hipocalcemia se define con calcio sérico total menor de 8 mg/dl.",
+     "preguntas": [
+      "2022-205"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hormonas",
+     "puntos": [
+      "PTH: sube el calcio (reabsorción ósea, reabsorción renal de calcio, activa vitamina D) y baja el fósforo.",
+      "Calcitriol: absorción intestinal de calcio y fósforo.",
+      "Calcitonina: baja el calcio (papel menor).",
+      "FGF23: fosfaturia."
+     ]
+    },
+    {
+     "titulo": "Hueso",
+     "puntos": [
+      "Osteoblastos (forman) y osteoclastos (reabsorben; RANKL).",
+      "Remodelado continuo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Se obtiene un recién nacido a término con hipocalcemia como una alteración metabólica, la cual se evidencia a través de la medición de la concentración de calcio sérico total. ¿Cuál es el valor de referencia para dicho diagnóstico?",
+     "r": "Menor de 8 mg/100"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-002": "fisio-25",
+  "2016-004": "fisio-06",
+  "2016-016": "fisio-09",
+  "2016-018": "fisio-18",
+  "2017-004": "fisio-12",
+  "2017-015": "fisio-12",
+  "2017-019": "fisio-04",
+  "2017-020": "fisio-11",
+  "2018-001": "fisio-06",
+  "2018-009": "fisio-09",
+  "2021-020": "fisio-26",
+  "2021-103": "fisio-23",
+  "2021-106": "fisio-22",
+  "2021-108": "fisio-23",
+  "2021-109": "fisio-09",
+  "2021-115": "fisio-26",
+  "2021-205": "fisio-13",
+  "2021-209": "fisio-22",
+  "2021-210": "fisio-24",
+  "2021-212": "fisio-17",
+  "2021-214": "fisio-22",
+  "2021-217": "fisio-25",
+  "2021-220": "fisio-25",
+  "2022-003": "fisio-09",
+  "2022-014": "fisio-08",
+  "2022-107": "fisio-16",
+  "2022-108": "fisio-26",
+  "2022-116": "fisio-18",
+  "2022-117": "fisio-18",
+  "2022-202": "fisio-25",
+  "2022-205": "fisio-34",
+  "2022-206": "fisio-03",
+  "2022-214": "fisio-16",
+  "2022-215": "fisio-16",
+  "2022-216": "fisio-16",
+  "2022-217": "fisio-25",
+  "2022-219": "fisio-11",
+  "2023-007": "fisio-02",
+  "2023-008": "fisio-05",
+  "2023-017": "fisio-09",
+  "2023-020": "fisio-25",
+  "2024-009": "fisio-02",
+  "2024-010": "fisio-12",
+  "2024-011": "fisio-22",
+  "2024-012": "fisio-13",
+  "2025-002": "fisio-22",
+  "2025-013": "fisio-09",
+  "2025-017": "fisio-22",
+  "2026-007": "fisio-31",
+  "2026-012": "fisio-23",
+  "2026-020": "fisio-09"
+ }
+}

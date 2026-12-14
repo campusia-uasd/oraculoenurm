@@ -1,0 +1,426 @@
+{
+ "asig": "nefro",
+ "temas": [
+  {
+   "id": "nefro-01",
+   "nombre": "Adaptación del riñón a la lesión",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Lesión renal aguda:",
+    "Definición",
+    "Lesión renal aguda intrínseca",
+    "Lesión renal aguda postrenal",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La mayoría de los cálculos renales son de sales de calcio.",
+     "preguntas": [
+      "2017-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Escherichia coli causa el 75-90 % de las cistitis no complicadas.",
+     "preguntas": [
+      "2017-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riñón (orina) elimina el 90 % del exceso de potasio.",
+     "preguntas": [
+      "2017-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión renal aguda es la caída brusca de la función renal con retención nitrogenada.",
+     "preguntas": [
+      "2021-270"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción al flujo urinario produce lesión renal aguda posrenal.",
+     "preguntas": [
+      "2021-271"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción del flujo urinario produce lesión renal aguda posrenal.",
+     "preguntas": [
+      "2022-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH arterial normal es 7,35-7,45.",
+     "preguntas": [
+      "2022-269"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 75-85 % de los cálculos renales son de calcio.",
+     "preguntas": [
+      "2026-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lesión renal aguda",
+     "puntos": [
+      "Caída brusca de la función renal con retención nitrogenada (criterios KDIGO).",
+      "Prerrenal: hipoperfusión; sodio urinario bajo, FENa menor de 1 %.",
+      "Renal: necrosis tubular aguda (isquemia, tóxicos), cilindros granulosos; FENa mayor de 2 %.",
+      "Posrenal: obstrucción; ecografía con hidronefrosis.",
+      "Diálisis urgente: hiperpotasemia, acidosis, sobrecarga de volumen o uremia refractarias."
+     ]
+    },
+    {
+     "titulo": "Electrolitos y ácido-base",
+     "puntos": [
+      "pH normal 7,35-7,45.",
+      "El riñón elimina el 90 % del potasio.",
+      "Hiperpotasemia: gluconato cálcico, insulina con glucosa, salbutamol; luego eliminar."
+     ]
+    },
+    {
+     "titulo": "Litiasis e infección",
+     "puntos": [
+      "El 75-85 % de los cálculos son de calcio.",
+      "Cólico renal: AINE; tamsulosina favorece la expulsión.",
+      "Cistitis: E. coli en 75-90 %; nitrofurantoína o fosfomicina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La mayoría de los cálculos renales están compuestos por:",
+     "r": "Sales de calcio"
+    },
+    {
+     "p": "En la cistitis aguda sin complicaciones el 75 al 90% de los pacientes tienen como agente etiológico a uno de estos microorganismos:",
+     "r": "Echericha Coli"
+    },
+    {
+     "p": "¿ Cuál es la vía principal para disminuir el 90% del potasio excesivo en el organismo?",
+     "r": "Orina"
+    },
+    {
+     "p": "¿Se caracteriza por la deficiencia repentina de la función renal que origina la retención de productos nitrogenados y otros desechos que en circunstancias normales son eliminados por los riñones?",
+     "r": "Lesión renal aguda"
+    },
+    {
+     "p": "Tipo de lesión renal aguda que aparece cuando hay bloqueo agudo, parcial o total de la corriente de orina que normalmente es unidireccional, lo cual hace que aumente la presión hidrostática retrograda y que surja interferencia en la filtración glomerular.",
+     "r": "Lesión renal aguda postrenal"
+    },
+    {
+     "p": "Tipo de lesión renal aguda que aparece cuando hay bloqueo agudo, parcial o total de la corriente de orina que normalmente es unidireccional, lo cual hace que aumente la presión hidrostática retrograda y que surja interferencia en la filtración glomerular.",
+     "r": "Lesión renal aguda post renal"
+    },
+    {
+     "p": "El pH arterial a nivel sistémico oscila entre:",
+     "r": "7.35-7.45"
+    },
+    {
+     "p": "¿Cuál es la composición del cálculo renal presente en el 75-85%?",
+     "r": "Calcio"
+    }
+   ]
+  },
+  {
+   "id": "nefro-02",
+   "nombre": "Glomerulopatías/Síndrome nefrótico",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Patogenia de las glomerulopatías",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Hipertensión, hematuria con cilindros hemáticos y proteinuria moderada = síndrome nefrítico.",
+     "preguntas": [
+      "2021-272"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Proteinuria intensa, hipoalbuminemia, hipercolesterolemia y edema = síndrome nefrótico.",
+     "preguntas": [
+      "2021-273"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hematuria persistente aislada sin proteinuria ni HTA = enfermedad de membrana basal delgada.",
+     "preguntas": [
+      "2021-275"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de cambios mínimos causa solo el 10-15 % de los síndromes nefróticos del adulto.",
+     "preguntas": [
+      "2021-277"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lesiones esclerosantes en algunos glomérulos con proteinuria = glomeruloesclerosis focal y segmentaria.",
+     "preguntas": [
+      "2021-278"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome nefrótico",
+     "puntos": [
+      "Proteinuria mayor de 3,5 g/día, hipoalbuminemia, edema, hiperlipidemia.",
+      "Niños: cambios mínimos (corticosensible).",
+      "Adultos: nefropatía membranosa (anticuerpos anti-PLA2R) y glomeruloesclerosis focal y segmentaria.",
+      "Complicaciones: trombosis (vena renal), infecciones."
+     ]
+    },
+    {
+     "titulo": "Síndrome nefrítico",
+     "puntos": [
+      "Hematuria con cilindros hemáticos, hipertensión, oliguria.",
+      "Postestreptocócica: C3 bajo transitorio.",
+      "Nefropatía IgA: la glomerulonefritis primaria más frecuente; hematuria tras infección respiratoria.",
+      "Rápidamente progresiva: medias lunas; anti-MBG, ANCA, inmunocomplejos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento general",
+     "puntos": [
+      "IECA o ARA II para la proteinuria; diuréticos, estatinas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuadro clásico inicial que comprende hipertensión, hematuria, cilindros eritrocíticos, piuria y proteinuria leve o moderada.",
+     "r": "Síndrome nefrítico"
+    },
+    {
+     "p": "Trastorno comprende de manera clásica proteinuria intensa, hematuria mínima, hipoalbuminemia, hipercolesterolemia, edema e hipertensión.",
+     "r": "Síndrome nefrótico"
+    },
+    {
+     "p": "Enfermedad que se caracteriza por hematuria persistente o recurrente y no suele acompañarse de proteinuria, hipertensión, hipofunción renal ni enfermedad extrarrenal.",
+     "r": "Enfermedad de membrana basal delgada"
+    },
+    {
+     "p": "Entre 70 y 90% del síndrome nefrótico, se presenta en niños, pero solo de 10 a 15% en los adultos. Este trastorno suele presentarse como una nefropatía primaria ¿A cuál de las siguientes condiciones nos referimos?",
+     "r": "Nefropatía por cambios mínimos"
+    },
+    {
+     "p": "Enfermedad que se caracteriza por cicatrices glomerulares segmentarias que abarcan algunos glomérulos y los signos clínicos en estos casos se manifiestan predominantemente en forma de proteinuria.",
+     "r": "Glomeruloesclerosis focal y segmentaria"
+    }
+   ]
+  },
+  {
+   "id": "nefro-03",
+   "nombre": "Insuficiencia renal crónica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La nefropatía diabética es la causa más frecuente de enfermedad renal crónica.",
+     "preguntas": [
+      "2024-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefropatía diabética explica el 45 % de los pacientes que llegan a trasplante renal.",
+     "preguntas": [
+      "2021-274"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Necrosis cutánea dolorosa en muslos y abdomen en diálisis con alteración del calcio y fósforo = calcifilaxis.",
+     "preguntas": [
+      "2022-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipotensión es la complicación aguda más frecuente de la hemodiálisis.",
+     "preguntas": [
+      "2022-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La albuminuria seriada valora la lesión renal y la respuesta al tratamiento en la ERC.",
+     "preguntas": [
+      "2022-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia de la ERC es normocítica normocrómica.",
+     "preguntas": [
+      "2022-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefropatía diabética explica el 45 % de los trasplantes renales.",
+     "preguntas": [
+      "2022-265"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia de la ERC es normocítica normocrómica.",
+     "preguntas": [
+      "2023-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipotensión es la complicación aguda más frecuente de la hemodiálisis.",
+     "preguntas": [
+      "2023-078"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "Alteración de estructura o función más de 3 meses: filtrado menor de 60 o albuminuria.",
+      "Clasificación por causa, filtrado (G1-G5) y albuminuria (A1-A3).",
+      "Causas: diabetes (la primera), hipertensión, glomerulonefritis."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Anemia normocítica por déficit de eritropoyetina.",
+      "Trastorno mineral óseo: hiperfosfatemia, hipocalcemia, hiperparatiroidismo secundario. Calcifilaxis: necrosis cutánea dolorosa.",
+      "Acidosis metabólica, hiperpotasemia, hipertensión, riesgo cardiovascular."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Control de presión y glucosa; IECA o ARA II con albuminuria.",
+      "Restricción de proteínas y fósforo; quelantes, vitamina D activa.",
+      "Diálisis o trasplante en estadio 5. Hipotensión: la complicación aguda más frecuente de la hemodiálisis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "KDIGO 2024 recomienda SGLT2i en adultos con enfermedad renal crónica y filtrado de 20 o más con diabetes tipo 2, albuminuria de 200 mg/g o más, o insuficiencia cardiaca.",
+     "fuente": "KDIGO 2024 · Guía de enfermedad renal crónica (resumen)",
+     "url": "https://www.2minutemedicine.com/guidelines/kdigo-ckd-staging/",
+     "anio": 2024
+    },
+    {
+     "texto": "KDIGO 2024 deja de aconsejar suspender por reflejo los IECA o ARA II ante una hiperpotasemia no urgente.",
+     "fuente": "American Family Physician 2025 · Actualización KDIGO",
+     "url": "https://www.aafp.org/link_out?pmid=40106282",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es la causa aislada más frecuente de insuficiencia renal crónica en Estados Unidos, es la explicación de que 45% de los pacientes se sometan a trasplante renal y constituye una dificultad que se ha incrementado con rapidez a nivel mundial .",
+     "r": "Nefropatía diabética"
+    },
+    {
+     "p": "Esta es una afección dermatológica que se caracteriza por zonas de necrosis isquémica particularmente en muslos y abdomen asociado a anomalías del metabolismo del calcio y el fósforo en pacientes con enfermedad renal crónica y sometidos a diálisis:",
+     "r": "Calcifilaxis"
+    },
+    {
+     "p": "Señale la complicación aguda más frecuente de la hemodiálisis?",
+     "r": "Hipotensión"
+    },
+    {
+     "p": "Nos permite valorar de manera seriada la lesión de las nefronas y la respuesta al tratamiento en pacientes con enfermedad renal crónica:",
+     "r": "Cuantificación de albuminuria en 24 horas."
+    },
+    {
+     "p": "Cuál de las siguientes es el tipo de anemia que se asocia a enfermedad renal crónica:",
+     "r": "Anemia normocítica normocrómica"
+    },
+    {
+     "p": "Es la causa aislada más frecuente de insuficiencia renal crónica en Estados Unidos, es la explicación de que 45% de los pacientes se sometan a trasplante renal y constituye una dificultad que se ha incrementado con rapidez a nivel mundial .",
+     "r": "Nefropatía diabética"
+    },
+    {
+     "p": "¿Cuál de las siguientes es el tipo de anemia que se asocia a enfermedad renal crónica?",
+     "r": "Anemia normocítica normocrómica"
+    },
+    {
+     "p": "De estas manifestaciones, ¿cuál es la complicación aguda más frecuente de la hemodiálisis?",
+     "r": "Hipotensión"
+    },
+    {
+     "p": "¿Cuál de estas entidades es la causa más frecuente de nefropatía crónica?",
+     "r": "Nefropatía diabética"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-064": "nefro-01",
+  "2017-078": "nefro-01",
+  "2017-079": "nefro-01",
+  "2021-270": "nefro-01",
+  "2021-271": "nefro-01",
+  "2021-272": "nefro-02",
+  "2021-273": "nefro-02",
+  "2021-274": "nefro-03",
+  "2021-275": "nefro-02",
+  "2021-277": "nefro-02",
+  "2021-278": "nefro-02",
+  "2022-062": "nefro-01",
+  "2022-072": "nefro-03",
+  "2022-076": "nefro-03",
+  "2022-173": "nefro-03",
+  "2022-174": "nefro-03",
+  "2022-265": "nefro-03",
+  "2022-269": "nefro-01",
+  "2023-070": "nefro-03",
+  "2023-078": "nefro-03",
+  "2024-072": "nefro-03",
+  "2026-068": "nefro-01"
+ }
+}

@@ -1,0 +1,1091 @@
+{
+ "asig": "cirgen",
+ "temas": [
+  {
+   "id": "cirgen-01",
+   "nombre": "Cicatrización de las heridas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Lesión y respuesta de los tejidos",
+    "Fase de la cicatrización",
+    "Cicatrizaciones anómalas",
+    "Relación entre la inmunidad y la cicatrización",
+    "Apósitos de heridas"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 6. Pág. 119 a 137",
+    "Schwartz. Capítulo 9. Pág. 272 a 294"
+   ],
+   "hechos": [
+    {
+     "texto": "La cicatrización es la cascada que repara la integridad y la función de los tejidos.",
+     "preguntas": [
+      "2017-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La úlcera por decúbito es necrosis por compresión entre hueso y una superficie externa.",
+     "preguntas": [
+      "2017-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera fase de la cicatrización es la hemostasia con inflamación.",
+     "preguntas": [
+      "2017-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fibroblastos actúan en la fase proliferativa de la cicatrización.",
+     "preguntas": [
+      "2021-281"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cicatriz hipertrófica no sobrepasa los límites de la herida.",
+     "preguntas": [
+      "2023-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cicatrización por primera intención es el cierre con sutura de una herida limpia.",
+     "preguntas": [
+      "2023-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cicatrización empieza por la fase inflamatoria.",
+     "preguntas": [
+      "2026-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Hemostasia e inflamación (plaquetas, neutrófilos, macrófagos).",
+      "Proliferación: fibroblastos, colágeno tipo III, angiogénesis, tejido de granulación, epitelización.",
+      "Remodelación: colágeno tipo III pasa a tipo I; la cicatriz alcanza como máximo el 80 % de la fuerza original."
+     ]
+    },
+    {
+     "titulo": "Tipos de cierre",
+     "puntos": [
+      "Primera intención: sutura de herida limpia.",
+      "Segunda intención: herida abierta que granula (contaminada, pérdida de tejido).",
+      "Tercera intención (cierre primario diferido): a los 3-5 días tras limpiar."
+     ]
+    },
+    {
+     "titulo": "Factores y alteraciones",
+     "puntos": [
+      "Empeoran: infección, isquemia, diabetes, desnutrición, corticoides, tabaco, déficit de vitamina C y zinc.",
+      "Cicatriz hipertrófica: no sobrepasa los bordes. Queloide: los sobrepasa; más en piel oscura.",
+      "Úlcera por presión: necrosis por compresión entre hueso y superficie; cambios posturales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Compleja cascada celular y bioquímica que conduce a la reparación de la integridad y la función de los tejidos:",
+     "r": "Cicatrización de heridas"
+    },
+    {
+     "p": "Es un área localizado de necrosis tisular que se desarrolla cuando el tejido blando se comprime entre una superficie ósea y una superficie exterior, se considera una úlcera:",
+     "r": "Por decúbito"
+    },
+    {
+     "p": "En la primera fase de la cicatrización, se produce:",
+     "r": "Hemostasia e inflamación"
+    },
+    {
+     "p": "¿En cuál de las siguientes fases de la cicatrización se liberan los fibroblastos?",
+     "r": "Proliferativa"
+    },
+    {
+     "p": "¿Alteración en la cicatrización que no sobrepasa los límites de la herida?",
+     "r": "Cicatriz hipertrófica"
+    },
+    {
+     "p": "La cicatrización o cierre por primera intención es cuando:",
+     "r": "En una herida limpia se cierra con suturas"
+    },
+    {
+     "p": "En la cicatrización de las heridas, con cuál de las siguientes fases se inicia el proceso:",
+     "r": "Fase inflamatoria"
+    }
+   ]
+  },
+  {
+   "id": "cirgen-02",
+   "nombre": "Quemaduras",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Fisiopatología de las quemaduras",
+    "Tratamiento inicial de las quemaduras",
+    "Lesiones por inhalación",
+    "Cuidados de las heridas",
+    "Quemaduras eléctricas y químicas"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 20. Pág. 484 a 502",
+    "Schwartz. Capítulo 8. Pág. 251 a 260"
+   ],
+   "hechos": [
+    {
+     "texto": "La sulfadiazina argéntica es el antimicrobiano tópico de uso común en quemaduras.",
+     "preguntas": [
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sulfadiazina argéntica es el antimicrobiano tópico ideal en las primeras horas de una quemadura.",
+     "preguntas": [
+      "2016-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las quemaduras de tercer grado son duras e indoloras.",
+     "preguntas": [
+      "2017-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La llama es la causa más común de quemadura.",
+     "preguntas": [
+      "2018-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una extremidad inferior supone el 18 % de la superficie corporal del adulto.",
+     "preguntas": [
+      "2018-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la regla de los nueves, 2/3 del brazo y 1/2 del tronco anterior suman en torno al 24 % de superficie quemada.",
+     "preguntas": [
+      "2022-283"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quemadura de segundo grado es muy dolorosa y forma ampollas.",
+     "preguntas": [
+      "2023-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según la regla de los nueves del examen, toda la pierna derecha = 9 %.",
+     "preguntas": [
+      "2026-082"
+     ],
+     "nota": "La regla de los nueves asigna 18 % a cada extremidad inferior completa (9 % la cara anterior)."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Profundidad",
+     "puntos": [
+      "Primer grado (epidérmica): eritema doloroso.",
+      "Segundo grado superficial: ampollas, muy dolorosa, rosada húmeda. Profunda: blanquecina, menos dolor.",
+      "Tercer grado (espesor total): dura, blanca o negra, indolora; necesita injerto."
+     ]
+    },
+    {
+     "titulo": "Extensión",
+     "puntos": [
+      "Regla de los nueves en adultos: cabeza 9 %, cada brazo 9 %, cada pierna 18 %, tronco anterior 18 %, posterior 18 %, periné 1 %.",
+      "Palma de la mano del paciente: 1 %. En niños, la cabeza pesa más (Lund-Browder)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Vía aérea: intubación precoz si hay quemadura por inhalación (hollín, voz ronca, estridor).",
+      "Líquidos: Parkland 4 ml × kg × % SCQ de Ringer lactato en 24 horas, la mitad en las primeras 8; ajustar por diuresis (0,5 ml/kg/h).",
+      "Escarotomía en quemaduras circunferenciales.",
+      "Tópicos: sulfadiazina argéntica; profilaxis antitetánica.",
+      "Eléctricas: daño profundo, arritmias, rabdomiólisis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es el antibiótico tópico ideal para el manejo del paciente quemado en las primeras horas de las quemaduras, el cual posee una acción terapéutica de entre 12 a 24 horas.",
+     "r": "Sulfadiacina argéntica"
+    },
+    {
+     "p": "Son características clínicas de las quemaduras de tercer grado:",
+     "r": "Duras e indoloras"
+    },
+    {
+     "p": "¿Cuál de éstas, es la causa más común de quemadura?",
+     "r": "Flama"
+    },
+    {
+     "p": "En relación con la superficie corporal de un adulto, la quemadura de una extremidad inferior constituye un porcentaje de:",
+     "r": "18%"
+    },
+    {
+     "p": "Femenina de 35 años edad, viene a emergencia luego de explosión de tanque de gas en la cocina de su casa, presenta quemaduras de segundo grado superficial y profundas en 2/3 de la extremidad superior derecha, 1/2 del tronco anterior. ¿Cuál es el % de superficie corporal quemada en esta paciente?",
+     "r": "24% SCTQ"
+    },
+    {
+     "p": "Pacte masculino de 28 años que asiste a la Unidad de Quemados Pearl F. Ort después de sufrir quemadura por flama, al hacer el examen físico se diagnostica una quemadura de segundo grado, ¿cuáles de estas serían sus manifestaciones clínicas?",
+     "r": "Afección térmica muy dolorosas con formación de ampollas"
+    },
+    {
+     "p": "¿Cuál de estos antibióticos con amplio espectro antimicrobiano es comúnmente utilizado en el tratamiento de quemaduras?",
+     "r": "Sulfadiazina argéntica"
+    },
+    {
+     "p": "Un adulto ingresa con una quemadura que afecta la totalidad de su pierna derecha. Según la \"regla de los nueves\", ¿qué porcentaje del área de superficie corporal total está comprometido?",
+     "r": "9%."
+    }
+   ]
+  },
+  {
+   "id": "cirgen-03",
+   "nombre": "Melanomas y neoplasias malignas cutáneas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Melanoma cutáneo",
+    "Canceres de piel distintos del melanoma"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 31. Pág. 705 a 731",
+    "Schwartz. Capítulo 16. Pág. 530 a 536"
+   ],
+   "hechos": [
+    {
+     "texto": "El cáncer de piel es el cáncer más frecuente.",
+     "preguntas": [
+      "2025-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma basocelular es el cáncer de piel más común.",
+     "preguntas": [
+      "2026-095"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Melanoma",
+     "puntos": [
+      "Factores: exposición solar intermitente, quemaduras en la infancia, nevus múltiples o atípicos, piel clara, antecedentes familiares.",
+      "ABCDE: asimetría, bordes, color, diámetro mayor de 6 mm, evolución.",
+      "Tipos: extensión superficial (el más frecuente), nodular, léntigo maligno, acral lentiginoso (más frecuente en piel oscura).",
+      "El grosor de Breslow es el principal factor pronóstico.",
+      "Biopsia escisional; márgenes según Breslow; ganglio centinela desde 0,8-1 mm."
+     ]
+    },
+    {
+     "titulo": "Otros cánceres cutáneos",
+     "puntos": [
+      "Carcinoma basocelular: el más frecuente; perlado, telangiectasias; casi nunca metastatiza.",
+      "Carcinoma epidermoide: sobre queratosis actínica; puede metastatizar; úlcera de Marjolin sobre cicatrices."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2021 el pembrolizumab como tratamiento adyuvante del melanoma en estadio IIB o IIC tras la resección completa.",
+     "fuente": "FDA 2021 · Pembrolizumab adyuvante en melanoma IIB-IIC",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-adjuvant-treatment-stage-iib-or-iic-melanoma",
+     "anio": 2021
+    },
+    {
+     "texto": "En el ensayo SWOG S1801, dar pembrolizumab antes y después de la cirugía alargó la supervivencia libre de eventos frente a darlo solo después en el melanoma resecable III-IV.",
+     "fuente": "MD Anderson · Inmunoterapia neoadyuvante en melanoma",
+     "url": "https://www.mdanderson.org/newsroom/neoadjuvant-immunotherapy-improves-outlook-in-high-risk-melanoma.h00-159542901.html",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el tipo de cáncer más frecuente?",
+     "r": "Cáncer de piel"
+    },
+    {
+     "p": "Es el tipo más común de cáncer cutáneo:",
+     "r": "Carcinoma basocelular."
+    }
+   ]
+  },
+  {
+   "id": "cirgen-04",
+   "nombre": "Enfermedades de la mama",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Anatomía",
+    "Desarrollo y fisiología de la mama",
+    "Diagnósticos de las enfermedades",
+    "Pruebas de imagen",
+    "Pacientes de altos riesgos",
+    "Tumores benignos de la mama",
+    "Epidemiologia y Anatomía patológica del cáncer de mama",
+    "Interpretación de los resultados de estudios clínicos"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 35. Pág. 809 a 834",
+    "Schwartz. Capítulo 17. Pág. 541 a 567"
+   ],
+   "hechos": [
+    {
+     "texto": "Un nódulo mamario firme, móvil e indoloro en una mujer joven sugiere fibroadenoma.",
+     "preguntas": [
+      "2024-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad es el factor de riesgo más importante del cáncer de mama.",
+     "preguntas": [
+      "2025-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amastia es la ausencia de tejido mamario.",
+     "preguntas": [
+      "2017-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La menopausia tardía aumenta el riesgo de cáncer de mama.",
+     "preguntas": [
+      "2018-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nódulo mamario indoloro, móvil y lobulado = fibroadenoma.",
+     "preguntas": [
+      "2021-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperplasia atípica es la lesión mamaria con mayor riesgo de cáncer.",
+     "preguntas": [
+      "2022-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma ductal infiltrante es el cáncer de mama más frecuente.",
+     "preguntas": [
+      "2022-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la mamografía de cribado se hace cada 12 meses a partir de los 40 años.",
+     "preguntas": [
+      "2022-194"
+     ],
+     "nota": "Las recomendaciones varían: la USPSTF 2024 aconseja mamografía cada 2 años de los 40 a los 74."
+    },
+    {
+     "texto": "La mamografía es el estudio más usado de la glándula mamaria.",
+     "preguntas": [
+      "2022-298"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con axila clínicamente negativa, la biopsia de ganglio centinela estadifica los ganglios.",
+     "preguntas": [
+      "2026-084"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patología benigna",
+     "puntos": [
+      "Fibroadenoma: nódulo móvil, elástico, indoloro en jóvenes.",
+      "Cambios fibroquísticos, quistes, papiloma intraductal (secreción sanguinolenta), mastitis y absceso.",
+      "Anomalías: amastia (ausencia de mama), politelia (pezones supernumerarios en la línea mamaria)."
+     ]
+    },
+    {
+     "titulo": "Cáncer de mama",
+     "puntos": [
+      "El factor de riesgo más importante es la edad; también BRCA, antecedentes familiares, exposición estrogénica larga (menarquia precoz, menopausia tardía).",
+      "Hiperplasia atípica: la lesión benigna con mayor riesgo.",
+      "Carcinoma ductal infiltrante: el más frecuente.",
+      "Diagnóstico: mamografía, ecografía y biopsia con aguja gruesa."
+     ]
+    },
+    {
+     "titulo": "Cirugía",
+     "puntos": [
+      "Cirugía conservadora más radioterapia o mastectomía.",
+      "Axila clínicamente negativa: biopsia de ganglio centinela.",
+      "Axila positiva: disección axilar o tratamiento según respuesta a neoadyuvancia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF recomienda mamografía cada dos años a todas las mujeres de 40 a 74 años (grado B); el ENURM habla de cribado anual desde los 40.",
+     "fuente": "USPSTF 2024 · Cribado de cáncer de mama",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening1",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿ Cómo se denomina a la ausencia del tejido mamario?",
+     "r": "Amastia"
+    },
+    {
+     "p": "¿Cuál de las siguientes entidades aumenta el riesgo de cáncer mamario?",
+     "r": "Menopausia tardía"
+    },
+    {
+     "p": "Paciente femenina de 20 años, consulta por masa en la mama izquierda de unos seis meses de habérsela sentido. Al examen usted palpa una masa firme, muy móvil de 3 cm de diámetro, no dolorosa a la palpación, se desliza fácilmente entre los dedos y puede ser lobulada. Es muy probable que esta paciente está presentando:",
+     "r": "Fibroadenoma"
+    },
+    {
+     "p": "¿Cuál de las siguientes lesiones mamarias tiene un mayor riesgo de desarrollar cáncer?",
+     "r": "Hiperplasia atípica"
+    },
+    {
+     "p": "El tumor maligno de la glándula mamaria más frecuente es:",
+     "r": "Carcinoma ductal infiltrante"
+    },
+    {
+     "p": "La mamografía de cribado que se le realiza a mujeres asintomáticas de más de 40 año para prevenir el cáncer de mama, se debe realizar cada que tiempo:",
+     "r": "12 meses"
+    },
+    {
+     "p": "¿Cuál es el estudio de gabinete más usado para estudiar la glándula mamaria?",
+     "r": "Mamografía"
+    },
+    {
+     "p": "Paciente femenina de 32 años; consulta por la presencia de un nódulo en el seno derecho firme, móvil, no doloroso sin cambios en el tamaño o la forma del seno. que notó durante la autoexploración mamaria. No ha experimentado cambios en la piel ni secreción por el pezón. Su última mamografía fue hace dos años y fue normal. Examen Físico: Se palpa un nódulo de aproximadamente 2 cm en el cuadrante superior externo del seno derecho. No hay cambios en la piel, retracción del pezón ni adenopatías axilares. Pruebas de Imagen: Se realiza una mamografía que muestra un nódulo bien definido sin microcalcificaciones. ¿Cuál de las siguientes opciones es el diagnóstico más probable para esta paciente?",
+     "r": "Fibroadenoma."
+    },
+    {
+     "p": "¿Cuál es el factor más importante para el cáncer de mama?",
+     "r": "La edad"
+    },
+    {
+     "p": "Una paciente de 55 años ha sido diagnosticada de cáncer de mama invasivo mediante biopsia con aguja gruesa. En la exploración física y estudios de imagen, los ganglios axilares son clínicamente negativos. ¿Cuál es el método preferido para establecer el estadio de los ganglios regionales?",
+     "r": "Biopsia de ganglios linfáticos indeterminados"
+    }
+   ]
+  },
+  {
+   "id": "cirgen-05",
+   "nombre": "Tiroides",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Anatomía",
+    "Fisiología de la glándula tiroides",
+    "Pruebas de diagnóstico por imágenes en la patología tiroidea",
+    "Trastornos del metabolismo",
+    "Enfermedad tiroidea benigna",
+    "Cáncer de tiroides",
+    "tiroidectomia"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 37. Pág. 875 a 910",
+    "Schwartz. Capítulo 38. Pag. 1625 a 1645"
+   ],
+   "hechos": [
+    {
+     "texto": "La tiroiditis de Hashimoto es la causa más frecuente de hipotiroidismo donde no falta yodo.",
+     "preguntas": [
+      "2025-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La deficiencia de yodo es la causa de hipotiroidismo en los países en desarrollo.",
+     "preguntas": [
+      "2025-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroiditis de Hashimoto es autoinmune y cursa con hipotiroidismo.",
+     "preguntas": [
+      "2016-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bocio endémico se asocia a ingesta insuficiente de yodo.",
+     "preguntas": [
+      "2018-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bocio multinodular no tóxico con compresión traqueal se trata con cirugía.",
+     "preguntas": [
+      "2022-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nervio laríngeo recurrente puede lesionarse en la tiroidectomía.",
+     "preguntas": [
+      "2022-381"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El quiste del conducto tirogloso deriva del descenso del tiroides desde el agujero ciego.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagnóstico diferencial de una masa cervical depende de su localización y la edad.",
+     "preguntas": [
+      "2023-098"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Embriología y anatomía",
+     "puntos": [
+      "El tiroides desciende desde el agujero ciego de la lengua: quiste del conducto tirogloso (masa en línea media que asciende al sacar la lengua; operación de Sistrunk).",
+      "Nervio laríngeo recurrente: su lesión causa disfonía (bilateral: estridor).",
+      "Paratiroides: riesgo de hipocalcemia tras tiroidectomía."
+     ]
+    },
+    {
+     "titulo": "Bocio y nódulos",
+     "puntos": [
+      "Bocio endémico por déficit de yodo.",
+      "Bocio multinodular con compresión traqueal: cirugía.",
+      "Nódulo tiroideo: TSH, ecografía (sistema TI-RADS) y punción con aguja fina (Bethesda)."
+     ]
+    },
+    {
+     "titulo": "Cáncer de tiroides",
+     "puntos": [
+      "Papilar: el más frecuente, cuerpos de psamoma, núcleos «en vidrio esmerilado», metástasis linfáticas; buen pronóstico.",
+      "Folicular: invasión capsular o vascular; metástasis hematógenas.",
+      "Medular: células C, calcitonina; MEN 2 (RET).",
+      "Anaplásico: ancianos, muy agresivo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ATA 2025 de cáncer diferenciado de tiroides recomienda lobectomía en el tumor de 2 cm o menos limitado a un lóbulo, sin extensión ni ganglios.",
+     "fuente": "ATA 2025 · Extensión de la cirugía (Clinical Thyroidology for the Public)",
+     "url": "https://www.thyroid.org/?p=77228",
+     "anio": 2025
+    },
+    {
+     "texto": "La misma guía da más peso a la vigilancia activa, la lobectomía y los diagnósticos moleculares, y reduce el seguimiento en el bajo riesgo.",
+     "fuente": "ATA 2025 · Resumen ejecutivo (Thyroid)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41173539/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes afirmaciones es correcta acerca de la tiroiditis de Hashimoto?",
+     "r": "Es de origen autoinmunitaria y cursa con hipotiroidismo"
+    },
+    {
+     "p": "¿A cuál de las siguientes causas está generalmente asociado el bocio endémico?",
+     "r": "Ingesta insuficiente de yodo"
+    },
+    {
+     "p": "¿Cuál es el tratamiento de elección para un bocio multinodular no tóxico que ocasiona compresión traqueal?",
+     "r": "Cirugía"
+    },
+    {
+     "p": "¿Cuál de los siguientes nervios por su relación anatómica con el tiroides puede resultar lesionado en una tiroidectomía?",
+     "r": "Nervio laríngeo recurrente"
+    },
+    {
+     "p": "Representan el vestigio del trayecto de descenso de la glándula tiroides desde el agujero ciego, en la base de la lengua, hacia la parte anteroinferior del cuello durante el desarrollo fetal.",
+     "r": "Quistes del conducto tirogloso"
+    },
+    {
+     "p": "El diagnostico diferencial de una masa en el cuello depende de:",
+     "r": "Localización y edad de la persona"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de hipotiroidismo en países desarrollados sin deficiencia de yodo?",
+     "r": "Tiroiditis de Hashimoto"
+    },
+    {
+     "p": "¿Cuál de los siguientes es la causa de hipotiroidismo en los países en desarrollo?",
+     "r": "Deficiencia de yodo en la dieta"
+    }
+   ]
+  },
+  {
+   "id": "cirgen-06",
+   "nombre": "Glándulas paratiroideas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Anatomía quirúrgica de la glándula paratiroidea",
+    "Fisiología paratiroidea",
+    "Hipoparatiroidismo",
+    "Hiperparatiroidismo primario, secundario y terciario",
+    "Enfermedades hereditarias",
+    "Cáncer paratiroideo"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 38. Pág. 924 a 937",
+    "Schwartz. Capítulo 38. Pág. 11663 a 1681"
+   ],
+   "hechos": [
+    {
+     "texto": "Signo de Chvostek tras cirugía cervical = lesión de las paratiroides (hipocalcemia).",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los signos de Trousseau y Chvostek aparecen en la hipocalcemia.",
+     "preguntas": [
+      "2023-100"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hiperparatiroidismo primario",
+     "puntos": [
+      "Causa: adenoma único (85 %).",
+      "Hipercalcemia con PTH alta: litiasis, osteoporosis, úlcera, pancreatitis, síntomas neuropsiquiátricos.",
+      "Localización: gammagrafía con sestamibi y ecografía.",
+      "Cirugía si hay síntomas, calcio muy alto, osteoporosis, litiasis, filtrado bajo o menores de 50 años."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Secundario: enfermedad renal crónica (calcio bajo o normal, PTH alta).",
+      "Terciario: autonomía tras hiperparatiroidismo secundario prolongado.",
+      "Hipoparatiroidismo posquirúrgico: hipocalcemia (Chvostek, Trousseau).",
+      "MEN 1: paratiroides, hipófisis, páncreas. MEN 2A: medular, feocromocitoma, paratiroides."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Paciente posquirúrgico de tiroidectomía total, refiere parestesia peribucal, dolor abdominal tipo cólico; al examen físico presenta contractura muscular y desviación de la comisura labial a la percusión sobre el músculo masetero. ¿Cuál es su sospecha diagnóstica?",
+     "r": "Lesión de glándula paratiroidea"
+    },
+    {
+     "p": "Son signos que pueden aparecer en pacientes con hipocalcemia:",
+     "r": "Signos de Trousseau y de Chvostek"
+    }
+   ]
+  },
+  {
+   "id": "cirgen-07",
+   "nombre": "Sistema linfático",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Embriologia y anatomia",
+    "Funcion y estrutura",
+    "Fisiopatologia",
+    "Diagnostico diferencial",
+    "Clasificacion",
+    "Pruebas diagnostica",
+    "Tratamiento",
+    "Quilotorax",
+    "Quiloperitoneo",
+    "Tumores del sistema linfático"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 66. Pag. 1834 a 1841",
+    "Schwartz. Capítulo 24. Pág. 1001 a 1003"
+   ],
+   "hechos": [
+    {
+     "texto": "El estadio II de Hodgkin son dos o más regiones ganglionares al mismo lado del diafragma.",
+     "preguntas": [
+      "2025-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclosporina fue el primer fármaco anti linfocito T que impulsó los trasplantes.",
+     "preguntas": [
+      "2025-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El higroma quístico es una malformación linfática del lactante.",
+     "preguntas": [
+      "2016-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El higroma quístico es una malformación linfática del lactante.",
+     "preguntas": [
+      "2021-289"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Linfedema",
+     "puntos": [
+      "Primario (congénito, Milroy) o secundario (cirugía, radioterapia, filariasis).",
+      "Tratamiento: drenaje linfático, compresión, cuidado de la piel."
+     ]
+    },
+    {
+     "titulo": "Linfangitis y adenitis",
+     "puntos": [
+      "Linfangitis: estreptococo; estrías rojas hacia los ganglios.",
+      "Adenopatías: valorar tamaño, consistencia, localización (supraclavicular, sospecha de malignidad)."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Higroma quístico (linfangioma): cuello del lactante.",
+      "Quilotórax: lesión del conducto torácico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es una patología congénita que por lo general se observa en el recién nacido hasta el segundo año de vida y que se debe a un desarrollo anormal del sistema linfático que le impide drenar su contenido al sistema venoso.",
+     "r": "Higroma quística"
+    },
+    {
+     "p": "Es una patología congénita que por lo general se observa en el recién nacido hasta el segundo año de vida y que se debe a un desarrollo anormal del sistema linfático que le impide drenar su contenido al sistema venoso.",
+     "r": "Higroma quístico"
+    },
+    {
+     "p": "¿En qué consiste el estadio 2 del linfoma de Hodgkin?",
+     "r": "Dos o más localizaciones linfáticas al mismo lado del diafragma"
+    },
+    {
+     "p": "¿Cuál de los siguientes agentes fue el primer fármaco antilinfocito T el cual impulso el avance de las cirugías de trasplante?",
+     "r": "Ciclosporina."
+    }
+   ]
+  },
+  {
+   "id": "cirgen-08",
+   "nombre": "Cirugia pediátrica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Fisiologia neonatal",
+    "Líquido, eletrólitos y nutricion",
+    "Lesiones de cabeza y cuello",
+    "Afecciones diafragmática",
+    "Anomalia bronco pulmonares",
+    "Afecciones del tubo digestivo",
+    "Afecciones hepatopancreatobiliares",
+    "Afecciones de la pared abdominal",
+    "Deformidades de La pared torácica",
+    "Afecciones de la via genitourinario",
+    "Tumores sólidos pediátricos",
+    "Traumatismo pediátricos"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 67. Pag. 1844 a 1879",
+    "Schwartz. Capítulo 39. Pág. 1710 a 1752"
+   ],
+   "hechos": [
+    {
+     "texto": "Masa «en salchicha» en cuadrante inferior derecho en un niño = intususcepción.",
+     "preguntas": [
+      "2016-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenitis mesentérica es lo que más se confunde con apendicitis en niños.",
+     "preguntas": [
+      "2016-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El divertículo de Meckel es la anomalía más común por persistencia del conducto onfalomesentérico.",
+     "preguntas": [
+      "2016-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia más frecuente en niños es la inguinal indirecta.",
+     "preguntas": [
+      "2016-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La salivación excesiva es el signo inicial de la atresia esofágica.",
+     "preguntas": [
+      "2018-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biopsia rectal da el diagnóstico definitivo de la enfermedad de Hirschsprung.",
+     "preguntas": [
+      "2018-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa «en salchicha» en el cuadrante inferior derecho de un niño = intususcepción.",
+     "preguntas": [
+      "2021-295"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neonato de semanas con vómitos de todo lo que toma = estenosis hipertrófica del píloro.",
+     "preguntas": [
+      "2022-287"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neonatales",
+     "puntos": [
+      "Atresia esofágica con fístula traqueoesofágica distal: salivación excesiva, atragantamiento, no pasa la sonda.",
+      "Atresia duodenal: vómitos biliosos, «doble burbuja»; síndrome de Down.",
+      "Malrotación con vólvulo: vómitos biliosos; urgencia.",
+      "Hirschsprung: biopsia rectal sin células ganglionares.",
+      "Gastrosquisis (sin saco, lateral) y onfalocele (con saco, asociado a anomalías).",
+      "Hernia diafragmática congénita (Bochdalek, izquierda): hipoplasia pulmonar."
+     ]
+    },
+    {
+     "titulo": "Lactantes y niños",
+     "puntos": [
+      "Estenosis hipertrófica de píloro, invaginación, apendicitis.",
+      "Divertículo de Meckel: persistencia del conducto onfalomesentérico; regla de los 2; sangrado indoloro (mucosa gástrica).",
+      "Hernia inguinal indirecta: la más frecuente; operar pronto por riesgo de incarceración.",
+      "Criptorquidia: orquidopexia antes de los 18 meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Lactante de 2 años bien nutrido, nos llega con historia de dolor tipo cólico de aparición brusca y heces sanguinolentas; a la palpación abdominal presenta una masa en forma de salchicha en el cuadrante inferior derecho. ¿Cuál de estas condiciones es su diagnóstico de impresión?",
+     "r": "Intususcepción"
+    },
+    {
+     "p": "Enfermedad que con mayor frecuencia se confunde con apendicitis aguda en niños:",
+     "r": "Adenitis mesentérica"
+    },
+    {
+     "p": "La anomalía más común como consecuencia de la no obliteración del conducto onfalomensentérico es:",
+     "r": "Divertículo de Meckel"
+    },
+    {
+     "p": "La hernia más frecuente en los niños es la:",
+     "r": "Inguinal indirecta"
+    },
+    {
+     "p": "¿Cuál de los siguientes es el signo clínico inicial de la atresia esofágica?",
+     "r": "Salivación excesiva"
+    },
+    {
+     "p": "¿Con cuál de los siguientes métodos se establece el diagnóstico definitivo en la enfermedad de Hirschsprung?",
+     "r": "Biopsia rectal"
+    },
+    {
+     "p": "Lactante de 2 años bien nutrido, nos llega con historia de dolor tipo cólico de aparición brusca y heces sanguinolentas; a la palpación abdominal presenta una masa en forma de salchicha en el cuadrante inferior derecho. ¿Cuál de estas condiciones es su diagnóstico de impresión?",
+     "r": "Intususcepción"
+    },
+    {
+     "p": "Masculino de tres semanas de nacido, primogénito de la familia, viene a consulta por vómitos alimentarios de tres de días de evolución. Vomita todo lo que se le ofrece. ¿Cuál es el diagnóstico más probable que pueda explicar el cuadro clínico que presenta este neonato?",
+     "r": "Hipertrofia congénita del píloro"
+    }
+   ]
+  },
+  {
+   "id": "cirgen-09",
+   "nombre": "Neurocirugía",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Dinâmica intracraneal",
+    "Transtorno cerebrovasculares",
+    "Tumores del sistema nervioso central",
+    "Tumores cerebrales primários",
+    "Lesiones cerebrales traumáticas",
+    "Trastornos degenerativos de la Columna vertebral",
+    "Hidrocefalia",
+    "Infeciones Del sistema nervioso central"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 68. Pág. 1883 a 1909",
+    "Schwartz. Capítulo 42. Pág. 1831 a 1872"
+   ],
+   "hechos": [
+    {
+     "texto": "La oclusión brusca de una arteria intracraneal causa un ictus isquémico.",
+     "preguntas": [
+      "2022-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rotura de un aneurisma es la causa más frecuente de hemorragia subaracnoidea espontánea.",
+     "preguntas": [
+      "2022-294"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ependimoma es uno de los tumores intramedulares más frecuentes en adultos.",
+     "preguntas": [
+      "2023-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Traumatismo craneoencefálico",
+     "puntos": [
+      "Escala de Glasgow: ojos (4), verbal (5), motor (6). Grave: 8 o menos (intubar).",
+      "Hematoma epidural: arteria meníngea media, intervalo lúcido, lente biconvexa; cirugía urgente.",
+      "Subdural: venas puente, ancianos y alcohólicos, semiluna.",
+      "Hipertensión intracraneal: tríada de Cushing (hipertensión, bradicardia, respiración irregular)."
+     ]
+    },
+    {
+     "titulo": "Tumores y otros",
+     "puntos": [
+      "Adultos: metástasis (los más frecuentes), glioblastoma, meningioma.",
+      "Niños: tumores de fosa posterior (meduloblastoma, astrocitoma pilocítico).",
+      "Hidrocefalia: derivación ventriculoperitoneal.",
+      "Defectos del tubo neural: ácido fólico preconcepcional."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La oclusión repentina de una arteria intracraneal genera el siguiente tipo de trastorno neurológico:",
+     "r": "ACV isquémico"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de hemorragia subaracnoidea espontánea?",
+     "r": "Ruptura de aneurisma"
+    },
+    {
+     "p": "Uno de los tumores intramedulares más frecuentes en adultos es:",
+     "r": "Ependimoma"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-082": "cirgen-08",
+  "2016-084": "cirgen-05",
+  "2016-091": "cirgen-07",
+  "2016-092": "cirgen-02",
+  "2016-093": "cirgen-08",
+  "2016-094": "cirgen-08",
+  "2016-099": "cirgen-08",
+  "2017-083": "cirgen-04",
+  "2017-085": "cirgen-01",
+  "2017-089": "cirgen-02",
+  "2017-090": "cirgen-01",
+  "2017-094": "cirgen-01",
+  "2018-087": "cirgen-08",
+  "2018-089": "cirgen-04",
+  "2018-092": "cirgen-02",
+  "2018-095": "cirgen-02",
+  "2018-096": "cirgen-08",
+  "2018-097": "cirgen-05",
+  "2021-185": "cirgen-04",
+  "2021-281": "cirgen-01",
+  "2021-289": "cirgen-07",
+  "2021-295": "cirgen-08",
+  "2022-089": "cirgen-04",
+  "2022-090": "cirgen-05",
+  "2022-092": "cirgen-04",
+  "2022-193": "cirgen-09",
+  "2022-194": "cirgen-04",
+  "2022-283": "cirgen-02",
+  "2022-287": "cirgen-08",
+  "2022-294": "cirgen-09",
+  "2022-298": "cirgen-04",
+  "2022-381": "cirgen-05",
+  "2023-082": "cirgen-02",
+  "2023-083": "cirgen-01",
+  "2023-085": "cirgen-06",
+  "2023-091": "cirgen-05",
+  "2023-093": "cirgen-09",
+  "2023-098": "cirgen-05",
+  "2023-099": "cirgen-01",
+  "2023-100": "cirgen-06",
+  "2024-089": "cirgen-04",
+  "2025-082": "cirgen-02",
+  "2025-086": "cirgen-03",
+  "2025-088": "cirgen-05",
+  "2025-091": "cirgen-04",
+  "2025-093": "cirgen-05",
+  "2025-097": "cirgen-07",
+  "2025-098": "cirgen-07",
+  "2026-082": "cirgen-02",
+  "2026-084": "cirgen-04",
+  "2026-087": "cirgen-01",
+  "2026-095": "cirgen-03"
+ }
+}

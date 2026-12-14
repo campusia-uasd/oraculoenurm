@@ -1,0 +1,3914 @@
+{
+ "asig": "obste",
+ "temas": [
+  {
+   "id": "obste-01",
+   "nombre": "Aspectos generales de la obstetricia",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 12 veces.",
+   "guia": [
+    "Estadísticas vitales",
+    "Indicadores de la atención obstétrica",
+    "Temas de actualidad en obstetricia"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La arteria ovárica derecha nace de la aorta abdominal.",
+     "preguntas": [
+      "2024-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cordón umbilical mide de media 50-60 cm.",
+     "preguntas": [
+      "2016-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En su pico, la hCG se produce casi toda en el sincitiotrofoblasto.",
+     "preguntas": [
+      "2016-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuerpo lúteo produce la progesterona de las primeras 8 semanas.",
+     "preguntas": [
+      "2018-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la fecundación a la 8.ª semana es el periodo embrionario.",
+     "preguntas": [
+      "2018-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tasa de fecundidad son los nacidos vivos por 1000 mujeres de 15 a 49 años.",
+     "preguntas": [
+      "2018-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A término, las suprarrenales fetales producen 100-200 mg/día de esteroides.",
+     "preguntas": [
+      "2018-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La implantación es el anidamiento del blastocisto en el endometrio.",
+     "preguntas": [
+      "2018-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hCG alcanza su pico hacia los 60-70 días.",
+     "preguntas": [
+      "2021-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la cresta pectínea separa la pelvis falsa de la verdadera.",
+     "preguntas": [
+      "2021-159"
+     ],
+     "nota": "El límite es la línea innominada (estrecho superior), de la que forma parte la cresta pectínea."
+    },
+    {
+     "texto": "El cuerpo amarillo produce la progesterona en las primeras semanas.",
+     "preguntas": [
+      "2022-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Multípara es la mujer que ha completado dos o más embarazos de 20 semanas o más (ACOG).",
+     "preguntas": [
+      "2022-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definiciones que el ENURM pregunta",
+     "puntos": [
+      "Nulípara: no ha tenido ningún parto de 20 semanas o más. Primípara: un parto. Multípara: dos o más partos de 20 semanas o más.",
+      "Grávida cuenta los embarazos, sea cual sea su final. Para es el número de partos de 20 semanas o más, no de fetos.",
+      "Nacido vivo: respira, late el corazón, pulsa el cordón o se mueve, aunque sea un instante.",
+      "Parto pretérmino: antes de las 37 semanas. A término: de 37 a 41 6/7. Postérmino: 42 semanas o más."
+     ]
+    },
+    {
+     "titulo": "Indicadores de la atención obstétrica",
+     "puntos": [
+      "Razón de mortalidad materna: muertes maternas por 100 000 nacidos vivos.",
+      "Muerte materna: durante el embarazo o en los 42 días tras su fin, por causa ligada o agravada por el embarazo, no accidental.",
+      "Directa: por una complicación obstétrica (hemorragia, preeclampsia, sepsis). Indirecta: por una enfermedad previa que el embarazo agrava, como una cardiopatía.",
+      "Muerte materna tardía: entre 42 días y 1 año después del parto.",
+      "Mortalidad perinatal: muertes fetales tardías más neonatales precoces (primera semana)."
+     ]
+    },
+    {
+     "titulo": "Causas de muerte materna",
+     "puntos": [
+      "En el mundo, la hemorragia posparto es la primera causa. Siguen los trastornos hipertensivos y la sepsis.",
+      "En la República Dominicana la mayoría de las muertes maternas son evitables con atención oportuna: hemorragia, preeclampsia-eclampsia y sepsis concentran la mayor parte.",
+      "La cobertura prenatal del país es casi universal, pero la calidad de la atención sigue siendo el problema."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS, la FIGO y la ICM publicaron en 2025 guías unificadas de hemorragia posparto, la primera causa de muerte materna. Proponen actuar antes y medir la sangre perdida en lugar de estimarla a ojo.",
+     "fuente": "OMS, FIGO e ICM 2025 · Guías unificadas de hemorragia posparto",
+     "url": "https://www.who.int/publications/i/item/9789240115637",
+     "anio": 2025
+    },
+    {
+     "texto": "El MSP y la OPS evalúan en la República Dominicana el cumplimiento de los protocolos obstétricos y neonatales en hospitales públicos y privados, con listas de chequeo.",
+     "fuente": "MSP y OPS/OMS 2019 · Guía de evaluación de la adherencia a protocolos",
+     "url": "https://repositorio.sns.gob.do/descargas/122/guias/1371/guia-de-evaluacion-de-adherencia-a-protocolos-2.pdf",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La longitud promedio del cordón umbilical es:",
+     "r": "50-60 cm"
+    },
+    {
+     "p": "Cuando las cifras séricas maternas alcanzan su máximo, la hormona gonadotrófica coriónica (HGC) se produce casi por completo en:",
+     "r": "Sincitiotrofoblasto"
+    },
+    {
+     "p": "La importancia del cuerpo lúteo durante el embarazo es:",
+     "r": "Producir progesterona en las primeras 8 semanas del embarazo"
+    },
+    {
+     "p": "El periodo comprendido después de la fertilización hasta las 8 semanas de gestación es:",
+     "r": "Embrionario"
+    },
+    {
+     "p": "El concepto que define la tasa de fecundidad es el:",
+     "r": "Numero de nacidos vivos por 1000 mujeres en edad comprendida entre 15 y 44 años"
+    },
+    {
+     "p": "En una embarazada de término, se estima que la producción diaria de esteroides en las glándulas suprarrenales fetales es de:",
+     "r": "100-200 mg"
+    },
+    {
+     "p": "El proceso mediante el cual el embrión en su estadío de blastocito se anida en el endometrio materno es la:",
+     "r": "Implantación"
+    },
+    {
+     "p": "En el proceso natural de la reproducción humana, y a partir de la implantación en el útero, señale los días en que se produce el pico máximo de la concentración sérica de la hormona coriónica gonadotrópica (hcg)",
+     "r": "60-70"
+    },
+    {
+     "p": "Límite anatómico que divide la pelvis falsa de la pelvis verdadera:",
+     "r": "Cresta pectínea"
+    },
+    {
+     "p": "Principal sitio de producción de progesterona durante las seis primeras semanas de gestación.",
+     "r": "Cuerpo amarillo"
+    },
+    {
+     "p": "Concepto correcto de multiparidad según el Colegio Americano de Obstetricia y Ginecología.",
+     "r": "Mujer que ha completado dos o más embarazos hasta las 20 semanas o más"
+    },
+    {
+     "p": "¿En cuál de las siguientes arterias nace la arteria ovárica derecha?",
+     "r": "Aorta abdominal"
+    }
+   ]
+  },
+  {
+   "id": "obste-02",
+   "nombre": "Asesoramiento preconcepcional",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Sesión de asesoramiento",
+    "Historia clínica",
+    "Enfermedades Genéticas",
+    "Antecedentes Reproductivos",
+    "Edad de los Padres",
+    "Antecedentes Personales no Patológicos",
+    "Pruebas de Detección"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La vacuna de la gripe (inactivada) no está contraindicada en el embarazo.",
+     "preguntas": [
+      "2025-060"
+     ],
+     "nota": "El enunciado habla de «virus vivos atenuados», pero la vacuna antigripal que se pone en el embarazo es inactivada."
+    },
+    {
+     "texto": "La vacuna antigripal en el embarazo protege a un tercio (33 %) de los lactantes durante 6 meses, según el examen.",
+     "preguntas": [
+      "2021-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El requerimiento diario de ácido fólico en la gestante es de 400 µg.",
+     "preguntas": [
+      "2021-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Para qué sirve la consulta preconcepcional",
+     "puntos": [
+      "Detecta y corrige riesgos antes de que empiece la organogénesis, que ocurre antes de que muchas mujeres sepan que están embarazadas.",
+      "Se revisan enfermedades crónicas, fármacos teratógenos, vacunas, hábitos y antecedentes obstétricos y familiares."
+     ]
+    },
+    {
+     "titulo": "Ácido fólico",
+     "puntos": [
+      "Dosis general: 400 µg (0,4 mg) al día desde al menos un mes antes de la concepción y durante el primer trimestre.",
+      "Dosis alta (4 mg/día) si hubo un hijo previo con defecto del tubo neural, o con antiepilépticos como el valproato.",
+      "Reduce los defectos del tubo neural: anencefalia y espina bífida."
+     ]
+    },
+    {
+     "titulo": "Enfermedades que hay que optimizar antes",
+     "puntos": [
+      "Diabetes: buscar una HbA1c lo más cercana a lo normal (meta habitual menor de 6,5 %) para reducir malformaciones y abortos.",
+      "Hipertensión: cambiar IECA y ARA II por fármacos seguros (labetalol, nifedipino, metildopa).",
+      "Epilepsia: evitar el valproato si es posible; usar la menor dosis eficaz de un solo fármaco.",
+      "Fenilcetonuria: dieta baja en fenilalanina antes de concebir."
+     ]
+    },
+    {
+     "titulo": "Edad y antecedentes",
+     "puntos": [
+      "La edad materna de 35 años o más aumenta el riesgo de aneuploidías, aborto, diabetes gestacional y preeclampsia.",
+      "La edad paterna avanzada se asocia a mutaciones nuevas de genes dominantes, como la acondroplasia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ADA 2026 insiste en preguntar por los planes de embarazo en cada consulta de las mujeres con diabetes, para planificar la gestación con buen control glucémico.",
+     "fuente": "ADA 2026 · Standards of Care, sección 15 (Diabetes y embarazo)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Proporción de lactantes protegidos de la influenza durante seis meses por lo menos cuando las madres reciben prenatal la vacuna contra la influenza:",
+     "r": "33%"
+    },
+    {
+     "p": "Requerimiento diario de ácido fólico en la paciente embarazada:",
+     "r": "400 μg"
+    },
+    {
+     "p": "De los siguientes agentes inmunológicos (vacunas de virus vivos atenuados), identifique el que no está contraindicado en la paciente embarazada.",
+     "r": "Influenza"
+    }
+   ]
+  },
+  {
+   "id": "obste-03",
+   "nombre": "Atención prenatal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 18 veces.",
+   "guia": [
+    "Diagnóstico de embarazo",
+    "Valoración prenatal inicial",
+    "Consultas prenatales subsiguientes",
+    "Nutrición",
+    "Preocupaciones frecuentes"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Regla de Naegele: primer día de la última regla + 7 días − 3 meses.",
+     "preguntas": [
+      "2024-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cultivo vaginal y rectal para estreptococo del grupo B se hace entre las semanas 35 y 37.",
+     "preguntas": [
+      "2025-048"
+     ],
+     "nota": "Las guías ACOG desde 2020 recomiendan hacerlo entre las semanas 36 0/7 y 37 6/7."
+    },
+    {
+     "texto": "Un embarazo de 41 0/7 a 41 6/7 semanas es «de término tardío».",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fecha de la última regla se usa porque la mayoría de las mujeres la recuerdan.",
+     "preguntas": [
+      "2016-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto medio del embarazo contado desde la última regla son las 20 semanas.",
+     "preguntas": [
+      "2016-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La percepción de movimientos fetales (por el examinador) es un signo de certeza de embarazo.",
+     "preguntas": [
+      "2017-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La madre percibe los movimientos fetales hacia la 16.ª semana.",
+     "preguntas": [
+      "2018-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con última regla el 5-7-2017, la fecha probable de parto es el 12-4-2018 (Naegele).",
+     "preguntas": [
+      "2018-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hepatoesplenomegalia es una manifestación precoz de la sífilis congénita.",
+     "preguntas": [
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El soplo sistólico funcional es un cambio fisiológico del embarazo.",
+     "preguntas": [
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fecha probable de parto se calcula con la regla de Naegele.",
+     "preguntas": [
+      "2021-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la giardiasis en la gestante se trata con paromomicina.",
+     "preguntas": [
+      "2022-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Úlcera indolora con adenopatía no purulenta que pasa inadvertida = sífilis primaria.",
+     "preguntas": [
+      "2022-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PCR detecta específicamente Treponema pallidum en el líquido amniótico.",
+     "preguntas": [
+      "2022-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis en el embarazo se trata con penicilina G benzatina.",
+     "preguntas": [
+      "2022-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con última regla el 5 de marzo de 2023, la regla de Naegele da parto el 12 de diciembre de 2023.",
+     "preguntas": [
+      "2023-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecografía transvaginal es lo más preciso para la edad gestacional en el primer trimestre.",
+     "preguntas": [
+      "2026-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La progesterona mantiene el embarazo en el primer trimestre.",
+     "preguntas": [
+      "2026-053"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico y datación del embarazo",
+     "puntos": [
+      "La hCG la produce el sincitiotrofoblasto, se duplica cada 48 horas al principio y llega a su máximo hacia las 10 semanas.",
+      "La progesterona del cuerpo lúteo mantiene el embarazo hasta que la placenta toma el relevo (unas 7-9 semanas).",
+      "La ecografía del primer trimestre (longitud cráneo-caudal) es el método más preciso para fechar la gestación.",
+      "Regla de Naegele: fecha de la última regla + 7 días − 3 meses + 1 año."
+     ]
+    },
+    {
+     "titulo": "Primera consulta",
+     "puntos": [
+      "Historia clínica, exploración, presión arterial, peso e índice de masa corporal.",
+      "Analítica: hemograma, grupo y Rh con anticuerpos irregulares, glucemia, orina y urocultivo, VIH, sífilis, hepatitis B.",
+      "Detección de bacteriuria asintomática con urocultivo y de anemia."
+     ]
+    },
+    {
+     "titulo": "Consultas siguientes y suplementos",
+     "puntos": [
+      "En cada visita: presión arterial, peso, altura uterina, latido fetal, movimientos y edemas.",
+      "Hierro y ácido fólico diarios durante el embarazo.",
+      "Vacunas en el embarazo: gripe inactivada en cualquier trimestre y dTpa en el tercero. Las vacunas de virus vivos (rubéola, varicela) están contraindicadas.",
+      "Ganancia de peso según el IMC previo: más si la mujer empieza delgada, menos si tiene obesidad."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda un mínimo de ocho contactos prenatales en lugar de cuatro, porque así se reduce la mortalidad perinatal. También recomienda una ecografía antes de las 24 semanas.",
+     "fuente": "OMS 2016 · Atención prenatal para una experiencia positiva del embarazo",
+     "url": "https://www.who.int/publications/i/item/9789241549912",
+     "anio": 2016
+    },
+    {
+     "texto": "El ACOG pide desde 2024 cribar la sífilis tres veces: en la primera visita, en el tercer trimestre y en el parto, por el aumento de la sífilis congénita.",
+     "fuente": "ACOG 2024 · Practice Advisory sobre cribado de sífilis en el embarazo",
+     "url": "https://www.healthday.com/health-news/pregnancy/screen-pregnant-women-for-syphilis-ob-gyn-group-advises",
+     "anio": 2024
+    },
+    {
+     "texto": "La vacuna contra el VRS (RSVpreF) se pone en una dosis entre las semanas 32 y 36 para proteger al lactante en sus primeros meses.",
+     "fuente": "CDC/ACIP 2023 · Vacuna materna frente al VRS",
+     "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7241e1.htm",
+     "anio": 2023
+    },
+    {
+     "texto": "El protocolo dominicano del embarazo de bajo riesgo fija el contenido de cada consulta prenatal en la red pública.",
+     "fuente": "MSP República Dominicana · Protocolo de atención en embarazo de bajo riesgo",
+     "url": "https://repositorio.sns.gob.do/descargas/123/protocolos/1375/protocolo-de-atencion-en-embarazo-de-bajo-riesgo-2.pdf"
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La justificación de utilizar la fecha de última menstruación para calcular la edad gestacional es debido a que:",
+     "r": "Las mujeres en su gran mayoría"
+    },
+    {
+     "p": "El punto medio de la edad del embarazo calculado a partir de la fecha de última menstruación, corresponde a:",
+     "r": "20 semanas"
+    },
+    {
+     "p": "Es un signo de certeza de embarazo:",
+     "r": "Percepción de movimientos fetales"
+    },
+    {
+     "p": "¿A partir de las cuántas semanas se inicia la percepción materna de los movimientos fetales?",
+     "r": "16ta semana"
+    },
+    {
+     "p": "Según la Regla de Naegele para el cálculo de la fecha probable de parto, una embarazada con ciclos menstruales regulares, sin uso de anticonceptivos y que tuvo su última fecha menstrual el 5 de julio del año 2017. ¿Cuál es la fecha probable de parto?",
+     "r": "12/4/2018"
+    },
+    {
+     "p": "De las siguientes manifestaciones sifilíticas del niño, identifique la que corresponde a una lesión precoz:",
+     "r": "Hepato esplenomegalia"
+    },
+    {
+     "p": "De las siguientes manifestaciones clínicas, identifique la que corresponde a cambios fisiológicos normales en el embarazo (adaptación fisiológica)",
+     "r": "Soplo sistólico funcional"
+    },
+    {
+     "p": "¿Cuál es la fecha probable de parto?",
+     "r": "12/4/2021"
+    },
+    {
+     "p": "En una paciente embarazada que se le realiza un coprológico por un cuadro sugestivo de una enfermedad diarreica aguda, se diagnostica una infección por Giardia lamblia. Cuál de los siguientes fármacos seria la terapia ideal para tratar esta paciente:",
+     "r": "Paromomicina"
+    },
+    {
+     "p": "Paciente embarazada, 23 años, cursando el segundo trimestre, presenta en el área genital, específicamente en uno de los labios mayores, una lesión eritematosa, de borde elevado, de base firme, lisa e indolora, además de una linfadenopatía no purulenta; ambas manifestaciones clínicas no fueron identificadas por el equipo de salud. ¿Cuál es el diagnóstico de mayor probabilidad?",
+     "r": "Sífilis primaria"
+    },
+    {
+     "p": "¿Cuál de las pruebas es específica para dicha detección?",
+     "r": "PCR Para el tratamiento de la paciente se consideró un esquema de antibiótico correspondiente a una categoría de sífilis inicial,"
+    },
+    {
+     "p": "¿Cuál es el antibiótico a aplicar?",
+     "r": "Penicilina G. benzatínica"
+    },
+    {
+     "p": "Según la regla de Naegele el cálculo de la fecha probable de parto de una embarazada con ciclos menstruales regulares y sin uso de anticonceptivos quien tiene fecha de última menstruación el 5 de marzo del 2023. ¿De las siguientes, cuál es la fecha probable de parto?",
+     "r": "12/12/2023"
+    },
+    {
+     "p": "Criterio correcto para la aplicación de la Regla de Naegele en la estimación de la fecha probable de parto en las gestantes:",
+     "r": "Sumarle 7 días al primer día de la fecha de la última menstruación y restarle tres meses al mes en que se produjo la menstruación"
+    },
+    {
+     "p": "Entre cuáles semanas de gestación se recomienda realizar el cultivo vaginal y rectal para identificar el Estreptococo del Grupo B?",
+     "r": "Entre las semanas 35 a"
+    },
+    {
+     "p": "Paciente de 25 años, primigesta, asiste a la consulta prenatal cumpliendo con la cita programada. Al estimar la edad gestacional considerando el primer día del último ciclo menstrual, siendo su patrón menstrual regular, vida sexual activa y no llevar ningún método de planificación familiar, se considera una edad gestacional comprendida entre 41 semana a 41 semana y seis días. Clasifíquelo:",
+     "r": "De término tardío"
+    },
+    {
+     "p": "El método más preciso para determinar la edad gestacional en el primer trimestre es:",
+     "r": "Ultrasonido transvaginal"
+    },
+    {
+     "p": "¿Qué hormona es la principal responsable del mantenimiento del embarazo durante el primer trimestre?",
+     "r": "Progesterona"
+    }
+   ]
+  },
+  {
+   "id": "obste-04",
+   "nombre": "Líquido amniótico",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Volumen normal del líquido amniótico",
+    "Fisiología",
+    "Valoración ecográfica",
+    "Polihidramnios",
+    "Oligoamnios"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La displasia renal multiquística se asocia a oligohidramnios.",
+     "preguntas": [
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un índice de líquido amniótico menor de 5 cm es oligohidramnios.",
+     "preguntas": [
+      "2021-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Origen y volumen",
+     "puntos": [
+      "En la segunda mitad del embarazo el líquido amniótico procede sobre todo de la orina fetal; se elimina sobre todo por la deglución fetal.",
+      "El volumen aumenta hasta unas 34-36 semanas (cerca de 1 litro) y luego desciende."
+     ]
+    },
+    {
+     "titulo": "Medición ecográfica",
+     "puntos": [
+      "Bolsa vertical máxima: normal de 2 a 8 cm. Menor de 2 cm es oligoamnios; mayor de 8 cm, polihidramnios.",
+      "Índice de líquido amniótico (ILA): suma de las bolsas de los cuatro cuadrantes. Normal de 5 a 24 cm."
+     ]
+    },
+    {
+     "titulo": "Oligoamnios y polihidramnios",
+     "puntos": [
+      "Oligoamnios: rotura de membranas, insuficiencia placentaria (restricción del crecimiento), agenesia renal (secuencia de Potter), uropatía obstructiva, embarazo postérmino, IECA y AINE.",
+      "El oligoamnios precoz y grave causa hipoplasia pulmonar.",
+      "Polihidramnios: a menudo idiopático. Causas: diabetes materna, atresia esofágica o duodenal (el feto no traga), defectos del tubo neural, gemelar monocorial con transfusión feto-fetal.",
+      "Complicaciones del polihidramnios: parto pretérmino, malposición, prolapso de cordón y atonía posparto."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La SMFM desaconseja diagnosticar oligoamnios con el ILA: con la bolsa vertical máxima (menor de 2 cm) se hacen menos inducciones sin peores resultados perinatales.",
+     "fuente": "SMFM · Choosing Wisely (recogido por la AAFP)",
+     "url": "https://www.aafp.org/pubs/afp/collections/choosing-wisely/414.html"
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Identifique la anomalía congénita asociada a oligohidramnios",
+     "r": "D i s p la s i a r enal multiquística"
+    },
+    {
+     "p": "De los siguientes criterios referentes al volumen del líquido amniótico. ¿Cuál constituye diagnóstico para el oligohidramnios?",
+     "r": "Índice de líquido amniótico menor de 5 cm"
+    }
+   ]
+  },
+  {
+   "id": "obste-05",
+   "nombre": "Teratología, teratógenos y agentes fetotóxicos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Teratología",
+    "Criterios para establecer la teratogenicidad",
+    "Asesoría para la exposición a teratógeno",
+    "Teratógenos conocidos y sospechosos."
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuándo actúa un teratógeno",
+     "puntos": [
+      "Primeras 2 semanas tras la concepción: «todo o nada». Muere el embrión o se recupera sin defectos.",
+      "Semanas 3 a 8 (organogénesis): periodo de máxima sensibilidad a malformaciones estructurales.",
+      "Periodo fetal: afecta sobre todo al crecimiento y a la función (sistema nervioso, riñón)."
+     ]
+    },
+    {
+     "titulo": "Teratógenos clásicos",
+     "puntos": [
+      "Talidomida: focomelia. Isotretinoína: anomalías craneofaciales, cardiacas y del sistema nervioso.",
+      "Warfarina: embriopatía con hipoplasia nasal y punteado epifisario.",
+      "Valproato: defectos del tubo neural. Fenitoína: síndrome de hidantoína fetal.",
+      "IECA y ARA II en el 2.º y 3.er trimestre: insuficiencia renal fetal y oligoamnios.",
+      "Tetraciclinas: tinción dental. Aminoglucósidos: sordera. Litio: anomalía de Ebstein.",
+      "Alcohol: síndrome alcohólico fetal, la causa prevenible más frecuente de discapacidad intelectual.",
+      "Infecciones TORCH: toxoplasma, rubéola, citomegalovirus, herpes, sífilis, y también Zika."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA retiró las letras A, B, C, D y X de los prospectos y las sustituyó por un resumen del riesgo con datos humanos y animales. Las letras se leían como una nota y llevaban a decisiones mal fundadas.",
+     "fuente": "FDA · Norma de etiquetado de embarazo y lactancia (PLLR)",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/biologics-rules/pregnancy-and-lactation-labeling-final-rule",
+     "anio": 2015
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "obste-06",
+   "nombre": "Trastornos fetales",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Anemia fetal",
+    "Trombocitopenia fetal",
+    "Hidropesía fetal"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La nutrición materna deficiente es un factor de riesgo de alteración del crecimiento fetal.",
+     "preguntas": [
+      "2022-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la restricción simétrica del crecimiento, la relación perímetro cefálico/abdominal es proporcionada.",
+     "preguntas": [
+      "2022-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase de hipertrofia celular el feto acumula grasa y glucógeno.",
+     "preguntas": [
+      "2022-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El muestreo de sangre fetal no forma parte del tratamiento inmediato del caso.",
+     "preguntas": [
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incompatibilidad ABO es la causa más frecuente de enfermedad hemolítica del recién nacido.",
+     "preguntas": [
+      "2026-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aloinmunización y anemia fetal",
+     "puntos": [
+      "La madre Rh negativo puede formar anti-D si pasa sangre fetal Rh positivo. En un embarazo siguiente los anticuerpos IgG cruzan la placenta y hemolizan los hematíes fetales.",
+      "La incompatibilidad ABO es la causa más frecuente de enfermedad hemolítica del recién nacido, pero suele ser leve y no afecta al feto.",
+      "Profilaxis anti-D: a las 28 semanas y en las 72 horas siguientes al parto de un hijo Rh positivo, y tras sangrados, procedimientos o traumatismos.",
+      "La anemia fetal se vigila con el pico de velocidad sistólica de la arteria cerebral media en Doppler; la grave se trata con transfusión intrauterina."
+     ]
+    },
+    {
+     "titulo": "Hidropesía fetal",
+     "puntos": [
+      "Acúmulo de líquido en dos o más compartimentos: ascitis, derrame pleural, derrame pericárdico o edema cutáneo.",
+      "Inmune: por aloinmunización. No inmune (la mayoría hoy): cardiopatías, arritmias, aneuploidías, parvovirus B19, transfusión feto-fetal."
+     ]
+    },
+    {
+     "titulo": "Restricción del crecimiento fetal",
+     "puntos": [
+      "Simétrica (precoz): todo el feto pequeño; sugiere causa fetal, como aneuploidía o infección.",
+      "Asimétrica (tardía): abdomen pequeño con cabeza preservada; sugiere insuficiencia placentaria.",
+      "Se vigila con Doppler de la arteria umbilical. El flujo diastólico ausente o invertido indica gravedad."
+     ]
+    },
+    {
+     "titulo": "Trombocitopenia fetal",
+     "puntos": [
+      "La aloinmune se produce por anticuerpos maternos contra plaquetas fetales (HPA-1a). Puede causar hemorragia intracraneal en el primer embarazo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG ya no exige pruebas de Rh ni anti-D en la pérdida gestacional o el aborto antes de las 12 semanas: el riesgo de aloinmunización es muy bajo. Desde las 12 semanas se mantiene la profilaxis.",
+     "fuente": "ACOG 2024 · Clinical Practice Update sobre inmunoglobulina anti-D antes de las 12 semanas",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39255498/",
+     "anio": 2024
+    },
+    {
+     "texto": "La SMFM define la restricción del crecimiento fetal como peso fetal estimado o circunferencia abdominal por debajo del percentil 10 en la ecografía.",
+     "fuente": "SMFM Consult Series #52 (2020, reafirmada en 2024)",
+     "url": "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "De los siguientes factores de riesgo para el crecimiento fetal alterado, identifique el factor que corresponde a la mujer.",
+     "r": "Nutrición materna deficiente"
+    },
+    {
+     "p": "Criterio antropométrico para definir al recién nacido con restricción simétrica del crecimiento.",
+     "r": "Respecto al índice entre el perímetro cefálico y abdominal son proporcionalmente pequeños"
+    },
+    {
+     "p": "Identifique la fase del crecimiento fetal en la cual el feto tiende a acumular grasa y glucógeno.",
+     "r": "Hipertrofia celular"
+    },
+    {
+     "p": "Femenina de 22 años, primigesta, cursa con Embarazo de 10 semanas, sangrado tipo manchado. Dentro de las analíticas realizadas presenta Hb: 12.1gr/dl, Tipificación O RH negativo, HIV, HVC, HBSAG, VDRL: negativos. Solo una de las siguientes medidas no forma parte de su tratamiento inmediato:",
+     "r": "Muestreo de sangre fetal"
+    },
+    {
+     "p": "¿Qué es correcto con relación a la incompactibidad del grupo sanguíneo ABO?",
+     "r": "Es la causa más frecuente de enfermedad hemolítica del recién nacido."
+    }
+   ]
+  },
+  {
+   "id": "obste-07",
+   "nombre": "Valoración prenatal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Movimientos fetales",
+    "Respiración fetal",
+    "Perfil biofísico",
+    "Volumen de líquido amniótico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Una progesterona de 20 ng/ml o más indica, según el examen, un embarazo viable.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ecografía, el latido cardiaco fetal se ve a partir de las 6 semanas tras la última regla.",
+     "preguntas": [
+      "2016-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el segundo trimestre, el diámetro biparietal refleja mejor la edad gestacional.",
+     "preguntas": [
+      "2021-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un perfil biofísico de 10 indica un feto normal (sin asfixia).",
+     "preguntas": [
+      "2021-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera maniobra de Leopold identifica el polo fetal en el fondo uterino.",
+     "preguntas": [
+      "2021-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cuarta maniobra de Leopold presiona hacia la entrada pélvica para valorar el encajamiento.",
+     "preguntas": [
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera maniobra de Leopold identifica el polo fetal del fondo uterino.",
+     "preguntas": [
+      "2022-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tercera maniobra de Leopold identifica la presentación sobre la pelvis.",
+     "preguntas": [
+      "2023-060"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Maniobras de Leopold",
+     "puntos": [
+      "Primera: palpa el fondo uterino para saber qué polo fetal lo ocupa.",
+      "Segunda: palpa los lados para localizar el dorso y saber la posición.",
+      "Tercera: palpa sobre el pubis para identificar la presentación.",
+      "Cuarta: mirando a los pies de la madre, presiona hacia la pelvis para valorar el encajamiento."
+     ]
+    },
+    {
+     "titulo": "Pruebas de bienestar fetal",
+     "puntos": [
+      "Registro sin estrés: es reactivo si hay al menos 2 aceleraciones de 15 latidos durante 15 segundos en 20 minutos (desde las 32 semanas).",
+      "Perfil biofísico: cinco parámetros (registro, movimientos respiratorios, movimientos corporales, tono y líquido amniótico), 2 puntos cada uno. 8-10 es normal.",
+      "El primer parámetro que se pierde con la hipoxia es la reactividad del registro; el último, el tono fetal.",
+      "Movimientos fetales: su disminución percibida por la madre obliga a evaluar al feto.",
+      "Doppler de arteria umbilical: herramienta principal en la restricción del crecimiento."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG indica vigilancia fetal anteparto en condiciones con un riesgo de muerte fetal mayor de 0,8 por 1000 y al menos el doble que sin la condición, y propone cuándo empezar y con qué frecuencia según cada indicación.",
+     "fuente": "ACOG Committee Opinion 828 (2021) · Indicaciones de vigilancia fetal ambulatoria",
+     "url": "https://opqic.org/?p=13977",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "En el reconocimiento sonográfico del embarazo, el latido cardíaco debe observarse luego de las:",
+     "r": "Seis semanas post regla"
+    },
+    {
+     "p": "Con relación a la biometría fetal, identifique el diámetro que refleja con mayor precisión la edad gestacional en el segundo trimestre del embarazo.",
+     "r": "Diámetro biparietal"
+    },
+    {
+     "p": "Paciente de 24 años, embarazada cuya edad gestacional, según la fecha de su última menstruación, induce a pensar en un embarazo cronológicamente prolongado, razón por la cual se le indica estudio de perfil biofísico para valoración fetal, el cual reporta una puntuación de 10 puntos. ¿Cuál es la interpretación correcta?",
+     "r": "Feto normal sin asfixia"
+    },
+    {
+     "p": "Maniobra de Leopold cuyo objetivo es identificar, a través de la palpación abdominal, el polo fetal que ocupa el fondo uterino en la paciente embarazada.",
+     "r": "Primera maniobra"
+    },
+    {
+     "p": "Paciente embarazada, cursando el tercer trimestre, es evaluada en la consulta externa. El médico examinador, luego de realizar historial clínico, toma de tensión arterial, procede a colocarse de frente a los pies de la paciente y, con la punta de sus tres primeros dedos de cada mano, ejerce presión profunda en dirección al eje de la entrada pélvica. ¿Cuál es la maniobra de Leopold que está ejecutando?",
+     "r": "Cuarta maniobra"
+    },
+    {
+     "p": "Las maniobras de Leopold se emplean para palpar el feto con el objeto de identificar su posición, variedad de presentación y actitud: ¿Cuál de éstas es la correcta?",
+     "r": "La primera maniobra: para identificar el polo fetal que ocupa el fondo uterino."
+    },
+    {
+     "p": "Maniobra de Leopold cuyo objetivo es identificar a través de la palpación en el abdomen inferior la presentación del producto en la pelvis femenina.",
+     "r": "Tercera maniobra"
+    },
+    {
+     "p": "¿Qué concentración de progesterona en un embarazo indica que el producto está saludable?",
+     "r": "20 nanogramos"
+    }
+   ]
+  },
+  {
+   "id": "obste-08",
+   "nombre": "Complicaciones al principio del embarazo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Nomenclatura",
+    "Aborto espontáneo del primer trimestre",
+    "Aborto recurrente",
+    "Aborto del segundo trimestre",
+    "Técnicas para el aborto",
+    "Consecuencias del aborto electivo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El aborto habitual son 3 o más pérdidas consecutivas de 20 semanas o menos.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado escaso con cérvix cerrado y ecografía normal = amenaza de aborto.",
+     "preguntas": [
+      "2024-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado con expulsión de membranas y orificio abierto con restos = aborto incompleto.",
+     "preguntas": [
+      "2024-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dilatación cervical indolora en el 2.º trimestre con expulsión del producto es la insuficiencia cervical.",
+     "preguntas": [
+      "2024-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dilatación cervical indolora en el 2.º trimestre con expulsión del producto es la incompetencia ístmico-cervical.",
+     "preguntas": [
+      "2025-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado con dolor suprapúbico y orificio cervical cerrado = amenaza de aborto.",
+     "preguntas": [
+      "2022-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amenaza de aborto aumenta la probabilidad de parto pretérmino.",
+     "preguntas": [
+      "2022-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado con orificio cervical cerrado al inicio del embarazo = amenaza de aborto.",
+     "preguntas": [
+      "2023-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado leve con cuello cerrado a las 10 semanas = amenaza de aborto.",
+     "preguntas": [
+      "2026-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nomenclatura del aborto",
+     "puntos": [
+      "Amenaza de aborto: sangrado con orificio cervical cerrado y embrión vivo.",
+      "Aborto inevitable: cuello dilatado o rotura de membranas, sin expulsión.",
+      "Incompleto: se expulsa parte del tejido; sangrado y cuello abierto.",
+      "Completo: se expulsó todo; cuello cerrado y útero vacío.",
+      "Diferido o retenido: embrión muerto o saco sin embrión, sin expulsión.",
+      "Séptico: aborto con infección; urgencia que exige antibióticos y evacuar el útero."
+     ]
+    },
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "La mitad de los abortos del primer trimestre se deben a anomalías cromosómicas; la más frecuente es la trisomía autosómica.",
+      "Aborto recurrente: dos o tres pérdidas. Se estudian síndrome antifosfolípido, anomalías uterinas, translocaciones en los padres y enfermedades endocrinas.",
+      "El síndrome antifosfolípido se trata con aspirina y heparina.",
+      "Insuficiencia cervical: dilatación indolora en el segundo trimestre; se trata con cerclaje."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Expectante, médico (misoprostol, mejor con mifepristona previa) o aspiración.",
+      "La aspiración manual endouterina es más segura que el legrado con cureta.",
+      "La amenaza de aborto aumenta el riesgo de parto pretérmino más adelante."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Dar mifepristona 200 mg oral antes del misoprostol 800 µg vaginal aumenta la expulsión completa en la pérdida gestacional temprana frente al misoprostol solo.",
+     "fuente": "Schreiber et al. · NEJM 2018 (ensayo PreFaiR)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29874535/",
+     "anio": 2018
+    },
+    {
+     "texto": "La Society of Family Planning recomienda ofrecer manejo expectante, médico o con aspiración, y no hacer prueba de Rh ni anti-D antes de las 12 semanas en el manejo médico.",
+     "fuente": "Society of Family Planning 2025 · Manejo médico de la pérdida gestacional temprana",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39710335/",
+     "anio": 2025
+    },
+    {
+     "texto": "El MSP dominicano tiene un protocolo propio de manejo del aborto espontáneo.",
+     "fuente": "MSP República Dominicana · Protocolos de atención para obstetricia y ginecología, vol. I",
+     "url": "https://sns.gob.do/descargas/1097/2017/45426/protocolos-de-atencion-para-obstetricia-y-ginecologia.pdf",
+     "anio": 2016
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente cursando 10 semanas de embarazo, refiere sangrado transvaginal de varios días, posteriormente al sangrado, se queja de dolor en abdomen bajo. A la evaluación semiológica llama la atención, al momento de realizar presión suprapúbica, dolor sordo suprapúbico en la línea media. Al tacto vaginal, el orificio cervical está cerrado. ¿Cuál es el diagnóstico correcto?",
+     "r": "Amenaza de aborto"
+    },
+    {
+     "p": "Probabilidad de que uno de los siguientes resultados fetales adversos tiende aumentar en la amenaza de aborto, favor identificarlo .",
+     "r": "Feto de pretérmino"
+    },
+    {
+     "p": "Ante una paciente con presencia de secreción vaginal hemática o hemorragia vaginal a través del orificio cervical cerrado durante las primeras semanas del embarazo, ¿Cuál sería el diagnóstico clínico de este cuadro?",
+     "r": "Amenaza de aborto"
+    },
+    {
+     "p": "La pérdida espontánea habitual del embarazo en parejas fértiles se llama:",
+     "r": "3 ó más pérdidas consecutivas de embarazo con igual o menor de 20 semanas de gestación"
+    },
+    {
+     "p": "Paciente femenina de 24 años, G2P1, con embarazo de 18 semanas acude con historia de secreción vaginal hemática escasa, dolor sordo suprapúbico tipo cólico; a la evaluación del cérvix: cerrado y sonografía normal. Su diagnóstico es:",
+     "r": "Amenaza de aborto"
+    },
+    {
+     "p": "Paciente que acude con historia de embarazo de 9 semanas que hace dos horas empezó un sangrado y expulsión de membranas, al realizar tacto vaginal, el orificio cervical abierto con expulsión de restos en la cavidad vaginal; su diagnóstico es:",
+     "r": "Aborto incompleto"
+    },
+    {
+     "p": "¿Cuál es la identidad caracterizada por la dilatación cervical indolora en el segundo trimestre de embazo con abombamiento de membranas y expulsión de producto inmaduro?",
+     "r": "Insuficiencia cervical"
+    },
+    {
+     "p": "Entidad caracterizada por dilatación cervical indolora en el segundo trimestre del embarazo con abombamiento de membranas y expulsión de producto inmaduro:",
+     "r": "Incompetencia ístmico cervical"
+    },
+    {
+     "p": "Una mujer de 28 años, primigesta, acude a urgencias a las 10 semanas de gestación con sangrado vaginal leve y dolor pélvico leve. El cérvix está cerrado. ¿Cuál es el diagnóstico más probable?",
+     "r": "Amenaza de aborto"
+    }
+   ]
+  },
+  {
+   "id": "obste-09",
+   "nombre": "Embarazo ectópico",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Embarazo tubárico",
+    "Embarazo intersticial"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El lugar más frecuente del embarazo ectópico es la trompa de Falopio.",
+     "preguntas": [
+      "2024-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embarazo ectópico es más frecuente en la porción ampular de la trompa.",
+     "preguntas": [
+      "2017-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una progesterona por debajo de 5 ng/ml indica un embarazo no viable.",
+     "preguntas": [
+      "2017-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trompa de Falopio es el lugar más frecuente del embarazo ectópico.",
+     "preguntas": [
+      "2022-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa anexial separada del ovario es el criterio ecográfico del ectópico.",
+     "preguntas": [
+      "2026-048"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores de riesgo y localización",
+     "puntos": [
+      "La trompa es el lugar más frecuente (más del 95 %), sobre todo la ampolla.",
+      "Riesgo: ectópico previo, cirugía tubárica, enfermedad pélvica inflamatoria, DIU (si falla), reproducción asistida, tabaco.",
+      "Con dos o más ectópicos previos, el riesgo de repetir pasa del 25 %."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Clínica: amenorrea, dolor abdominal y sangrado. Si se rompe: dolor intenso, irritación peritoneal y shock.",
+      "Ecografía transvaginal: masa anexial separada del ovario y útero vacío.",
+      "Zona de discriminación: con hCG alta (unos 3500 mUI/ml, según el centro) debería verse el saco intrauterino.",
+      "En el embarazo normal la hCG sube al menos un 35-50 % en 48 horas; un ascenso menor o una meseta sugieren ectópico o embarazo no viable."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Inestable o roto: cirugía urgente (salpingectomía).",
+      "Estable, sin rotura, hCG baja y sin latido: metotrexato intramuscular.",
+      "Tras el metotrexato, si la hCG no baja al menos un 15 % entre los días 4 y 7, se repite la dosis o se opera.",
+      "La hCG se sigue hasta niveles de no embarazo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG señala que la pauta de una dosis de metotrexato va mejor con hCG inicial baja, y que la de dos dosis es una alternativa con más éxito cuando la hCG es más alta.",
+     "fuente": "ACOG Practice Bulletin 193 · Embarazo ectópico tubárico (resumen)",
+     "url": "https://guidelinecentral.com/guideline/308463",
+     "anio": 2018
+    },
+    {
+     "texto": "El MSP dominicano tiene un protocolo de atención del embarazo ectópico.",
+     "fuente": "MSP República Dominicana · Protocolos de atención para obstetricia y ginecología, vol. I",
+     "url": "https://sns.gob.do/descargas/1097/2017/45426/protocolos-de-atencion-para-obstetricia-y-ginecologia.pdf",
+     "anio": 2016
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿ Cuál es la localización más frecuente del embarazo ectópico?",
+     "r": "Trompas uterinas (porción ampular)"
+    },
+    {
+     "p": "En los embarazos ectópicos las posibilidades de aborto se acercan al 100% cuando los niveles de progesterona están:",
+     "r": "Por debajo de 5 ng/dl"
+    },
+    {
+     "p": "El lugar de implantación más frecuente es del embarazo ectópico es:",
+     "r": "Trompas de Falopio"
+    },
+    {
+     "p": "El lugar de implantación más frecuente es del embarazo ectópico es:",
+     "r": "Trompas de Falopio"
+    },
+    {
+     "p": "El criterio sonográfico que sirve de base para el diagnóstico del embarazo ectópico es:",
+     "r": "Visualización de una masa anexial separada del ovario"
+    }
+   ]
+  },
+  {
+   "id": "obste-10",
+   "nombre": "Enfermedad trofoblástica gestacional",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Mola hidatiforme",
+    "Neoplasia trofoblástica gestacional",
+    "Embarazos futuros"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Útero mayor que la amenorrea con hCG muy alta sugiere embarazo molar.",
+     "preguntas": [
+      "2024-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado del primer trimestre con náuseas y vómitos intensos sugiere embarazo molar.",
+     "preguntas": [
+      "2024-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Útero mayor que la amenorrea y hCG elevada = embarazo molar.",
+     "preguntas": [
+      "2016-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad trofoblástica se sigue con niveles de hCG.",
+     "preguntas": [
+      "2017-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Útero mayor que la amenorrea, sin signos fetales e imagen «en panal» = mola hidatiforme.",
+     "preguntas": [
+      "2018-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atipia trofoblástica marcada apoya el diagnóstico de mola completa.",
+     "preguntas": [
+      "2021-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa uterina con aspecto en «tormenta de nieve» = mola hidatiforme.",
+     "preguntas": [
+      "2022-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Útero mayor que la amenorrea con hCG alta = embarazo molar.",
+     "preguntas": [
+      "2022-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mola completa muestra vellosidades anormales como masa de vesículas claras.",
+     "preguntas": [
+      "2026-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mola completa y parcial",
+     "puntos": [
+      "Completa: cariotipo 46,XX de origen paterno (óvulo vacío). Sin embrión. Vellosidades hidrópicas difusas, «racimo de uvas» o «tormenta de nieve» en la ecografía.",
+      "Parcial: triploide (69,XXY), con restos de embrión o feto.",
+      "La completa tiene hCG más alta y más riesgo de neoplasia trofoblástica (15-20 % frente a 1-5 %)."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Sangrado en el primer trimestre, útero mayor que la amenorrea, hCG muy alta.",
+      "Por la hCG alta: hiperémesis, quistes tecaluteínicos, hipertiroidismo y preeclampsia antes de las 20 semanas."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y seguimiento",
+     "puntos": [
+      "Evacuación por aspiración.",
+      "Seguimiento con hCG seriada hasta negativizar y anticoncepción eficaz durante el seguimiento.",
+      "Neoplasia trofoblástica gestacional: hCG en meseta o en ascenso tras la evacuación. Se estadifica con el sistema FIGO.",
+      "Riesgo bajo (puntuación menor de 7): un solo fármaco (metotrexato o actinomicina D). Riesgo alto: poliquimioterapia.",
+      "El coriocarcinoma da metástasis precoces, sobre todo pulmonares."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización FIGO 2025 añade el estudio genético molecular al diagnóstico de la mola. Recuerda que el diagnóstico ecográfico más temprano ha reducido las complicaciones de la evacuación.",
+     "fuente": "FIGO Cancer Report 2025 · Enfermedad trofoblástica gestacional (Ngan et al., IJGO)",
+     "url": "https://rcastoragev2.blob.core.windows.net/78a1d99022267583d86badeba02888e7/IJGO-171-78.PMC12411817.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Femenina de 27 años de edad con 8 semanas de amenorrea. La altura uterina está por encima de la cicatriz umbilical; los niveles de hormona gonadotropina coriónica en sangre están elevados. Tensión arterial 130/80 mmHg, FC 88 latidos por minutos. ¿Cuál es el diagnóstico más problable?",
+     "r": "Embarazo molar"
+    },
+    {
+     "p": "El seguimiento de la enfermedad trofoblástica del embarazo se hace con:",
+     "r": "Niveles de Hormona gonadotropina"
+    },
+    {
+     "p": "La degeneración quística edematosa de las vellosidades coriales que se manifiesta con útero aumentado de tamaño en relación a la amenorrea, ausencia de signos fetales y que en la sonografía muestra imagen en panal de abejas. Se refiere a:",
+     "r": "Mola hidatidiforne"
+    },
+    {
+     "p": "¿Cuál de las siguientes características es criterio favorable para el diagnóstico de mola hidatiforme completa?",
+     "r": "Atipia trofoblástica pronunciada"
+    },
+    {
+     "p": "Paciente embarazada, cursando el primer trimestre, presenta manchado transvaginal de varios días no acompañado de dolor. Se le realiza sonografía, la cual reporta masa uterina ecogénica con numerosos espacios quísticos con aspecto de tormenta de nieve. ¿Cuál es el diagnóstico correcto?",
+     "r": "Mola hidatiforme"
+    },
+    {
+     "p": "Femenina de 27 años de edad con 8 semanas de amenorrea. La altura uterina está por encima de la cicatriz umbilical; los niveles de hormona gonadotropina coriónica en sangre están elevados. Tensión arterial 130/80 mmHg, frecuencia cardíaca 88 latidos por minutos. ¿Cuál es el diagnóstico más probable?",
+     "r": "Embarazo molar"
+    },
+    {
+     "p": "Femenina de 24 años con 6 semanas de amenorrea con sangrado transvaginal escaso. La altura uterina está por encima de la cicatriz umbilical; los niveles de hormona gonadotropina coriónica en sangre están elevados. Tensión arterial 130/80 mmHg, frecuencia cardíaca 88 latidos por minutos. ¿Cuál es el diagnóstico más probable?",
+     "r": "Embarazo molar"
+    },
+    {
+     "p": "Paciente de 25 años, embarazada, cursando el primer trimestre, presenta sangrado transvaginal de inicio leve, pero con tendencia a ser más profuso; náusea y vómitos significativos. Es llevada por familiares a la emergencia de un centro de salud, en donde, luego de ser evaluada, se observa un crecimiento uterino más rápido de lo esperado. Se realiza ecografía que reporta una masa uterina en aspecto de “tormenta de nieve”. ¿Cuál es el diagnóstico?",
+     "r": "Embarazo molar"
+    },
+    {
+     "p": "De las siguientes características de la enfermedad trofoblástica gestacional, identifique la que corresponde a una mola hidatiforme completa.",
+     "r": "Vellosidades coriónicas anormales a modo de masa de vesículas claras"
+    }
+   ]
+  },
+  {
+   "id": "obste-11",
+   "nombre": "Fisiología del trabajo de parto",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Fases del parto",
+    "Procesos fisiológicos y bioquímicos que regulan el parto"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases del útero en el embarazo y el parto",
+     "puntos": [
+      "Fase 0 (quiescencia): la progesterona, la relaxina y el óxido nítrico mantienen el útero relajado.",
+      "Fase 1 (activación): aumentan los receptores de oxitocina, las uniones gap y la conexina 43.",
+      "Fase 2 (estimulación): contracciones eficaces por oxitocina y prostaglandinas.",
+      "Fase 3 (involución): el útero se contrae tras el parto."
+     ]
+    },
+    {
+     "titulo": "Bioquímica de la contracción",
+     "puntos": [
+      "La contracción depende del calcio intracelular, que activa la cinasa de cadena ligera de miosina.",
+      "Los tocolíticos actúan sobre este mecanismo: el nifedipino bloquea canales de calcio; el sulfato de magnesio compite con el calcio; los betamiméticos suben el AMPc.",
+      "La maduración cervical se debe a cambios del colágeno y a las prostaglandinas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda desde 2022 tocolíticos (nifedipino) para retrasar el parto entre las 24 y las 34 semanas y dar tiempo a los corticoides, si se cumplen las condiciones de seguridad.",
+     "fuente": "OMS 2022 · Recomendaciones sobre corticoides prenatales y tocólisis (resumen en Lancet Global Health)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "obste-12",
+   "nombre": "Trabajo de parto normal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 19 veces.",
+   "guia": [
+    "Mecanismo del trabajo de parto",
+    "Características del trabajo de parto normal",
+    "Atención del trabajo de parto normal",
+    "Protocolos de atención para el trabajo de parto normal"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La segunda fase del parto va de la dilatación completa a la expulsión del feto.",
+     "preguntas": [
+      "2024-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, esa etapa empieza con la dilatación completa y termina con la salida del feto.",
+     "preguntas": [
+      "2024-047"
+     ],
+     "nota": "El enunciado habla de la «segunda etapa de la 3.ª fase del parto»: la terminología es confusa; la respuesta describe el periodo expulsivo."
+    },
+    {
+     "texto": "El conjugado obstétrico es la menor distancia entre el promontorio y la sínfisis púbica.",
+     "preguntas": [
+      "2024-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dilatación completa, la paciente está en la segunda etapa del parto.",
+     "preguntas": [
+      "2024-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la rotación interna, el siguiente movimiento del parto es la extensión.",
+     "preguntas": [
+      "2025-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las contracciones con dilatación cervical marcan el umbral del trabajo de parto activo.",
+     "preguntas": [
+      "2025-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presentación fetal es la parte del feto que ocupa el estrecho superior de la pelvis.",
+     "preguntas": [
+      "2016-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conjugado obstétrico es la menor distancia entre promontorio y sínfisis.",
+     "preguntas": [
+      "2018-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad uterina normal en el parto es de 5 o menos contracciones en 10 minutos (promedio de 30 minutos).",
+     "preguntas": [
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La situación fetal es la relación entre el eje longitudinal del feto y el de la madre.",
+     "preguntas": [
+      "2021-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El encajamiento es el paso del diámetro biparietal por el estrecho superior.",
+     "preguntas": [
+      "2021-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera fase del parto termina con la dilatación cervical completa.",
+     "preguntas": [
+      "2022-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La situación es la relación entre el eje longitudinal fetal y el materno.",
+     "preguntas": [
+      "2022-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la presentación de vértice, el punto de referencia es la fontanela posterior.",
+     "preguntas": [
+      "2022-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral del parto activo se sitúa en 3-5 cm de dilatación con contracciones, según el examen.",
+     "preguntas": [
+      "2022-051"
+     ],
+     "nota": "ACOG y la OMS sitúan hoy el inicio de la fase activa en torno a 5-6 cm."
+    },
+    {
+     "texto": "La actividad uterina normal son 5 o menos contracciones en 10 minutos, de media en 30 minutos.",
+     "preguntas": [
+      "2022-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La implantación anormal de la placenta contraindica la inducción del parto.",
+     "preguntas": [
+      "2023-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la pérdida en el parto vaginal normal es de 500-600 ml.",
+     "preguntas": [
+      "2026-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La episiotomía se hace cuando la cabeza es visible en la vulva durante una contracción.",
+     "preguntas": [
+      "2026-047"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estática fetal",
+     "puntos": [
+      "Situación: relación entre el eje longitudinal fetal y el materno (longitudinal, transversa u oblicua).",
+      "Presentación: la parte fetal que se apoya en la pelvis (cefálica, podálica).",
+      "Posición: relación del punto guía con la pelvis materna. En la presentación de vértice el punto guía es el occipucio (fontanela posterior).",
+      "Actitud: flexión o deflexión de la cabeza."
+     ]
+    },
+    {
+     "titulo": "Mecanismo del parto en vértice",
+     "puntos": [
+      "Encajamiento, descenso, flexión, rotación interna, extensión, rotación externa (restitución) y expulsión."
+     ]
+    },
+    {
+     "titulo": "Periodos del parto",
+     "puntos": [
+      "Primer periodo: dilatación, hasta los 10 cm. Tiene fase latente y fase activa.",
+      "Segundo periodo: expulsivo, de la dilatación completa al nacimiento.",
+      "Tercer periodo: alumbramiento, del nacimiento a la salida de la placenta.",
+      "Manejo activo del alumbramiento: oxitocina tras el nacimiento, tracción controlada del cordón y masaje uterino. Previene la hemorragia posparto."
+     ]
+    },
+    {
+     "titulo": "Lo que cambió en la fase activa",
+     "puntos": [
+      "Los textos clásicos (y algunas preguntas del ENURM) sitúan el inicio de la fase activa en 3-4 cm.",
+      "La OMS la sitúa en 5 cm y el ACOG en 6 cm. Ya no se usa la regla de 1 cm por hora.",
+      "Antes de ese punto la dilatación es lenta y no se debe diagnosticar parto estacionado."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS fija el inicio de la fase activa en 5 cm, con una duración de hasta 12 horas en nulíparas y 10 en multíparas. Desaconseja usar la regla de 1 cm por hora y acelerar el parto antes de los 5 cm.",
+     "fuente": "OMS 2018 · Cuidados intraparto para una experiencia positiva del parto",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK513809",
+     "anio": 2018
+    },
+    {
+     "texto": "La guía del ACOG de 2024 sitúa la fase activa en 6 cm y define la detención: sin cambios en 4 horas con contracciones adecuadas o en 6 horas con oxitocina. Recomienda empujar en cuanto la dilatación es completa.",
+     "fuente": "ACOG Clinical Practice Guideline 8 (2024), resumen de la AAFP",
+     "url": "https://www.aafp.org/pubs/afp/issues/2025/0400/practice-guidelines-labor-management.html",
+     "anio": 2024
+    },
+    {
+     "texto": "En nulíparas de bajo riesgo, inducir el parto a las 39 semanas redujo las cesáreas (18,6 % frente a 22,2 %) sin empeorar los resultados perinatales.",
+     "fuente": "Ensayo ARRIVE · Grobman et al., NEJM 2018",
+     "url": "https://www.pubmed.gov/30089070/",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es la parte más voluminosa del feto que toma contacto con el estrecho superior de la pelvis ocupándolo en gran parte, y que puede evolucionar por si misma dando lugar al mecanismo de parto.",
+     "r": "Presentación fetal"
+    },
+    {
+     "p": "El diámetro anatómico que corresponde a la distancia más reducida entre el promontorio y la sínfisis púbica es el:",
+     "r": "Conjugado obstétrico"
+    },
+    {
+     "p": "La definición correcta de la actividad uterina normal respecto a la cuantificación de las contracciones uterinas en la labor de parto es:",
+     "r": "Presencia de 5 o menos contracciones uterinas en 10 minutos durante 30 minutos"
+    },
+    {
+     "p": "Relación entre el eje longitudinal del feto y el de la madre",
+     "r": "Situación fetal"
+    },
+    {
+     "p": "Movimiento cardinal del trabajo de parto mediante el cual el diámetro biparietal de la cabeza fetal pasa a través de la entrada de la pelvis materna.",
+     "r": "Encajamiento"
+    },
+    {
+     "p": "Final de la primera fase del trabajo de parto.",
+     "r": "Dilatación cervical completa"
+    },
+    {
+     "p": "Relación entre el eje longitudinal fetal y materno.",
+     "r": "Situación"
+    },
+    {
+     "p": "Porción fetal que representa el punto toconómico para el diagnóstico de la presentación cefálica de vértice.",
+     "r": "Fontanela posterior"
+    },
+    {
+     "p": "De los siguientes rangos de dilatación cervical, identifique el que mejor represente el umbral del trabajo de parto activo en presencia de contracciones uterinas.",
+     "r": "3-5 cm"
+    },
+    {
+     "p": "Definición de actividad uterina normal.",
+     "r": "Presencia de cinco o menos contracciones uterinas en 10 minutos durante 30 minutos"
+    },
+    {
+     "p": "De las siguientes situaciones identifique la que constituye una contraindicación para la inducción del trabajo de parto:",
+     "r": "Implantación anormal de la placenta"
+    },
+    {
+     "p": "La segunda fase del parto se define como:",
+     "r": "Fase que inicia con la dilatación completa y termina con la expulsión del feto"
+    },
+    {
+     "p": "La segunda etapa de la 3era fase del parto comienza con:",
+     "r": "La dilatación completa del cérvix y termina con la salida del feto"
+    },
+    {
+     "p": "Representa la distancia más reducida entre el promontorio sacro y la sínfisis púbica.",
+     "r": "Conjugado obstétrico"
+    },
+    {
+     "p": "Paciente de 21 años, primigesta, 40 semanas en labor de parto, sin complicaciones materna ni fetales; es ingresada en sala de preparto. Luego de comprobarse dilatación cerval completa y cérvix borrado y dilatado se traslada a sala de expulsivo en donde se asiste el parto, obteniéndose un recién nacido en buenas condiciones el cual es entregado al neonatólogo. Luego de la ligadura y sección del cordón umbilical aún falta asistir el alumbramiento. ¿En cuál etapa de la 3era fase del trabajo de parto está la paciente?",
+     "r": "Segunda etapa"
+    },
+    {
+     "p": "Es el movimiento fetal que se sigue luego de la rotación interna en los mecanismos del trabajo de parto:",
+     "r": "Extensión"
+    },
+    {
+     "p": "¿Cuáles de estos fenómenos representan el umbral de trabajo de parto activo?",
+     "r": "Dilatación del cuello y contracciones uterinas"
+    },
+    {
+     "p": "La pérdida estimada de sangre durante el parto vaginal normal es de:",
+     "r": "500-600 ml"
+    },
+    {
+     "p": "El momento oportuno para la realización de la episiotomía cuando está indicada en una paciente en labor de parto es:",
+     "r": "Cuando la cabeza fetal está visible a través de la vulva durante una contracción uterina a un diámetro aproximadamente 4 cm"
+    }
+   ]
+  },
+  {
+   "id": "obste-13",
+   "nombre": "Valoración durante el parto",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Sufrimiento fetal",
+    "Vigilancia de la actividad uterina"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La frecuencia cardiaca fetal normal es de 120-160 latidos por minuto.",
+     "preguntas": [
+      "2018-052"
+     ],
+     "nota": "Las guías actuales (ACOG, NICE) sitúan la línea de base normal en 110-160 lpm."
+    },
+    {
+     "texto": "La frecuencia cardiaca fetal basal normal es de 120 a 160 lpm, según el examen.",
+     "preguntas": [
+      "2021-059"
+     ],
+     "nota": "Las guías actuales sitúan la línea de base normal en 110-160 lpm."
+    },
+    {
+     "texto": "La frecuencia cardiaca fetal basal normal es de 120-160 lpm, según el examen.",
+     "preguntas": [
+      "2022-052"
+     ],
+     "nota": "Las guías actuales sitúan la línea de base normal en 110-160 lpm."
+    },
+    {
+     "texto": "Una frecuencia cardiaca fetal basal mayor de 160 lpm es taquicardia fetal.",
+     "preguntas": [
+      "2022-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pH de calota fetal de 7,17 indica hipoxia fetal intraparto.",
+     "preguntas": [
+      "2023-049"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Frecuencia cardiaca fetal",
+     "puntos": [
+      "Línea de base normal: 110-160 lpm (algunos textos y preguntas antiguas dicen 120-160).",
+      "Taquicardia mayor de 160: fiebre materna, corioamnionitis, hipoxia, fármacos. Bradicardia menor de 110.",
+      "Variabilidad moderada (6-25 lpm): el mejor signo de que el feto no está acidótico."
+     ]
+    },
+    {
+     "titulo": "Deceleraciones",
+     "puntos": [
+      "Precoces: en espejo con la contracción; por compresión de la cabeza. Benignas.",
+      "Tardías: empiezan tras el pico de la contracción; por insuficiencia uteroplacentaria. Preocupan.",
+      "Variables: bruscas, de forma y momento variables; por compresión del cordón."
+     ]
+    },
+    {
+     "titulo": "Categorías del registro",
+     "puntos": [
+      "Categoría I: normal. Categoría II: indeterminado; vigilar y corregir causas. Categoría III: anormal (variabilidad ausente con deceleraciones tardías o variables recurrentes, o bradicardia, o patrón sinusoidal); exige actuar.",
+      "pH de calota fetal menor de 7,20 indica acidosis; entre 7,20 y 7,25 es dudoso."
+     ]
+    },
+    {
+     "titulo": "Actividad uterina",
+     "puntos": [
+      "Normal: 5 contracciones o menos en 10 minutos, de media en 30 minutos.",
+      "Taquisistolia: más de 5 en 10 minutos; con oxitocina, reducir o suspender la perfusión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda auscultación intermitente (Doppler o Pinard) en el parto de bajo riesgo y desaconseja el registro continuo rutinario en mujeres sanas con parto espontáneo.",
+     "fuente": "OMS 2018 · Cuidados intraparto para una experiencia positiva del parto",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK513809",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La frecuencia cardíaca fetal normal es de:",
+     "r": "120-160 latidos por minuto"
+    },
+    {
+     "p": "El promedio normal de la frecuencia cardiaca fetal basal en la embarazada del tercer trimestre es:",
+     "r": "120 a 160 lpm"
+    },
+    {
+     "p": "Frecuencia cardíaca fetal basal promedio normal en la embarazada del tercer trimestre.",
+     "r": "120-160 lpm"
+    },
+    {
+     "p": "De las siguientes frecuencias cardiacas fetales, identifique la que corresponde a una taquicardia fetal.",
+     "r": "Frecuencia cardíaca basal fetal mayor a 160 lpm"
+    },
+    {
+     "p": "De los siguientes valores del PH de muestra de sangre capilar tomada del cuero cabelludo fetal en una paciente en trabajo de parto, identifique los valores asociados a hipoxia fetal intraparto:",
+     "r": "7,17"
+    }
+   ]
+  },
+  {
+   "id": "obste-14",
+   "nombre": "Parto vaginal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Tipo de parto",
+    "Preparación para el parto",
+    "Posición occípito anterior",
+    "Posición occípito posterior persistente",
+    "Posición occípito transversa",
+    "Distocia de hombros",
+    "Tercera fase del trabajo de parto"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Tras salir la cabeza, la restitución (rotación externa) facilita la salida de los hombros.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pubococcígeo es el músculo que más se desgarra en el parto vaginal.",
+     "preguntas": [
+      "2018-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anillo de Bandl indica rotura uterina inminente.",
+     "preguntas": [
+      "2018-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Punto guía mentón: presentación de cara.",
+     "preguntas": [
+      "2021-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, ese músculo del periné profundo es el «ilíaco».",
+     "preguntas": [
+      "2021-148"
+     ],
+     "nota": "La descripción (rafe anococcígeo, fascia del obturador) corresponde al iliococcígeo del elevador del ano."
+    },
+    {
+     "texto": "La implantación anormal de la placenta (previa) contraindica la inducción del parto.",
+     "preguntas": [
+      "2021-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de Bishop se calcula sumando dilatación, borramiento, consistencia, posición y estación.",
+     "preguntas": [
+      "2021-248"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Atención del expulsivo",
+     "puntos": [
+      "Se protege el periné y se controla la salida de la cabeza.",
+      "La episiotomía no debe ser rutinaria. Si se indica, se hace cuando la cabeza es visible en la vulva durante una contracción.",
+      "Desgarros: 1.er grado piel y mucosa; 2.º músculos del periné; 3.er esfínter anal; 4.º mucosa rectal."
+     ]
+    },
+    {
+     "titulo": "Variedades occipitoposterior y transversa",
+     "puntos": [
+      "La occipitoposterior persistente alarga el expulsivo y aumenta los desgarros y los partos instrumentales.",
+      "La mayoría rota espontáneamente a anterior."
+     ]
+    },
+    {
+     "titulo": "Distocia de hombros",
+     "puntos": [
+      "El hombro anterior queda atrapado tras el pubis tras salir la cabeza (signo de la tortuga).",
+      "Riesgo: macrosomía, diabetes, obesidad y parto instrumental.",
+      "Maniobras: McRoberts (flexión de muslos) con presión suprapúbica primero; luego maniobras internas y extracción del brazo posterior.",
+      "Complicación fetal típica: parálisis braquial de Erb-Duchenne (C5-C6)."
+     ]
+    },
+    {
+     "titulo": "Parto instrumental",
+     "puntos": [
+      "Requiere dilatación completa, membranas rotas, cabeza encajada y posición conocida.",
+      "Ventosa: menos lesión materna, más cefalohematoma. Fórceps: más desgarros perineales."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG 2024 propone considerar el parto vaginal instrumental antes de la cesárea cuando el expulsivo se detiene.",
+     "fuente": "ACOG Clinical Practice Guideline 8 (2024), resumen de la AAFP",
+     "url": "https://www.aafp.org/pubs/afp/issues/2025/0400/practice-guidelines-labor-management.html",
+     "anio": 2024
+    },
+    {
+     "texto": "La OMS desaconseja la episiotomía rutinaria o liberal en el parto vaginal espontáneo.",
+     "fuente": "OMS 2018 · Cuidados intraparto para una experiencia positiva del parto",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK513809",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de los músculos suele desgarrarse con más frecuencia en el parto vaginal?",
+     "r": "Pubococcígeo"
+    },
+    {
+     "p": "En una paciente embarazada en labor de parto, al momento que es evaluada, se identifica una condición conocida como anillo de Bandl, ¿cuál es el significado clínico de esta condición?",
+     "r": "Rotura inminente del segmento"
+    },
+    {
+     "p": "Paciente embarazada, 39 semanas, primigesta, 21 años, en labor de parto. A la evaluación ginecológica el cérvix tiene 7 cm de dilatación, presentación cefálica, encajada, membranas rotas, líquido claro. El punto taxonómico (diagnóstico) es el mentón y el punto guía de la posición es la pirámide nasal. ¿Cuál es la modalidad de la presentación?",
+     "r": "Cara"
+    },
+    {
+     "p": "Músculo del plano profundo del periné que se inserta en el rafe ano coccígeo y se extiende en abanico hacia la aponeurosis del obturador.",
+     "r": "Músculo ilíaco"
+    },
+    {
+     "p": "De las siguientes situaciones identifique la que constituye una contraindicación para la inducción del trabajo de parto:",
+     "r": "Implantación anormal de la"
+    },
+    {
+     "p": "Valorando las características cervicales de una paciente embarazada de 38 semanas y la estación De Lee en la que se sitúa la cabeza fetal: dilatación cervical 3-4 cm, borramiento 60-70%, consistencia cervical blanda, cérvix en posición anterior y menos 1 De Lee. ¿Cuál es la clasificación según el índice de Bishop?",
+     "r": "2"
+    },
+    {
+     "p": "Durante un parto, una vez la cabeza fetal emerge del introito materno se lleva a cabo un movimiento vital para facilitar la salida de los hombros, este movimiento es:",
+     "r": "Restitución"
+    }
+   ]
+  },
+  {
+   "id": "obste-15",
+   "nombre": "Muerte fetal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición de muerte fetal",
+    "Causas de muerte fetal",
+    "Factores de riesgo de la muerte fetal",
+    "Valoración del mortinato",
+    "Aspectos psicológicos",
+    "Tratamiento de mujeres con antecedente de mortinato"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "En Estados Unidos: muerte fetal de 20 semanas o más. La OMS usa 28 semanas para comparar entre países.",
+      "Ocurre en 1 de cada 160 partos en Estados Unidos."
+     ]
+    },
+    {
+     "titulo": "Causas y riesgos",
+     "puntos": [
+      "Causas: insuficiencia placentaria, desprendimiento, anomalías genéticas, infecciones, accidentes de cordón, aloinmunización.",
+      "Riesgos: obesidad, diabetes previa, hipertensión crónica, tabaco, edad avanzada, nuliparidad, embarazo postérmino."
+     ]
+    },
+    {
+     "titulo": "Estudio del mortinato",
+     "puntos": [
+      "Lo más útil es el estudio de la placenta, el cordón y las membranas por un patólogo, seguido de la autopsia.",
+      "Estudio genético con microarray en todos los casos, con permiso de los padres.",
+      "No se recomienda estudiar trombofilias hereditarias; sí el síndrome antifosfolípido."
+     ]
+    },
+    {
+     "titulo": "Manejo",
+     "puntos": [
+      "Inducción o evacuación según la edad gestacional y los antecedentes (misoprostol, oxitocina).",
+      "Si el feto muerto se retiene varias semanas puede aparecer coagulopatía de consumo.",
+      "Apoyo psicológico al duelo y seguimiento en el embarazo siguiente."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso ACOG-SMFM sitúa el estudio anatomopatológico de la placenta como la prueba más útil ante una muerte fetal y recomienda el estudio genético con microarray en todos los casos.",
+     "fuente": "ACOG-SMFM Obstetric Care Consensus 10 (2020) · Manejo de la muerte fetal",
+     "url": "https://stacks.cdc.gov/view/cdc/175625/cdc_175625_DS7.pdf",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "obste-16",
+   "nombre": "Puerperio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Involución del aparato reproductor",
+    "Vías urinarias",
+    "Peritoneo y pared abdominal",
+    "Parámetros hematológicos e hipervolemia del embarazo",
+    "Mamas y lactancia",
+    "Atención de la madre durante el puerperio",
+    "Atención domiciliaria"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El puerperio es el periodo en que los cambios del embarazo vuelven al estado previo.",
+     "preguntas": [
+      "2024-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el puerperio inmediato, la presión arterial y el pulso se controlan cada 15 minutos.",
+     "preguntas": [
+      "2025-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los loquios son la secreción del puerperio con eritrocitos, decidua, células epiteliales y bacterias.",
+     "preguntas": [
+      "2025-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IgA secretora del calostro protege al lactante frente a infecciones intestinales.",
+     "preguntas": [
+      "2017-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El puerperio inmediato es el periodo de mayor riesgo de hemorragia y shock.",
+     "preguntas": [
+      "2018-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La madre lactante produce unos 600 ml de leche madura al día, según el examen.",
+     "preguntas": [
+      "2021-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina K prácticamente falta en la leche humana.",
+     "preguntas": [
+      "2021-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calostro es un líquido amarillo limón.",
+     "preguntas": [
+      "2022-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lactancia materna exclusiva es solo pecho durante al menos 6 meses.",
+     "preguntas": [
+      "2022-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Involución",
+     "puntos": [
+      "El puerperio dura unas 6 semanas.",
+      "El útero baja de tamaño: a nivel del ombligo tras el parto y vuelve a la pelvis hacia las 2 semanas.",
+      "Loquios: rojos (primeros días), serosos y blancos. Los loquios fétidos sugieren infección.",
+      "La diuresis aumenta en los primeros días y se elimina el agua retenida en el embarazo."
+     ]
+    },
+    {
+     "titulo": "Mamas y lactancia",
+     "puntos": [
+      "El calostro, amarillento, sale los primeros días; tiene más proteínas e IgA y menos grasa que la leche madura.",
+      "La prolactina produce la leche y la oxitocina la expulsa (reflejo de eyección).",
+      "Lactancia materna exclusiva hasta los 6 meses.",
+      "La lactancia exclusiva con amenorrea protege del embarazo en los 6 primeros meses (método MELA)."
+     ]
+    },
+    {
+     "titulo": "Salud mental",
+     "puntos": [
+      "Tristeza posparto («baby blues»): frecuente, leve, se resuelve en unas 2 semanas.",
+      "Depresión posparto: más intensa y duradera; requiere tratamiento.",
+      "Psicosis puerperal: rara, urgente, con riesgo para la madre y el niño."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda al menos cuatro contactos posnatales y, si el parto es en un centro, 24 horas de estancia como mínimo. Incluye el cribado de depresión y ansiedad posparto.",
+     "fuente": "OMS 2022 · Atención materna y neonatal para una experiencia posnatal positiva",
+     "url": "https://www.who.int/publications/i/item/9789240045989",
+     "anio": 2022
+    },
+    {
+     "texto": "El MSP dominicano tiene un protocolo de atención al puerperio de bajo riesgo.",
+     "fuente": "MSP República Dominicana · Protocolo de atención al puerperio de bajo riesgo",
+     "url": "https://repositorio.sns.gob.do/descargas/123/protocolos/1381/protocolo-de-atencion-al-puerperio-de-bajo-riesgo-2.pdf"
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el componente predominante en el calostro que ayuda a evitar las infecciones intestinales en el lactante?",
+     "r": "Inmunoglobulina A secretora"
+    },
+    {
+     "p": "El periodo durante el cual la madre es más vulnerable a padecer de hemorragia y shock hipovolémico luego del parto es el:",
+     "r": "Puerperio inmediato"
+    },
+    {
+     "p": "La producción de leche madura por día de la madre lactante es:",
+     "r": "600 ml"
+    },
+    {
+     "p": "De las siguientes vitaminas, señale la que prácticamente se encuentra ausente en la leche humana:",
+     "r": "K"
+    },
+    {
+     "p": "De las siguientes respuestas, identifique la que caracteriza macroscópicamente al calostro .",
+     "r": "Liquido de color amarillo limón"
+    },
+    {
+     "p": "Concepto de lactancia materna exclusiva .",
+     "r": "Solo seno materno durante al menos, seis meses"
+    },
+    {
+     "p": "Con relación al puerperio, escoja la respuesta correcta:",
+     "r": "Es el periodo en el cual los cambios anatómicos y fisiológicos inducidos por el embarazo regresan al estado basal"
+    },
+    {
+     "p": "En la atención de la paciente en el puerperio inmediato, el tono uterino y el periné se valoran con frecuencia; la presión arterial y el pulso materno se toman y se registran de inmediato después del parto. En el seguimiento clínico, ¿con qué frecuencia se toman durante las dos primeras horas?",
+     "r": "Cada 15 minutos."
+    },
+    {
+     "p": "Secreción vaginal que contiene eritrocitos, decidua rallada, células epiteliales y bacterias, recibe el nombre de:",
+     "r": "Loquios"
+    }
+   ]
+  },
+  {
+   "id": "obste-17",
+   "nombre": "Complicaciones puerperales",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Fiebre puerperal",
+    "Infección urinaria",
+    "Infecciones de las incisiones abdominales",
+    "Abscesos de los anexos y peritonitis",
+    "Flemón parametrial",
+    "Tromboflebitis pélvica aséptica",
+    "Infecciones perineales",
+    "Síndrome de choque toxico",
+    "Infecciones mamarias"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Staphylococcus aureus es el germen más frecuente de la mastitis puerperal.",
+     "preguntas": [
+      "2021-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la infección pélvica posparto grave tras rotura prematura de membranas la causa el estreptococo del grupo A.",
+     "preguntas": [
+      "2022-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre es el criterio más importante de metritis puerperal.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fallo de lactancia, amenorrea, pérdida de vello e insuficiencia hipofisaria tras hemorragia posparto = síndrome de Sheehan.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mastitis puerperal se trata con cultivo y antibiótico.",
+     "preguntas": [
+      "2026-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fiebre puerperal",
+     "puntos": [
+      "La causa más frecuente de fiebre puerperal es la infección uterina (metritis, endometritis).",
+      "La cesárea es el principal factor de riesgo de metritis; también la rotura prolongada de membranas y los tactos repetidos.",
+      "Clínica: fiebre, útero doloroso y subinvolucionado, loquios fétidos.",
+      "Es polimicrobiana: se trata con clindamicina más gentamicina.",
+      "Si la fiebre persiste pese al antibiótico, pensar en absceso, hematoma infectado o tromboflebitis pélvica séptica."
+     ]
+    },
+    {
+     "titulo": "Mama",
+     "puntos": [
+      "Mastitis: dolor, eritema y fiebre en una mama, sobre todo en las primeras semanas. El germen habitual es Staphylococcus aureus.",
+      "No se suspende la lactancia. Se trata con analgesia y, si hay infección, antibiótico (dicloxacilina o cefalexina).",
+      "Absceso mamario: masa fluctuante; se drena por punción guiada por ecografía."
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "puntos": [
+      "Síndrome de Sheehan: necrosis hipofisaria tras una hemorragia grave. Primer signo: fallo de la lactancia; luego amenorrea, hipotiroidismo e insuficiencia suprarrenal.",
+      "Infección de la herida de cesárea, infección urinaria y trombosis venosa profunda."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Academia de Medicina de la Lactancia describe la mastitis como un espectro que empieza por inflamación de los conductos. Aconseja seguir amamantando a demanda, evitar el masaje profundo y reservar los antibióticos para la mastitis bacteriana.",
+     "fuente": "ABM Clinical Protocol #36 (2022) · El espectro de la mastitis",
+     "url": "https://medicalxpress.com/news/2022-05-mastitis-spectrum-diagnosis-treatment.amp",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Microorganismo que se aísla con mayor frecuencia en las infecciones mamarias en las pacientes puérperas:",
+     "r": "Staphylococcus aureus"
+    },
+    {
+     "p": "Paciente primigesta cursando puerperio inmediato, con temperatura termometrada de 39 grados centígrados reportada en las primeras 24 horas del parto. Tiene antecedente de rotura prematura de membranas. Se diagnóstica infección pélvica severa. ¿Identifique el agente bacteriano causal de mayor frecuencia?",
+     "r": "Estreptococo hemolítico B del grupo A"
+    },
+    {
+     "p": "Criterio de mayor importancia para el diagnóstico de metritis puerperal.",
+     "r": "Fiebre"
+    },
+    {
+     "p": "El síndrome caracterizado por atrofia mamaria, falla en la lactancia, pérdida de vello púbico, amenorrea, insuficiencia corticoadrenal e hipotiroidismo es:",
+     "r": "Síndrome de Sheehan"
+    },
+    {
+     "p": "¿Cuál es el tratamiento inicial para la mastitis puerperal?",
+     "r": "Tomar muestra para cultivo y antibioterapia"
+    }
+   ]
+  },
+  {
+   "id": "obste-18",
+   "nombre": "Anticoncepción",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Grupo de anticonceptivos que solo contienen progestágenos",
+    "Anticonceptivos hormonales",
+    "Métodos de barrera",
+    "Métodos basados en el conocimiento de la fecundidad",
+    "Espermicidas",
+    "Anticoncepción de urgencia",
+    "Anticoncepción puerperal"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El DIU posparto se coloca idealmente a las 6-8 semanas para reducir la expulsión y la perforación.",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticonceptivos orales actúan sobre todo inhibiendo la ovulación.",
+     "preguntas": [
+      "2016-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Categoría 2 de los criterios de elegibilidad de la OMS: las ventajas superan los riesgos.",
+     "preguntas": [
+      "2021-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la lactancia se prefieren los anticonceptivos de solo progestágeno.",
+     "preguntas": [
+      "2021-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cáncer de mama activo contraindica los anticonceptivos de solo progestágeno.",
+     "preguntas": [
+      "2021-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DIU tiene la menor tasa de fracaso el primer año entre las opciones dadas.",
+     "preguntas": [
+      "2022-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticonceptivos de solo progestágeno no se asocian a riesgo de trombosis.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Eficacia",
+     "puntos": [
+      "Los más eficaces en uso típico son los de larga duración: implante y DIU (fallo menor del 1 % al año).",
+      "Después: inyectable, píldora, parche y anillo. Menos eficaces: preservativo, métodos naturales y coito interrumpido."
+     ]
+    },
+    {
+     "titulo": "Métodos hormonales",
+     "puntos": [
+      "Combinados (estrógeno y progestágeno): inhiben la ovulación. Contraindicados en fumadoras de 35 años o más, migraña con aura, antecedentes de trombosis, hipertensión no controlada y en las primeras semanas posparto.",
+      "Solo progestágeno (píldora, inyectable, implante, DIU hormonal): sirven en la lactancia y cuando el estrógeno está contraindicado.",
+      "El inyectable de medroxiprogesterona puede reducir la densidad ósea y retrasar la vuelta de la fertilidad."
+     ]
+    },
+    {
+     "titulo": "DIU",
+     "puntos": [
+      "De cobre: también es el anticonceptivo de emergencia más eficaz (hasta 5 días).",
+      "Hormonal (levonorgestrel): reduce el sangrado menstrual."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El CDC actualizó en 2024 los criterios médicos de elegibilidad: añade la enfermedad renal crónica y revisa, entre otras, la lactancia, el posparto, la obesidad, la trombosis y la drepanocitosis.",
+     "fuente": "CDC 2024 · U.S. Medical Eligibility Criteria for Contraceptive Use (MMWR)",
+     "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El mecanismo de acción de los anticonceptivos orales consiste en:",
+     "r": "Inhibir la ovulación"
+    },
+    {
+     "p": "Paciente de 25 años que acude a una Unidad de Atención Primaria, solicitando los servicios de planificación familiar. Luego de ser evaluada se llega a la consideración que, en función de los criterios médicos de elegibilidad, puede usar el método recomendado porque las ventajas que ofrece exceden los riesgos comprobados. ¿Cuál es la categoría del criterio médico?",
+     "r": "Categoría II"
+    },
+    {
+     "p": "La opción preferida de anticoncepción en las madres en fase de lactación es:",
+     "r": "Sólo progestágenos"
+    },
+    {
+     "p": "Contraindicación absoluta para los anticonceptivos de contenido solo a base de progestágeno",
+     "r": "Cáncer de mama activo"
+    },
+    {
+     "p": "De los siguientes métodos de anticoncepción, identifique el que tiene menor tasa de fracaso durante el primer año de utilización .",
+     "r": "Dispositivos intrauterinos"
+    },
+    {
+     "p": "En relación con la anticoncepción, escoja la respuesta correcta:",
+     "r": "Los anticonceptivos de solo progesterona no se asocian con el riesgo de trombosis."
+    },
+    {
+     "p": "¿Cuál de estos se recomienda como el momento ideal para colocar un dispositivo intrauterino con el fin de reducir la tasa de expulsión y el riesgo de perforaciones uterinas?",
+     "r": "6 a 8 semanas luego del parto"
+    }
+   ]
+  },
+  {
+   "id": "obste-19",
+   "nombre": "Trastornos hipertensivos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 13 veces.",
+   "guia": [
+    "Terminología y diagnóstico",
+    "Incidencia y factores de riesgo",
+    "Etiopatogenia",
+    "Fisiopatología",
+    "Predicción y prevención",
+    "Tratamiento",
+    "Consecuencias a largo plano"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Una preeclampsia que aparece antes de las 34 semanas se clasifica como temprana.",
+     "preguntas": [
+      "2025-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con sulfato de magnesio, el reflejo rotuliano desaparece con niveles en torno a 10 mEq/L.",
+     "preguntas": [
+      "2025-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sulfato de magnesio es el fármaco de elección para prevenir y tratar las convulsiones de la eclampsia.",
+     "preguntas": [
+      "2016-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la hipertensión desde las 20 semanas que persiste más de 12 semanas posparto es preeclampsia.",
+     "preguntas": [
+      "2018-057"
+     ],
+     "nota": "Por definición, la hipertensión que persiste más de 12 semanas tras el parto se considera hipertensión crónica, no preeclampsia (compárese con 2016·46)."
+    },
+    {
+     "texto": "Hipertensión desde las 20 semanas sin proteinuria = hipertensión gestacional.",
+     "preguntas": [
+      "2021-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos visuales son signo de gravedad en los trastornos hipertensivos del embarazo.",
+     "preguntas": [
+      "2021-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la preeclampsia es frecuente el aumento de la poscarga.",
+     "preguntas": [
+      "2022-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los escotomas son síntoma premonitorio de eclampsia.",
+     "preguntas": [
+      "2022-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la convulsión eclámptica aparece acidosis láctica.",
+     "preguntas": [
+      "2022-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los reflejos rotulianos desaparecen con magnesio sérico en torno a 10 mEq/L.",
+     "preguntas": [
+      "2022-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preeclampsia es hipertensión con proteinuria (o daño de órgano) después de las 20 semanas.",
+     "preguntas": [
+      "2022-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preeclampsia tras las 20 semanas sobre una hipertensión crónica = preeclampsia sobreañadida.",
+     "preguntas": [
+      "2023-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sulfato de magnesio previene las convulsiones en la preeclampsia grave.",
+     "preguntas": [
+      "2026-054"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Hipertensión: 140/90 mmHg o más en dos tomas separadas al menos 4 horas.",
+      "Crónica: antes del embarazo o antes de las 20 semanas, o que persiste más de 12 semanas tras el parto.",
+      "Gestacional: aparece después de las 20 semanas sin proteinuria ni daño de órgano.",
+      "Preeclampsia: hipertensión después de las 20 semanas con proteinuria (300 mg/24 h o cociente proteína/creatinina de 0,3 o más) o con daño de órgano.",
+      "Preeclampsia sobreañadida: preeclampsia en una mujer con hipertensión crónica."
+     ]
+    },
+    {
+     "titulo": "Criterios de gravedad",
+     "puntos": [
+      "Presión de 160/110 o más, plaquetas menores de 100 000, transaminasas al doble, creatinina mayor de 1,1 mg/dl, edema pulmonar, cefalea o alteraciones visuales.",
+      "Síntomas premonitorios de eclampsia: cefalea, escotomas, epigastralgia.",
+      "HELLP: hemólisis, enzimas hepáticas altas y plaquetas bajas.",
+      "Eclampsia: convulsiones en una mujer con preeclampsia."
+     ]
+    },
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "Invasión trofoblástica defectuosa de las arterias espirales, isquemia placentaria y disfunción endotelial.",
+      "Desequilibrio angiogénico: sube sFlt-1 y baja el PlGF.",
+      "Hay vasoconstricción y aumento de la poscarga, con volumen plasmático reducido."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Sulfato de magnesio para prevenir y tratar las convulsiones; es superior a la fenitoína y al diazepam.",
+      "Intoxicación por magnesio: primero se pierden los reflejos rotulianos (unos 10 mEq/l), luego se deprime la respiración. Antídoto: gluconato de calcio.",
+      "Hipertensión grave (160/110 o más): labetalol o hidralazina intravenosos, o nifedipino oral.",
+      "El tratamiento definitivo es terminar el embarazo: a las 37 semanas si no hay criterios de gravedad; antes si los hay."
+     ]
+    },
+    {
+     "titulo": "Prevención",
+     "puntos": [
+      "Aspirina en dosis baja desde las 12 semanas (idealmente antes de las 16) en mujeres de alto riesgo.",
+      "Alto riesgo: preeclampsia previa, embarazo múltiple, hipertensión crónica, diabetes, enfermedad renal o autoinmune.",
+      "Calcio en poblaciones con baja ingesta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF recomienda aspirina 81 mg al día desde las 12 semanas en embarazadas con alto riesgo de preeclampsia (recomendación B).",
+     "fuente": "USPSTF 2021 · Aspirina para prevenir la preeclampsia",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+     "anio": 2021
+    },
+    {
+     "texto": "La ISSHP 2021 incluye el desequilibrio angiogénico (sFlt-1/PlGF) como prueba de disfunción uteroplacentaria en la definición de preeclampsia y propone una diastólica objetivo de 85 mmHg.",
+     "fuente": "ISSHP 2021 · Clasificación, diagnóstico y manejo de los trastornos hipertensivos del embarazo",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35066406/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Fármaco de elección utilizado para prevenir y detener las convulsiones durante la gestación.",
+     "r": "Sulfato de magnesio"
+    },
+    {
+     "p": "El trastorno hipertensivo del embarazo que se inicia después de las 20 semanas de gestación pero que persiste después de las 12 semanas del parto, es característico de:",
+     "r": "Pre-eclampsia"
+    },
+    {
+     "p": "Clasifique el trastorno hipertensivo: presión arterial 140/90 mmHg o más por vez primera después de las 20 semanas de embarazo, sin proteinuria.",
+     "r": "Hipertensión gestacional"
+    },
+    {
+     "p": "Una de las siguientes manifestaciones clínicas constituye un indicador de gravedad en el contexto de los trastornos hipertensivos gestacionales. Identifique, ¿Cuál de las siguientes?",
+     "r": "Trastornos visuales"
+    },
+    {
+     "p": "Identifique la condición fisiopatológica en el aparato cardiovascular que se presenta con frecuencia en las pacientes preeclámpticas.",
+     "r": "Aumento de la poscarga"
+    },
+    {
+     "p": "Síntoma premonitorio de eclampsia en las embarazadas con trastornos hipertensivos.",
+     "r": "Escotomas"
+    },
+    {
+     "p": "Posterior a una crisis convulsiva en una paciente eclámptica, ¿Cuál es la respuesta correcta respecto al comportamiento hidroelectrolítico?",
+     "r": "Acidosis láctica"
+    },
+    {
+     "p": "Al administrar sulfato de magnesio en el manejo de la paciente preeclámptica, es necesario el monitoreo clínico para detectar y prevenir signos de intoxicación por dicho fármaco. ¿A partir de qué niveles de magnesio desaparecen los reflejos rotulianos?",
+     "r": "10 meq/l"
+    },
+    {
+     "p": "¿Cuál de estas aseveraciones define mejor a la preeclampsia?",
+     "r": "Presencia de hipertensión arterial y proteinuria que aparece luego de las 20 semanas de edad gestacional en mujeres previamente normotensas"
+    },
+    {
+     "p": "Aparición de proteinuria sobre un proceso hipertensivo crónico luego de las 20 semanas de embarazo y podría estar acompañada de restricción del crecimiento fetal intrauterino.",
+     "r": "Preeclampsia sobreimpuesta a Hipertensión Crónica"
+    },
+    {
+     "p": "Paciente de 22 años, primigesta, quien en su más reciente atención prenatal la edad gestacional es de 33 semanas. Los niveles de la presión arterial, sistólica y diastólica son elevados por lo que se le considera como preeclampsia. De acuerdo con el criterio de la edad gestacional en que apareció por primera vez la preeclampsia, clasifíquela;",
+     "r": "Temprana"
+    },
+    {
+     "p": "Cuando se administra sulfato de magnesio para el manejo de la preeclampsia es indispensable evaluar la función respiratoria, el reflejo rotuliano, la función renal, entre otras. De las siguientes concentraciones plasmáticas de sulfato de magnesio, seleccione la que es capaz de la desaparición de los reflejos rotulianos.",
+     "r": "10 meq/L"
+    },
+    {
+     "p": "¿Cuál es el medicamento de elección para la profilaxis de convulsiones en preeclampsia grave?",
+     "r": "Sulfato de magnesio"
+    }
+   ]
+  },
+  {
+   "id": "obste-20",
+   "nombre": "Hemorragia obstétrica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 13 veces.",
+   "guia": [
+    "Consideraciones generales",
+    "Causas de hemorragia obstétrica",
+    "Coagulopatía de consumo",
+    "Tratamiento de la hemorragia"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La placenta de implantación baja se inserta en el segmento inferior y su borde no llega al orificio cervical interno.",
+     "preguntas": [
+      "2025-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorragia vaginal brusca con dolor e hipertonía uterina = desprendimiento prematuro de placenta.",
+     "preguntas": [
+      "2016-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La placenta previa total es indicación absoluta de cesárea.",
+     "preguntas": [
+      "2017-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adherencia anormal de la placenta que impide su separación es la placenta acreta.",
+     "preguntas": [
+      "2018-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado indoloro en el tercer trimestre con feto bien = placenta previa.",
+     "preguntas": [
+      "2021-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atonía uterina es la causa más frecuente de hemorragia obstétrica.",
+     "preguntas": [
+      "2021-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorragia con útero bien contraído = desgarros del canal del parto.",
+     "preguntas": [
+      "2021-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tener menos de 19 años es el factor de menor incidencia de placenta previa.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atonía uterina es la causa más frecuente de hemorragia obstétrica.",
+     "preguntas": [
+      "2022-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorragia brusca con dolor e hipertonía uterina = desprendimiento prematuro de placenta normoinserta.",
+     "preguntas": [
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la hemorragia persiste pese a masaje y uterotónicos, se hace compresión bimanual del útero.",
+     "preguntas": [
+      "2022-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atonía uterina es la causa más frecuente de hemorragia posparto.",
+     "preguntas": [
+      "2026-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado indoloro con placenta sobre el orificio cervical interno = placenta previa.",
+     "preguntas": [
+      "2026-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemorragia del tercer trimestre",
+     "puntos": [
+      "Placenta previa: sangrado rojo, indoloro, con útero relajado. No hacer tacto vaginal hasta descartarla por ecografía.",
+      "Factores de placenta previa: cesárea previa, multiparidad, edad avanzada, tabaco, gestación múltiple.",
+      "Desprendimiento prematuro de placenta: sangrado oscuro con dolor, útero hipertónico y sufrimiento fetal. Riesgo: hipertensión, cocaína, traumatismo, tabaco.",
+      "Vasa previa: vasos fetales sobre el orificio; sangrado al romper membranas con sufrimiento fetal brusco.",
+      "Acretismo: placenta adherida al miometrio; mayor riesgo con placenta previa y cesárea anterior."
+     ]
+    },
+    {
+     "titulo": "Hemorragia posparto: las 4 T",
+     "puntos": [
+      "Tono (atonía uterina): la causa más frecuente.",
+      "Trauma: desgarros, hematomas, rotura o inversión uterina.",
+      "Tejido: restos placentarios o acretismo.",
+      "Trombina: coagulopatías, como la coagulación intravascular diseminada."
+     ]
+    },
+    {
+     "titulo": "Tratamiento escalonado",
+     "puntos": [
+      "Prevención: oxitocina 10 UI tras el nacimiento a toda mujer.",
+      "Masaje uterino y uterotónicos: oxitocina, ergometrina (no en hipertensas), misoprostol, carbetocina.",
+      "Ácido tranexámico 1 g intravenoso lo antes posible, dentro de las 3 horas.",
+      "Si sigue: compresión bimanual, balón intrauterino, suturas compresivas (B-Lynch), ligaduras vasculares y, al final, histerectomía.",
+      "Reposición de volumen y hemoderivados."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS, la FIGO y la ICM recomiendan actuar ya con 300 ml de sangrado si hay constantes vitales anormales, sin esperar a los 500 ml, y medir la pérdida con bolsas colectoras graduadas.",
+     "fuente": "OMS, FIGO e ICM 2025 · Comunicado de las nuevas guías de hemorragia posparto",
+     "url": "https://www.who.int/es/news-room/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+     "anio": 2025
+    },
+    {
+     "texto": "Una vez diagnosticada la hemorragia, la guía pide aplicar a la vez el paquete MOTIVE: masaje uterino, oxitócicos, ácido tranexámico, líquidos intravenosos, exploración del tracto genital y escalar si no cede.",
+     "fuente": "OMS, FIGO e ICM 2025 · Guías unificadas de hemorragia posparto",
+     "url": "https://www.who.int/publications/i/item/9789240115637",
+     "anio": 2025
+    },
+    {
+     "texto": "La República Dominicana tiene su propio protocolo para prevenir y manejar la hemorragia posparto primaria.",
+     "fuente": "MSP República Dominicana · Protocolos de atención para obstetricia y ginecología, vol. I",
+     "url": "https://sns.gob.do/descargas/1097/2017/45426/protocolos-de-atencion-para-obstetricia-y-ginecologia.pdf",
+     "anio": 2016
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Multipara, mayor de 40 años, quien en su tercer trimestre de embarazo presenta un cuadro de instalación repentina de hemorragia vaginal, dolor, sensibilidad e hipertonía uterina persistente; ¿cuál es su diagnóstico?",
+     "r": "Desprendimiento prematuro de"
+    },
+    {
+     "p": "¿Cuál de las siguientes alternativas es indicación absoluta de cesárea?",
+     "r": "Placenta previa total"
+    },
+    {
+     "p": "Cuando la placenta muestra adherencia extraordinaria al sitio de implantación impidiendo la separación espontánea minutos después del parto se denomina:",
+     "r": "Placenta acreta"
+    },
+    {
+     "p": "Paciente de 24 años, embarazada, 30 semanas, es llevada a la emergencia de un centro de salud por presentar sangrado que se inició durante el sueño, siendo la sangre roja rutilante, líquida e indolora. A la evaluación clínica y ginecológica la paciente luce estable y la frecuencia cardíaca fetal se encuentra dentro de límites normales. ¿Cuál es el diagnóstico de mayor probabilidad?",
+     "r": "Placenta previa"
+    },
+    {
+     "p": "Causa más frecuente de hemorragia obstétrica:",
+     "r": "Atonía uterina"
+    },
+    {
+     "p": "Hemorragia profusa durante el tercer periodo del parto o después de terminado en presencia de contracción firme del útero, la principal sospecha diagnóstica es:",
+     "r": "Desgarros cervicouterinos"
+    },
+    {
+     "p": "De los siguientes factores, identifique el de menor incidencia para la placenta previa.",
+     "r": "Edad menor de 19 años"
+    },
+    {
+     "p": "- Causa más frecuente de hemorragia obstétrica.",
+     "r": "Atonía uterina"
+    },
+    {
+     "p": "Multípara, mayor de 40 años, quien en su tercer trimestre de embarazo presenta un cuadro de instalación repentina de hemorragia vaginal, dolor, sensibilidad e hipertonía uterina persistente, ¿Cuál es el diagnóstico a considerar en primer lugar?",
+     "r": "Desprendimiento prematuro de placenta normo inserta"
+    },
+    {
+     "p": "Primera medida a aplicar frente a la persistencia de una hemorragia obstétrica a pesar de masajear el útero y la administración ininterrumpida de uterotónicos. ¿Cual elegiría usted?",
+     "r": "Iniciar compresión bimanual del útero"
+    },
+    {
+     "p": "Seleccione la repuesta correcta para la definición de la placenta de implantación baja:",
+     "r": "Se implanta en el segmento uterino inferior y el borde placentario no cubre el orificio cervical interno"
+    },
+    {
+     "p": "Causa más frecuente de hemorragia obstétrica después del parto:",
+     "r": "Atonía uterina"
+    },
+    {
+     "p": "Una paciente de 36 años, G3P2, a las 28 semanas, presenta sangrado vaginal indoloro. La ecografía muestra placenta cubriendo el orificio cervical interno. ¿Cuál es el diagnóstico?",
+     "r": "Placenta previa"
+    }
+   ]
+  },
+  {
+   "id": "obste-21",
+   "nombre": "Trabajo de parto prematuro",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición de prematuro",
+    "Causas de parto prematuro",
+    "Diagnóstico",
+    "Prevención de parto prematuro"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La rotura de membranas antes del trabajo de parto es la rotura prematura de membranas.",
+     "preguntas": [
+      "2016-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección intrauterina es la principal causa de rotura prematura de membranas.",
+     "preguntas": [
+      "2021-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rotura prematura de membranas es la rotura espontánea antes del inicio del trabajo de parto (y si es antes de las 37 semanas, pretérmino).",
+     "preguntas": [
+      "2022-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cerclaje no está indicado con trabajo de parto activo y 6 cm de dilatación.",
+     "preguntas": [
+      "2023-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sulfato de magnesio inhibe el útero desplazando el calcio.",
+     "preguntas": [
+      "2023-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definiciones",
+     "puntos": [
+      "Parto pretérmino: antes de las 37 semanas.",
+      "Amenaza de parto pretérmino: contracciones regulares con cambios cervicales entre las 20 y las 37 semanas.",
+      "Rotura prematura de membranas: rotura antes del inicio del parto. Si ocurre antes de las 37 semanas es pretérmino."
+     ]
+    },
+    {
+     "titulo": "Causas y predicción",
+     "puntos": [
+      "Infección intraamniótica, sobredistensión uterina (gemelos, polihidramnios), hemorragia decidual y causas médicas.",
+      "El mayor factor de riesgo es un parto pretérmino previo.",
+      "Cérvix corto en la ecografía transvaginal (25 mm o menos antes de las 24 semanas) y fibronectina fetal."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Corticoides (betametasona o dexametasona) entre las 24 y las 34 semanas: maduran el pulmón y reducen la mortalidad neonatal.",
+      "Sulfato de magnesio antes de las 32 semanas para neuroprotección fetal.",
+      "Tocólisis breve (nifedipino o indometacina) solo para ganar tiempo para los corticoides.",
+      "Antibiótico en la rotura prematura de membranas pretérmino (ampicilina y eritromicina o azitromicina) y profilaxis frente al estreptococo del grupo B.",
+      "Prevención: progesterona vaginal si el cérvix es corto; cerclaje en la insuficiencia cervical.",
+      "El cerclaje está contraindicado con trabajo de parto activo, infección o rotura de membranas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda corticoides prenatales entre las 24 y las 34 semanas solo si se puede fechar bien la gestación, el parto pretérmino es inminente y hay atención adecuada para la madre y el recién nacido.",
+     "fuente": "OMS 2022 · Corticoides prenatales para mejorar los resultados del parto pretérmino",
+     "url": "https://www.who.int/publications/i/item/9789240057296",
+     "anio": 2022
+    },
+    {
+     "texto": "La FDA retiró en abril de 2023 la aprobación del caproato de hidroxiprogesterona (Makena) porque el ensayo de confirmación no demostró que redujera el parto pretérmino.",
+     "fuente": "FDA 2023 · Retirada de la aprobación de Makena",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-commissioner-and-chief-scientist-announce-decision-withdraw-approval-makena",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La ruptura de las membranas que se produce antes del trabajo de parto es:",
+     "r": "Prematura"
+    },
+    {
+     "p": "Principal causa de rotura prematura de las membranas amniótica:",
+     "r": "Infección intrauterina"
+    },
+    {
+     "p": "Seleccione el concepto que mejor define a la ruptura prematura de membranas.",
+     "r": "Rotura espontánea de las membranas fetales antes de las 37 semanas y antes de que comience la primera fase del parto"
+    },
+    {
+     "p": "Uno de los tratamientos utilizados para el parto prematuro es el cerclaje. Sólo en una de las siguientes situaciones no está indicada la realización de este, señálela:",
+     "r": "Pacientes con labor de parto prematura activa y 6cms de dilatación."
+    },
+    {
+     "p": "Su mecanismo de acción para útero inhibir es mediante el desplazamiento del calcio a nivel de los canales de estos evitando la despolarización de actina y miosina:",
+     "r": "Sulfato de magnesio"
+    }
+   ]
+  },
+  {
+   "id": "obste-22",
+   "nombre": "Embarazo postérmino",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Cálculo de la edad gestacional mediante la fecha de la última menstruación",
+    "Incidencia",
+    "Mortalidad perinatal",
+    "Fisiopatología",
+    "Complicaciones",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El embarazo prolongado supone que la ovulación ocurrió unas 2 semanas tras la última regla.",
+     "preguntas": [
+      "2021-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embarazo prolongado dura 42 semanas o más desde la última regla.",
+     "preguntas": [
+      "2022-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición y datación",
+     "puntos": [
+      "Embarazo postérmino o prolongado: 42 semanas o más (294 días) desde la última regla.",
+      "Muchos casos son errores de fecha: la ecografía precoz reduce los falsos postérminos."
+     ]
+    },
+    {
+     "titulo": "Riesgos",
+     "puntos": [
+      "Aumenta la muerte fetal y neonatal, la macrosomía, el oligoamnios, la aspiración de meconio y el síndrome de posmadurez.",
+      "Posmadurez: piel arrugada y descamada, uñas largas, poco tejido graso y aspecto alerta."
+     ]
+    },
+    {
+     "titulo": "Manejo",
+     "puntos": [
+      "Vigilancia fetal desde las 41 semanas (registro y líquido amniótico).",
+      "Inducción a las 41 semanas, y siempre antes de las 42."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo sueco SWEPIS se detuvo antes de tiempo porque la mortalidad perinatal era mayor esperando a las 42 semanas que induciendo a las 41.",
+     "fuente": "SWEPIS · BMJ 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31748223/",
+     "anio": 2019
+    },
+    {
+     "texto": "Un metaanálisis con datos individuales confirma que inducir a las 41 semanas reduce la muerte perinatal sin aumentar las cesáreas.",
+     "fuente": "Alkmark et al. · PLOS Medicine 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723286",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "42 semanas calculadas a partir del inicio de la fecha de última menstruación, considerando el tiempo transcurrido de la ovulación en una paciente sin historia de anticoncepción y con vida sexual activa. ¿La definición del embarazo prolongado es?",
+     "r": "La última menstruación se acompañó de ovulación 2 semanas después"
+    },
+    {
+     "p": "Concepto de embarazo cronológicamente prolongado.",
+     "r": "Embarazo que persiste durante 42 semanas o más a partir del inicio de un período menstrual acompañado de ovulación dos semanas después"
+    }
+   ]
+  },
+  {
+   "id": "obste-23",
+   "nombre": "Embarazo múltiple",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Mecanismo de la gestación múltiple",
+    "Diagnóstico de la gestación múltiple",
+    "Complicaciones del embarazo",
+    "Complicaciones fetales singulares",
+    "Desigualdad de crecimiento en fetos gemelos",
+    "Muerte fetal",
+    "Cuidado prenatal y atención preparto."
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Un gemelar monocigoto dicoriónico diamniótico se divide en las primeras 72 horas tras la fecundación.",
+     "preguntas": [
+      "2025-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el cigoto se divide entre los días 4 y 8, el gemelar es monocorial biamniótico.",
+     "preguntas": [
+      "2021-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cigosidad y corionicidad",
+     "puntos": [
+      "Dicigóticos: dos óvulos fecundados; siempre bicoriales y biamnióticos. Factores: raza negra, edad, herencia materna, inductores de la ovulación.",
+      "Monocigóticos: la placentación depende del día de la división.",
+      "Antes del día 3: bicorial biamniótico. Días 4-8: monocorial biamniótico (el más frecuente de los monocigóticos). Días 8-12: monocorial monoamniótico. Después del día 13: siameses.",
+      "La corionicidad se determina mejor en el primer trimestre: signo lambda (bicorial) o signo T (monocorial)."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Más parto pretérmino, preeclampsia, diabetes gestacional, anemia y hemorragia posparto.",
+      "Propias de los monocoriales: transfusión feto-fetal, secuencia TRAP y anemia-policitemia.",
+      "Los monoamnióticos tienen además riesgo de entrecruzamiento de cordones.",
+      "La transfusión feto-fetal se trata con láser fetoscópico."
+     ]
+    },
+    {
+     "titulo": "Parto",
+     "puntos": [
+      "Si el primero está en cefálica, el parto vaginal es razonable.",
+      "Bicoriales no complicados: parto entre las 37 y las 38 6/7 semanas. Monocoriales biamnióticos: entre las 34 y las 37 6/7."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG y la SMFM proponen finalizar los gemelares bicoriales no complicados entre las 37 0/7 y 38 6/7 semanas, y los monocoriales biamnióticos entre las 34 0/7 y 37 6/7.",
+     "fuente": "ACOG Practice Bulletin 231 (2021, reafirmado 2024), resumido por CRICO",
+     "url": "https://www.rmf.harvard.edu/Risk-Prevention-and-Education/Guidelines-and-Algorithms-Catalog-Page/Guidelines-Algorithms/2026/OB-Guideline-Files/Guideline21-Management-of-Twins",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Con relación a la génesis del embarazo gemelar monocigótico, cuando la división del cigoto acontece entre el cuarto y el octavo días después de la fecundación, el resultado es:",
+     "r": "Embarazo gemelar monocoriónico diamniótico"
+    },
+    {
+     "p": "En la gestación gemelar monocigota, dicoriónica y diamniótica, señale el tiempo en que se produce la división de los cigotos después de la fecundación:",
+     "r": "Primeras 72 horas"
+    }
+   ]
+  },
+  {
+   "id": "obste-24",
+   "nombre": "Enfermedades cardiovasculares",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Consideraciones fisiológicas del embarazo",
+    "Diagnóstico de cardiopatía",
+    "Consideraciones de manejo preparto",
+    "Valvulopatía cardiaca",
+    "Cardiopatía congénita",
+    "Hipertensión pulmonar",
+    "Insuficiencia cardiaca",
+    "Endocarditis infecciosa."
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La estenosis mitral es la valvulopatía reumática más frecuente en la mujer.",
+     "preguntas": [
+      "2024-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia mitral tiende a mejorar en el embarazo porque bajan las resistencias periféricas.",
+     "preguntas": [
+      "2025-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muerte por una cardiopatía previa agravada por el embarazo es una muerte materna indirecta.",
+     "preguntas": [
+      "2025-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cardiopatía es la principal causa de muerte materna indirecta.",
+     "preguntas": [
+      "2021-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fatiga, palpitaciones y disnea con la actividad ordinaria = clase II de la NYHA.",
+     "preguntas": [
+      "2021-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis mitral reumática es la valvulopatía más frecuente en la embarazada.",
+     "preguntas": [
+      "2023-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muerte por estenosis mitral agravada por el embarazo es muerte materna indirecta.",
+     "preguntas": [
+      "2026-050"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cambios cardiovasculares normales",
+     "puntos": [
+      "El gasto cardiaco sube un 30-50 %, sobre todo en el primer trimestre; también sube la frecuencia cardiaca.",
+      "Bajan las resistencias periféricas y la presión arterial en el segundo trimestre.",
+      "Es normal un soplo sistólico suave y un tercer ruido; un soplo diastólico nunca es normal.",
+      "El gasto cardiaco máximo se da justo tras el parto, por la autotransfusión uterina."
+     ]
+    },
+    {
+     "titulo": "Valvulopatías",
+     "puntos": [
+      "Las estenosis se toleran mal: la estenosis mitral reumática es la valvulopatía más frecuente en la embarazada y puede causar edema pulmonar.",
+      "Las insuficiencias se toleran mejor porque bajan las resistencias.",
+      "Prótesis mecánicas: dilema de anticoagulación (warfarina teratogénica, heparina con más trombosis valvular)."
+     ]
+    },
+    {
+     "titulo": "Riesgo y otras cardiopatías",
+     "puntos": [
+      "La clasificación modificada de la OMS (mWHO) estratifica el riesgo de la gestación. La clase IV (hipertensión pulmonar, disfunción ventricular grave, estenosis mitral grave) desaconseja el embarazo.",
+      "Miocardiopatía periparto: insuficiencia cardiaca en el último mes o los primeros 5 meses tras el parto, sin otra causa.",
+      "Una muerte por cardiopatía previa agravada por el embarazo es muerte materna indirecta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías ESC 2025 recomiendan que las mujeres con cardiopatía de clase mWHO II-III o superior las atienda un equipo cardio-obstétrico desde antes del embarazo hasta el posparto.",
+     "fuente": "ESC 2025 · Guías de enfermedad cardiovascular y embarazo",
+     "url": "https://www.escardio.org/Congresses-Events/ESC-Congress/Congress-news/2025-esc-guidelines-for-the-management-of-cardiovascular-disease-and-pregnancy",
+     "anio": 2025
+    },
+    {
+     "texto": "Según la ESC, la enfermedad cardiovascular materna es ya la primera causa no obstétrica de muerte en el embarazo y la mayoría de esas muertes son evitables.",
+     "fuente": "ESC 2025 · Nota de prensa de las guías de embarazo",
+     "url": "https://www.escardio.org/news/press/press-releases/Updated-ESC-Guidelines-put-focus-on-women-s-autonomy-to-make-their-own-reproductive-choices-about-high-risk-pregnancies/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Causa principal de muerte materna indirecta:",
+     "r": "Cardiopatía"
+    },
+    {
+     "p": "Paciente de 25 años, 30 semanas de edad gestacional, refiere sentirse bien durante el reposo, pero ante la actividad física ordinaria manifiesta molestias tales como fatiga excesiva, palpitaciones y disnea. Luego de ser evaluada se llega al diagnóstico de cardiopatía. ¿Cuál es la clasificación que corresponde?",
+     "r": "Clase ll"
+    },
+    {
+     "p": "Valvulopatía más frecuente en la embarazada, cuyo origen casi siempre es consecuencia de la fiebre reumática:",
+     "r": "Estenosis mitral"
+    },
+    {
+     "p": "Valvulopatía más frecuente en la mujer, cuyo origen casi siempre es consecuencia de la fiebre reumática:",
+     "r": "Estenosis mitral"
+    },
+    {
+     "p": "Valvulopatía cardíaca con tendencia a la mejoría clínica en la paciente embarazada, dado que la función ventricular mejora como resultado de la disminución de la postcarga.",
+     "r": "Insuficiencia mitral"
+    },
+    {
+     "p": "Paciente de 23 años, quien falleció en el puerperio mediato. Previamente a su embarazo se le había diagnosticado una estenosis mitral, que luego del parto, la cardiopatía se complicó, agravándose con la adaptación fisiológica materna al embarazo. Según la clasificación de muerte materna, identifique la que corresponde al caso.",
+     "r": "Muerte materna indirecta"
+    },
+    {
+     "p": "Se presenta una muerte materna por complicación de la estenosis mitral, ¿En cuál de las siguientes definiciones la ubicaría?",
+     "r": "Muerte materna indirecta."
+    }
+   ]
+  },
+  {
+   "id": "obste-25",
+   "nombre": "Hipertensión crónica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Consideraciones generales",
+    "Diagnóstico y valoración durante el embarazo",
+    "Efectos secundarios en el embarazo",
+    "Fármacos antihipertensivos",
+    "Tratamiento hipertensivo durante el embarazo",
+    "Hipertensión agravada por el embarazo o preeclampsia superpuesta",
+    "Valoración fetal",
+    "Parto",
+    "Hipertensión posparto"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La hipertensión que persiste más de 12 semanas tras el parto es hipertensión crónica.",
+     "preguntas": [
+      "2016-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidralazina es un vasodilatador para la hipertensión crónica del embarazo.",
+     "preguntas": [
+      "2021-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Hipertensión antes del embarazo, antes de las 20 semanas, o que persiste más de 12 semanas tras el parto.",
+      "Aumenta el riesgo de preeclampsia sobreañadida, desprendimiento de placenta y restricción del crecimiento."
+     ]
+    },
+    {
+     "titulo": "Fármacos",
+     "puntos": [
+      "De elección: labetalol, nifedipino de liberación prolongada y metildopa.",
+      "La hidralazina es un vasodilatador útil en la crisis hipertensiva.",
+      "Contraindicados: IECA, ARA II y aliskirén, por toxicidad renal fetal.",
+      "Los diuréticos no se inician en el embarazo salvo indicación concreta."
+     ]
+    },
+    {
+     "titulo": "Seguimiento",
+     "puntos": [
+      "Aspirina en dosis baja desde las 12 semanas.",
+      "Ecografías de crecimiento seriadas y vigilancia fetal en el tercer trimestre."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo CHAP mostró que tratar la hipertensión crónica leve con objetivo de menos de 140/90 reduce los resultados adversos sin perjudicar el crecimiento fetal. Por eso el ACOG y la SMFM recomiendan tratar desde 140/90.",
+     "fuente": "Ensayo CHAP (NEJM 2022) y su impacto en la práctica",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11062801",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La hipertensión diagnósticada después de las 20 semanas de gestación pero que persiste después de las 12 semanas del parto es característica de:",
+     "r": "Hipertensión Crónica"
+    },
+    {
+     "p": "La hidralazina, es uno de los fármacos antihipertensivos indicados en el tratamiento de la hipertensión crónica en el embarazo, forma parte de la familia de los:",
+     "r": "Vasodilatadores"
+    }
+   ]
+  },
+  {
+   "id": "obste-26",
+   "nombre": "Trastornos pulmonares",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Asma",
+    "Bronquitis aguda",
+    "Neumonía",
+    "Tuberculosis"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La fase de continuación del tratamiento de la tuberculosis son 4 meses de isoniazida y rifampicina.",
+     "preguntas": [
+      "2021-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oseltamivir trata la gripe en la embarazada.",
+     "preguntas": [
+      "2026-044"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Asma",
+     "puntos": [
+      "Un tercio mejora, un tercio empeora y un tercio sigue igual.",
+      "Hay que mantener el tratamiento: el asma mal controlada es más peligrosa que los fármacos.",
+      "Los corticoides inhalados (budesonida) y los broncodilatadores son seguros.",
+      "Las crisis se tratan igual que fuera del embarazo, incluidos los corticoides sistémicos."
+     ]
+    },
+    {
+     "titulo": "Neumonía y gripe",
+     "puntos": [
+      "La gripe es más grave en la embarazada, sobre todo en el tercer trimestre.",
+      "Vacuna antigripal inactivada en cualquier trimestre.",
+      "Ante sospecha de gripe, oseltamivir sin esperar a la confirmación."
+     ]
+    },
+    {
+     "titulo": "Tuberculosis",
+     "puntos": [
+      "Se trata con isoniazida, rifampicina, etambutol y, según la guía, pirazinamida; se añade piridoxina.",
+      "La estreptomicina está contraindicada (ototoxicidad fetal).",
+      "Fase de continuación: 4 meses de isoniazida y rifampicina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La GINA 2025 mantiene que las embarazadas con asma deben seguir con su tratamiento, y que el beneficio de controlar el asma supera el riesgo de los fármacos habituales.",
+     "fuente": "GINA 2025 · Guía resumida para profesionales",
+     "url": "https://ginasthma.org/wp-content/uploads/2025/11/GINA-Summary-Guide-2025-WEB_FINAL-WMS.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "En un estudio de 2025, seguir con los corticoides inhalados en el primer trimestre no se asoció a peores resultados maternos ni neonatales.",
+     "fuente": "JAMA Network Open 2025 · Corticoides inhalados en el embarazo",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853205",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El tratamiento inicial recomendado para la tuberculosis activa en pacientes embarazadas constituye un esquema de cuatro fármacos junto a la piridoxina. Luego en la fase de continuación se administran dos fármacos durante cuatro meses. ¿Cuáles son?",
+     "r": "Isoniazida y rifampicina"
+    },
+    {
+     "p": "El fármaco antiviral del grupo de los inhibidores de la neuraminidasa recomendado para el tratamiento de la influenza A y B incipientes en la paciente embarazada, es:",
+     "r": "Oseltamivir"
+    }
+   ]
+  },
+  {
+   "id": "obste-27",
+   "nombre": "Nefropatías y uropatías",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Cambios del aparato urinario causados por el embarazo",
+    "Infecciones urinarias",
+    "Nefrolitiasis",
+    "Lesiones de vías urinarias bajas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La bacteriuria asintomática en la gestante predispone a pielonefritis aguda.",
+     "preguntas": [
+      "2017-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bacteriuria asintomática es la infección bacteriana más frecuente del embarazo.",
+     "preguntas": [
+      "2021-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bacteriuria asintomática recurrente en el embarazo se trata con nitrofurantoína 100 mg (supresión) durante 21 días, según el examen.",
+     "preguntas": [
+      "2021-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre alta con dolor lumbar en la gestante sin trabajo de parto = pielonefritis.",
+     "preguntas": [
+      "2021-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bacteriuria asintomática es la infección bacteriana más frecuente del embarazo.",
+     "preguntas": [
+      "2022-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pielonefritis aguda es la complicación médica no obstétrica más grave del embarazo.",
+     "preguntas": [
+      "2026-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cambios urinarios del embarazo",
+     "puntos": [
+      "Dilatación de uréteres y pelvis renal (más a la derecha) por la progesterona y la compresión uterina.",
+      "Sube el filtrado glomerular un 50 %: la creatinina normal en el embarazo es más baja."
+     ]
+    },
+    {
+     "titulo": "Infecciones urinarias",
+     "puntos": [
+      "La bacteriuria asintomática es la infección bacteriana más frecuente del embarazo. Se busca con urocultivo en la primera visita y se trata siempre.",
+      "Sin tratamiento, una parte importante evoluciona a pielonefritis.",
+      "Escherichia coli es el germen más frecuente.",
+      "Fármacos seguros: nitrofurantoína (evitar al término), cefalexina, fosfomicina, amoxicilina según sensibilidad.",
+      "Pielonefritis: fiebre, dolor lumbar y puñopercusión positiva. Ingreso y antibiótico intravenoso (ceftriaxona). Puede causar sepsis, distrés respiratorio y parto pretérmino."
+     ]
+    },
+    {
+     "titulo": "Litiasis",
+     "puntos": [
+      "Se estudia con ecografía; se evita la radiación si es posible."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF mantiene el cribado de bacteriuria asintomática con urocultivo en todas las embarazadas (recomendación B) y lo desaconseja en adultos no embarazados.",
+     "fuente": "USPSTF 2019 · Cribado de bacteriuria asintomática",
+     "url": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening?ds=1",
+     "anio": 2019
+    },
+    {
+     "texto": "La IDSA 2019 confirma que la bacteriuria asintomática solo se busca y trata en embarazadas y antes de procedimientos urológicos invasivos.",
+     "fuente": "IDSA 2019 · Guía de bacteriuria asintomática",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31506700/",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La bacteriuria asintomática en gestantes, predispone a:",
+     "r": "Pielonefritis aguda"
+    },
+    {
+     "p": "Infección bacteriana más frecuente durante el embarazo:",
+     "r": "Bacteriuria asintomática"
+    },
+    {
+     "p": "El tratamiento para los casos de la bacteriuria asintomática recurrente en el embrazo es:",
+     "r": "100 mg de nitrofurantoína por vía oral durante 21 días"
+    },
+    {
+     "p": "Paciente de 27 años, embarazada, 35 semanas, es llevada a la emergencia de un centro de salud por presentar fiebre con escalofríos, no termometrada, de un día de evolución, dolor en fosa lumbar, disuria, polaquiuria, náuseas y vómitos, también de un día de evolución. A la evaluación clínica la paciente manifiesta signos de deshidratación, dolor a la puño percusión en ángulo costovertebral derecho, fiebre de 39 grados centígrados; a la evaluación ginecológica no hay evidencias de labor de parto. Feto vivo. ¿Cuál es el diagnóstico de mayor probabilidad?",
+     "r": "Pielonefritis"
+    },
+    {
+     "p": "Infección bacteriana más frecuente durante el embarazo:",
+     "r": "Bacteriuria asintomática"
+    },
+    {
+     "p": "¿Cuál de esta infección constituye la complicación médica no obstétrica más grave del embarazo?",
+     "r": "Pielonefritis aguda"
+    }
+   ]
+  },
+  {
+   "id": "obste-28",
+   "nombre": "Enfermedades hematológicas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Anemia ferropénica",
+    "Anemia de las enfermedades crónicas",
+    "Anemia megaloblástica",
+    "Anemia hemolítica",
+    "Anemia aplásica e hipoplásica",
+    "Hemoglobinopatías"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La anemia ferropénica es microcítica e hipocrómica.",
+     "preguntas": [
+      "2021-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia ferropénica del embarazo es microcítica e hipocrómica.",
+     "preguntas": [
+      "2022-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia por hemodilución es la expansión del plasma sin aumento proporcional de la hemoglobina; el examen da ferropénica.",
+     "preguntas": [
+      "2023-046"
+     ],
+     "nota": "La definición describe la anemia fisiológica dilucional del embarazo, no la ferropénica."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anemia fisiológica",
+     "puntos": [
+      "El plasma aumenta más que los hematíes: hemodilución.",
+      "Anemia en el embarazo: hemoglobina menor de 11 g/dl en el 1.er y 3.er trimestre, y menor de 10,5 en el 2.º."
+     ]
+    },
+    {
+     "titulo": "Anemia ferropénica",
+     "puntos": [
+      "La causa más frecuente de anemia en el embarazo. Microcítica e hipocrómica con ferritina baja.",
+      "Se trata con hierro oral. El hierro intravenoso se usa si no se tolera, no responde o hace falta corregir rápido.",
+      "Transfusión si la hemoglobina es menor de 6 g/dl o hay síntomas graves."
+     ]
+    },
+    {
+     "titulo": "Otras anemias",
+     "puntos": [
+      "Megaloblástica: casi siempre por déficit de folato.",
+      "Drepanocitosis: más crisis, infecciones, preeclampsia y restricción del crecimiento. Importante en la República Dominicana.",
+      "Talasemias: microcitosis con ferritina normal; se estudian con electroforesis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG eliminó en 2021 el umbral de hemoglobina distinto para mujeres negras, que podía dejar sin tratar la anemia.",
+     "fuente": "ACOG Practice Bulletin 233 (2021) · Anemia en el embarazo, según Health Affairs",
+     "url": "https://www.healthaffairs.org/do/10.1377/forefront.20210816.198602/",
+     "anio": 2021
+    },
+    {
+     "texto": "Las guías OMS-FIGO-ICM 2025 de hemorragia posparto recomiendan hierro y ácido fólico orales en el embarazo y hierro intravenoso cuando hace falta corregir la anemia rápido, porque la anemia agrava la hemorragia.",
+     "fuente": "OMS, FIGO e ICM 2025 · Comunicado de las guías de hemorragia posparto",
+     "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Los cambios morfológicos en el eritrocito de las pacientes embarazadas que padecen de anemia ferropénica son:",
+     "r": "Microcítico hipocrómico"
+    },
+    {
+     "p": "Los cambios morfológicos en el eritrocito de las pacientes embarazadas que padecen de anemia ferropénica son:",
+     "r": "Microcítico hipocrómico"
+    },
+    {
+     "p": "Anemia producida por la expansión del volumen plasmático sin una expansión normal de la masa de la hemoglobina materna:",
+     "r": "Anemia por deficiencia de hierro"
+    }
+   ]
+  },
+  {
+   "id": "obste-29",
+   "nombre": "Diabetes mellitus",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Tipos de diabetes",
+    "Diabetes pregestacional",
+    "Diabetes gestacional",
+    "Detección y diagnóstico",
+    "Efectos sobre la madre y el feto",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En el embarazo normal hay hipoglucemia leve en ayunas, hiperglucemia posprandial e hiperinsulinemia.",
+     "preguntas": [
+      "2024-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes tipo 1 materna aumenta la frecuencia de aborto espontáneo.",
+     "preguntas": [
+      "2017-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante la diabetes gestacional recién diagnosticada, el primer paso es orientar sobre nutrición y actividad física.",
+     "preguntas": [
+      "2018-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la dieta no controla la diabetes gestacional, el tratamiento farmacológico de elección es la insulina.",
+     "preguntas": [
+      "2021-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes es la complicación médica más frecuente del embarazo, según el examen.",
+     "preguntas": [
+      "2021-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la diabetes gestacional con insulina, 2/3 de la dosis por la mañana y 1/3 por la noche.",
+     "preguntas": [
+      "2026-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Metabolismo del embarazo",
+     "puntos": [
+      "Las hormonas placentarias (lactógeno placentario, progesterona, cortisol) causan resistencia a la insulina en la segunda mitad.",
+      "Resultado: glucemia en ayunas algo más baja, hiperglucemia posprandial e hiperinsulinemia."
+     ]
+    },
+    {
+     "titulo": "Diabetes gestacional",
+     "puntos": [
+      "Cribado entre las 24 y las 28 semanas. En dos pasos: 50 g y, si sale alto, sobrecarga de 100 g (3 horas). En un paso: sobrecarga de 75 g (2 horas).",
+      "Primer tratamiento: dieta y ejercicio.",
+      "Si no basta, insulina, que no cruza la placenta.",
+      "Metas: ayunas menos de 95 mg/dl, 1 hora menos de 140, 2 horas menos de 120.",
+      "Tras el parto se repite la sobrecarga a las 4-12 semanas: tienen alto riesgo de diabetes tipo 2."
+     ]
+    },
+    {
+     "titulo": "Diabetes pregestacional y efectos fetales",
+     "puntos": [
+      "La hiperglucemia en la organogénesis causa malformaciones: cardiacas y regresión caudal; también aborto.",
+      "Más tarde: macrosomía, polihidramnios, distocia de hombros y muerte fetal.",
+      "Neonato: hipoglucemia (la complicación más frecuente), distrés respiratorio, hipocalcemia, policitemia e hiperbilirrubinemia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ADA 2026 mantiene la insulina como fármaco preferido en la diabetes gestacional y en la tipo 2 del embarazo, recomienda monitorización continua de glucosa en la tipo 1 y fija metas de menos de 95 en ayunas.",
+     "fuente": "ADA 2026 · Standards of Care, sección 15",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181",
+     "anio": 2026
+    },
+    {
+     "texto": "El USPSTF recomienda cribar la diabetes gestacional desde las 24 semanas en todas las embarazadas asintomáticas; antes de las 24 no hay pruebas suficientes.",
+     "fuente": "USPSTF 2021 · Cribado de diabetes gestacional",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-mellitus-screening",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes patologías maternas aumenta la frecuencia de aborto espontáneo?",
+     "r": "Diabetes tipo I"
+    },
+    {
+     "p": "Paciente obesa de 32 años con 26 semanas de embarazo, se le detecta glicemia en ayunas de 122mg/dl; confirmado el desbalance metabólico por curva de tolerancia a la glucosa. ¿Cuál es el próximo paso a seguir en cuanto a su manejo?",
+     "r": "Orientación sobre nutrición y actividad física"
+    },
+    {
+     "p": "Paciente embarazada, 30 semanas, diabética gestacional, quien a través de la dieta y el ejercicio no logra mantener una concentración persistente de glicemia en ayuno menor de 95mg/100 ml a pesar de las orientaciones dadas por el equipo de salud. Además, dos horas después de la prueba de tolerancia oral de la glucosa de 50 g, se reporta un nivel de glucosa mayor de 120 mg/100 ml. ¿Cuál es la opción más conveniente para el tratamiento farmacológico?",
+     "r": "Insulina"
+    },
+    {
+     "p": "Complicación médica más frecuente en el embarazo",
+     "r": "Diabetes"
+    },
+    {
+     "p": "Respecto al metabolismo de los hidratos de carbono en el embarazo normal, señale la combinación correcta.",
+     "r": "Hipoglicemia leve en ayunas, hiperglicemia posprandial e hiperinsulinemia"
+    },
+    {
+     "p": "El tratamiento habitual con insulina para la paciente embarazada con diabetes gestacional es con una dosis inicial de 0.7 a 1.0 U/Kg/día, administrada en dosis divididas y ajustandola según los valores de la glicemia en momentos particulares del día. Seleccione la respuesta correcta:",
+     "r": "2 tercios en la mañana antes de desayuno, 1 tercio en la noche antes de cena"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-041": "obste-10",
+  "2016-045": "obste-20",
+  "2016-046": "obste-25",
+  "2016-047": "obste-19",
+  "2016-048": "obste-12",
+  "2016-049": "obste-07",
+  "2016-053": "obste-01",
+  "2016-054": "obste-01",
+  "2016-055": "obste-03",
+  "2016-056": "obste-03",
+  "2016-057": "obste-18",
+  "2016-058": "obste-21",
+  "2017-046": "obste-03",
+  "2017-047": "obste-09",
+  "2017-048": "obste-10",
+  "2017-052": "obste-29",
+  "2017-053": "obste-16",
+  "2017-056": "obste-27",
+  "2017-057": "obste-09",
+  "2017-060": "obste-20",
+  "2018-041": "obste-01",
+  "2018-042": "obste-01",
+  "2018-043": "obste-03",
+  "2018-046": "obste-01",
+  "2018-047": "obste-12",
+  "2018-048": "obste-14",
+  "2018-051": "obste-03",
+  "2018-052": "obste-13",
+  "2018-053": "obste-14",
+  "2018-054": "obste-01",
+  "2018-055": "obste-10",
+  "2018-056": "obste-29",
+  "2018-057": "obste-19",
+  "2018-058": "obste-20",
+  "2018-059": "obste-01",
+  "2018-060": "obste-16",
+  "2021-044": "obste-26",
+  "2021-049": "obste-12",
+  "2021-052": "obste-03",
+  "2021-053": "obste-01",
+  "2021-054": "obste-07",
+  "2021-055": "obste-04",
+  "2021-056": "obste-07",
+  "2021-057": "obste-04",
+  "2021-058": "obste-29",
+  "2021-059": "obste-13",
+  "2021-060": "obste-14",
+  "2021-141": "obste-22",
+  "2021-142": "obste-23",
+  "2021-144": "obste-24",
+  "2021-145": "obste-03",
+  "2021-146": "obste-24",
+  "2021-147": "obste-25",
+  "2021-148": "obste-14",
+  "2021-149": "obste-02",
+  "2021-150": "obste-27",
+  "2021-151": "obste-27",
+  "2021-152": "obste-28",
+  "2021-153": "obste-02",
+  "2021-154": "obste-29",
+  "2021-158": "obste-03",
+  "2021-159": "obste-01",
+  "2021-241": "obste-18",
+  "2021-242": "obste-10",
+  "2021-243": "obste-12",
+  "2021-244": "obste-07",
+  "2021-245": "obste-12",
+  "2021-247": "obste-14",
+  "2021-248": "obste-14",
+  "2021-249": "obste-20",
+  "2021-250": "obste-16",
+  "2021-251": "obste-16",
+  "2021-252": "obste-17",
+  "2021-253": "obste-18",
+  "2021-254": "obste-18",
+  "2021-255": "obste-19",
+  "2021-256": "obste-19",
+  "2021-257": "obste-20",
+  "2021-258": "obste-20",
+  "2021-259": "obste-21",
+  "2021-260": "obste-27",
+  "2022-041": "obste-01",
+  "2022-042": "obste-01",
+  "2022-043": "obste-20",
+  "2022-044": "obste-08",
+  "2022-045": "obste-08",
+  "2022-046": "obste-10",
+  "2022-047": "obste-12",
+  "2022-048": "obste-12",
+  "2022-049": "obste-12",
+  "2022-050": "obste-07",
+  "2022-051": "obste-12",
+  "2022-052": "obste-13",
+  "2022-053": "obste-13",
+  "2022-054": "obste-12",
+  "2022-055": "obste-16",
+  "2022-056": "obste-16",
+  "2022-057": "obste-17",
+  "2022-058": "obste-17",
+  "2022-059": "obste-18",
+  "2022-060": "obste-19",
+  "2022-141": "obste-20",
+  "2022-142": "obste-21",
+  "2022-143": "obste-22",
+  "2022-144": "obste-06",
+  "2022-159": "obste-20",
+  "2022-160": "obste-06",
+  "2022-240": "obste-27",
+  "2022-241": "obste-28",
+  "2022-242": "obste-10",
+  "2022-243": "obste-03",
+  "2022-244": "obste-19",
+  "2022-245": "obste-19",
+  "2022-246": "obste-19",
+  "2022-247": "obste-20",
+  "2022-248": "obste-06",
+  "2022-249": "obste-03",
+  "2022-252": "obste-03",
+  "2022-253": "obste-03",
+  "2022-256": "obste-07",
+  "2022-257": "obste-19",
+  "2022-258": "obste-09",
+  "2023-042": "obste-06",
+  "2023-043": "obste-03",
+  "2023-046": "obste-28",
+  "2023-048": "obste-21",
+  "2023-049": "obste-13",
+  "2023-050": "obste-17",
+  "2023-052": "obste-24",
+  "2023-053": "obste-08",
+  "2023-055": "obste-18",
+  "2023-057": "obste-12",
+  "2023-058": "obste-19",
+  "2023-059": "obste-21",
+  "2023-060": "obste-07",
+  "2024-041": "obste-12",
+  "2024-042": "obste-16",
+  "2024-043": "obste-10",
+  "2024-044": "obste-09",
+  "2024-045": "obste-14",
+  "2024-046": "obste-08",
+  "2024-047": "obste-12",
+  "2024-048": "obste-24",
+  "2024-049": "obste-01",
+  "2024-050": "obste-08",
+  "2024-051": "obste-07",
+  "2024-052": "obste-08",
+  "2024-053": "obste-08",
+  "2024-056": "obste-12",
+  "2024-057": "obste-29",
+  "2024-058": "obste-03",
+  "2024-059": "obste-10",
+  "2024-060": "obste-12",
+  "2025-042": "obste-12",
+  "2025-043": "obste-16",
+  "2025-044": "obste-24",
+  "2025-047": "obste-23",
+  "2025-048": "obste-03",
+  "2025-050": "obste-16",
+  "2025-051": "obste-19",
+  "2025-052": "obste-18",
+  "2025-053": "obste-20",
+  "2025-055": "obste-19",
+  "2025-056": "obste-08",
+  "2025-057": "obste-12",
+  "2025-058": "obste-24",
+  "2025-059": "obste-03",
+  "2025-060": "obste-02",
+  "2026-041": "obste-10",
+  "2026-044": "obste-26",
+  "2026-045": "obste-29",
+  "2026-046": "obste-12",
+  "2026-047": "obste-12",
+  "2026-048": "obste-09",
+  "2026-049": "obste-20",
+  "2026-050": "obste-24",
+  "2026-052": "obste-03",
+  "2026-053": "obste-03",
+  "2026-054": "obste-19",
+  "2026-055": "obste-17",
+  "2026-056": "obste-08",
+  "2026-057": "obste-27",
+  "2026-058": "obste-06",
+  "2026-059": "obste-20"
+ }
+}

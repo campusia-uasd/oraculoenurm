@@ -1,0 +1,555 @@
+{
+ "asig": "bioquimica",
+ "temas": [
+  {
+   "id": "bioquimica-01",
+   "nombre": "Conceptos fundamentales de la Bioquímica",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Bioquímica y medicina",
+    "Agua y pH."
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Biomoléculas",
+     "puntos": [
+      "Glúcidos, lípidos, proteínas y ácidos nucleicos.",
+      "Agua: disolvente polar; puentes de hidrógeno.",
+      "pH y pKa; tampones (Henderson-Hasselbalch)."
+     ]
+    },
+    {
+     "titulo": "Energía",
+     "puntos": [
+      "ATP: moneda energética.",
+      "Reacciones exergónicas y endergónicas (energía libre de Gibbs).",
+      "Oxidación-reducción: NAD+, FAD."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-02",
+   "nombre": "Estructura y funciones de proteínas y enzimas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Aminoácidos y péptidos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las proteínas contienen carbono, hidrógeno, oxígeno y nitrógeno.",
+     "preguntas": [
+      "2016-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Proteínas",
+     "puntos": [
+      "Estructura primaria (secuencia), secundaria (hélice alfa, lámina beta), terciaria y cuaternaria.",
+      "Desnaturalización: pérdida de estructura sin romper enlaces peptídicos.",
+      "Hemoglobina: tetrámero; colágeno: triple hélice (glicina cada tres; vitamina C para hidroxilar prolina)."
+     ]
+    },
+    {
+     "titulo": "Enzimas",
+     "puntos": [
+      "Bajan la energía de activación; no cambian el equilibrio.",
+      "Michaelis-Menten: Km (afinidad inversa) y Vmax.",
+      "Inhibición competitiva: Km sube, Vmax igual. No competitiva: Vmax baja, Km igual.",
+      "Regulación alostérica, covalente (fosforilación), zimógenos.",
+      "Cofactores y coenzimas (vitaminas del grupo B)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el nutriente cuya composición es carbono, hidrógeno, oxígeno y nitrógeno?",
+     "r": "Proteínas"
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-03",
+   "nombre": "Proteínas: determinación de la estructura primaria",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Ordenes de estructuras superiores",
+    "Mioglobina y hemoglobina",
+    "Enzimas: Mecanismos de acción",
+    "Cinética y regulación de actividades"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Secuenciación",
+     "puntos": [
+      "Degradación de Edman: libera aminoácidos uno a uno desde el extremo N-terminal.",
+      "Hidrólisis ácida para composición; fragmentación con tripsina y bromuro de cianógeno.",
+      "Espectrometría de masas: el método actual.",
+      "Electroforesis (SDS-PAGE) y cromatografía para separar proteínas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-04",
+   "nombre": "El metabolismo",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Las biomoléculas, composición",
+    "Síntesis y degradación de las biomoléculas",
+    "El metabolismo, anabolismo y catabolismo",
+    "El ATP y su importancia en los procesos metabólicos"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "Catabolismo (degradación, libera energía) y anabolismo (síntesis, consume).",
+      "Compartimentación: glucólisis en citosol; ciclo de Krebs y beta-oxidación en mitocondria.",
+      "Estado posprandial (insulina) y ayuno (glucagón, cortisol).",
+      "Ayuno prolongado: cuerpos cetónicos como combustible cerebral."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-05",
+   "nombre": "Respiración celular",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Importancia de la respiración celular",
+    "Productos de la respiración celular",
+    "Las mitocondrias, estructura general y función"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Respiración celular",
+     "puntos": [
+      "Glucólisis, descarboxilación oxidativa del piruvato (piruvato deshidrogenasa, necesita tiamina), ciclo de Krebs y fosforilación oxidativa.",
+      "Rendimiento: unos 30-32 ATP por glucosa.",
+      "Sin oxígeno: fermentación láctica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-06",
+   "nombre": "El ciclo de Krebs",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Carácter anfibiótico del ciclo de Krebs",
+    "Insumos del ciclo de Krebs",
+    "Ubicación celular del ciclo de Krebs",
+    "Enzimas y co-factores que participan en el ciclo de Krebs",
+    "Distintos momentos del ciclo de Krebs",
+    "Liberación de CO2 en el ciclo de Krebs",
+    "Balance de materia y energía en la oxidación de la acetil CoA hasta la producción",
+    "de CO2 y H2O"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo de Krebs",
+     "puntos": [
+      "En la matriz mitocondrial; parte de acetil-CoA.",
+      "Produce por vuelta: 3 NADH, 1 FADH2, 1 GTP y 2 CO2.",
+      "Enzimas clave: citrato sintasa, isocitrato deshidrogenasa (limitante), alfa-cetoglutarato deshidrogenasa (tiamina).",
+      "Anfibólico: aporta intermediarios para síntesis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-07",
+   "nombre": "La cadena respiratoria",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Objetivo",
+    "El transporte de electrones, transportadores",
+    "Bloqueo de la cadena respiratoria"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cadena respiratoria",
+     "puntos": [
+      "Complejos I a IV en la membrana mitocondrial interna.",
+      "Transfiere electrones al oxígeno (complejo IV, citocromo c oxidasa) y bombea protones.",
+      "Inhibidores: rotenona (I), antimicina (III), cianuro y monóxido de carbono (IV).",
+      "Desacoplantes (dinitrofenol, termogenina de la grasa parda): generan calor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-08",
+   "nombre": "La fosforilación",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición de la fosforilación oxidativa",
+    "Condiciones generales para la fosforilación oxidativa",
+    "Inhibidores y desacoplantes de la fosforilación oxidativa"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fosforilación oxidativa",
+     "puntos": [
+      "Teoría quimiosmótica (Mitchell): el gradiente de protones mueve la ATP sintasa.",
+      "Oligomicina inhibe la ATP sintasa.",
+      "Fosforilación a nivel de sustrato: glucólisis (fosfoglicerato cinasa, piruvato cinasa) y Krebs (succinil-CoA sintetasa)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "bioquimica-09",
+   "nombre": "Ciclos anaeróbicos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Ciclo de Embder-Meyerhoff",
+    "Ciclo de Cori o del ácido láctico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En anaerobiosis, el piruvato de la glucólisis se convierte en lactato.",
+     "preguntas": [
+      "2025-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Glucólisis anaerobia",
+     "puntos": [
+      "Piruvato a lactato (lactato deshidrogenasa) para regenerar NAD+.",
+      "Rendimiento: 2 ATP por glucosa.",
+      "Hematíes: dependen de ella (sin mitocondrias).",
+      "Ciclo de Cori: el lactato muscular vuelve a glucosa en el hígado.",
+      "Acidosis láctica: hipoperfusión, metformina, déficit de tiamina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sucede cuando la glucolisis ocurre en condiciones anaeróbicas?",
+     "r": "Se convierte en lactato"
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-10",
+   "nombre": "Metabolismo de los carbohidratos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Principales carbohidratos en la dieta del humano",
+    "Monosacáridos, disacáridos y polisacáridos",
+    "Digestión y absorción de los carbohidratos",
+    "Glucogénesis y glucogenólisis",
+    "Defectos enzimáticos del metabolismo de los carbohidratos, galactosemia, intolerancia a la fructosa",
+    "Diabetes mellitus"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La deficiencia de glucosa-6-fosfatasa (enfermedad de von Gierke) da hipoglucemia intensa y debilidad muscular.",
+     "preguntas": [
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hidratos de carbono contienen carbono, hidrógeno y oxígeno.",
+     "preguntas": [
+      "2018-006"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Glucólisis y gluconeogénesis",
+     "puntos": [
+      "Enzimas limitantes: hexocinasa/glucocinasa, fosfofructocinasa-1 (la principal), piruvato cinasa.",
+      "Gluconeogénesis: piruvato carboxilasa, PEP carboxicinasa, fructosa-1,6-bisfosfatasa, glucosa-6-fosfatasa (hígado y riñón)."
+     ]
+    },
+    {
+     "titulo": "Glucógeno",
+     "puntos": [
+      "Síntesis (glucógeno sintasa) y degradación (fosforilasa).",
+      "Glucogenosis: von Gierke (glucosa-6-fosfatasa; hipoglucemia, hepatomegalia), Pompe (maltasa ácida; cardiomegalia), McArdle (fosforilasa muscular)."
+     ]
+    },
+    {
+     "titulo": "Otras vías",
+     "puntos": [
+      "Vía de las pentosas: NADPH y ribosa; déficit de G6PD causa hemólisis con oxidantes.",
+      "Galactosemia y fructosemia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Los hidratos de carbono contienen:",
+     "r": "Carbono, hidrógeno y oxígeno"
+    },
+    {
+     "p": "En los pacientes con deficiencia de glucosa 6-fosfatasa puede producir:",
+     "r": "Hipoglicemia intensa y debilidad muscular"
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-11",
+   "nombre": "Metabolismo de los lípidos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Principales lípidos en la dieta del humano",
+    "Grasas simples y grasas complejas",
+    "Los ácidos grasos esenciales y no-esenciales",
+    "Lipogénesis y lipolisis",
+    "Oxidación de los ácidos grasos, beta-oxidación",
+    "Síntesis de los esteroides, el colesterol",
+    "Transporte de los lípidos, lipoproteínas",
+    "Principales alteraciones del metabolismo de los lípidos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los ácidos grasos son los constituyentes más abundantes de grasas y aceites.",
+     "preguntas": [
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos grasos omega 3 proceden sobre todo del pescado y de semillas como el lino.",
+     "preguntas": [
+      "2016-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unas HDL altas se asocian a menor riesgo cardiovascular.",
+     "preguntas": [
+      "2016-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ácidos grasos",
+     "puntos": [
+      "Síntesis en citosol (acetil-CoA carboxilasa, limitante).",
+      "Beta-oxidación en mitocondria; la carnitina transporta los de cadena larga.",
+      "Cuerpos cetónicos en el hígado en ayuno o diabetes descompensada."
+     ]
+    },
+    {
+     "titulo": "Colesterol y lipoproteínas",
+     "puntos": [
+      "HMG-CoA reductasa: enzima limitante (estatinas).",
+      "Quilomicrones (grasa de la dieta), VLDL (triglicéridos hepáticos), LDL (colesterol a tejidos), HDL (transporte reverso).",
+      "Hipercolesterolemia familiar: receptor de LDL.",
+      "Esfingolipidosis: Gaucher, Tay-Sachs, Niemann-Pick."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Los ácidos grasos Omega 3 son:",
+     "r": "Ácidos aportados por el pescado y las delgado semillas de lino y almendra"
+    },
+    {
+     "p": "El riesgo de sufrir enfermedad cardiovascular es menor en pacientes que tienen elevados los niveles en sangre de:",
+     "r": "Lipoproteínas de alta densidad"
+    },
+    {
+     "p": "¿Qué tipo de moléculas son los constituyentes más abundantes de las grasas y aceites?",
+     "r": "Ácidos grasos"
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-12",
+   "nombre": "Metabolismo de las proteínas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Principales proteínas en la dieta del humano",
+    "Monopéptidos, dipéptidos, polipéptidos",
+    "Los aminoácidos esenciales y no esenciales",
+    "Síntesis y degradación de los compuestos nitrogenados",
+    "Digestión y absorción de las proteínas, enzimas proteolíticas",
+    "Transaminación, desaminación oxidativa",
+    "Función de las proteínas, hormonas, proteínas estructurales"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La transferrina transporta el hierro en el plasma.",
+     "preguntas": [
+      "2021-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La protoporfirina eritrocitaria se eleva en la ferropenia y en la intoxicación por plomo.",
+     "preguntas": [
+      "2021-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mala absorción con neuropatía periférica en un niño: déficit de vitamina B12.",
+     "preguntas": [
+      "2022-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina K interviene en la carboxilación de los factores II, VII, IX y X.",
+     "preguntas": [
+      "2026-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aminoácidos",
+     "puntos": [
+      "Esenciales: los que no se sintetizan.",
+      "Transaminación (ALT, AST; piridoxal fosfato) y desaminación.",
+      "Ciclo de la urea en el hígado: elimina el amonio."
+     ]
+    },
+    {
+     "titulo": "Errores congénitos",
+     "puntos": [
+      "Fenilcetonuria: fenilalanina hidroxilasa; olor a ratón, discapacidad; cribado neonatal.",
+      "Alcaptonuria, enfermedad de jarabe de arce, homocistinuria."
+     ]
+    },
+    {
+     "titulo": "Hierro y vitaminas relacionadas",
+     "puntos": [
+      "Transferrina: transporta hierro en plasma; ferritina: depósito.",
+      "Protoporfirina eritrocitaria alta en ferropenia e intoxicación por plomo.",
+      "Vitamina K: carboxilación de factores II, VII, IX y X.",
+      "B12: metilmalonil-CoA mutasa y metionina sintasa; déficit con neuropatía."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el nombre que recibe la proteína que se encarga de transportar el hierro a nivel plasmático?",
+     "r": "Transferrina"
+    },
+    {
+     "p": "La protoporfirina IX es un intermediario necesario para la síntesis del grupo hemo que se eleva en, Cuáles de las siguientes condiciones:",
+     "r": "Anemia ferropénica e intoxicación"
+    },
+    {
+     "p": "En un paciente de 7 años con Síndrome de mala absorción que presenta neuropatía periférica. ¿Por el déficit de qué sustancia se produce esta condición?",
+     "r": "Vitamina B"
+    },
+    {
+     "p": "¿Cuál de estas vitaminas interviene en la maduración postraduccional de 4 factores participantes en la coagulación sanguínea?",
+     "r": "Vitamina K"
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-13",
+   "nombre": "Metabolismo de los nucleótidos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Bases isoaloxazínicas, purínicas y pirimidínicas (nucleótidos)",
+    "Funciones de las bases nitrogenadas",
+    "Síntesis de los nucleótidos",
+    "Síntesis de los ácidos nucleicos, ADN y ARN",
+    "Principales alteraciones del metabolismo de los nucleótidos"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nucleótidos",
+     "puntos": [
+      "Síntesis de purinas (a partir de ribosa-5-fosfato) y pirimidinas.",
+      "Vías de recuperación: HGPRT (Lesch-Nyhan: automutilación, hiperuricemia).",
+      "Degradación de purinas: ácido úrico (xantina oxidasa; alopurinol la inhibe).",
+      "Fármacos: metotrexato (dihidrofolato reductasa), 5-fluorouracilo (timidilato sintasa), hidroxiurea (ribonucleótido reductasa)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-008": "bioquimica-11",
+  "2016-009": "bioquimica-11",
+  "2016-019": "bioquimica-02",
+  "2018-006": "bioquimica-10",
+  "2021-011": "bioquimica-12",
+  "2021-216": "bioquimica-12",
+  "2022-013": "bioquimica-12",
+  "2024-008": "bioquimica-10",
+  "2025-007": "bioquimica-11",
+  "2025-019": "bioquimica-09",
+  "2026-009": "bioquimica-12"
+ }
+}

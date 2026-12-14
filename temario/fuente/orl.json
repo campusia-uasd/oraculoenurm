@@ -1,0 +1,114 @@
+{
+ "asig": "orl",
+ "temas": [
+  {
+   "id": "orl-01",
+   "nombre": "Cabeza y cuello",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Cuello",
+    "Cavidad oral",
+    "Orofaringe",
+    "Hipofaringe",
+    "Laringe",
+    "Glándulas salivales",
+    "Cavidad nasal y senos pafranasales",
+    "Oído y hueso temporal"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 34. Pag. 778 a 797",
+    "Schwartz. Capítulo 18. Pag. 613 a 653"
+   ],
+   "hechos": [
+    {
+     "texto": "Una masa parotídea indolora de crecimiento lento suele ser un adenoma pleomorfo.",
+     "preguntas": [
+      "2024-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por virus del papiloma humano es la principal causa de carcinoma orofaríngeo.",
+     "preguntas": [
+      "2025-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma mucoepidermoide es la neoplasia maligna epitelial más común de las glándulas salivales mayores.",
+     "preguntas": [
+      "2017-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sialolitiasis afecta sobre todo a la glándula submandibular.",
+     "preguntas": [
+      "2018-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Glándulas salivales",
+     "puntos": [
+      "Adenoma pleomorfo: el tumor benigno más frecuente, parótida.",
+      "Warthin: varones fumadores, bilateral.",
+      "Carcinoma mucoepidermoide: el maligno más frecuente.",
+      "Sialolitiasis: sobre todo submandibular.",
+      "Parotiditis: virus de la parotiditis."
+     ]
+    },
+    {
+     "titulo": "Cáncer de cabeza y cuello",
+     "puntos": [
+      "Carcinoma epidermoide: tabaco y alcohol.",
+      "Orofaringe: VPH 16 es la causa principal; mejor pronóstico.",
+      "Nasofaringe: virus de Epstein-Barr."
+     ]
+    },
+    {
+     "titulo": "Masas cervicales",
+     "puntos": [
+      "Niños: inflamatorias y congénitas (quiste tirogloso en línea media, quiste branquial lateral).",
+      "Adultos mayores de 40: descartar metástasis ganglionar."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Epistaxis: plexo de Kiesselbach (anterior).",
+      "Otitis externa: Pseudomonas; maligna en diabéticos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Neoplasia epitelial maligna más común de las glándulas salivales mayores:",
+     "r": "Carcinoma mucoepidermoide"
+    },
+    {
+     "p": "¿A cuál de las siguientes glándulas afecta más comúnmente la sialolitiasis?",
+     "r": "Submandibular"
+    },
+    {
+     "p": "Paciente masculino de 46 años. Consulta por la presencia de una masa indolora en el lado derecho de la cara, justo por delante del lóbulo de la oreja. No ha experimentado cambios en la audición ni síntomas de parálisis facial. Historia Actual: La tumoración ha estado presente durante los últimos seis meses y ha experimentado un crecimiento gradual. No hay antecedentes de fiebre, pérdida de peso o malestar sistémico. El paciente refiere secuencia ocasional en la boca. Examen Físico: La masa es firme, no dolorosa a la palpación. No se detectan cambios en la función facial ni en la audición. El paciente presenta sequedad en la boca. Pruebas de imagen: Una resonancia magnética muestra una lesión bien definida en la glándula parótida. ¿Cuál de las siguientes opciones es el diagnóstico más probable en este paciente?",
+     "r": "Adenoma pleomórfico."
+    },
+    {
+     "p": "¿Cuál es la principal causa de carcinoma orofaríngeo?",
+     "r": "La infección por el virus del papiloma humano"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-081": "orl-01",
+  "2018-093": "orl-01",
+  "2024-088": "orl-01",
+  "2025-090": "orl-01"
+ }
+}

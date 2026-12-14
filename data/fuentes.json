@@ -1,0 +1,110 @@
+{
+ "_nota": "Ficheros de ENURM que usa scripts/enurm_fetch.py. Los de fcsuasd.net se descubren solos; aquí se pueden añadir a mano otros (origen: 'tercero' para copias de terceros, con 'anio' y 'tipo'). tipo: version_A…E | con_respuestas | examen.",
+ "ficheros": [
+  {
+   "url": "https://fcsuasd.net/Enurm%202017.pdf",
+   "origen": "fcsuasd",
+   "anio": 2017,
+   "tipo": "examen",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm%202018%20con%20respuestas%20y%20soporte%20bibliogr%C3%A1fico.pdf",
+   "origen": "fcsuasd",
+   "anio": 2018,
+   "tipo": "con_respuestas",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://fcsuasd.net/ENURM-2022-C%2C%20RESP.BIBLIOG.pdf",
+   "origen": "fcsuasd",
+   "anio": 2022,
+   "tipo": "con_respuestas",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://fcsuasd.net/ENURM-2022-D%2C%20RESP.BIBLIOG.pdf",
+   "origen": "fcsuasd",
+   "anio": 2022,
+   "tipo": "con_respuestas",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%20A.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "version_A",
+   "fichero": "data/raw/2024/Enurm24_A.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%20B.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "version_B",
+   "fichero": "data/raw/2024/Enurm24_B.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%20C.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "version_C",
+   "fichero": "data/raw/2024/Enurm24_C.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%20D.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "version_D",
+   "fichero": "data/raw/2024/Enurm24_D.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%20E.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "version_E",
+   "fichero": "data/raw/2024/Enurm24_E.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Enurm24%2C%20referencias.pdf",
+   "origen": "fcsuasd",
+   "anio": 2024,
+   "tipo": "con_respuestas",
+   "fichero": "data/raw/2024/Enurm24_referencias.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Exam-A-2025.pdf",
+   "origen": "fcsuasd",
+   "anio": 2025,
+   "tipo": "version_A",
+   "fichero": "data/raw/2025/Exam-A-2025.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Exam-B-2025-1.pdf",
+   "origen": "fcsuasd",
+   "anio": 2025,
+   "tipo": "version_B",
+   "fichero": "data/raw/2025/Exam-B-2025-1.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Exam-C-2025-1.pdf",
+   "origen": "fcsuasd",
+   "anio": 2025,
+   "tipo": "version_C",
+   "fichero": "data/raw/2025/Exam-C-2025-1.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Exam-D-2025.pdf",
+   "origen": "fcsuasd",
+   "anio": 2025,
+   "tipo": "version_D",
+   "fichero": "data/raw/2025/Exam-D-2025.pdf"
+  },
+  {
+   "url": "https://fcsuasd.net/Exam-E-2025-1.pdf",
+   "origen": "fcsuasd",
+   "anio": 2025,
+   "tipo": "version_E",
+   "fichero": "data/raw/2025/Exam-E-2025-1.pdf"
+  }
+ ]
+}

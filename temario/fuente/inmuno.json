@@ -1,0 +1,269 @@
+{
+ "asig": "inmuno",
+ "temas": [
+  {
+   "id": "inmuno-01",
+   "nombre": "Inmunología, interacción entre órganos y homeostasis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 17 veces.",
+   "guia": [
+    "Elementos del Sistema inmunitario",
+    "Activación del Sistema inmunitario",
+    "Detección del Sistema inmunitario",
+    "Defensas del Sistema inmunitario",
+    "Respuesta celular y humoral",
+    "Inflamacioión aguda y cronica",
+    "Inflamación crônica",
+    "Trastornos inmunitarios",
+    "Neuroendoinmunología"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La inmunoglobulina más abundante en el plasma es la IgG.",
+     "preguntas": [
+      "2024-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ganglios linfáticos son órganos linfoides secundarios de la respuesta inmune específica.",
+     "preguntas": [
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inflamación está mediada sobre todo por la desgranulación de los mastocitos, según el examen.",
+     "preguntas": [
+      "2025-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La médula ósea es un órgano linfoide primario.",
+     "preguntas": [
+      "2017-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La opsonización es el recubrimiento del patógeno por anticuerpos para facilitar la fagocitosis.",
+     "preguntas": [
+      "2017-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IgG es la inmunoglobulina de mayor concentración en sangre.",
+     "preguntas": [
+      "2018-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos NK destruyen células neoplásicas.",
+     "preguntas": [
+      "2018-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fagocitosis es un mecanismo de la inmunidad innata.",
+     "preguntas": [
+      "2018-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lactancia materna da inmunidad pasiva.",
+     "preguntas": [
+      "2021-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunoglobulina anti-D (RhoGam) se pone a la madre Rh negativa en las 72 horas tras el parto.",
+     "preguntas": [
+      "2021-009"
+     ],
+     "nota": "La respuesta publicada dice «si el niño es Rh negativo», pero la anti-D posparto se indica cuando el recién nacido es Rh positivo."
+    },
+    {
+     "texto": "El riñón es el trasplante de órgano sólido más frecuente.",
+     "preguntas": [
+      "2021-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La antigenicidad variable de los antígenos es un factor protector frente a la aloinmunización eritrocitaria fetal.",
+     "preguntas": [
+      "2021-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit selectivo de IgA se asocia a diarrea por Giardia.",
+     "preguntas": [
+      "2021-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fagocitosis es un mecanismo de la inmunidad innata.",
+     "preguntas": [
+      "2021-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fagocitosis es un mecanismo de la inmunidad innata.",
+     "preguntas": [
+      "2022-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lactancia da inmunidad pasiva.",
+     "preguntas": [
+      "2022-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El timo es órgano linfoide primario (según el examen, de la respuesta primaria y específica).",
+     "preguntas": [
+      "2026-006"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órganos linfoides",
+     "puntos": [
+      "Primarios: médula ósea (linfocitos B) y timo (maduración de linfocitos T).",
+      "Secundarios: ganglios, bazo, MALT; donde se inicia la respuesta específica."
+     ]
+    },
+    {
+     "titulo": "Inmunidad innata y adaptativa",
+     "puntos": [
+      "Innata: barreras, fagocitosis, complemento, NK (destruyen células tumorales e infectadas sin MHC I), mastocitos.",
+      "Opsonización: recubrir al patógeno (anticuerpos, C3b) para facilitar la fagocitosis.",
+      "Adaptativa: específica, con memoria."
+     ]
+    },
+    {
+     "titulo": "Inmunoglobulinas",
+     "puntos": [
+      "IgG: la más abundante en suero; cruza la placenta.",
+      "IgM: primera en la respuesta primaria; pentámero.",
+      "IgA: secreciones y leche (inmunidad pasiva al lactante).",
+      "IgE: alergia y parásitos.",
+      "Déficit selectivo de IgA: el más frecuente; giardiasis, anafilaxia con transfusiones."
+     ]
+    },
+    {
+     "titulo": "Inmunidad aplicada",
+     "puntos": [
+      "Activa (vacunas, infección) y pasiva (anticuerpos maternos, lactancia, sueros).",
+      "Inmunoglobulina anti-D a la madre Rh negativa en las 72 horas tras el parto de un hijo Rh positivo, y a las 28 semanas.",
+      "Trasplante: riñón el órgano sólido más trasplantado; rechazo hiperagudo, agudo y crónico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es un órgano linfoide primario donde se produce la respuesta inmunitaria y específica:",
+     "r": "Médula ósea"
+    },
+    {
+     "p": "Mecanismo mediante el cual el patógeno es rodeado por un anticuerpos:",
+     "r": "Opsonización"
+    },
+    {
+     "p": "La inmunoglobulina de mayor concentración en la sangre es la:",
+     "r": "IgG"
+    },
+    {
+     "p": "Las células del sistema inmune que destruyen células neoplásicas son los:",
+     "r": "Linfocitos NK"
+    },
+    {
+     "p": "¿Cuál de los siguientes es un mecanismo de la inmunidad natural?",
+     "r": "Fagocitosis"
+    },
+    {
+     "p": "Una madre de un recién nacido decide alimentar a su niño exclusivamente con leche materna. ¿Qué tipo de Inmunidad adquirida a través de la leche materna, va presentar este niño?",
+     "r": "Inmunidad Pasiva"
+    },
+    {
+     "p": "Una joven embarazada, futura madre, que posee sangre del tipo O Rh negativa, consulta con su médico de atención primaria y le pregunta “que ha oído hablar de que existe una vacuna que debe ponerse luego del parto” ¿Qué tiempo después del parto entiende usted debe ser vacunada esta madre con la vacuna RhoGam?",
+     "r": "7 2 h o r a s , si el niño(a) es RH negativo"
+    },
+    {
+     "p": "Trasplante de tejido solido de mayor frecuencia a nivel mundial:",
+     "r": "Riñón"
+    },
+    {
+     "p": "Identifique la respuesta correcta respecto al criterio considerado protector frente a la aloinmunización eritrocitaria fetal.",
+     "r": "Antigenicidad variable"
+    },
+    {
+     "p": "Un niño de 4 años fue llevado a un centro de salud del SNS por historia de diarreas de evolución prolongada y luego de múltiples estudios, se determinó un déficit selectivo de inmunoglobulina A. De las siguientes etiologías de diarreas. ¿Cuál etiología se relaciona más en este caso?",
+     "r": "Giardia"
+    },
+    {
+     "p": "¿Cuál de los siguientes es un mecanismo de la inmunidad natural?",
+     "r": "Fagocitosis"
+    },
+    {
+     "p": "¿Cuál de los siguientes es un mecanismo de la inmunidad natural?",
+     "r": "Fagocitosis"
+    },
+    {
+     "p": "¿Qué tipo de inmunidad adquirida se obtiene a través de la leche materna?",
+     "r": "Pasiva"
+    },
+    {
+     "p": "¿Cuál de estas inmunoglobulinas está presente en el plasma en mayor proporción?",
+     "r": "Ig G"
+    },
+    {
+     "p": "Órgano linfoide de la respuesta inmune y especifica:",
+     "r": "Ganglios linfáticos"
+    },
+    {
+     "p": "El proceso inflamatorio esta mediado primordialmente por la degranulacion de:",
+     "r": "Mastocitos"
+    },
+    {
+     "p": "Órgano linfoide de la respuesta primaria y específica:",
+     "r": "Timo"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-005": "inmuno-01",
+  "2017-009": "inmuno-01",
+  "2018-004": "inmuno-01",
+  "2018-005": "inmuno-01",
+  "2018-010": "inmuno-01",
+  "2021-005": "inmuno-01",
+  "2021-009": "inmuno-01",
+  "2021-010": "inmuno-01",
+  "2021-019": "inmuno-01",
+  "2021-114": "inmuno-01",
+  "2021-206": "inmuno-01",
+  "2022-004": "inmuno-01",
+  "2022-105": "inmuno-01",
+  "2024-016": "inmuno-01",
+  "2024-017": "inmuno-01",
+  "2025-009": "inmuno-01",
+  "2026-006": "inmuno-01"
+ }
+}

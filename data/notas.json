@@ -1,0 +1,209 @@
+{
+ "_instrucciones": [
+  "Notas sobre preguntas oficiales cuyo criterio ha cambiado desde su examen, o que han recibido una alegación.",
+  "La app NUNCA cambia la respuesta oficial: la sigue puntuando y muestra la nota al corregir.",
+  "Para añadir una: copia una entrada, usa el id de la pregunta (AAAA-NNN, se ve en el aviso de error), y rellena:",
+  "  estado: 'desactualizada' (hoy sería mejor otra opción) | 'discutible' (dudosa con criterios actuales) | 'alegacion' (aviso recibido, en revisión)",
+  "  nota: texto para el estudiante, en una o dos frases, con el cambio de guía y su año",
+  "  opcion_actual: número de la opción que hoy sería la mejor, o null",
+  "  origen: quién la ha propuesto (IA, aviso de usuario, profesor…) · revisada: true cuando la ha confirmado una persona · aviso: enlace a la incidencia de GitHub, si la hay",
+  "Para quitar una nota, borra su entrada. Las pruebas de datos comprueban que cada id existe y que los campos son válidos."
+ ],
+ "notas": {
+  "2024-020": {
+   "texto": "Muchas fuentes citan como más frecuente la trisomía 16 entre las trisomías y el 45,X como la monosomía más frecuente. El examen dio por buena «Síndrome de Turner».",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2024-037": {
+   "texto": "Otras fuentes dan de 3 a 14 días (habitualmente 4-7).",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2024-047": {
+   "texto": "El enunciado habla de la «segunda etapa de la 3.ª fase del parto»: la terminología es confusa; la respuesta describe el periodo expulsivo.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2024-054": {
+   "texto": "El agente es Trichomonas vaginalis; el examen escribió «Tricomona hominis».",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2024-086": {
+   "texto": "Las guías actuales permiten tratar ambulatoriamente y sin antibiótico a muchos pacientes con diverticulitis no complicada.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2025-027": {
+   "texto": "La mayoría de los niños controla los esfínteres de día entre los 2 y los 4 años; lo que sí es constante es que las niñas lo logran antes.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2025-031": {
+   "texto": "Muchas fuentes consideran normal hasta un 7-10 %; una pérdida mayor del 10 % obliga a revisar la alimentación.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2025-048": {
+   "texto": "Las guías ACOG desde 2020 recomiendan hacerlo entre las semanas 36 0/7 y 37 6/7.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2025-060": {
+   "texto": "El enunciado habla de «virus vivos atenuados», pero la vacuna antigripal que se pone en el embarazo es inactivada.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2016-070": {
+   "texto": "En la práctica actual los agonistas beta-2 se dan sobre todo inhalados o nebulizados; la vía intravenosa es excepcional.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2017-006": {
+   "texto": "Langman sitúa la formación de las células germinales primordiales en el epiblasto durante la segunda semana y su migración durante la gastrulación (tercera semana).",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2017-033": {
+   "texto": "La mayoría de los textos citan la higiene deficiente y los irritantes locales como causa más frecuente.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2017-050": {
+   "texto": "En embarazadas con ASC-US las guías permiten repetir la citología o hacer prueba de VPH y aplazar la colposcopia; la biopsia se reserva para lesiones sospechosas.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2018-016": {
+   "texto": "En niños el meduloblastoma suele estar en el vermis cerebeloso; en adultos es más frecuente en los hemisferios.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2018-052": {
+   "texto": "Las guías actuales (ACOG, NICE) sitúan la línea de base normal en 110-160 lpm.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2018-057": {
+   "texto": "Por definición, la hipertensión que persiste más de 12 semanas tras el parto se considera hipertensión crónica, no preeclampsia (compárese con 2016·46).",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-009": {
+   "texto": "La respuesta publicada dice «si el niño es Rh negativo», pero la anti-D posparto se indica cuando el recién nacido es Rh positivo.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-023": {
+   "texto": "Este examen da 6 meses (2021·22) y 10 meses (2021·23) para hitos parecidos; Nelson sitúa la sedestación estable sin apoyo hacia los 7-9 meses.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-059": {
+   "texto": "Las guías actuales sitúan la línea de base normal en 110-160 lpm.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-122": {
+   "texto": "En 2024·32 el examen dio «durante los primeros 24 meses»; Nelson indica que los síntomas suelen reconocerse en los dos primeros años.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-124": {
+   "texto": "La clasificación habitual es: muy bajo peso menos de 1500 g y extremado bajo peso menos de 1000 g.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-148": {
+   "texto": "La descripción (rafe anococcígeo, fascia del obturador) corresponde al iliococcígeo del elevador del ano.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-159": {
+   "texto": "El límite es la línea innominada (estrecho superior), de la que forma parte la cresta pectínea.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-194": {
+   "texto": "Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2021-246": {
+   "texto": "Las guías actuales (CDC 2021) prefieren azitromicina 1 g en dosis única en el embarazo; la eritromicina es alternativa.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-009": {
+   "texto": "Donde la resistencia a claritromicina es alta, las guías actuales (Maastricht VI, ACG 2024) prefieren la cuádruple con bismuto.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-019": {
+   "texto": "Las guías actuales (Bethesda IV) suelen indicar lobectomía diagnóstica o pruebas moleculares, no tiroidectomía total de entrada.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-025": {
+   "texto": "No existe vacuna eficaz contra el VIH; la prevención es farmacológica (profilaxis) y conductual.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-051": {
+   "texto": "ACOG y la OMS sitúan hoy el inicio de la fase activa en torno a 5-6 cm.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-052": {
+   "texto": "Las guías actuales sitúan la línea de base normal en 110-160 lpm.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-078": {
+   "texto": "Las crisis hipertensivas (urgencia y emergencia) se definen con cifras de 180/120 mmHg o más; 140/90 es el umbral diagnóstico de hipertensión.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-086": {
+   "texto": "Las guías actuales prefieren amoxicilina-clavulánico o clindamicina por la frecuencia de anaerobios productores de betalactamasa.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-100": {
+   "texto": "Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-148": {
+   "texto": "Una masa multilocular con tabiques y aumento del flujo vascular es sospechosa de malignidad y obliga a descartar neoplasia ovárica.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2022-194": {
+   "texto": "Las recomendaciones varían: la USPSTF 2024 aconseja mamografía cada 2 años de los 40 a los 74.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2023-046": {
+   "texto": "La definición describe la anemia fisiológica dilucional del embarazo, no la ferropénica.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2023-087": {
+   "texto": "En las infecciones de prótesis predominan los estafilococos (S. aureus y coagulasa negativos).",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2026-082": {
+   "texto": "La regla de los nueves asigna 18 % a cada extremidad inferior completa (9 % la cara anterior).",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  },
+  "2026-100": {
+   "texto": "Muchas series dan el bazo como la víscera más lesionada en el trauma cerrado; el hígado lo es en el penetrante.",
+   "estado": "discutible",
+   "origen": "IA (Claude Opus 5.5), al redactar el temario"
+  }
+ }
+}

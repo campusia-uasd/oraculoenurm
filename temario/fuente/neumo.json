@@ -1,0 +1,553 @@
+{
+ "asig": "neumo",
+ "temas": [
+  {
+   "id": "neumo-01",
+   "nombre": "Enfermedades del aparato respiratorio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 19 veces.",
+   "guia": [
+    "Asma",
+    "Definición",
+    "Mediadores de la respuesta asmática aguda",
+    "Cambios fisiológicos en el asma",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La bronquiectasia es la dilatación irreversible de la vía aérea.",
+     "preguntas": [
+      "2024-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoventilación alveolar causa cianosis central.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la crisis asmática grave se usan agonistas beta-2, según el examen por vía intravenosa.",
+     "preguntas": [
+      "2016-070"
+     ],
+     "nota": "En la práctica actual los agonistas beta-2 se dan sobre todo inhalados o nebulizados; la vía intravenosa es excepcional."
+    },
+    {
+     "texto": "El seno maxilar es el que más se afecta en la sinusitis.",
+     "preguntas": [
+      "2017-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El asma se diagnostica sobre todo con la historia clínica y la exploración (más la espirometría).",
+     "preguntas": [
+      "2018-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la otitis media aguda es la causa más frecuente de disfunción de la trompa de Eustaquio.",
+     "preguntas": [
+      "2018-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bronquios muy dilatados en la TC = bronquiectasias.",
+     "preguntas": [
+      "2021-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Granulomas no caseificantes en dos o más órganos = sarcoidosis.",
+     "preguntas": [
+      "2021-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mejora del FEV1 de 12 % y 200 ml tras broncodilatador = asma.",
+     "preguntas": [
+      "2021-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el asma necesita rescate más de 3 veces por semana, se añade un corticoide inhalado como controlador.",
+     "preguntas": [
+      "2021-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumotórax es aire en la cavidad pleural.",
+     "preguntas": [
+      "2021-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia cardiaca izquierda es la causa más común de derrame pleural.",
+     "preguntas": [
+      "2021-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Patrón reticular bibasal = enfermedad pulmonar intersticial crónica.",
+     "preguntas": [
+      "2021-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bronquios muy dilatados en la TC = bronquiectasias.",
+     "preguntas": [
+      "2022-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen da que esos resfriados estacionales suponen el 15 a 35 %.",
+     "preguntas": [
+      "2022-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cloruro alto en el sudor = fibrosis quística.",
+     "preguntas": [
+      "2022-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El patrón intersticial en la radiografía se asocia a fibrosis pulmonar difusa.",
+     "preguntas": [
+      "2022-271"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La OMS divide el cáncer de pulmón en microcítico y no microcítico.",
+     "preguntas": [
+      "2023-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disnea progresiva de esfuerzo es el síntoma más común de la enfermedad pulmonar intersticial.",
+     "preguntas": [
+      "2026-078"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Asma",
+     "puntos": [
+      "Inflamación crónica de la vía aérea con obstrucción reversible e hiperreactividad.",
+      "Diagnóstico clínico más espirometría: el FEV1 mejora 12 % y 200 ml tras el broncodilatador.",
+      "Tratamiento por escalones: corticoide inhalado como base; añadir broncodilatador de acción larga, antileucotrienos o biológicos (omalizumab, mepolizumab) en el asma grave.",
+      "Crisis grave: salbutamol nebulizado repetido, ipratropio, corticoide sistémico, oxígeno; sulfato de magnesio si no responde.",
+      "Signos de gravedad: habla entrecortada, uso de músculos accesorios, tórax silente, hipercapnia normal o alta (agotamiento)."
+     ]
+    },
+    {
+     "titulo": "Bronquiectasias y fibrosis quística",
+     "puntos": [
+      "Bronquiectasias: dilatación irreversible de los bronquios; tos con mucha expectoración purulenta. Diagnóstico con TC de alta resolución.",
+      "Fibrosis quística: autosómica recesiva (gen CFTR); cloruro en sudor alto; Pseudomonas e insuficiencia pancreática."
+     ]
+    },
+    {
+     "titulo": "Intersticio y sarcoidosis",
+     "puntos": [
+      "Enfermedad intersticial: disnea progresiva de esfuerzo, crepitantes secos, patrón reticular bibasal, patrón restrictivo con DLCO baja.",
+      "Fibrosis pulmonar idiopática: panal de abejas; antifibróticos (nintedanib, pirfenidona).",
+      "Sarcoidosis: granulomas no caseificantes en varios órganos, adenopatías hiliares bilaterales."
+     ]
+    },
+    {
+     "titulo": "Pleura y otros",
+     "puntos": [
+      "Derrame pleural: la insuficiencia cardiaca izquierda es la causa más común (trasudado). Criterios de Light para exudado.",
+      "Neumotórax: aire en la pleura. A tensión: descompresión inmediata con aguja.",
+      "Cáncer de pulmón: microcítico (central, síndromes paraneoplásicos, muy agresivo) y no microcítico (adenocarcinoma el más frecuente, epidermoide).",
+      "Cianosis central por hipoventilación alveolar e hipoxemia.",
+      "Sinusitis: el seno maxilar es el más afectado."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La GINA desaconseja tratar el asma de adultos y adolescentes solo con salbutamol a demanda; prefiere corticoide inhalado con formoterol a demanda en el asma leve.",
+     "fuente": "GINA · Resumen de recomendaciones (American Family Physician)",
+     "url": "https://www.aafp.org/pubs/afp/issues/2020/0615/p762.html",
+     "anio": 2020
+    },
+    {
+     "texto": "En el asma moderada-grave, la pauta preferida es el mismo inhalador de corticoide con formoterol para mantenimiento y rescate (MART).",
+     "fuente": "GINA 2022 · Recomendaciones para atención primaria",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907191",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "En el tratamiento de una crisis asmática aguda y grave se utiliza:",
+     "r": "Agonista Beta 2, EV."
+    },
+    {
+     "p": "El seno paranasal donde más comunmente se produce la sinusitis es el:",
+     "r": "Maxilar"
+    },
+    {
+     "p": "El diagnóstico del paciente con asma bronquial se hace básicamente con:",
+     "r": "Historial clínico y la"
+    },
+    {
+     "p": "La causa más frecuente de disfunción de la trompa de Eustaquio es:",
+     "r": "Otitis media aguda"
+    },
+    {
+     "p": "Se trata de paciente masculino de 45 años de edad el cual llega a la emergencia donde usted labora. Este al interrogatorio le refiere lo siguiente tos productiva persistente con generación constante de esputo espeso y adherente y en grandes cantidades en especial en las mañanas. A la exploración física se encuentran estertores y sibilancias en la auscultación pulmonar, y dedos hipocráticos, se realiza TAC de tórax la cual en esta paciente muestra muchas vías respiratorias muy dilatadas, con bronquios ensanchados. ¿Cuál es el diagnóstico de este paciente?",
+     "r": "Bronquiectasias"
+    },
+    {
+     "p": "Enfermedad inflamatoria caracterizada por la presencia de granulomas no caseosos. Suele afectar múltiples órganos y sistemas; y para confirmar el diagnóstico especifico es indispensable la afectación de dos o más de ellos.",
+     "r": "Sarcoidosis"
+    },
+    {
+     "p": "Se trata masculino de 21 años de edad proveniente de San Juan de la Maguana el cual viene a emergencia presentando los siguientes síntomas sibilancias, disnea y tos, acompañado de una espirometría con limitación del flujo de aire por el FEV1 reducido y la reducción del cociente FEV1/FVC con un incremento >12% y 200 ml en FEV1 15 min después de inhalar un bloqueador β2 de acción breve con los siguientes datos. ¿Cuál sería el cuadro clínico antes descrito?",
+     "r": "Asma bronquial"
+    },
+    {
+     "p": "Se trata de paciente masculino de 25 años de edad proveniente de la zona metropolitana de Santo Domingo el cual requiere el empleo de un fármaco paliativo más de tres veces por semana siendo recibido en la emergencia y nebulizado con una agonista beta de acción corta, con la siguiente descripción. Cuál sería el esquema terapéutico más adecuado en este paciente",
+     "r": "Utilizar un agente controlador tipo corticosteroide inhalado dos veces al día"
+    },
+    {
+     "p": "Es la condición de presencia de aire en la cavidad pleural.",
+     "r": "Neumotórax"
+    },
+    {
+     "p": "Es la causa más común del derrame pleural",
+     "r": "Insuficiencia cardiaca izquierda"
+    },
+    {
+     "p": "Paciente masculino de 70 años de edad, el cual se presenta en consulta de neumología por presentar disnea de esfuerzo progresiva o con una tos no productiva persistente se realiza una radiografía de tórax, que revela una alteración tipo reticular bibasal, y un aumento de la trama reticular, Con estos datos. ¿Cuál sería el diagnóstico que usted sospecha?",
+     "r": "Enfermedad pulmonar intersticial crónica"
+    },
+    {
+     "p": "Smith W. S., Johnston S. C., Hemphill J. C., III. Enfermedades Cerebrovasculares. En: Kasper D, Hauser S, Jameson J, Fauci A, Longo D, Loscalzo J. Harrison Principios de Medicina Interna. 19na edición. USA. McGraw-Hill. 2015. p. 2582 Se trata de paciente masculino de 45 años el cual es referido al neumólogo por el medico familiar de su demarcación geográfica este al interrogatorio le refiere al neumólogo lo siguiente: tos productiva persistente con generación constante de esputo espeso y adherente y en grandes cantidades en especial en la mañana a la exploración física se encuentran estertores, sibilancias en la auscultación pulmonar, y dedos hipocráticos. Al examen físico se realiza TAC de tórax, la cual en esta paciente muestra muchas vías respiratorias muy dilatadas, con bronquios ensanchados con estos datos. ¿Cuál sería su diagnóstico?",
+     "r": "Bronquiectasias"
+    },
+    {
+     "p": "De manera global, los coronavirus producen los resfriados comunes según las estaciones del año, a finales del otoño, durante el invierno y a principio de primavera. ¿En qué porcentaje se producen estos resfriados?",
+     "r": "15 a 35%"
+    },
+    {
+     "p": "Americana de Psiquiatría ( APA ) Guía Latinoamericana de Diagnóstico Psiquiátrico ( www. Psiquiatraspm.org.mx ) APAL. Guadalajara, 2004 Manual Diagnóstico y estadístico de los Trastornos Mentales, 4ta, edición, texto revisado, ( DSM lV- TR ), Editorial Masson Un niño de 8 años es llevado a consulta, la madre refiere tos crónica productiva, esteatorrea y retraso del crecimiento con respecto al que le correspondería para la edad, se realiza test del sudor, encontrándose altos niveles de cloruro. ¿Cuál sería el cuadro clínico más probable?",
+     "r": "Fibrosis quística"
+    },
+    {
+     "p": "Nos llega un paciente de 40 años con una de estas patologías que se muestran asociada con una enfermedad intersticial en la radiografía de tórax. ¿Cuál considera usted es la patología",
+     "r": "Fibrosis pulmonar difusa"
+    },
+    {
+     "p": "Según la OMS podemos clasificar el cáncer de pulmón en:",
+     "r": "Microcítico y no microcítico"
+    },
+    {
+     "p": "Se refiere a la dilatación irreversible de la vía respiratoria con compromiso pulmonar focal o difuso y que por lo general se clasifica como cilíndrica o tubular:",
+     "r": "Bronquiectasia"
+    },
+    {
+     "p": "¿Cuál de las siguientes es una causa de cianosis central?",
+     "r": "Hipoventilación alveolar"
+    },
+    {
+     "p": "¿En cuál de estas enfermedades se considera a la disnea progresiva agravada con el esfuerzo, como el signo más común de los síntomas respiratorios?",
+     "r": "Enfermedad pulmonar intersticial"
+    }
+   ]
+  },
+  {
+   "id": "neumo-02",
+   "nombre": "Epoc",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Definición",
+    "Tabaquismo",
+    "Otras exposiciones ambientales",
+    "Fisiopatología (Enfisema, bronquitis y bronquiolitis crónica)",
+    "Patogenia",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El enfisema es la destrucción y ensanchamiento de los alvéolos con agrandamiento del espacio aéreo.",
+     "preguntas": [
+      "2024-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tabaquismo es el principal factor de riesgo de la EPOC.",
+     "preguntas": [
+      "2024-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un fumador de 65 años con disnea y obstrucción espirométrica moderada tiene una EPOC moderada.",
+     "preguntas": [
+      "2025-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Obstrucción crónica poco reversible: FEV1/FVC menor de 0,70 tras broncodilatador.",
+      "Causa principal: tabaco; también humo de biomasa. Déficit de alfa-1 antitripsina en jóvenes con enfisema basal.",
+      "Bronquitis crónica (tos y expectoración 3 meses al año 2 años seguidos) y enfisema (destrucción alveolar, DLCO baja)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento estable",
+     "puntos": [
+      "Dejar de fumar: la medida que más cambia la evolución.",
+      "Broncodilatadores de acción larga (LAMA, LABA, o ambos).",
+      "Corticoide inhalado si hay exacerbaciones con eosinófilos altos.",
+      "Oxígeno domiciliario si PaO2 de 55 mmHg o menos (o menos de 60 con cor pulmonale o policitemia): reduce la mortalidad.",
+      "Vacunas (gripe, neumococo), rehabilitación respiratoria."
+     ]
+    },
+    {
+     "titulo": "Exacerbación",
+     "puntos": [
+      "Broncodilatadores de acción corta, corticoide sistémico 5 días, antibiótico si el esputo es purulento.",
+      "Oxígeno controlado (saturación 88-92 %).",
+      "Ventilación no invasiva si hay acidosis respiratoria."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El informe GOLD 2025 añade el ensifentrine inhalado si persiste la disnea con LABA más LAMA, y el dupilumab si siguen las exacerbaciones con triple terapia y eosinófilos altos.",
+     "fuente": "GOLD 2025 · Resumen (Healio)",
+     "url": "https://www.healio.com/news/pulmonology/20241114/2025-gold-report-addresses-cardiovascular-risk-climate-change-pulmonary-hypertension",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Enfermedad caracterizada por la destrucción y ensanchamiento de los alveolos pulmonares con agrandamiento del espacio aéreo:",
+     "r": "Enfisema"
+    },
+    {
+     "p": "Es el principal factor de riesgo para enfermedad pulmonar obstructiva crónica:",
+     "r": "Tabaquismo"
+    },
+    {
+     "p": "Paciente masculino de 65 años de edad, fenotípicamente leptosomico, antecedentes de Hipertensión Arterial, hábitos tóxicos fumador durante aproximadamente 40 años de 25 cigarrillos al día, presenta cuadro clínico de disnea progresiva hasta presentarse a moderados esfuerzos, tos con producción de mucosidad hialina, examen físico con saturación periférica de oxígeno en aire ambiente de 89%, Radiografía de tórax que demuestra hiperinflación con aumento de los espacios intercostales, aplanamiento de los hemidiafragmas. Se le realiza espirometría que reporta FEV1/FVC < 0.7 y FEV1 ≥ 50% pero < 80% de lo predicho, en dicho paciente se diagnóstica con Enfermedad pulmonar obstructiva crónica. Según el biotipo que tipo de EPOC es:",
+     "r": "Enfermedad pulmonar obstructiva crónica moderada"
+    }
+   ]
+  },
+  {
+   "id": "neumo-03",
+   "nombre": "Perspectiva general de la neumonía",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El absceso pulmonar es una infección con necrosis y cavitación.",
+     "preguntas": [
+      "2021-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mycoplasma pneumoniae es un germen «atípico» de neumonía.",
+     "preguntas": [
+      "2022-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etiología",
+     "puntos": [
+      "Comunitaria: Streptococcus pneumoniae es la causa más frecuente.",
+      "Atípicas: Mycoplasma, Chlamydophila, Legionella (hiponatremia, diarrea).",
+      "Klebsiella en alcohólicos; Staphylococcus aureus tras gripe; anaerobios en aspiración.",
+      "Nosocomial: bacilos gramnegativos (Pseudomonas) y S. aureus resistente a meticilina."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y gravedad",
+     "puntos": [
+      "Fiebre, tos, expectoración, dolor pleurítico, crepitantes; infiltrado en la radiografía.",
+      "Escalas: CURB-65 (confusión, urea, frecuencia respiratoria 30 o más, presión baja, 65 años o más) e índice de gravedad (PSI)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Ambulatorio sano: amoxicilina o doxiciclina; macrólido solo si la resistencia local es baja.",
+      "Con comorbilidad: amoxicilina-clavulánico o cefalosporina más macrólido, o una quinolona respiratoria.",
+      "Hospitalizado: betalactámico más macrólido.",
+      "Complicaciones: derrame paraneumónico, empiema (drenaje), absceso."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ATS/IDSA 2019 prefiere amoxicilina o doxiciclina en el ambulatorio de bajo riesgo y no da macrólido solo salvo resistencia local baja.",
+     "fuente": "ATS/IDSA 2019 · Neumonía comunitaria (American Family Physician)",
+     "url": "https://www.aafp.org/pubs/afp/issues/2020/0715/p121.html",
+     "anio": 2019
+    },
+    {
+     "texto": "La misma guía no usa la procalcitonina para decidir si empezar el antibiótico.",
+     "fuente": "ATS/IDSA 2019 · Cambios frente a 2007 (Chest)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7445464/",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es un proceso infeccioso que se produce a nivel pulmonar cuando hay cavitación y necrosis a nivel del pulmón:",
+     "r": "Absceso"
+    },
+    {
+     "p": "¿Cuál de los siguientes microorganismos causantes de neumonía se considera un germen “atípico”?",
+     "r": "Mycoplasma pneumoniae"
+    }
+   ]
+  },
+  {
+   "id": "neumo-04",
+   "nombre": "Embolia pulmonar",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Prevención",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Patrón S1Q3T3 (T invertida en DIII) sugiere tromboembolismo pulmonar.",
+     "preguntas": [
+      "2022-267"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "Casi siempre procede de una trombosis venosa profunda de miembros inferiores.",
+      "Tríada de Virchow: estasis, lesión endotelial, hipercoagulabilidad.",
+      "Factores: cirugía, inmovilización, cáncer, embarazo, anticonceptivos, trombofilias."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Disnea brusca y taquipnea (lo más frecuente), dolor pleurítico, taquicardia, hemoptisis.",
+      "Probabilidad clínica (Wells); dímero D para descartar si la probabilidad es baja.",
+      "Angio-TC pulmonar: prueba de elección. Gammagrafía V/Q si no se puede usar contraste.",
+      "ECG: taquicardia sinusal; S1Q3T3 es poco frecuente."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Anticoagulación: heparina de bajo peso molecular o anticoagulantes orales directos; al menos 3 meses.",
+      "Inestable (hipotensión): trombólisis sistémica.",
+      "Filtro de vena cava si no se puede anticoagular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La primera guía AHA/ACC de embolia pulmonar (2026) sustituye «masiva» y «submasiva» por cinco categorías clínicas (A-E).",
+     "fuente": "AHA/ACC 2026 · Guía de embolia pulmonar aguda",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41712898/",
+     "anio": 2026
+    },
+    {
+     "texto": "La guía permite dar el alta desde urgencias a la embolia asintomática (categoría A) y prefiere heparina de bajo peso molecular a la no fraccionada.",
+     "fuente": "AHA 2026 · Top Things to Know de la guía de embolia pulmonar",
+     "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults\\top-things-to-know",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Una paciente ingresada en un centro de salud por una fractura de cadera presenta un cuadro de dificultad respiratoria de varias horas de evolución, por lo que se le realiza una radiografía de tórax que muestra un ensanchamiento de la arteria pulmonar descendente derecha y una onda T invertida en DIII en un electrocardiograma que se le realizo. ¿En cuál de las siguientes patologías podemos encontrar los hallazgos antes mencionados?",
+     "r": "Tromboembolismo pulmonar"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-070": "neumo-01",
+  "2017-063": "neumo-01",
+  "2018-072": "neumo-01",
+  "2018-079": "neumo-01",
+  "2021-164": "neumo-03",
+  "2021-165": "neumo-01",
+  "2021-166": "neumo-01",
+  "2021-168": "neumo-01",
+  "2021-170": "neumo-01",
+  "2021-171": "neumo-01",
+  "2021-173": "neumo-01",
+  "2021-174": "neumo-01",
+  "2022-069": "neumo-01",
+  "2022-071": "neumo-03",
+  "2022-073": "neumo-01",
+  "2022-075": "neumo-01",
+  "2022-267": "neumo-04",
+  "2022-271": "neumo-01",
+  "2023-065": "neumo-01",
+  "2024-076": "neumo-01",
+  "2024-077": "neumo-02",
+  "2024-078": "neumo-02",
+  "2025-065": "neumo-02",
+  "2025-072": "neumo-01",
+  "2026-078": "neumo-01"
+ }
+}

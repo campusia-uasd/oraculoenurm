@@ -1,0 +1,43 @@
+# Trae los ENURM que publica la FCS-UASD (fcsuasd.net) y regenera data/enurm.json y el temario.
+# Lánzalo desde la pestaña «Actions» → «Datos ENURM» → «Run workflow» (por ejemplo, cuando la Facultad publique el ENURM 2027).
+name: Datos ENURM
+on:
+  workflow_dispatch:
+    inputs:
+      paso:
+        description: 'todo | procesar (sin descargar)'
+        default: 'todo'
+        required: true
+permissions:
+  contents: write
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Dependencias
+        run: pip install pdfplumber==0.11.4 numpy scipy Pillow
+      - name: Descargar los ENURM de fcsuasd.net
+        if: inputs.paso == 'todo'
+        run: python scripts/enurm_fetch.py
+      - name: Extraer preguntas, respuestas resaltadas y bibliografía; cotejar versiones
+        run: python scripts/enurm_datos.py
+      - name: Temario (Guía Temática 2026 + preguntas)
+        run: python scripts/temario_fuente.py && python scripts/temario_build.py
+      - name: Pruebas
+        run: python tests/test_datos.py && node tests/test_nucleo.js
+      - name: Informe en el resumen de la ejecución
+        if: always()
+        run: cat data/informe.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "Sin informe todavía" >> "$GITHUB_STEP_SUMMARY"
+      - name: Subir los datos al repositorio
+        run: |
+          git config user.name "oraculoenurm-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data temario
+          git diff --cached --quiet || git commit -m "Datos ENURM: exámenes de la FCS-UASD y extracción ($(date -u +%F))"
+          git push

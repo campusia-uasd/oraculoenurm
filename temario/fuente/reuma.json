@@ -1,0 +1,437 @@
+{
+ "asig": "reuma",
+ "temas": [
+  {
+   "id": "reuma-01",
+   "nombre": "Principios de inmunología e inflamación",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Sistema inmunitario innato",
+    "Sistema inmunitario adaptativo"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Inmunidad innata",
+     "puntos": [
+      "Barreras, neutrófilos, macrófagos, células NK, complemento.",
+      "Receptores de patrones (toll-like)."
+     ]
+    },
+    {
+     "titulo": "Inmunidad adaptativa",
+     "puntos": [
+      "Linfocitos B (anticuerpos) y T (CD4 colaboradores, CD8 citotóxicos).",
+      "Presentación por MHC I (a CD8) y MHC II (a CD4)."
+     ]
+    },
+    {
+     "titulo": "Inflamación",
+     "puntos": [
+      "Citocinas: IL-1, IL-6, TNF.",
+      "Reactantes de fase aguda: PCR, VSG, ferritina.",
+      "Autoinmunidad: pérdida de tolerancia; dianas de los biológicos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "reuma-02",
+   "nombre": "Enfermedades de la alergia e inmunología clínica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Anafilaxia sistémica",
+    "Definición",
+    "Biopatología",
+    "Fisiopatología",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Pápulas poligonales, planas, pruriginosas y violáceas con estrías blancas = liquen plano.",
+     "preguntas": [
+      "2018-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipersensibilidad",
+     "puntos": [
+      "Tipo I: IgE (anafilaxia, asma alérgica, rinitis).",
+      "Tipo II: anticuerpos contra células (hemólisis, Goodpasture).",
+      "Tipo III: inmunocomplejos (lupus, enfermedad del suero).",
+      "Tipo IV: linfocitos T (tuberculina, dermatitis de contacto)."
+     ]
+    },
+    {
+     "titulo": "Anafilaxia",
+     "puntos": [
+      "Adrenalina intramuscular 0,01 mg/kg (máx. 0,5 mg) en el muslo: primer y principal fármaco.",
+      "Después: oxígeno, líquidos, antihistamínicos, corticoides.",
+      "Triptasa alta."
+     ]
+    },
+    {
+     "titulo": "Inmunodeficiencias",
+     "puntos": [
+      "Déficit selectivo de IgA: la más frecuente.",
+      "Bruton: sin linfocitos B. DiGeorge: aplasia tímica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ante un paciente que presenta una dermatosis consistente en pápulas poligonales, planas, pruriginosas, rojo violáceo y con estrías blanquecinas en su superficie, la sospecha diagnóstica es de:",
+     "r": "Liquen plano"
+    }
+   ]
+  },
+  {
+   "id": "reuma-03",
+   "nombre": "Enfermedades reumáticas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 12 veces.",
+   "guia": [
+    "Artrosis",
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La fiebre reumática es una reacción autoinmune tras infección por estreptococo del grupo A (carditis, artritis, nódulos).",
+     "preguntas": [
+      "2024-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis anterior aguda es la manifestación extraarticular más común de la espondilitis anquilosante.",
+     "preguntas": [
+      "2024-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre reumática es más frecuente entre los 5 y 15 años y sigue a una infección por estreptococo del grupo A.",
+     "preguntas": [
+      "2017-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Infiltración linfocítica de glándulas exocrinas con boca y ojos secos = síndrome de Sjögren.",
+     "preguntas": [
+      "2021-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vasculitis granulomatosa de vías respiratorias con glomerulonefritis = granulomatosis con poliangitis (Wegener).",
+     "preguntas": [
+      "2021-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre reumática es una reacción autoinmune tras estreptococo del grupo A (carditis, artritis, nódulos, eritema, corea).",
+     "preguntas": [
+      "2021-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inflamación de cartílagos del oído, nariz y tráquea con escleritis = policondritis recidivante.",
+     "preguntas": [
+      "2021-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fractura de pelvis es la que más se asocia a shock hipovolémico en el politraumatizado.",
+     "preguntas": [
+      "2021-262"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La púrpura de Schönlein-Henoch afecta piel, articulaciones, tubo digestivo y riñón.",
+     "preguntas": [
+      "2022-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre reumática sigue a la infección por estreptococo del grupo A (carditis, artritis, nódulos, eritema, corea).",
+     "preguntas": [
+      "2022-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mujer joven con anemia, VSG alta e ictus por arteritis = enfermedad de Takayasu.",
+     "preguntas": [
+      "2022-275"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colchicina trata la gota aguda (también AINE o corticoides).",
+     "preguntas": [
+      "2026-076"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fiebre reumática",
+     "puntos": [
+      "Tras faringitis por estreptococo del grupo A; 5-15 años.",
+      "Criterios de Jones: carditis, poliartritis migratoria, corea, eritema marginado, nódulos subcutáneos.",
+      "Profilaxis secundaria con penicilina benzatina.",
+      "Primera causa de cardiopatía adquirida en niños de países de ingresos bajos."
+     ]
+    },
+    {
+     "titulo": "Artritis por cristales",
+     "puntos": [
+      "Gota: urato monosódico, agujas con birrefringencia negativa; primera metatarsofalángica.",
+      "Crisis: colchicina, AINE o corticoides. Hipouricemiantes (alopurinol) tras la crisis con objetivo de urato menor de 6 mg/dl.",
+      "Pseudogota: pirofosfato cálcico, birrefringencia positiva; rodilla."
+     ]
+    },
+    {
+     "titulo": "Espondiloartritis",
+     "puntos": [
+      "Espondilitis anquilosante: HLA-B27, dolor lumbar inflamatorio, sacroileítis.",
+      "Uveítis anterior aguda: la manifestación extraarticular más frecuente."
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "puntos": [
+      "Sjögren: xerostomía y xeroftalmia; anti-Ro y anti-La.",
+      "Vasculitis: Takayasu (mujer joven, aorta), arteritis de células gigantes (mayores de 50), granulomatosis con poliangeítis (c-ANCA), Schönlein-Henoch (IgA; piel, articulaciones, intestino, riñón).",
+      "Policondritis recidivante: cartílago de oreja, nariz y tráquea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La corea de Sydenham (baile de San Vito) es más frecuente en mujeres entre 5 y 15 años y se relaciona a menudo con la exposición previa de una infección producida por uno de agentes causales:",
+     "r": "Estreptococo del grupo A"
+    },
+    {
+     "p": "Enfermedad autoinmunitaria crónica y de lenta progresión caracterizada por una infiltración linfocítica de las glándulas exocrinas que produce al final xerostomía y sequedad ocular.",
+     "r": "Sindrome de Sjögren"
+    },
+    {
+     "p": "Entidad clínico patológica peculiar caracterizada por vasculitis granulomatosa de la zonas alta y baja de vías respiratorias, junto con glomerulonefritis.",
+     "r": "Granulomatosis con poliangitis (síndrome de Wegener)"
+    },
+    {
+     "p": "Enfermedad multiorgánica causada por una reacción auto inmunitaria a la infección por estreptococos del grupo A que se acompaña de carditis, artritis nódulos subcutáneos, eritema y corea menor.",
+     "r": "Fiebre reumática"
+    },
+    {
+     "p": "Enfermedad poco común de causa desconocida que se caracteriza por inflamación del cartílago, principalmente de oídos, nariz y árbol laringo traqueo bronquial. Se acompaña de escleritis, hipoacusia neuro sensitiva, poliartritis, anomalías cardiacas, lesiones cutáneas y glomerulonefritis.",
+     "r": "Policondritis recurrente"
+    },
+    {
+     "p": "Principal fractura asociada a shock hipovolémico en politraumatizado:",
+     "r": "Fractura de pelvis"
+    },
+    {
+     "p": "En la púrpura de Scholein- Henoch, ¿Cuál de las siguientes es correcto?",
+     "r": "Afecta la piel, articulaciones, tubo digestivo y riñones."
+    },
+    {
+     "p": "Enfermedad multiorgánica causada por una reacción autoinmunitaria a la infección por estreptococos del grupo A que se acompaña de carditis, artritis nódulos subcutáneas eritema y corea menor",
+     "r": "Fiebre reumática"
+    },
+    {
+     "p": "Una femenina de 30 años llega a urgencias por presentar historia de fiebre de 3 meses de evolución, pérdida de peso y artralgias, fue ingresada por presentar evento cerebrovascular isquémico. Al examen físico el médico evidencia diferencia de la presión arterial de ambos miembros superiores con disminución del pulso en el miembro superior derecho. Un hemograma mostro anemia normocítica normocrómica y un aumento de la velocidad de sedimentación (VSG). Para usted, ¿Cuál sería su diagnóstico más probable en esta paciente?",
+     "r": "Enfermedad de takayasu"
+    },
+    {
+     "p": "Enfermedad multiorgánica causada por una reacción autoinmunitaria a la infección por estreptococos del grupo A que se acompaña de carditis, artritis con nódulos subcutáneas eritema y corea menor",
+     "r": "Fiebre reumática"
+    },
+    {
+     "p": "¿Cuál de las siguientes es la manifestación extraarticular más común de la espondilitis anquilosante?",
+     "r": "Uveitis anterior aguda"
+    },
+    {
+     "p": "¿Qué medicamento es el tratamiento de elección para la gota aguda?",
+     "r": "Colchicina"
+    }
+   ]
+  },
+  {
+   "id": "reuma-04",
+   "nombre": "Artritis reumatoide",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Patogenia",
+    "Manifestaciones clínicas",
+    "Diagnóstico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La artritis reumatoide es una poliartritis simétrica periférica crónica.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Poliartritis simétrica de pequeñas articulaciones de manos y pies; rigidez matutina mayor de 1 hora.",
+      "Deformidades: cuello de cisne, ojal, desviación cubital.",
+      "Extraarticular: nódulos, pulmón intersticial, Sjögren secundario, Felty."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Factor reumatoide y anti-CCP (más específico).",
+      "Erosiones radiológicas; criterios ACR/EULAR 2010."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Metotrexato como primer fármaco modificador, con dosis bajas y cortas de corticoide.",
+      "Objetivo: remisión o baja actividad.",
+      "Si falla: biológicos (anti-TNF, abatacept, tocilizumab, rituximab) o inhibidores de JAK."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización EULAR 2025 de artritis reumatoide mantiene el metotrexato como primera línea y deja de estratificar por factores de mal pronóstico tras su fracaso.",
+     "fuente": "EULAR 2025 · Artritis reumatoide (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1119926",
+     "anio": 2026
+    },
+    {
+     "texto": "EULAR insiste en no retirar los fármacos modificadores aunque haya remisión mantenida, por el riesgo de brotes.",
+     "fuente": "Healio 2026 · Nuevas recomendaciones EULAR",
+     "url": "https://www.healio.com/news/rheumatology/20260714/new-eular-recommendations-for-rheumatoid-arthritis-keep-pace-with-everevolving-field",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Enfermedad inflamatoria crónica de origen desconocido que se caracteriza por poliartritis simétrica y periférica:",
+     "r": "Artritis reumatoide"
+    }
+   ]
+  },
+  {
+   "id": "reuma-05",
+   "nombre": "Lupus eritematoso sistémico",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Desencadenantes ambientales, inmunitarios",
+    "Autoanticuerpos",
+    "Inmunocomplejos y complemento",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El síndrome antifosfolípido causa trombosis recurrentes y morbilidad obstétrica.",
+     "preguntas": [
+      "2021-279"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Mujer joven; eritema en alas de mariposa, fotosensibilidad, úlceras orales, artritis no erosiva, serositis.",
+      "Nefritis lúpica, citopenias, afectación neurológica.",
+      "Lupus inducido por fármacos (hidralazina, procainamida): anticuerpos antihistona."
+     ]
+    },
+    {
+     "titulo": "Inmunología",
+     "puntos": [
+      "ANA: muy sensibles. Anti-DNA de doble cadena y anti-Sm: específicos.",
+      "Complemento bajo en brotes.",
+      "Síndrome antifosfolípido: trombosis y abortos.",
+      "Lupus neonatal: anti-Ro materno; bloqueo cardiaco congénito."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Hidroxicloroquina para todos.",
+      "Corticoides en brotes; inmunosupresores (azatioprina, micofenolato, ciclofosfamida en nefritis); biológicos (belimumab, anifrolumab)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "EULAR 2023 recomienda hidroxicloroquina para todos (5 mg/kg/día) y bajar el corticoide de mantenimiento a 5 mg/día o menos, retirándolo si es posible.",
+     "fuente": "EULAR 2023 · Recomendaciones de lupus (Lupus Foundation)",
+     "url": "https://www.lupus.org/news/2023-updates-to-eular-recommendations-for-management-of-systemic-lupus-erythematosus",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Trombofilia adquirida mediada por autoanticuerpos, caracterizada por trombosis arterial o venosa recurrente y morbilidad durante el embarazo.",
+     "r": "Síndromes antifosfolípidos"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-080": "reuma-03",
+  "2018-065": "reuma-02",
+  "2021-161": "reuma-04",
+  "2021-162": "reuma-03",
+  "2021-163": "reuma-03",
+  "2021-167": "reuma-03",
+  "2021-180": "reuma-03",
+  "2021-262": "reuma-03",
+  "2021-279": "reuma-05",
+  "2022-167": "reuma-03",
+  "2022-172": "reuma-03",
+  "2022-275": "reuma-03",
+  "2024-064": "reuma-03",
+  "2024-080": "reuma-03",
+  "2026-076": "reuma-03"
+ }
+}

@@ -1,0 +1,607 @@
+{
+ "asig": "torax",
+ "temas": [
+  {
+   "id": "torax-01",
+   "nombre": "Pulmón, pared torácica, pleura, y mediastino",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 20 veces.",
+   "guia": [
+    "Anatomía",
+    "Pulmón",
+    "Cáncer pulmonar",
+    "Tráquea",
+    "Infecciones pulmonares",
+    "Hemoptisis masiva",
+    "Enfisema y neumopatia masiva",
+    "Metástasis pulmonar",
+    "Tumores pulmonares diversos",
+    "Pared torácica",
+    "Pleura",
+    "Síndrome de la abertura torácica superior",
+    "Mediastino"
+   ],
+   "lectura": [
+    "Sabiston Capítulo 58. Pág. 1584 a 1637",
+    "Schwartz. Capítulo 19. Pág. 661 a 743"
+   ],
+   "hechos": [
+    {
+     "texto": "La TC es la prueba que estudia en detalle nódulos y masas pulmonares.",
+     "preguntas": [
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lobectomía extirpa un lóbulo pulmonar completo.",
+     "preguntas": [
+      "2024-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En personas que nunca han fumado, el factor de riesgo de cáncer de pulmón más frecuente, según el examen, es el humo de tabaco ambiental.",
+     "preguntas": [
+      "2024-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sarcomas son los tumores malignos primarios más comunes de la pared torácica.",
+     "preguntas": [
+      "2016-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión del conducto torácico produce quilotórax.",
+     "preguntas": [
+      "2017-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El timoma es el tumor más frecuente del mediastino anterior.",
+     "preguntas": [
+      "2018-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Plétora facial y derrame pleural en un fumador sugieren cáncer de pulmón (síndrome de vena cava superior).",
+     "preguntas": [
+      "2018-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adenocarcinoma es el cáncer de pulmón más frecuente.",
+     "preguntas": [
+      "2021-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de crecimiento ayuda a distinguir lesiones benignas y malignas.",
+     "preguntas": [
+      "2021-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el derrame pleural de causa desconocida se hace toracocentesis y análisis del líquido.",
+     "preguntas": [
+      "2021-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rotura de una bulla subpleural apical causa la mayoría de los neumotórax espontáneos.",
+     "preguntas": [
+      "2021-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor torácico súbito con menos ruidos respiratorios: sospecha de neumotórax espontáneo.",
+     "preguntas": [
+      "2022-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La penicilina G es una de las primeras opciones en el absceso pulmonar, según el examen.",
+     "preguntas": [
+      "2022-086"
+     ],
+     "nota": "Las guías actuales prefieren amoxicilina-clavulánico o clindamicina por la frecuencia de anaerobios productores de betalactamasa."
+    },
+    {
+     "texto": "El derrame pleural maligno sintomático se trata con tubo de tórax y pleurodesis.",
+     "preguntas": [
+      "2022-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el mediastino posterior predominan los tumores neurogénicos.",
+     "preguntas": [
+      "2022-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las metástasis pulmonares se resecan por toracotomía o por VATS.",
+     "preguntas": [
+      "2022-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los derrames pleurales se clasifican en trasudados y exudados.",
+     "preguntas": [
+      "2022-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemotórax residual organizado sin drenaje: toracotomía (o VATS), evacuación y decorticación.",
+     "preguntas": [
+      "2022-297"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El condroma de la pared torácica es indoloro y aparece en la unión costocondral.",
+     "preguntas": [
+      "2023-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemotórax residual organizado: toracotomía, evacuación y decorticación.",
+     "preguntas": [
+      "2023-097"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pleura",
+     "puntos": [
+      "Derrame: trasudado o exudado (criterios de Light); toracocentesis si la causa no está clara.",
+      "Insuficiencia cardiaca: el trasudado más frecuente.",
+      "Empiema: drenaje; hemotórax organizado: decorticación (VATS o toracotomía).",
+      "Derrame maligno sintomático: tubo de tórax y pleurodesis o catéter tunelizado.",
+      "Neumotórax espontáneo primario: rotura de bullas subpleurales apicales en varones jóvenes, altos y fumadores.",
+      "Quilotórax: lesión del conducto torácico."
+     ]
+    },
+    {
+     "titulo": "Pulmón",
+     "puntos": [
+      "Nódulo pulmonar: TC; el tiempo de duplicación ayuda (benignos: muy rápidos o estables más de 2 años).",
+      "Cáncer de pulmón: adenocarcinoma el más frecuente; en no fumadores, el radón es el principal factor.",
+      "Síndrome de vena cava superior: plétora facial.",
+      "Resección: lobectomía (estándar); metástasis resecables por VATS o toracotomía.",
+      "Absceso pulmonar: aspiración, anaerobios; clindamicina o amoxicilina-clavulánico."
+     ]
+    },
+    {
+     "titulo": "Mediastino y pared",
+     "puntos": [
+      "Anterior: timoma (el más frecuente), teratoma, linfoma, tiroides («las 4 T»).",
+      "Medio: quistes, adenopatías. Posterior: tumores neurogénicos.",
+      "Pared torácica: condroma (benigno, unión costocondral); sarcomas los malignos primarios más comunes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF recomienda TC de baja dosis anual a adultos de 50 a 80 años con 20 paquetes-año que fuman o dejaron de fumar hace menos de 15 años.",
+     "fuente": "USPSTF 2021 · Cribado de cáncer de pulmón",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de estas neoplasias son los tumores malignos más comunes de la pared toráxica?",
+     "r": "Sarcomas"
+    },
+    {
+     "p": "La lesión del conducto torácico, en su trayecto intratorácico, puede dar como resultado un:",
+     "r": "Quilotorax"
+    },
+    {
+     "p": "¿ C uál es el tumor más frecuente del mediastino anterior?",
+     "r": "Timoma"
+    },
+    {
+     "p": "Masculino de 62 años de edad quien acude a consulta por historia de tos con expectoración hemoptoica de 2 meses de evolución, disnea a moderados esfuerzos, dolor en punta de costado y pérdida de peso de aproximadamente 6 meses de evolución. El mismo es fumador desde los 18 años de edad y al examen físico se evidencia plétora facial, la radiografía de tórax muestra moderado derrame pleural en hemitórax derecho. ¿Cuál es el diagnóstico más probable de este paciente?",
+     "r": "CA de pulmón"
+    },
+    {
+     "p": "Es el cáncer pulmonar más frecuente, constituyendo casi 30% de los cánceres pulmonares en varones fumadores y 40% de los cánceres pulmonares en mujeres fumadoras.",
+     "r": "Adenocarcinoma"
+    },
+    {
+     "p": "Es una característica importante para diferenciar entre lesiones benignas y malignas:",
+     "r": "Tiempo de crecimiento"
+    },
+    {
+     "p": "Procedimientos utilizados en la mayoría de pacientes cuyas causas de derrame pleural son desconocidas.",
+     "r": "Toracocentesis y análisis del líquido pleural"
+    },
+    {
+     "p": "Es la causa más frecuente en un neumotórax espontaneo.",
+     "r": "Rotura de una bulla subpleural apical"
+    },
+    {
+     "p": "Masculino de 25 años de edad, delgado, sin antecedentes de traumatismos previos. Comienza súbitamente con disnea y dolor torácico. Al examen físico se detecta tiraje y disminución de los ruidos respiratorios. ¿Se solicita una radiografía de tórax ante la sospecha de?",
+     "r": "Neumotórax espontáneo"
+    },
+    {
+     "p": "Marque lo correcto respecto al absceso pulmonar :",
+     "r": "La penicilina G es de las primeras elecciones para el tratamiento médico"
+    },
+    {
+     "p": "¿Cuál es el tratamiento más recomendado del derrame pleural maligno sintomático?",
+     "r": "Sonda de toracostomía y aplicación de sustancia esclerosante (pleurodesis)"
+    },
+    {
+     "p": "De los siguientes enunciados con relación a los tumores de mediastino, ¿Cuál considera correcto?",
+     "r": "En mediastino posterior los tumores más frecuentes son de origen neurogénico"
+    },
+    {
+     "p": "¿A través de que puede llevarse a cabo el acceso quirúrgico para la resección de metástasis pulmonares?",
+     "r": "Toracotomía o por cirugía torácica asistida con video (VATS)"
+    },
+    {
+     "p": "¿Como se clasifican generalmente los derrames pleurales?",
+     "r": "Trasudado y exudado"
+    },
+    {
+     "p": "Paciente masculino de 40 años que recibió traumatismo cerrado en tórax que ocasionó fracturas costales múltiples y hemoneumotórax que se manejó con sonda de toracostomía. A los 7 días de internamiento, después de evolución favorable, inicia con hipertermia de hasta 38.5 C y polipnea. TAC de tórax demuestra la presencia de hemotórax residual organizado con algunas burbujas de aire en su interior y la sonda no drena más. ¿Cuál es la conducta más apropiada?",
+     "r": "Toracotomía, evacuación de coágulos y decorticación pulmonar"
+    },
+    {
+     "p": "Se observa principalmente en niños y adultos jóvenes y son uno de los tumores benignos más comunes de la pared torácica. Por lo general son indoloros y aparecen en la unión costocondral en dirección anterior y pueden confundirse con osteocondritis.",
+     "r": "Condroma"
+    },
+    {
+     "p": "Paciente masculino de 40 años que asistió al Hospital traumatológico Dr. Darío Contreras por recibir traumatismo cerrado en tórax que ocasionó fracturas costales múltiples y hemoneumotórax que se manejó con sonda de pleurostomía. Después de 7 días de internamiento con evolución favorable, inicia con aumento de temperatura de hasta 38.5 grados Celsius y polipnea. La TAC de tórax demuestra presencia de hemotórax residual organizado con algunas burbujas de aire en su interior y la sonda no drena más. ¿Cuál es de estos es el tratamiento más apropiado?",
+     "r": "Toracotomía, evacuación de coágulos y decorticación pulmonar"
+    },
+    {
+     "p": "¿Cuáles de las siguientes pruebas son utilizadas para diagnosticar lesiones pulmonares, como nódulos o masas, mediante imágenes detalladas?",
+     "r": "Tomografía computarizada (TC)"
+    },
+    {
+     "p": "En el tratamiento quirúrgico de un cáncer de pulmón, ¿cuál de las siguientes opciones es una técnica que implica la extirpación de un lóbulo completo del pulmón?",
+     "r": "Lobectomía"
+    },
+    {
+     "p": "¿Cuál de los siguientes factores de riesgo es el más frecuente para individuos que nunca han fumado?",
+     "r": "Ambiente con humo de tabaco interiores"
+    }
+   ]
+  },
+  {
+   "id": "torax-02",
+   "nombre": "Aorta",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Síndromes aórticos agudos",
+    "Patologia, tratamento y resultados",
+    "Traumatismo cerrados de aorta torácica"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 62. Pág. 1747 a 1754",
+    "Schwartz. Capítulo 22. Pág. 853 a 881"
+   ],
+   "hechos": [
+    {
+     "texto": "Masa abdominal pulsátil en un fumador de 50 años: aneurisma de aorta abdominal.",
+     "preguntas": [
+      "2025-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aneurisma de aorta es más frecuente en la aorta infrarrenal.",
+     "preguntas": [
+      "2018-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa abdominal pulsátil en un fumador = aneurisma de aorta abdominal.",
+     "preguntas": [
+      "2021-299"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aneurisma de aorta abdominal",
+     "puntos": [
+      "Dilatación de 3 cm o más; infrarrenal; varones mayores fumadores.",
+      "Cribado ecográfico en varones de 65-75 años que han fumado.",
+      "Reparación si 5,5 cm o más en varones (5 en mujeres), crecimiento rápido o síntomas.",
+      "Rotura: dolor abdominal o lumbar, hipotensión, masa pulsátil; cirugía urgente."
+     ]
+    },
+    {
+     "titulo": "Disección aórtica",
+     "puntos": [
+      "Dolor torácico desgarrante irradiado a la espalda; diferencia de pulsos.",
+      "Tipo A (aorta ascendente): cirugía urgente. Tipo B: control de presión y frecuencia (betabloqueantes).",
+      "Factores: hipertensión, Marfan, válvula bicúspide.",
+      "Angio-TC."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESVS 2024 mantiene el umbral de reparación del aneurisma en 55 mm en varones y 50 mm en mujeres, y desaconseja reparar por debajo.",
+     "fuente": "ESVS 2024 · Guías de aneurisma aortoilíaco (Endovascular Today)",
+     "url": "https://evtoday.com/articles/2024-mar/highlights-from-the-esvs-2024-clinical-practice-guidelines-on-the-management-of-abdominal-aortoiliac-artery-aneurysms?c4src=current%3Afeed",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La ubicación más común del aneurisma de la aorta es la:",
+     "r": "Aorta infrarrenal"
+    },
+    {
+     "p": "Paciente masculino de 75 años, viene a emergencia quejándose de dolor abdominal, hipertenso, fumador crónico, hiperlipidemia. Al examen físico presenta una masa pulsátil abdominal, supraumbilical. ¿Cuál sería el diagnóstico de su paciente?",
+     "r": "Aneurisma de la aorta"
+    },
+    {
+     "p": "Paciente masculino de 50 años, va a consulta por dolores de espalda baja, antecedentes de paciente fumador. Al examen físico se detecta una masa pulsátil en la región umbilical y dolor abdominal al presionar ligeramente. ¿Cuál es el diagnóstico más probable?",
+     "r": "Aneurisma de aorta abdominal"
+    }
+   ]
+  },
+  {
+   "id": "torax-03",
+   "nombre": "Enfermedad arterial periférica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Epidemiologia",
+    "Presentaciones e história clínica del paciente",
+    "Fisiopatologia y anatomia",
+    "Evaluacion del paciente com uma enfermedad periférica.",
+    "Tratamento médico"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 63. Pág. 1767 a 1770",
+    "Schwartz. Capítulo 23. Pág. 898 a 969"
+   ],
+   "hechos": [
+    {
+     "texto": "La arteriosclerosis es la causa más frecuente de insuficiencia arterial periférica.",
+     "preguntas": [
+      "2016-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de las claudicaciones se manejan sin cirugía.",
+     "preguntas": [
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor es el síntoma que lleva a urgencias en la oclusión arterial aguda.",
+     "preguntas": [
+      "2022-295"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Claudicación intermitente; dolor en reposo e isquemia crítica en fases avanzadas.",
+      "Índice tobillo-brazo menor de 0,9: diagnóstico.",
+      "Factores: tabaco (el principal), diabetes."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Dejar de fumar, ejercicio supervisado, estatina de alta intensidad, antiagregante.",
+      "Cilostazol para la claudicación.",
+      "Revascularización (endovascular o cirugía) en isquemia crítica o claudicación invalidante."
+     ]
+    },
+    {
+     "titulo": "Isquemia aguda",
+     "puntos": [
+      "Las 6 P: dolor, palidez, ausencia de pulso, parestesias, parálisis, frialdad.",
+      "Embolia (fibrilación auricular) o trombosis; heparina y revascularización urgente.",
+      "Síndrome compartimental tras reperfusión: fasciotomía."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACC/AHA 2024 recomienda rivaroxabán 2,5 mg dos veces al día con aspirina en dosis baja en la enfermedad arterial sintomática sin alto riesgo de sangrado.",
+     "fuente": "ACC 2024 · Guía de enfermedad arterial periférica",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2024/05/14/13/40/new-acc-aha-guideline-focused-on-management-of-le-pad-gl-pad",
+     "anio": 2024
+    },
+    {
+     "texto": "También recomienda ejercicio estructurado al menos tres veces por semana durante 12 semanas para mejorar la distancia de marcha.",
+     "fuente": "American Family Physician 2025 · Guía ACC/AHA de enfermedad arterial",
+     "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-lower-extremity-peripheral-artery.html",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es la causa más frecuente de circulación vascular periférica insuficiente:",
+     "r": "Arteriosclerosis"
+    },
+    {
+     "p": "Respecto a la evolución del paciente que consulta por claudicación, ¿Cuál de las siguientes aseveraciones es correcta?",
+     "r": "La mayoría se pueden manejar conservadoramente, sin cirugía"
+    },
+    {
+     "p": "¿Cuál es el síntoma habitual de la oclusión arterial aguda que causa que el paciente acuda a emergencia?",
+     "r": "Dolor"
+    }
+   ]
+  },
+  {
+   "id": "torax-04",
+   "nombre": "Traumatismos vasculares",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Mecanismo de lesión",
+    "Manifestaciones clínica",
+    "Diagnostico",
+    "Lesión vascular mínima y tratamiento conservador"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 64. Pag. 1792 a 1795",
+    "Schwartz. Capítulo 7. Pág. 183"
+   ],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signos",
+     "puntos": [
+      "Signos duros: hemorragia pulsátil, hematoma expansivo, soplo o frémito, ausencia de pulsos, isquemia: cirugía directa.",
+      "Signos blandos: estudio con índice de presión o angio-TC."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Control de hemorragia: compresión directa, torniquete.",
+      "Reparación primaria, injerto venoso (safena) o derivación temporal.",
+      "Lesión venosa: ligadura o reparación.",
+      "Fasciotomía si hay isquemia prolongada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "torax-05",
+   "nombre": "Enfermedades venosas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Anatomia",
+    "Insuficiência venosa",
+    "Trombosis venosa profunda",
+    "Tromboflebites superficial"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 65. Pag. 1812 a 1831",
+    "Schwartz. Capítulo 24. Pág. 981 a 1002"
+   ],
+   "hechos": [
+    {
+     "texto": "Edema asimétrico y dolor en la pantorrilla a la dorsiflexión (Homans) = trombosis venosa profunda.",
+     "preguntas": [
+      "2018-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La úlcera por estasis (síndrome postrombótico) es la secuela tardía más frecuente de la trombosis venosa profunda.",
+     "preguntas": [
+      "2022-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eco-Doppler es el estudio para la sospecha de trombosis venosa.",
+     "preguntas": [
+      "2022-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Trombosis venosa profunda",
+     "puntos": [
+      "Hinchazón, dolor, calor unilateral; escala de Wells, dímero D, ecografía.",
+      "Anticoagulación al menos 3 meses (anticoagulantes orales directos preferentes).",
+      "Profilaxis en pacientes quirúrgicos y hospitalizados."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia venosa",
+     "puntos": [
+      "Varices: insuficiencia valvular; medias de compresión, cirugía o ablación.",
+      "Úlcera venosa: maleolo interno; compresión.",
+      "Tromboflebitis superficial."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Se recibe femenina de 65 años vía consulta por presentar aumento del perímetro de la pierna derecha y dolor al apoyar la planta del pie derecho. La misma refiere haber estado 15 días ingresada por un proceso neumónico siendo dada de alta 4 días atrás. Al examen físico se evidencia asimetría en el perímetro entre ambos miembros inferiores y se evidencia dolor en la pantorrilla a la flexión dorsal del pie en miembro inferior derecho. ¿Cuál es su diagnóstico?",
+     "r": "Trombosis venosa profunda"
+    },
+    {
+     "p": "Cuál es la secuela tardía más frecuente de las trombosis venosas crónica de miembro inferiores:",
+     "r": "Úlcera por estasis (Síndrome postflebítico)"
+    },
+    {
+     "p": "Paciente masculino de 55 años que trabaja en una tienda. Tiene edema de larga evolución (aproximadamente 10 meses). Amanece bien, pero en el transcurso del día el edema y dolor se acentúan considerablemente. - ¿Cuál es el estudio más apropiado para la evaluación de este paciente?",
+     "r": "Eco doppler"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-097": "torax-03",
+  "2016-098": "torax-01",
+  "2017-082": "torax-01",
+  "2018-083": "torax-02",
+  "2018-085": "torax-01",
+  "2018-098": "torax-01",
+  "2018-100": "torax-05",
+  "2021-186": "torax-01",
+  "2021-187": "torax-01",
+  "2021-188": "torax-01",
+  "2021-190": "torax-01",
+  "2021-299": "torax-02",
+  "2022-082": "torax-01",
+  "2022-084": "torax-05",
+  "2022-085": "torax-05",
+  "2022-086": "torax-01",
+  "2022-087": "torax-01",
+  "2022-095": "torax-03",
+  "2022-096": "torax-01",
+  "2022-184": "torax-01",
+  "2022-185": "torax-01",
+  "2022-295": "torax-03",
+  "2022-297": "torax-01",
+  "2023-088": "torax-01",
+  "2023-097": "torax-01",
+  "2024-090": "torax-01",
+  "2024-091": "torax-01",
+  "2024-092": "torax-01",
+  "2025-099": "torax-02"
+ }
+}

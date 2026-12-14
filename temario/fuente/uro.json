@@ -1,0 +1,149 @@
+{
+ "asig": "uro",
+ "temas": [
+  {
+   "id": "uro-01",
+   "nombre": "Cirugia urológica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Enfermedades infecciosas urológicas",
+    "Disfuncion miccional",
+    "Hiperplasia prostática",
+    "Disfuncion reprodutiva y sexual",
+    "Urolitiasis",
+    "Traumatismo urológicos",
+    "Oncologia urológica"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 74. Pág. 2061 a 2095",
+    "Schwartz. Capítulo 40. Pág. 1761 a 1776"
+   ],
+   "hechos": [
+    {
+     "texto": "Fiebre, dolor lumbar y puñopercusión positiva = pielonefritis aguda.",
+     "preguntas": [
+      "2016-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La criptorquidia es la falta de descenso del testículo al escroto.",
+     "preguntas": [
+      "2017-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hematuria es el síntoma inicial más frecuente del cáncer de vejiga.",
+     "preguntas": [
+      "2018-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa abdominal en un niño con aniridia = tumor de Wilms.",
+     "preguntas": [
+      "2022-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor testicular brusco con reflejo cremastérico ausente y Prehn negativo = torsión testicular.",
+     "preguntas": [
+      "2022-290"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Testículo doloroso y elevado: hay que descartar torsión testicular.",
+     "preguntas": [
+      "2026-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras una lesión de uretra bulbar, lo más probable es la estenosis uretral.",
+     "preguntas": [
+      "2026-088"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escroto agudo",
+     "puntos": [
+      "Torsión testicular: dolor brusco, testículo alto y horizontal, reflejo cremastérico ausente; cirugía en menos de 6 horas.",
+      "Epididimitis: Prehn positivo (alivia al elevar); clamidia y gonococo en jóvenes, E. coli en mayores.",
+      "Criptorquidia: orquidopexia antes de los 18 meses; riesgo de infertilidad y cáncer."
+     ]
+    },
+    {
+     "titulo": "Infección y litiasis",
+     "puntos": [
+      "Pielonefritis: fiebre, dolor lumbar, puñopercusión positiva.",
+      "Uropatía obstructiva infectada: drenaje urgente."
+     ]
+    },
+    {
+     "titulo": "Tumores",
+     "puntos": [
+      "Vejiga: hematuria indolora; tabaco.",
+      "Riñón: carcinoma de células claras; hematuria, dolor, masa.",
+      "Wilms: niño con masa abdominal; aniridia, hemihipertrofia.",
+      "Próstata: adenocarcinoma; PSA y tacto rectal.",
+      "Testículo: seminoma y no seminomatosos (AFP, beta-hCG)."
+     ]
+    },
+    {
+     "titulo": "Trauma",
+     "puntos": [
+      "Uretra bulbar: estenosis.",
+      "Uretra posterior: fractura de pelvis; sangre en meato, no sondar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Paciente femenina de 28 años de edad, quien visita la emergencia por dolor brusco de inicio en flanco derecho, temperatura 39.4 °C, signo de puño percusión (+), peristalsis presente; Tensión arterial de 125/70 mmHg; frecuencia cardíaca de 94 latidos por minuto. ¿Cuál de éstos es su diagnóstico?",
+     "r": "Pielonefritis aguda"
+    },
+    {
+     "p": "Es un trastorno caracterizado por la ausencia de descenso escrotal de uno o ambos testículos antes del nacimiento:",
+     "r": "Criptorquídia"
+    },
+    {
+     "p": "¿Cuál es el síntoma inicial más frecuente en el carcinoma de vejiga?",
+     "r": "Hematuria"
+    },
+    {
+     "p": "Niño de 7 años presenta masa abdominal que atraviesa la línea media. El niño ha referido en algún momento a su madre dolor abdominal y presenta como antecedente anihidra. El diagnóstico es compatible con:",
+     "r": "Tumor de Wilms"
+    },
+    {
+     "p": "Masculino de 17 años edad, viene a emergencia por presentar dolor súbito en hemiescroto derecho de 2 horas de evolución, asociado a nauseas sin vómitos. Reflejo cremastérico ausente y maniobra de Prehn negativa. ¿Cuál es el diagnóstico más probable en este paciente?",
+     "r": "Torsión testicular"
+    },
+    {
+     "p": "Paciente adolescente que se queja de dolor escrotal súbito e intenso. Al examen físico se evidencia un escroto hinchado y asimétrico con un testículo sensible y elevado. ¿Cuál de estos seria diagnóstico más grave a descarta?",
+     "r": "Torsión testicular"
+    },
+    {
+     "p": "Un de 20 años de edad al sufrir un trauma a horcajada sufre una lesión de uretra bulbar. Después de la atención inicial y seguimiento apropiado de esta lesión, la complicación más probable es:",
+     "r": "Estenosis uretral"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-086": "uro-01",
+  "2017-092": "uro-01",
+  "2018-086": "uro-01",
+  "2022-083": "uro-01",
+  "2022-290": "uro-01",
+  "2026-086": "uro-01",
+  "2026-088": "uro-01"
+ }
+}

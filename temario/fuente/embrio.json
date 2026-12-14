@@ -1,0 +1,541 @@
+{
+ "asig": "embrio",
+ "temas": [
+  {
+   "id": "embrio-01",
+   "nombre": "Embriología molecular",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Organos reproductores masculinos y femeninos",
+    "Ovulo y espermatozoo,ovogénesis y espermatogénesis",
+    "Celula germinativa primordial",
+    "Anormalidad en los gametos",
+    "Fecundación humana",
+    "Tipos de terapia reproductiva asistida además de especial"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Señalización",
+     "puntos": [
+      "Factores de crecimiento (FGF, TGF-beta, BMP), Wnt, Sonic hedgehog (eje y línea media; holoprosencefalia), Notch.",
+      "Genes homeobox (HOX): patrón craneocaudal.",
+      "Ácido retinoico: teratógeno.",
+      "Inducción: un tejido determina el destino de otro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "embrio-02",
+   "nombre": "Primera semana de desarrollo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Modificaciones del aparato genital femenino, ciclo ovárico, ciclo uterino",
+    "Fases de la menstruación",
+    "Fecundación y gametogénesis",
+    "Determinación del sexo, cromosomas X y Y",
+    "Segmentación",
+    "Formación de blastocitos",
+    "Sitios anormales de implantación",
+    "Modificaciones del cigoto",
+    "Trompas uterinas",
+    "Utero",
+    "Morula",
+    "Cigoto"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La ovogénesis es la diferenciación de ovogonias en ovocitos maduros.",
+     "preguntas": [
+      "2017-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primera semana",
+     "puntos": [
+      "Fecundación en la ampolla de la trompa.",
+      "Segmentación: mórula (día 3) y blastocisto (día 5): masa celular interna (embrioblasto) y trofoblasto.",
+      "Implantación hacia el día 6-7 en el endometrio.",
+      "Embarazo ectópico: la localización más frecuente es la ampolla tubárica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "El proceso por medio del cual los ovogonios se diferencian para transformarse en ovocitos maduros, se llama:",
+     "r": "Ovogénesis"
+    }
+   ]
+  },
+  {
+   "id": "embrio-03",
+   "nombre": "Segunda y tercera semanas de desarrollo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Desarrollo del trofoblasto",
+    "Endodermo",
+    "Saco vitelino primitivo y secundario",
+    "Formación del celoma y el mesodermo",
+    "Formación de la notocorda",
+    "Linea primitiva",
+    "Nudo de Hender",
+    "Amnios",
+    "Corión",
+    "Alantoides",
+    "Vellosidades coriales primitivas, secundarias y anormales",
+    "Formación del disco germinativo bilaminar",
+    "Embrión ante la segunda semana del embarazo por día",
+    "Tercera semana del embarazo discco germinativo trilaminar",
+    "Linea primitiva",
+    "Gastrulación de las hojas embrionarias",
+    "Deferenciación de los solitas",
+    "Formación del tubo neural"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las células germinales primordiales se forman en el epiblasto en la segunda semana, según el examen.",
+     "preguntas": [
+      "2017-006"
+     ],
+     "nota": "Langman sitúa la formación de las células germinales primordiales en el epiblasto durante la segunda semana y su migración durante la gastrulación (tercera semana)."
+    },
+    {
+     "texto": "La falta de cierre del neuroporo anterior produce anencefalia.",
+     "preguntas": [
+      "2026-004"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Segunda semana",
+     "puntos": [
+      "«Semana de los dos»: epiblasto e hipoblasto; citotrofoblasto y sincitiotrofoblasto (produce hCG).",
+      "Cavidad amniótica y saco vitelino."
+     ]
+    },
+    {
+     "titulo": "Tercera semana",
+     "puntos": [
+      "«Semana de los tres»: gastrulación con tres capas (ectodermo, mesodermo, endodermo).",
+      "Línea primitiva, notocorda (inductor del tubo neural).",
+      "Inicio de la neurulación.",
+      "Teratoma sacrococcígeo: restos de la línea primitiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Los gametos que derivan de las células germinales primordiales (CGP)) que se forman en el epiblasto para cruzar la línea primitiva durante la gastrulación lo hacen durante la:",
+     "r": "Segunda semana"
+    },
+    {
+     "p": "¿Qué anomalía congénita se asocia con la falta de cierre del neuroporo anterior?",
+     "r": "Anencefalia"
+    }
+   ]
+  },
+  {
+   "id": "embrio-04",
+   "nombre": "Cuarta, quinta, sexta, séptima y octava semanas de desarrollo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Período embrionario",
+    "Hojas germinativas",
+    "Derivados de las hojas germinativas",
+    "Aspectos externos del embrión durante el segundo mes de desarrollo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La hernia umbilical fisiológica aparece hacia la 6.ª semana.",
+     "preguntas": [
+      "2018-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo embrionario (organogénesis) va de la 3.ª a la 8.ª semana.",
+     "preguntas": [
+      "2018-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo embrionario dura hasta la 8.ª semana.",
+     "preguntas": [
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El páncreas se forma de dos esbozos (ventral y dorsal).",
+     "preguntas": [
+      "2021-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el 60 % de las células hepáticas son hematopoyéticas entre las semanas 7 y 15.",
+     "preguntas": [
+      "2023-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Organogénesis",
+     "puntos": [
+      "Periodo embrionario: semanas 3-8; máxima sensibilidad a teratógenos.",
+      "Cierre del tubo neural: semana 4.",
+      "Corazón: empieza a latir hacia el día 22.",
+      "Hernia umbilical fisiológica hacia la semana 6; vuelve a la semana 10.",
+      "Páncreas: esbozos ventral y dorsal (páncreas anular, páncreas divisum).",
+      "El hígado es hematopoyético en el periodo fetal temprano."
+     ]
+    },
+    {
+     "titulo": "Derivados",
+     "puntos": [
+      "Ectodermo: piel, sistema nervioso, cresta neural (melanocitos, médula suprarrenal, ganglios).",
+      "Mesodermo: músculo, hueso, corazón, riñón, sangre.",
+      "Endodermo: epitelio digestivo y respiratorio, hígado, páncreas, tiroides."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En cuál semana del desarrollo embrionario aparece la hernia umbilical fisiológica?",
+     "r": "6ta semana"
+    },
+    {
+     "p": "El periodo embrionario o de organogénesis, va desde la:",
+     "r": "3era a la octava semana"
+    },
+    {
+     "p": "Usted como médico general, ¿Qué le diría a una joven embarazada que acude a su consulta de atención primaria sobre la duración del periodo embrionario?",
+     "r": "8 semanas"
+    },
+    {
+     "p": "Estructura que nace en dos etapas: la primera a los 26 días (del lado dorsal del duodeno) y la segunda, aproximadamente a los 32 días (de la base del divertículo hepático). La existencia de dos orígenes separados se describió en 1879.",
+     "r": "Páncreas"
+    },
+    {
+     "p": "¿Qué porcentaje de hepatocitos son hematopoyéticos entre la 7ma y 15ta semana de gestación?",
+     "r": "60"
+    }
+   ]
+  },
+  {
+   "id": "embrio-05",
+   "nombre": "Novena a cuadragesima semana de desarrollo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Periodo fetal",
+    "El cordón umbilical",
+    "Tipos de placentas",
+    "Funciones de la placenta",
+    "Longitud y peso del feto durante el período fetal",
+    "Diferentes etapas del desarrollo fetal",
+    "Enfermedades que alteran al feto",
+    "Bajo peso, líquido amniótico, excesos o disminución"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Al final del embarazo, el volumen normal de líquido amniótico es de unos 800 a 1000 ml.",
+     "preguntas": [
+      "2024-007"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Periodo fetal",
+     "puntos": [
+      "De la semana 9 al nacimiento: crecimiento y maduración.",
+      "Surfactante desde la semana 24 (madurez hacia la 34-36); corticoides prenatales lo aceleran.",
+      "Hematopoyesis: saco vitelino, hígado, bazo y médula ósea.",
+      "Circulación fetal: conducto venoso, foramen oval, ductus arterioso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué cantidad de líquido amniótico es normal al final del embarazo?",
+     "r": "800 a 1000 ml"
+    }
+   ]
+  },
+  {
+   "id": "embrio-06",
+   "nombre": "Consideraciones generales sobre las malformaciones congénitas",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Etiologías",
+    "Relación de las malformaciones con los genes y los cromosomas",
+    "Diagnóstico prenatal"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Generalidades",
+     "puntos": [
+      "Alrededor del 3 % de los recién nacidos tiene una malformación mayor.",
+      "Causas: genéticas, ambientales (teratógenos), multifactoriales; muchas desconocidas.",
+      "Teratógenos: alcohol (síndrome alcohólico fetal), isotretinoína, talidomida, valproato, warfarina, IECA, TORCH, radiación, diabetes materna."
+     ]
+    },
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Malformación (defecto intrínseco), deformación (fuerza mecánica), disrupción (destrucción de tejido normal), displasia.",
+      "Secuencia (Potter) y síndrome."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "embrio-07",
+   "nombre": "Manifestaciones de las malformaciones congénitas en los distintos aparatos y sistemas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Aparato digestivo",
+    "Aparato respiratorio",
+    "Aparato cardiovascular",
+    "Aparato génito urinario",
+    "Sistema nervioso",
+    "Sistema esquelético y muscular",
+    "Origen embrionario de los huesos y tipos de células",
+    "Desarrollo del riñon definitivo",
+    "Malformación de las gónadas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La espina bífida es la fusión imperfecta o ausente de los arcos vertebrales.",
+     "preguntas": [
+      "2024-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un lactante de 2 meses con ictericia, coluria y acolia sugiere atresia biliar extrahepática.",
+     "preguntas": [
+      "2024-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El onfalocele se debe a que las asas intestinales no vuelven a la cavidad abdominal.",
+     "preguntas": [
+      "2025-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anencefalia es un defecto del tubo neural.",
+     "preguntas": [
+      "2016-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dextrocardia se debe a que el asa cardiaca se forma hacia la izquierda.",
+     "preguntas": [
+      "2016-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anencefalia es un defecto del tubo neural.",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa cervical en la línea media que se mueve al deglutir = quiste del conducto tirogloso.",
+     "preguntas": [
+      "2022-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido fólico previene los defectos del tubo neural.",
+     "preguntas": [
+      "2022-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Hirschsprung es un megacolon agangliónico congénito.",
+     "preguntas": [
+      "2023-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espina bífida es el fallo de fusión de los arcos vertebrales.",
+     "preguntas": [
+      "2023-003"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema nervioso",
+     "puntos": [
+      "Defectos del tubo neural: anencefalia, espina bífida (fallo de fusión de los arcos vertebrales), mielomeningocele.",
+      "Prevención con ácido fólico (0,4 mg; 4 mg si hijo previo afectado)."
+     ]
+    },
+    {
+     "titulo": "Digestivo",
+     "puntos": [
+      "Onfalocele: el intestino no vuelve a la cavidad; con saco.",
+      "Gastrosquisis: sin saco, a la derecha del ombligo.",
+      "Hirschsprung: fallo de migración de la cresta neural.",
+      "Atresia biliar: ictericia, coluria, acolia a las semanas; Kasai.",
+      "Atresia esofágica con fístula traqueoesofágica."
+     ]
+    },
+    {
+     "titulo": "Cuello y corazón",
+     "puntos": [
+      "Quiste del conducto tirogloso: línea media, se mueve al deglutir.",
+      "Quiste branquial: lateral.",
+      "Dextrocardia: plegamiento anómalo del tubo cardiaco.",
+      "Cardiopatías: CIV la más frecuente."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de estos trastornos es considerado un defecto del tubo neural?",
+     "r": "Anencefalia"
+    },
+    {
+     "p": "Es una anomalía que tiene que ver con la formación del asa cardíaca hacia la izquierda:",
+     "r": "Dextrocardia"
+    },
+    {
+     "p": "¿Cuál de estos trastornos es considerado un defecto del tubo neural?",
+     "r": "Anencefalia"
+    },
+    {
+     "p": "Paciente femenina de 22 años con antecedente personal patológico de infecciones frecuentes en vías respiratorias superiores y rinosinusitis alérgica. La cual es referida a nuestro centro de consulta tras presentar a nivel de la línea media del cuello una pequeña tumoración de crecimiento progresivo desde hacía unos dos años, asintomática, indolora sin ningún tipo de molestias. En la exploración, destacaba voz faringolálica y tumoración cervical palpable sobre hioides y cartílago tiroides, blanda, lisa, bien delimitada y sin pulso, de 8.5 por 8.3 mm, que se extendía desde área I cervical hacia ambos lados del cuello y se movilizaba con la deglución. ¿Cuál es su diagnóstico?",
+     "r": "Quistes Del Conducto Tirogloso"
+    },
+    {
+     "p": "Los defectos del tubo neural pueden prevenirse con la administración de una de las siguientes vitaminas.",
+     "r": "Ácido fólico"
+    },
+    {
+     "p": "La enfermedad de Hirschsprung es una enfermedad congénita que se caracteriza por:",
+     "r": "Megacolon agangliónico congénito"
+    },
+    {
+     "p": "El cuadro en que los pedículos de los arcos vertebrales no llegan a fusionarse con el cuerpo vertebral se llama:",
+     "r": "Espina bífida"
+    },
+    {
+     "p": "Anomalía grave de la columna vertebral en la cual en la cual hay fusión imperfecta o ausencia de fusión de los arcos vertebrales.",
+     "r": "Espina bífida"
+    },
+    {
+     "p": "Un lactante de dos meses tiene ictericia grave, con orina oscura (amarillo intenso) y heces de color blanco arcilloso, ¿De cuál de las siguientes anomalías debe sospecharse?",
+     "r": "Atresia billar extrahepática"
+    },
+    {
+     "p": "La presencia de un onfalocele en un recién nacido indica:",
+     "r": "Un fallo en la migración del tubo intestinal hacia la cavidad abdominal"
+    }
+   ]
+  },
+  {
+   "id": "embrio-08",
+   "nombre": "Otros",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Formación de cavidades corporales",
+    "Desarrollo de cabeza y cuello",
+    "Formación de neurocraneo, cara, arcos braquiales, faringes, lengua, tiroides, paratiroides",
+    "Desarrollo del aparato circulatorio, venas, arterias, corazón",
+    "Desarrollo oídos , ojos , piel",
+    "Desarrollo embriológico del sistema nervioso y principales malformaciones"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Placenta y anexos",
+     "puntos": [
+      "Placenta: intercambio, hormonas (hCG, lactógeno placentario, progesterona).",
+      "Cordón umbilical: dos arterias y una vena.",
+      "Líquido amniótico: polihidramnios (atresia esofágica, anencefalia, diabetes) y oligohidramnios (agenesia renal, rotura de membranas)."
+     ]
+    },
+    {
+     "titulo": "Gemelos",
+     "puntos": [
+      "Dicigóticos: dos placentas.",
+      "Monocigóticos: según el momento de división (bicorial, monocorial biamniótico, monoamniótico, siameses)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-006": "embrio-07",
+  "2016-007": "embrio-07",
+  "2017-006": "embrio-03",
+  "2017-008": "embrio-02",
+  "2018-017": "embrio-04",
+  "2018-018": "embrio-04",
+  "2021-104": "embrio-04",
+  "2021-215": "embrio-04",
+  "2022-005": "embrio-07",
+  "2022-015": "embrio-07",
+  "2022-020": "embrio-07",
+  "2023-001": "embrio-07",
+  "2023-003": "embrio-07",
+  "2023-018": "embrio-04",
+  "2024-001": "embrio-07",
+  "2024-007": "embrio-05",
+  "2024-019": "embrio-07",
+  "2025-008": "embrio-07",
+  "2026-004": "embrio-03"
+ }
+}

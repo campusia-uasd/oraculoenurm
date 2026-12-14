@@ -1,0 +1,714 @@
+{
+ "asig": "anatomia",
+ "temas": [
+  {
+   "id": "anatomia-01",
+   "nombre": "Constitución del sistema de vida de relación",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Esqueleto de la cabeza",
+    "Esqueleto del tórax",
+    "Esqueleto de los miembros superiores",
+    "Esqueleto de la pelvis",
+    "Esqueleto de los miembros inferiores"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El pisiforme pertenece a la fila proximal del carpo.",
+     "preguntas": [
+      "2017-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aparato locomotor",
+     "puntos": [
+      "Esqueleto axial y apendicular; 206 huesos en el adulto.",
+      "Tipos de hueso: largos, cortos, planos, irregulares, sesamoideos.",
+      "Planos anatómicos: sagital, coronal, transversal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿ Cuál de estos huesos pertenecen a la primera fila (proximal) del carpo?",
+     "r": "Pisiforme"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-02",
+   "nombre": "Articulaciones",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Tipos de articulaciones",
+    "Anfiartrosis",
+    "Sinartrosis",
+    "Diartrosis"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Articulaciones",
+     "puntos": [
+      "Fibrosas (sinartrosis: suturas), cartilaginosas (anfiartrosis: sínfisis) y sinoviales (diartrosis).",
+      "Sinoviales: cápsula, membrana sinovial, cartílago hialino.",
+      "Rodilla: meniscos y ligamentos cruzados; hombro: manguito rotador (supraespinoso, infraespinoso, redondo menor, subescapular)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "anatomia-03",
+   "nombre": "Sistema muscular",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Clasificación de los músculos según su función",
+    "Características de los músculos",
+    "Músculos de la cabeza y el cuello",
+    "Músculos del tronco",
+    "Músculos de las extremidades superiores",
+    "Músculos de las extremidades inferiores"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El nervio frénico inerva el diafragma.",
+     "preguntas": [
+      "2016-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fractura de la diáfisis humeral con caída de los dedos lesiona el nervio radial.",
+     "preguntas": [
+      "2022-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Músculos",
+     "puntos": [
+      "Diafragma: nervio frénico (C3-C5).",
+      "Músculos de la masticación: nervio mandibular (V3).",
+      "Mímica: nervio facial.",
+      "Serrato anterior: nervio torácico largo (escápula alada).",
+      "Deltoides: nervio axilar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "De los siguientes nervios, ¿cuál suple al músculo diafragma?",
+     "r": "Frénico"
+    },
+    {
+     "p": "¿Cuál de los siguientes nervios está afectado?",
+     "r": "Nervio radial"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-04",
+   "nombre": "Órganos de los sentidos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Órganos de la visión",
+    "Órganos de la audición",
+    "Órganos del olfato",
+    "Órganos del gusto",
+    "Órganos del tacto: piel"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ojo",
+     "puntos": [
+      "Retina: conos (color, fóvea) y bastones (visión nocturna).",
+      "Vía óptica: quiasma (cruzan las fibras nasales)."
+     ]
+    },
+    {
+     "titulo": "Oído",
+     "puntos": [
+      "Externo, medio (huesecillos, trompa de Eustaquio) e interno (cóclea y vestíbulo)."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Gusto: VII (2/3 anteriores), IX (1/3 posterior). Olfato: I."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "anatomia-05",
+   "nombre": "Sistema Nervioso",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 12 veces.",
+   "guia": [
+    "Sistema nervioso central",
+    "Sistema nervioso periférico",
+    "Sistemas nerviosos simpático y parasimpático"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El nervio maxilar (V2) da la sensibilidad de la mejilla, el párpado inferior, el ala de la nariz y el labio superior.",
+     "preguntas": [
+      "2024-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sección del nervio oculomotor produce midriasis homolateral (pierde la inervación parasimpática de la pupila).",
+     "preguntas": [
+      "2024-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una hernia discal L4-L5 que da dolor y debilidad en la pierna afecta al nervio ciático, según el examen.",
+     "preguntas": [
+      "2024-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nervio trigémino (rama mandibular) es el principal nervio de la masticación.",
+     "preguntas": [
+      "2025-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El surco basilar está en la cara anterior del puente (protuberancia).",
+     "preguntas": [
+      "2016-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nervio facial atraviesa la glándula parótida.",
+     "preguntas": [
+      "2018-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras una tiroidectomía, la voz débil e incapaz de llegar a tonos altos sugiere lesión del nervio laríngeo superior.",
+     "preguntas": [
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el territorio descrito es el de la arteria cerebral posterior.",
+     "preguntas": [
+      "2021-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ramas infraorbitarias proceden del nervio maxilar.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tumor hipofisario que comprime el quiasma da hemianopsia bitemporal.",
+     "preguntas": [
+      "2023-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piel de la frente la inerva el nervio oftálmico.",
+     "preguntas": [
+      "2023-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La duramadre es la meninge más externa.",
+     "preguntas": [
+      "2026-003"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pares craneales",
+     "puntos": [
+      "III (oculomotor): su lesión da ptosis, ojo abajo y afuera, midriasis.",
+      "V: oftálmico (frente), maxilar (mejilla, párpado inferior, labio superior; nervio infraorbitario), mandibular (masticación).",
+      "VII: atraviesa la parótida; mímica.",
+      "Laríngeo superior (rama externa): voz débil sin tonos agudos tras tiroidectomía. Recurrente: disfonía."
+     ]
+    },
+    {
+     "titulo": "Encéfalo y meninges",
+     "puntos": [
+      "Duramadre (externa), aracnoides, piamadre.",
+      "Surco basilar en la cara anterior de la protuberancia (arteria basilar).",
+      "Quiasma óptico: compresión por tumor hipofisario da hemianopsia bitemporal.",
+      "Arterias: cerebral anterior (pierna), media (cara y brazo, lenguaje), posterior (visión occipital)."
+     ]
+    },
+    {
+     "titulo": "Médula y nervios",
+     "puntos": [
+      "Hernia L4-L5: raíz L5 (ciático; dorsiflexión del dedo gordo).",
+      "L5-S1: raíz S1 (reflejo aquíleo)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En cuál superficie de estas estructuras se encuentra el surco basilar?",
+     "r": "Anterior del puente cerebral"
+    },
+    {
+     "p": "¿Cuál de estos nervios atraviesa la glándula parótida?",
+     "r": "Facial"
+    },
+    {
+     "p": "¿Cuál sería la lesión más probable que tendría esta paciente?",
+     "r": "Lesión del Laríngeo superior"
+    },
+    {
+     "p": "¿Del territorio de que la arteria?",
+     "r": "Cerebral posterior"
+    },
+    {
+     "p": "¿De cuál de estos nervios provienen las ramas infraorbitarias?",
+     "r": "Maxilar"
+    },
+    {
+     "p": "Un paciente masculino de 58 años es diagnosticado con un tumor ubicado en la silla turca que comprime el quiasma óptico. ¿Cuál de los siguientes signos es el principal trastorno visual que presentara el paciente?",
+     "r": "Hemianopsia bitemporal"
+    },
+    {
+     "p": "¿De cuál de estos nervios proviene la inervación sensitiva de la piel sobre la frente?",
+     "r": "Oftálmico"
+    },
+    {
+     "p": "Cuál de los siguientes nervios conduce la sensibilidad de la piel de la mejilla, del parpado inferior, del ala de la nariz y del labio superior:",
+     "r": "Maxilar"
+    },
+    {
+     "p": "A un adolescente de 13 años se le diagnostica una sección completa del nervio oculomotor izquierdo al nivel de la fisura orbitaria superior. ¿Cuál de los siguientes es más probable que se encuentre en el examen fisico?",
+     "r": "Midriasis de la pupila izquierda"
+    },
+    {
+     "p": "En una imagen de resonancia magnética de la columna vertebral de un paciente, se observa una hernia discal que comprime la raíz nerviosa en el nivel L4-L5. El paciente presenta dolor en la pierna izquierda y debilidad muscular. ¿Cuál es el nervio más afectado en este caso?",
+     "r": "Nervio ciático"
+    },
+    {
+     "p": "¿Cuál es el principal nervio involucrado en la masticación?",
+     "r": "Nervio trigémino"
+    },
+    {
+     "p": "¿Cuál es el componente más externa de las meninges?",
+     "r": "Duramadre"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-06",
+   "nombre": "Aparato digestivo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Cavidad oral y faringe; relaciones, división, irrigación",
+    "Esófago; partes, histología, inervación e irrigación",
+    "Estómago y duodeno; relaciones, división, irrigación e inervación",
+    "Intestino delgado; relaciones, división, irrigación",
+    "Colon y recto; relaciones, división, irrigación e inervación",
+    "Peritoneo parietal y peritoneo visceral",
+    "Glándulas anexas al aparato digestivo: glándulas salivales, hígado, páncreas; relaciones, irrigación."
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El duodeno está en íntima relación con el páncreas.",
+     "preguntas": [
+      "2016-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colédoco se forma por la unión del hepático común y el cístico.",
+     "preguntas": [
+      "2017-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hematoma retroperitoneal de zona 1 con inestabilidad: exploración quirúrgica.",
+     "preguntas": [
+      "2022-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa «en salchicha» en el cuadrante inferior derecho de un niño = intususcepción.",
+     "preguntas": [
+      "2022-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isquemia del colon ascendente y 2/3 del transverso = arterias cólica derecha y cólica media.",
+     "preguntas": [
+      "2026-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tubo digestivo",
+     "puntos": [
+      "Duodeno: segunda porción con la papila; en relación con la cabeza del páncreas; mayormente retroperitoneal.",
+      "Colédoco: unión del hepático común y el cístico.",
+      "Irrigación: tronco celíaco, mesentérica superior (hasta 2/3 del transverso: cólicas derecha y media) e inferior.",
+      "Ligamento de Treitz: límite entre hemorragia alta y baja."
+     ]
+    },
+    {
+     "titulo": "Retroperitoneo",
+     "puntos": [
+      "Zonas: 1 central (siempre explorar), 2 lateral (riñón), 3 pélvica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Órgano que se encuentra en íntima relación anatómica con el páncreas:",
+     "r": "Duodeno"
+    },
+    {
+     "p": "El conducto colédoco se forma por la unión de los conductos:",
+     "r": "Hepático común y cístico"
+    },
+    {
+     "p": "Un paciente de 32 años que sufrió un traumatismo cerrado de abdomen, presenta en la TAC un hematoma retroperitoneal en ZONA 1.- Se encuentra lúcido, eupneico, con una T.A de 90/50 mm Hg y un Hematocrito de 32%. - ¿Cuál de las siguientes conductas adoptaría?",
+     "r": "Exploración quirúrgica ."
+    },
+    {
+     "p": "Lactante de 2 años bien nutrido, nos llega con historia de dolor tipo cólico de aparición brusca y heces sanguinolentas; a la palpación abdominal presenta una masa en forma de salchicha en el cuadrante inferior derecho. ¿Cuál de estas condiciones es su diagnóstico de impresión?",
+     "r": "Intususcepción."
+    },
+    {
+     "p": "Un paciente masculino de 90 años es diagnosticado isquemia a nivel del colon (ascendente) derecho y del 2/3 proximal del colon transverso. ¿Cuál de las arterias está afectada directamente?",
+     "r": "Arteria cólica derecha y arteria cólica media"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-07",
+   "nombre": "Aparato respiratorio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Vías respiratorias superiores: nariz, laringe, tráquea",
+    "Vías respiratorias inferiores: bronquios, bronquiolos, alvéolos",
+    "Pulmones y pleura; relaciones, irrigación"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La pleura es la serosa que recubre los pulmones.",
+     "preguntas": [
+      "2018-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epiglotis cierra la entrada de la laringe al deglutir.",
+     "preguntas": [
+      "2018-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La traqueostomía se hace entre el segundo y el cuarto anillo traqueal.",
+     "preguntas": [
+      "2021-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pleura recubre los pulmones.",
+     "preguntas": [
+      "2021-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un politraumatizado, lo primero es la vía aérea con control cervical.",
+     "preguntas": [
+      "2022-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El derrame pleural es la acumulación significativa de líquido en la cavidad pleural.",
+     "preguntas": [
+      "2022-204"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vía aérea",
+     "puntos": [
+      "Epiglotis: cierra la laringe al deglutir.",
+      "Bronquio principal derecho: más vertical (aspiraciones).",
+      "Traqueostomía entre el segundo y el cuarto anillo.",
+      "Cricotiroidotomía: membrana cricotiroidea."
+     ]
+    },
+    {
+     "titulo": "Pulmones y pleura",
+     "puntos": [
+      "Pulmón derecho: 3 lóbulos; izquierdo: 2 y língula.",
+      "Pleura visceral y parietal.",
+      "Toracocentesis por el borde superior de la costilla (paquete vasculonervioso en el inferior)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la membrana serosa que recubre a los pulmones?",
+     "r": "Pleura"
+    },
+    {
+     "p": "¿Cuál estructura cierra la entrada de la laringe para que el bolo alimenticio no pase a las vías aéreas en el momento de la deglución?",
+     "r": "Epiglotis"
+    },
+    {
+     "p": "Usted como médico general de servicio en una clínica privada, recibe un paciente adulto que amerita traqueostomía. ¿ Dónde debe llevarse a cabo la colocación de la traqueostomía?",
+     "r": "A través del segundo al cuarto anillos traqueales"
+    },
+    {
+     "p": "¿Cuál es la membrana serosa que recubre a los pulmones?",
+     "r": "Pleura"
+    },
+    {
+     "p": "Frente a un paciente politraumatizado, la primera conducta que debe tomarse es:",
+     "r": "Permeabilizar la vía aérea con control de la columna cervical."
+    },
+    {
+     "p": "Es cualquier acumulación significativa de líquido en la cavidad pleural:",
+     "r": "Derrame pleural"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-08",
+   "nombre": "Aparato circulatorio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Arterias; origen y terminación, ramas colaterales y terminales, capilares arteriales",
+    "Venas: origen y terminación, afluentes, capilares venosos",
+    "Vasos linfáticos, Gran Conducto Torácico, grupos ganglionares",
+    "Corazón, cavidades, válvulas, sistema coronario",
+    "Pericardio"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La aurícula derecha recibe la sangre desoxigenada del cuerpo.",
+     "preguntas": [
+      "2025-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago está en el mediastino posterior.",
+     "preguntas": [
+      "2016-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La válvula auriculoventricular derecha es la tricúspide.",
+     "preguntas": [
+      "2018-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herida torácica con hipotensión y murmullo vesicular conservado sugiere taponamiento cardiaco.",
+     "preguntas": [
+      "2021-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vena safena mayor drena en la vena femoral común.",
+     "preguntas": [
+      "2023-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La válvula semilunar derecha es la pulmonar.",
+     "preguntas": [
+      "2026-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Corazón",
+     "puntos": [
+      "Aurícula derecha: recibe sangre de las cavas.",
+      "Válvulas: tricúspide y pulmonar (derechas); mitral y aórtica (izquierdas).",
+      "Coronarias: descendente anterior (cara anterior y septo), circunfleja (lateral), derecha (inferior; nodo sinusal y AV en la mayoría)."
+     ]
+    },
+    {
+     "titulo": "Mediastino y vasos",
+     "puntos": [
+      "Mediastino posterior: esófago, aorta descendente, ácigos, conducto torácico.",
+      "Vena safena mayor: desemboca en la femoral común."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de estas estructuras anatómicas se encuentra en el mediastino posterior?",
+     "r": "Esófago"
+    },
+    {
+     "p": "¿Cuál es el nombre de la válvula aurículo ventricular derecha?",
+     "r": "Tricúspide"
+    },
+    {
+     "p": "José Miguel de 33 años, fue llevado a la emergencia de un hospital del SNS luego de recibir herida por arma blanca en hemitórax izquierdo. Presenta sensación de falta de aire y tensión arterial 80/40 mmHg. Al examen físico, el médico ausculto murmullo vesicular presente bilateral. De las siguientes, ¿Cuál es el diagnóstico de José Miguel?",
+     "r": "Taponamiento cardiaco"
+    },
+    {
+     "p": "¿En cuál de estas venas drena la vena safena mayor?",
+     "r": "Femoral común"
+    },
+    {
+     "p": "¿Qué parte del corazón recibe la sangre desoxigenada desde el cuerpo?",
+     "r": "Aurícula derecha"
+    },
+    {
+     "p": "¿Cuál es el nombre de la válvula semilunar derecha?",
+     "r": "Pulmonar"
+    }
+   ]
+  },
+  {
+   "id": "anatomia-09",
+   "nombre": "Aparato urinario",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Riñones; estructura, relaciones, irrigación, sistema tubular",
+    "Sistema pielocalicial, uréteres",
+    "Vejiga, relaciones",
+    "Uretra masculina y uretra femenina, Aparato genital.",
+    "Órganos genitales masculinos internos y externos",
+    "Órganos genitales femeninos internos y externos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Dolor testicular brusco con reflejo cremastérico ausente y Prehn negativo = torsión testicular.",
+     "preguntas": [
+      "2021-208"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aparato urinario",
+     "puntos": [
+      "Riñones retroperitoneales (T12-L3); el derecho más bajo.",
+      "Estrechamientos del uréter: unión pieloureteral, cruce de ilíacos, unión ureterovesical (cálculos).",
+      "Uréter pasa por debajo de la arteria uterina («agua bajo el puente»).",
+      "Uretra masculina: prostática, membranosa y esponjosa (bulbar y peneana)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Masculino de 16 años de edad, viene a la emergencia por presentar dolor súbito en hemiescroto derecho de 2 horas de evolución, asociado a nauseas sin vómitos. Reflejo cremastérico ausente y maniobra de Prehn negativa. ¿Cuál es el diagnóstico de este paciente?",
+     "r": "Torsión testicular"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-011": "anatomia-08",
+  "2016-012": "anatomia-06",
+  "2016-013": "anatomia-05",
+  "2016-020": "anatomia-03",
+  "2017-002": "anatomia-01",
+  "2017-011": "anatomia-06",
+  "2018-003": "anatomia-08",
+  "2018-012": "anatomia-07",
+  "2018-019": "anatomia-05",
+  "2018-020": "anatomia-07",
+  "2021-001": "anatomia-05",
+  "2021-004": "anatomia-08",
+  "2021-102": "anatomia-07",
+  "2021-107": "anatomia-05",
+  "2021-110": "anatomia-07",
+  "2021-208": "anatomia-09",
+  "2022-001": "anatomia-03",
+  "2022-119": "anatomia-07",
+  "2022-120": "anatomia-06",
+  "2022-204": "anatomia-07",
+  "2022-213": "anatomia-06",
+  "2023-004": "anatomia-05",
+  "2023-005": "anatomia-08",
+  "2023-006": "anatomia-05",
+  "2023-019": "anatomia-05",
+  "2024-002": "anatomia-05",
+  "2024-003": "anatomia-05",
+  "2024-014": "anatomia-05",
+  "2025-001": "anatomia-05",
+  "2025-020": "anatomia-08",
+  "2026-001": "anatomia-08",
+  "2026-002": "anatomia-06",
+  "2026-003": "anatomia-05"
+ }
+}

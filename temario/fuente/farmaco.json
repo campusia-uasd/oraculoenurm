@@ -1,0 +1,906 @@
+{
+ "asig": "farmaco",
+ "temas": [
+  {
+   "id": "farmaco-01",
+   "nombre": "Principios generales de la Farmacología",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Farmacocinética, absorción y eliminación de los fármacos",
+    "Mecanismos de acción de los fármacos",
+    "Relación entre la concentración y el efecto de los fármacos",
+    "Principios de terapéutica",
+    "Principios de toxicología, la intoxicación"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La barrera hematoencefálica la forma el endotelio capilar cerebral, con uniones estrechas entre sus células.",
+     "preguntas": [
+      "2024-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dosis de saturación (de carga) alcanza pronto la concentración deseada al inicio del tratamiento.",
+     "preguntas": [
+      "2016-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía intramuscular sirve para volúmenes moderados, vehículos oleosos y algunas sustancias irritantes.",
+     "preguntas": [
+      "2016-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La farmacodinamia estudia los efectos bioquímicos y fisiológicos de los fármacos y su mecanismo de acción.",
+     "preguntas": [
+      "2017-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los agonistas se unen al receptor y reproducen el efecto de la señal endógena.",
+     "preguntas": [
+      "2018-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aceptores fijan el fármaco sin respuesta directa pero alteran su farmacocinética.",
+     "preguntas": [
+      "2018-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Categoría A de la FDA: estudios en embarazadas sin aumento del riesgo de anomalías en el primer trimestre.",
+     "preguntas": [
+      "2021-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, un 25-30 % de los fármacos se excretan inalterados por el riñón.",
+     "preguntas": [
+      "2023-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación por hierro se trata cuanto antes con deferoxamina.",
+     "preguntas": [
+      "2023-016"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Farmacocinética",
+     "puntos": [
+      "Absorción, distribución, metabolismo y excreción.",
+      "Biodisponibilidad: fracción que llega a la circulación; menor por efecto de primer paso hepático.",
+      "Vía intramuscular: volúmenes moderados, vehículos oleosos, sustancias irritantes.",
+      "Barrera hematoencefálica: endotelio cerebral con uniones estrechas.",
+      "Semivida: unas 4-5 semividas hasta el estado estacionario.",
+      "Dosis de carga: alcanzar pronto la concentración deseada.",
+      "Metabolismo fase I (citocromo P450) y fase II (conjugación)."
+     ]
+    },
+    {
+     "titulo": "Farmacodinamia",
+     "puntos": [
+      "Estudia los efectos y el mecanismo de acción.",
+      "Agonista: activa el receptor. Antagonista competitivo: desplaza la curva a la derecha.",
+      "Aceptores: fijan el fármaco sin respuesta (albúmina).",
+      "Índice terapéutico: dosis tóxica frente a eficaz."
+     ]
+    },
+    {
+     "titulo": "Toxicología",
+     "puntos": [
+      "Antídotos: hierro, deferoxamina; paracetamol, N-acetilcisteína; opioides, naloxona; benzodiacepinas, flumazenilo; organofosforados, atropina y pralidoxima."
+     ]
+    },
+    {
+     "titulo": "Embarazo",
+     "puntos": [
+      "Las categorías A, B, C, D y X de la FDA se usaron durante años en los exámenes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA sustituyó las letras A-X del embarazo por resúmenes narrativos de riesgo en la ficha técnica (regla PLLR, vigente desde 2015).",
+     "fuente": "FDA · Pregnancy and Lactation Labeling Rule",
+     "url": "https://www.fda.gov/drugs/labeling/pregnancy-and-lactation-labeling-drugs-final-rule",
+     "anio": 2015
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es una dosis o serie de dosis que puede administrarse al comienzo del tratamiento con el fin de alcanzar la concentración deseada.",
+     "r": "Dosis de saturación"
+    },
+    {
+     "p": "La forma de administración de medicamentos que es útil para fármacos en volúmenes moderados, vehículos oleosos y algunas sustancias irritantes es la vía:",
+     "r": "Intramuscular"
+    },
+    {
+     "p": "Médicas; La Habana, Cuba 1998. El estudio de los efectos bioquímicos y fisiológicos de los fármacos y sus mecanismos de acción, se define como:",
+     "r": "Farmacodinámica"
+    },
+    {
+     "p": "Los fármacos que se unen a receptores fisiológicos y similan los efectos reguladores de un compuesto de señalización endógeno, se les conoce como:",
+     "r": "Agonistas"
+    },
+    {
+     "p": "Las entidades que no causan cambios directos en la respuesta bioquímica o famacológica y sin embargo pueden alterar la farmacocinética de las acciones de un medicamento son los:",
+     "r": "Aceptores"
+    },
+    {
+     "p": "Seleccione el criterio correcto que clasifica un fármaco en categoría A, según la administración de medicamentos y alimentos (FDA)",
+     "r": "Los estudios en embarazadas no muestran un aumento en el riesgo de anomalías fetales si se administra durante el primer trimestre del embarazo y la posibilidad de daño fetal parece remota"
+    },
+    {
+     "p": "Tomando en cuenta que el riñón es la principal vía de eliminación de los fármacos, ¿cuál es la cantidad de fármacos que se excreta vía renal de manera inalterada para todos los fármacos administrados en el humano?",
+     "r": "25-30%"
+    },
+    {
+     "p": "¿Cuál de las siguientes opciones terapéuticas es la más correcta en el manejo de la intoxicación por hierro?",
+     "r": "Administración lo antes posible de deferoxamina"
+    },
+    {
+     "p": "Con respecto a la distribución de fármacos en el organismo ¿Cuál de las siguientes es la correcta?",
+     "r": "La barrera hematoencefálica está formada por el endotelio capilar encefálico con estrechas uniones de células gliales pericapilares."
+    }
+   ]
+  },
+  {
+   "id": "farmaco-02",
+   "nombre": "Fármacos que actúan en las uniones sinápticas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Neurotransmisión",
+    "Antagonistas de los receptores muscarínicos",
+    "Anticolinesterasas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La acetilcolina produce vasodilatación.",
+     "preguntas": [
+      "2017-012"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Colinérgicos",
+     "puntos": [
+      "Agonistas muscarínicos: pilocarpina, betanecol.",
+      "Anticolinesterásicos: neostigmina, piridostigmina (miastenia), fisostigmina (cruza al SNC).",
+      "Antimuscarínicos: atropina (bradicardia, intoxicación por organofosforados), ipratropio, escopolamina."
+     ]
+    },
+    {
+     "titulo": "Adrenérgicos",
+     "puntos": [
+      "Adrenalina: anafilaxia, parada.",
+      "Noradrenalina: shock séptico. Dobutamina: inotrópico.",
+      "Beta-2 agonistas: salbutamol.",
+      "Alfa-2 agonistas: clonidina.",
+      "Bloqueantes alfa (prazosina) y beta (propranolol, metoprolol)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Efecto farmacológico de la acetilcolina a nivel cardiovascular es:",
+     "r": "Vasodilatación"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-03",
+   "nombre": "Fármacos que actúan en la unión neuromuscular",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Agonistas de los receptores de la 5-hidroxitriptamina",
+    "Antagonistas de los receptores de la 5-hidroxitriptamina"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La piridostigmina se usa en el tratamiento sintomático de la miastenia gravis.",
+     "preguntas": [
+      "2025-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación por anticolinesterásicos se trata con atropina y pralidoxima.",
+     "preguntas": [
+      "2023-012"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bloqueantes neuromusculares",
+     "puntos": [
+      "Despolarizante: succinilcolina; rápido; hiperpotasemia, hipertermia maligna.",
+      "No despolarizantes: rocuronio, vecuronio, atracurio (Hofmann, útil en insuficiencia hepática o renal).",
+      "Reversión: neostigmina (con atropina) o sugammadex para rocuronio."
+     ]
+    },
+    {
+     "titulo": "Miastenia",
+     "puntos": [
+      "Anticuerpos contra el receptor de acetilcolina; anticolinesterásicos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "A un agricultor se le derramo encima una lata conteniendo insecticida y posterior a eso se queja de apretamiento de pecho, visión borrosa, al examen físico en el hospital se le encontraron las pupilas puntiformes y salivación profusa, por lo que se presume que estuvo expuesto a anticolinesterásicos. ¿Cuál de los siguientes sería el tratamiento más apropiado?",
+     "r": "Atropina y pralidoxima"
+    },
+    {
+     "p": "¿Cuál de estos fármacos es de uso frecuente en el tratamiento sintomático de miastenia grave?",
+     "r": "Piridostigmina"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-04",
+   "nombre": "Fármacos que actúan en el sistema nervioso central",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Anestésicos generales",
+    "Gases terapéuticos, O2, CO2, NO2",
+    "Hipnóticos sedantes",
+    "Fármacos de uso psiquiátrico, anti-bipolares",
+    "Antiepilépticos",
+    "Antimigrañosos",
+    "Analgésicos opiáceos y sus antagonistas",
+    "Adicción y abuso de sustancias adictivas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El alcanfor es tóxico a dosis bajas en menores de 6 años y causa convulsiones.",
+     "preguntas": [
+      "2021-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La morfina reduce la secreción ácida, relaja el esfínter esofágico inferior y reduce la secreción intestinal.",
+     "preguntas": [
+      "2021-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lidocaína puede combinarse con adrenalina para reducir su absorción.",
+     "preguntas": [
+      "2026-010"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ansiolíticos e hipnóticos",
+     "puntos": [
+      "Benzodiacepinas: potencian GABA-A. Antídoto: flumazenilo."
+     ]
+    },
+    {
+     "titulo": "Antidepresivos",
+     "puntos": [
+      "ISRS: primera línea. Tricíclicos: efectos anticolinérgicos y cardiotoxicidad en sobredosis.",
+      "IMAO: crisis hipertensiva con tiramina."
+     ]
+    },
+    {
+     "titulo": "Antipsicóticos",
+     "puntos": [
+      "Típicos (haloperidol): efectos extrapiramidales.",
+      "Atípicos (risperidona, olanzapina, clozapina): síndrome metabólico; clozapina, agranulocitosis."
+     ]
+    },
+    {
+     "titulo": "Antiepilépticos",
+     "puntos": [
+      "Valproato: teratógeno (defectos del tubo neural).",
+      "Fenitoína: hiperplasia gingival. Carbamazepina: inductor, SIADH.",
+      "Estado epiléptico: benzodiacepina, luego levetiracetam, fenitoína o valproato."
+     ]
+    },
+    {
+     "titulo": "Opioides",
+     "puntos": [
+      "Agonistas mu: analgesia, depresión respiratoria, miosis, estreñimiento. Naloxona.",
+      "Litio: estrecho margen; temblor, hipotiroidismo, diabetes insípida nefrogénica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Sustancia que a dosis baja es potencialmente toxica en niños menores de 6 años y produce convulsiones.",
+     "r": "Alcanfor"
+    },
+    {
+     "p": "¿Cuál de los siguientes fármacos produce disminución de la secreción de ácido clorhídrico, relajación del esfínter esofágico inferior y disminución de la secreción del intestino?",
+     "r": "Morfina"
+    },
+    {
+     "p": "¿Cuál de las siguientes afirmaciones sobre la lidocaína es correcta?",
+     "r": "Puede combinarse con adrenalina para disminuir su velocidad de absorción y toxicidad."
+    }
+   ]
+  },
+  {
+   "id": "farmaco-05",
+   "nombre": "Fármacos anti-inflamatorios",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Antagonistas de la histamina y la bradicinina",
+    "Eicosanoides, factores activadores de las plaquetas",
+    "Analgésicos-antipiréticos-antiinflamatorios",
+    "Fármacos anti gotosos"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "AINE",
+     "puntos": [
+      "Inhiben la ciclooxigenasa; COX-2 selectivos con menos daño gástrico y más riesgo cardiovascular.",
+      "Efectos adversos: úlcera, insuficiencia renal, hipertensión, sangrado.",
+      "Aspirina: antiagregante irreversible; síndrome de Reye en niños.",
+      "Paracetamol: no antiinflamatorio; hepatotóxico en sobredosis."
+     ]
+    },
+    {
+     "titulo": "Corticoides",
+     "puntos": [
+      "Antiinflamatorios e inmunosupresores.",
+      "Efectos adversos: hiperglucemia, osteoporosis, Cushing, supresión suprarrenal (retirar poco a poco)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "farmaco-06",
+   "nombre": "Fármacos que inciden en la función renal y cardiovascular",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Diuréticos",
+    "Vasopresina",
+    "Renina y angiotensina",
+    "Fármacos anti isquémicos cardíacos",
+    "Antihipertensivos",
+    "Fármacos contra la insuficiencia cardíaca",
+    "Anti arrítmicos",
+    "Fármacos hipolipidémicos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La empagliflozina (inhibidor de SGLT2) baja la glucemia aumentando la glucosuria.",
+     "preguntas": [
+      "2022-016"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diuréticos",
+     "puntos": [
+      "De asa (furosemida): asa de Henle; hipopotasemia, ototoxicidad.",
+      "Tiazidas: túbulo distal; hipopotasemia, hiperuricemia, hiperglucemia, hipercalcemia.",
+      "Ahorradores de potasio: espironolactona (antagonista de aldosterona; ginecomastia), amilorida.",
+      "Osmóticos: manitol. Inhibidores de la anhidrasa carbónica: acetazolamida."
+     ]
+    },
+    {
+     "titulo": "Cardiovasculares",
+     "puntos": [
+      "IECA: tos, angioedema, hiperpotasemia; contraindicados en embarazo.",
+      "ARA II, calcioantagonistas, betabloqueantes.",
+      "Digoxina: estrecho margen; toxicidad con hipopotasemia.",
+      "Amiodarona: tiroides, pulmón, hígado.",
+      "Nitratos: cefalea; no con sildenafilo."
+     ]
+    },
+    {
+     "titulo": "Anticoagulantes",
+     "puntos": [
+      "Heparina: antitrombina; antídoto protamina.",
+      "Warfarina: antivitamina K; INR; antídoto vitamina K y complejo protrombínico.",
+      "Anticoagulantes orales directos (apixabán, rivaroxabán, dabigatrán)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "A través de su mecanismo de acción, varia el umbral renal de excreción de glucosa de 180 a 50 mg/dl, efecto provechoso para pacientes con diabetes mellitus tipo 2. ¿Cuál de los siguientes medicamentos tiene este mecanismo?",
+     "r": "Empaglifozina"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-07",
+   "nombre": "Fármacos que inciden en la función gastrointestinal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Antiácidos",
+    "Bloqueadores H2",
+    "Inhibidores de la bomba de protones",
+    "Fármacos que inciden en la motilidad gastrointestinal",
+    "Enzimas digestivas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La famotidina es un antagonista del receptor H2.",
+     "preguntas": [
+      "2025-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Úlcera duodenal con H. pylori: omeprazol, claritromicina y amoxicilina 14 días.",
+     "preguntas": [
+      "2022-009"
+     ],
+     "nota": "Donde la resistencia a claritromicina es alta, las guías actuales (Maastricht VI, ACG 2024) prefieren la cuádruple con bismuto."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antiácidos y antisecretores",
+     "puntos": [
+      "IBP (omeprazol): los más potentes.",
+      "Antihistamínicos H2 (famotidina). Antiácidos. Sucralfato.",
+      "Misoprostol: protege la mucosa con AINE; contraindicado en embarazo."
+     ]
+    },
+    {
+     "titulo": "Motilidad y vómitos",
+     "puntos": [
+      "Metoclopramida y domperidona (antidopaminérgicos): procinéticos; extrapiramidales con metoclopramida.",
+      "Ondansetrón (anti-5HT3): náuseas por quimioterapia."
+     ]
+    },
+    {
+     "titulo": "Laxantes y antidiarreicos",
+     "puntos": [
+      "Laxantes osmóticos (lactulosa, polietilenglicol), estimulantes, formadores de bolo.",
+      "Loperamida: opioide periférico; no en diarrea con sangre."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Un paciente de 24 años consulta por dolor epigástrico recurrente, de características urentes. Usted solicita una endoscopía digestiva alta que demuestra una úlcera duodenal activa, sin estigmas de sangrado reciente. El test de ureasa resulta positivo. ¿Cuál es la medida terapéutica de primera línea?",
+     "r": "Omeprazol, Claritromicina y Amoxicilina por 14 días"
+    },
+    {
+     "p": "¿Cuál de los siguientes fármacos es un antagonista del receptor H2?",
+     "r": "Famotidina"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-08",
+   "nombre": "Fármacos que inciden en la motilidad uterina",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Inhibidores de la motilidad uterina",
+    "Estimuladores de la motilidad uterina"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los anticonceptivos subcutáneos de acción prolongada contienen un progestágeno.",
+     "preguntas": [
+      "2025-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxitocina es el fármaco de primera línea en el manejo activo del alumbramiento.",
+     "preguntas": [
+      "2021-213"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Uterotónicos",
+     "puntos": [
+      "Oxitocina: inducción y prevención de la hemorragia posparto (primera elección).",
+      "Ergometrina: contraindicada en hipertensión y preeclampsia.",
+      "Misoprostol: maduración cervical, aborto, hemorragia posparto.",
+      "Carbetocina: análogo de oxitocina de acción larga."
+     ]
+    },
+    {
+     "titulo": "Tocolíticos",
+     "puntos": [
+      "Nifedipino, atosibán, indometacina (antes de 32 semanas; cierre del ductus), betamiméticos.",
+      "Sulfato de magnesio: neuroprotección fetal antes de 32 semanas y prevención de la eclampsia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías OMS-FIGO-ICM de 2025 prefieren oxitocina para prevenir la hemorragia posparto, con carbetocina termoestable como alternativa.",
+     "fuente": "OMS 2025 · Nuevas recomendaciones de hemorragia posparto",
+     "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+     "anio": 2025
+    },
+    {
+     "texto": "Ante el diagnóstico de hemorragia posparto recomiendan el paquete MOTIVE: masaje uterino, oxitócicos, ácido tranexámico, líquidos intravenosos, exploración y escalada.",
+     "fuente": "FIGO 2025 · Nota de prensa de las guías",
+     "url": "https://www.figo.org/press-releases/global-health-agencies-issue-new-recommendations-help-end-deaths-postpartum-haemorrhage",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Cuál de los siguientes fármacos utilizaría usted en el manejo activo del tercer periodo del parto como medicamento de primera línea",
+     "r": "Oxitocina"
+    },
+    {
+     "p": "¿Qué hormona contienen los anticonceptivos de acción prolongada usados por vía subcutánea?",
+     "r": "Progestágeno"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-09",
+   "nombre": "Quimioterapia de las parasitosis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Fármacos anti protozoarios",
+    "Tratamiento farmacológico del paludismo, la leishmaniasis, la tripanosomiasis, la amebiasis, giardiasis, tricomoniasis",
+    "Fármacos antihelmínticos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El metronidazol actúa en la luz y en los tejidos frente a la amebiasis.",
+     "preguntas": [
+      "2026-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antihelmínticos",
+     "puntos": [
+      "Benzimidazoles (albendazol, mebendazol): nematodos intestinales, hidatidosis, neurocisticercosis.",
+      "Praziquantel: cestodos y trematodos (esquistosomas).",
+      "Ivermectina: Strongyloides, oncocercosis, sarna.",
+      "Pirantel: oxiuros y Ascaris."
+     ]
+    },
+    {
+     "titulo": "Antiprotozoarios",
+     "puntos": [
+      "Metronidazol: amebas, Giardia, Trichomonas, anaerobios; efecto antabús con alcohol.",
+      "Antimaláricos: cloroquina, artemisininas, primaquina (hemólisis con déficit de G6PD).",
+      "Nitazoxanida: Cryptosporidium, Giardia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de estos medicamentos utilizados en el manejo de la amebiasis tiene acción luminal y tisular?",
+     "r": "Metronidazol"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-10",
+   "nombre": "Fármacos antibacterianos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Consideraciones generales",
+    "Sulfonamidas, trimetroprim-sulfametoxazol",
+    "Quinolonas",
+    "Betalactámicos, penicilina, cefalosporinas",
+    "Amino glucósidos",
+    "Tetraciclinas, cloranfenicol, eritromicina",
+    "Fármacos antituberculosos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Para el acné vulgar, el antimicrobiano de elección que da el examen es la tetraciclina.",
+     "preguntas": [
+      "2024-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amoxicilina se absorbe mejor por vía oral que la ampicilina.",
+     "preguntas": [
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sulfadiazina argéntica es el tópico de elección en las primeras horas de una quemadura.",
+     "preguntas": [
+      "2021-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sulfadiazina argéntica es el tópico de elección en las primeras horas de una quemadura.",
+     "preguntas": [
+      "2022-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para infecciones por anaerobios productores de betalactamasa: clindamicina y metronidazol.",
+     "preguntas": [
+      "2022-102"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Betalactámicos",
+     "puntos": [
+      "Penicilinas: amoxicilina se absorbe mejor por vía oral que ampicilina.",
+      "Inhibidores de betalactamasa: clavulánico, tazobactam.",
+      "Cefalosporinas: de 1.ª a 5.ª generación (ceftarolina activa frente a SARM).",
+      "Carbapenémicos: amplio espectro; reservar."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Aminoglucósidos: nefro y ototóxicos.",
+      "Macrólidos: QT largo. Clindamicina: anaerobios; colitis por C. difficile.",
+      "Quinolonas: tendinitis, QT, no en niños de forma rutinaria.",
+      "Tetraciclinas: no en embarazo ni menores de 8 años (dientes); acné.",
+      "Vancomicina: SARM; síndrome del hombre rojo.",
+      "Metronidazol: anaerobios."
+     ]
+    },
+    {
+     "titulo": "Tópicos",
+     "puntos": [
+      "Sulfadiazina argéntica en quemaduras; mupirocina en impétigo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS propone que al menos el 70 % del consumo de antibióticos sea del grupo Access (de espectro reducido) para 2030.",
+     "fuente": "OMS · Boletín sobre la clasificación AWaRe (2025)",
+     "url": "https://cdn.who.int/media/docs/default-source/bulletin/online-first/blt.25.293893.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "De los siguientes antibióticos tópicos. ¿Cuál es el manejo ideal para los pacientes quemados en las primeras horas de las quemaduras, el cual posee una acción terapéutica de entre 12 a 24 horas?",
+     "r": "Sulfadiazina argéntica"
+    },
+    {
+     "p": "Es el antimicrobiano de amplio espectro, tópico ideal para el manejo del paciente quemado en las primeras horas de las quemaduras, el cual posee una acción terapéutica de entre 12 a 24 horas.",
+     "r": "Sulfadiazina argéntica"
+    },
+    {
+     "p": "Para el tratamiento de los abscesos cerebrales, pulmonares, y tejidos blandos, luego de la disponibilidad de los antibióticos, la medicina basada en evidencia se demuestra la relación de estos con microorganismos anaerobios que producen betalactamasa. ¿El tratamiento a utilizar es?",
+     "r": "Clindamicina y metronidazol"
+    },
+    {
+     "p": "Un joven de 16 años va al dermatólogo por presentar acné vulgaris. ¿Cuál de los siguientes antimicrobianos es el indicado para esa dermatosis?",
+     "r": "Tetraciclina"
+    },
+    {
+     "p": "La ampicilina y la amoxicilina pertenecen a la misma familia de amino penicilinas. ¿Cuál de los siguientes enunciados es el que mejor caracteriza a la amoxicilina en comparación con la ampicilina?",
+     "r": "Tiene una mayor absorción oral que la ampicilina"
+    }
+   ]
+  },
+  {
+   "id": "farmaco-11",
+   "nombre": "Otros fármacos antimicrobianos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Antimicóticos",
+    "Antivirales"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antifúngicos",
+     "puntos": [
+      "Anfotericina B: nefrotóxica.",
+      "Azoles (fluconazol, voriconazol): inhiben el citocromo P450.",
+      "Equinocandinas (caspofungina): candidemia.",
+      "Nistatina tópica; terbinafina en onicomicosis."
+     ]
+    },
+    {
+     "titulo": "Antivirales",
+     "puntos": [
+      "Aciclovir y valaciclovir: herpes.",
+      "Ganciclovir: CMV; mielotoxicidad.",
+      "Oseltamivir: gripe.",
+      "Antirretrovirales: inhibidores de transcriptasa inversa, de proteasa y de integrasa."
+     ]
+    },
+    {
+     "titulo": "Antituberculosos",
+     "puntos": [
+      "Isoniazida, rifampicina, pirazinamida, etambutol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "farmaco-12",
+   "nombre": "Fármacos con acción hematopoyética",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Cianocobalamina",
+    "Ácido fólico",
+    "Hierro",
+    "Hormonas hipofisarias",
+    "Hormonas tiroideas, fármacos antitiroideos",
+    "Estrógenos y progestágenos",
+    "Andrógenos",
+    "Glucocorticoides",
+    "Mineralocorticoides",
+    "Inhibidores supra-adrenocorticales",
+    "Insulina, hipoglucemiantes orales"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antianémicos",
+     "puntos": [
+      "Hierro oral; intravenoso si no tolera o no absorbe.",
+      "Vitamina B12 (intramuscular en anemia perniciosa) y ácido fólico.",
+      "Eritropoyetina en la enfermedad renal crónica."
+     ]
+    },
+    {
+     "titulo": "Factores de crecimiento",
+     "puntos": [
+      "G-CSF (filgrastim): neutropenia por quimioterapia."
+     ]
+    },
+    {
+     "titulo": "Hemostasia",
+     "puntos": [
+      "Vitamina K, ácido tranexámico (antifibrinolítico), desmopresina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "farmaco-13",
+   "nombre": "Fármacos que inciden en el metabolismo del calcio",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Calcio y fosfato",
+    "Colecalciferol",
+    "arathormona",
+    "Calcitonina"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Osteoporosis",
+     "puntos": [
+      "Calcio y vitamina D.",
+      "Bisfosfonatos (alendronato): esofagitis, osteonecrosis de mandíbula, fracturas atípicas.",
+      "Denosumab: anti-RANKL; efecto rebote de fracturas al suspender.",
+      "Teriparatida: anabólico. Raloxifeno: trombosis."
+     ]
+    },
+    {
+     "titulo": "Hipercalcemia",
+     "puntos": [
+      "Suero salino, bisfosfonatos intravenosos, calcitonina, corticoides en granulomas."
+     ]
+    },
+    {
+     "titulo": "Hipocalcemia",
+     "puntos": [
+      "Gluconato cálcico intravenoso si hay síntomas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA añadió en 2024 una advertencia en recuadro al denosumab (Prolia) por hipocalcemia grave en enfermedad renal crónica avanzada, sobre todo en diálisis.",
+     "fuente": "FDA 2024 · Comunicación de seguridad de Prolia",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-005": "farmaco-01",
+  "2016-017": "farmaco-01",
+  "2017-012": "farmaco-02",
+  "2017-017": "farmaco-01",
+  "2018-007": "farmaco-01",
+  "2018-008": "farmaco-01",
+  "2021-016": "farmaco-01",
+  "2021-113": "farmaco-04",
+  "2021-118": "farmaco-04",
+  "2021-204": "farmaco-10",
+  "2021-213": "farmaco-08",
+  "2022-002": "farmaco-10",
+  "2022-009": "farmaco-07",
+  "2022-016": "farmaco-06",
+  "2022-102": "farmaco-10",
+  "2023-012": "farmaco-03",
+  "2023-013": "farmaco-01",
+  "2023-016": "farmaco-01",
+  "2024-004": "farmaco-10",
+  "2024-005": "farmaco-01",
+  "2024-006": "farmaco-10",
+  "2025-005": "farmaco-07",
+  "2025-006": "farmaco-08",
+  "2025-018": "farmaco-03",
+  "2026-010": "farmaco-04",
+  "2026-015": "farmaco-09"
+ }
+}

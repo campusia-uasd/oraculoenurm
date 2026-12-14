@@ -1,0 +1,275 @@
+{
+ "asig": "psiq",
+ "temas": [
+  {
+   "id": "psiq-01",
+   "nombre": "Trastorno del Estado de Ánimo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Biología de los Trastornos psiquiatricos",
+    "Trastorno Depresivo mayor",
+    "Episodio Maniaco",
+    "Episodio Mixto",
+    "Trastorno depresivo inducido por sustancia / medicamentos",
+    "Trastornos Depresivo por Enfermedad Medica"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La inatención con dificultad para mantener y cambiar la atención es propia del delirio.",
+     "preguntas": [
+      "2025-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión mayor puede simular una enfermedad de Alzheimer (pseudodemencia).",
+     "preguntas": [
+      "2025-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión es el trastorno afectivo más frecuente en el dolor crónico.",
+     "preguntas": [
+      "2018-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El duelo es la reacción adaptativa que afecta lo psicológico, la conducta y el estado físico (también en una pandemia).",
+     "preguntas": [
+      "2022-074"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Depresión mayor",
+     "puntos": [
+      "Ánimo deprimido o anhedonia durante 2 semanas con otros síntomas (sueño, apetito, culpa, concentración, ideas de muerte).",
+      "Valorar siempre el riesgo suicida.",
+      "Tratamiento: psicoterapia y antidepresivos (ISRS de primera línea); efecto a las 2-4 semanas.",
+      "Terapia electroconvulsiva en depresión grave con psicosis o riesgo alto."
+     ]
+    },
+    {
+     "titulo": "Trastorno bipolar",
+     "puntos": [
+      "Tipo I: al menos un episodio maníaco. Tipo II: hipomanía y depresión.",
+      "Manía: euforia o irritabilidad, menos necesidad de dormir, grandiosidad, verborrea.",
+      "Litio, valproato, antipsicóticos atípicos. Los antidepresivos solos pueden inducir manía."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Distimia (trastorno depresivo persistente): 2 años.",
+      "Depresión posparto: más de 2 semanas; diferenciar de tristeza posparto (transitoria)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el trastorno afectivo que afecta con mayor frecuencia a los pacientes con dolores crónicos?",
+     "r": "Depresión"
+    },
+    {
+     "p": "Proceso natural doloroso, generalmente adaptativo, Afecta tanto psicológicamente como al comportamiento y al estado físico de la persona que lo sufre, presentado durante una pandemia:",
+     "r": "Duelo normal"
+    },
+    {
+     "p": "Cuando un paciente esta inatento, tiene dificultades para focalizar, mantener y cambiar el centro de atención. se distraen con facilidad y tiene problemas al momento de seguir una conversación o llevar a cabo órdenes. Tiene desorganización del proceso de pensamiento. refiere que pueden llegar a creer que alguien o algo controla sus pensamientos o su comportamiento, o bien todo lo contrario, que ellos pueden determinar los acontecimientos externos de forma extraordinaria (como que pueden provocar el amanecer), nos referimos a que tiene:",
+     "r": "Un delirio"
+    },
+    {
+     "p": "El trastorno depresivo mayor puede tener un efecto profundo en la concentración e incluso en la memoria, marcado por dificultades de amnesia anterógrada y en ocasiones olvidos de acontecimientos y conversaciones recientes; indique cual:",
+     "r": "Enfermedad de Alzheimer"
+    }
+   ]
+  },
+  {
+   "id": "psiq-02",
+   "nombre": "Trastornos Psicóticos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Esquizofrenia",
+    "Trastornos psicóticos por Enfermedad Medica",
+    "Trastornos psicóticos inducido por sustancias",
+    "Trastornos Delirante"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esquizofrenia",
+     "puntos": [
+      "Síntomas positivos (delirios, alucinaciones auditivas), negativos (aplanamiento, abulia) y desorganización.",
+      "Duración de 6 meses o más (DSM-5). Trastorno esquizofreniforme: 1-6 meses. Psicótico breve: menos de 1 mes.",
+      "Hipótesis dopaminérgica: exceso en vía mesolímbica."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Antipsicóticos típicos (haloperidol): extrapiramidales, discinesia tardía.",
+      "Atípicos: síndrome metabólico. Clozapina en resistentes (agranulocitosis).",
+      "Síndrome neuroléptico maligno: fiebre, rigidez, CPK alta."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Trastorno delirante: delirios no extraños sin otros síntomas.",
+      "Esquizoafectivo: psicosis con episodios afectivos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2024 Cobenfy (xanomelina con trospio), el primer antipsicótico para la esquizofrenia que actúa sobre receptores colinérgicos y no dopaminérgicos.",
+     "fuente": "FDA 2024 · Fármaco con nuevo mecanismo para la esquizofrenia",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "psiq-03",
+   "nombre": "Trastornos de Ansiedad",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Trastornos de ansiedad generalizado",
+    "Trastorno de Pánico",
+    "Trastornos Somatomorfos",
+    "Trastornos de ansiedad debido a otra afección medica"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La intoxicación por cocaína con agitación y convulsiones se trata con diazepam.",
+     "preguntas": [
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El miedo intenso y persistente a un objeto o situación concreta es una fobia.",
+     "preguntas": [
+      "2018-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aislamiento social de la pandemia puede causar un trastorno adaptativo.",
+     "preguntas": [
+      "2022-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El insomnio es una consecuencia psicosocial frecuente en los brotes de SARS-CoV.",
+     "preguntas": [
+      "2022-263"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Trastornos",
+     "puntos": [
+      "Ansiedad generalizada: preocupación excesiva más de 6 meses.",
+      "Trastorno de pánico: crisis bruscas con síntomas físicos y miedo a nuevas crisis; agorafobia.",
+      "Fobias específicas y ansiedad social.",
+      "Estrés postraumático: reexperimentación, evitación, hiperactivación más de 1 mes."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Psicoterapia cognitivo-conductual.",
+      "ISRS o IRSN de primera línea.",
+      "Benzodiacepinas solo a corto plazo (dependencia)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "El miedo intenso y persistente a ciertos objetos o situaciones de modo que la exposición a ellos provoca una reacción de ansiedad inmediata es una:",
+     "r": "Fobia"
+    },
+    {
+     "p": "Posibles consecuencias en la salud mental de la población que pueden llegar a suceder como resultado del aislamiento social debido a la pandemia del COVID-19:",
+     "r": "Trastorno adaptativo"
+    },
+    {
+     "p": "Consecuencias psicosociales a nivel individual y comunitario durante los brotes de SARS CoV):",
+     "r": "Insomnio"
+    },
+    {
+     "p": "Un adicto a la cocaína es llevado a la Emergencia por presentar ansiedad, temblor, taquicardia, convulsiones, diaforesis, midriasis y psicosis. ¿Cuál de las siguientes drogas utilizarías para tratar el estado de agitación y las convulsiones?",
+     "r": "Diazepam"
+    }
+   ]
+  },
+  {
+   "id": "psiq-04",
+   "nombre": "Trastorno obsesivo- compulsivo",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Trastorno Dismórfico Corporal",
+    "Trastorno de estrés postraumático"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Obsesiones (pensamientos intrusivos que causan ansiedad) y compulsiones (actos para reducirla).",
+      "Conciencia de que son irracionales (egodistónicas).",
+      "Comienzo en adolescencia o adultez temprana; asociación con tics.",
+      "PANDAS: inicio brusco tras estreptococo en niños."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Terapia de exposición con prevención de respuesta.",
+      "ISRS a dosis altas; clomipramina."
+     ]
+    },
+    {
+     "titulo": "Diferencial",
+     "puntos": [
+      "Trastorno de personalidad obsesivo-compulsiva: perfeccionismo egosintónico, sin obsesiones verdaderas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2018-067": "psiq-01",
+  "2018-075": "psiq-03",
+  "2022-074": "psiq-01",
+  "2022-169": "psiq-03",
+  "2022-263": "psiq-03",
+  "2025-067": "psiq-01",
+  "2025-076": "psiq-01",
+  "2025-078": "psiq-03"
+ }
+}

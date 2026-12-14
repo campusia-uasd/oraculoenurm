@@ -1,0 +1,2672 @@
+Universidad Autónoma de Santo Domingo
+Facultad de Ciencias de la Salud
+Escuela de Medicina
+GUIA TEMATICA
+PARA EL EXAMEN NACIONAL UNICO PARA RESIDENCIAS MEDICAS
+(ENURM)
+Revisada y aprobada
+El 3 noviembre 2026
+Por
+CONSEJO NACIONAL DE RESIDENCIAS MEDICAS
+OCTAVA EDICION
+2026
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Tabla de contenido
+INTRODUCCIÓN Y LLAMADO A LOS MÉDICOS INTERESADOS ................................................................. 3
+PRIMERA PARTE ..................................................................................................................................... 4
+TEMAS DE GENÉTICA .................................................................................................................... 4
+TEMAS DE EMBRIOLOGIA ............................................................................................................. 6
+TEMAS DE ANATOMÍA .................................................................................................................. 8
+TEMAS DE FISIOLOGIA .................................................................................................................. 9
+TEMAS DE PARASITOLOGIA ........................................................................................................ 14
+TEMAS DE BIOQUÍMICA .............................................................................................................. 16
+TEMAS DE HISTOLOGÍA ............................................................................................................... 18
+TEMAS DE ANATOMÍA PATOLÓGICA .......................................................................................... 20
+TEMAS DE MICROBIOLOGÍA ....................................................................................................... 22
+TEMAS DE FARMACOLOGÍA ........................................................................................................ 24
+TEMAS DE SALUD PÚBLICA Y EPIDEMIOLOGIA .......................................................................... 26
+REFERENCIAS PRIMERA PARTE ................................................................................................... 28
+SEGUNDA PARTE .................................................................................................................................. 30
+TEMAS DE PEDIATRIA .................................................................................................................. 30
+TERCERA PARTE ................................................................................................................................... 36
+TEMAS DE OBSTETRICIA Y GINECOLOGÍA................................................................................... 36
+CUARTA PARTE .................................................................................................................................... 43
+TEMAS DE MEDICINA INTERNA .................................................................................................. 43
+QUINTA PARTE ..................................................................................................................................... 56
+TEMAS DE CIRUGIA GENERAL Y AREAS AFINES .......................................................................... 56
+1
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Autoridades Universidad Autónoma de Santo Domingo
+2026 – 2030
+En relación directa con el accionar de la
+Oficina de Residencias Médicas
+Dr. Jorge Asjana David Rector
+Dra. Rosel Fernández Vicerrectora Docente
+Dra. Juana Encarnación. Vicerrectora de investigación y postgrado
+Dr. Antonio Ciriaco. Vicerrector administrativo
+Dr. Gerardo Roa. Vicerrector de extensión
+Dr. Ángel Nadal Ponce. Decano Facultad Ciencias de la Salud
+Licda. Alquidia Durán. Vice decana FCS
+Dra. Rocío Caridad. Directora de post grado FCS
+Dr. Fredys Reyes Agüero. D i r e c tor Escuela de Medicina
+Corregida y actualizada
+(agosto-octubre 2026)
+Por:
+Dr. Heriberto Rodríguez Bonet
+Coordinador general de la ORM-UASD
+Dra. Yicenia Brito. Dr. Hector Mercedes
+Coordinadora Medicina Interna y áreas afines Coordinador de Gineco-obstetricia
+Dr. Fredy Vicioso. Dra. Rosa Martha Volquez
+Coordinador de Cirugía y áreas afines. Coordinadora de Anestesiología
+Dra. Ingrid Pérez Dra. Maribel Nova
+Coordinadora de Pediatría Coordinadora de Medicina social y comunitaria
+2
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+INTRODUCCIÓN Y LLAMADO A LOS MÉDICOS INTERESADOS
+Retomamos los párrafos escritos por nuestro distuindo y admirado maestro Dr. José
+García Ramirez, primer director de la Oficina de Residencias Médicas de la UASD en
+la primera edición de esta guía temática:
+Los objetivos de esta Guía Temática son:
+a. Facilitar y sistematizar el dominio de la información biomédica de los postulantes
+al Examen Nacional Único, sin contemplar el juicio y la capacidad para resolver
+problemas,
+b. Reforzar el conocimiento y sensibilizar a los aspirantes con los temas nodales de
+las ciencias básicas (Ciclo Básico), el Ciclo Pre-clínico, el Pre-internado, y el
+Internado Rotatorio,
+c. Inducir en los médicos el hábito del estudio sistematizado de la Medicina, como
+fuente de conocimiento, capacidad y reconocimiento científico y social.
+La selección de los contenidos y el ordenamiento secuencial obedece a la forma como
+están estructurados académicamente los pensamientos de las escuelas de Medicina
+del país. La Guía Temática es un documento público, abierto, sin valor legal para
+reclamaciones por resultados obtenidos, es para uso de los médicos dominicanos y
+extranjeros revalidados que aspiran a tomar el Examen Nacional Único para cursar
+una especialidad médica en la República Dominicana. Constituye un valioso
+instrumento de orientación para tomar esta prueba.
+La Guía Temática no compromete a ninguna institución, ni persona con el contenido
+del examen y el resultado particular de los examinandos. La publicación de esta guía
+ha sido posible por la colaboración del CNRM, el Decanato de la FCS de la UASD,
+los directores y coordinadores de cátedras de las escuelas de Medicina, Ciencias
+Fisiológicas, Ciencias Morfológicas, Salud Pública y Farmacia de la UASD, el
+Decanato y Escuelas de Ciencias de la Salud de la de la ADOFEM.
+La revisión actualización, organización, diseño y elaboración fue realizada por la
+Oficina de Residencias Médicas de la UASD y luego revisada y aprobada por el
+Consejo Nacional de Residencias Médicas.
+Esperamos que esta guía se convierta en un instrumento útil para los médicos que
+deseen superarse a través de los programas académicos de Residencias Médicas.
+Oficina de Residencias Médicas de la UASD
+Consejo Nacional de Residencias Médicas
+3
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+PRIMERA PARTE
+CIENCIAS BASICAS
+TEMAS DE GENÉTICA
+Generalidades y conceptos básicos sobre genética
+• Definición
+• Concepto de gen, cromosoma, locus, genotipo y fenotipo
+• Alelos, homocigoto y heterocigoto
+• Carácter dominante y carácter recesivo
+Leyes de Mendel
+• Primera ley de Mendel
+• Segunda ley de Mendel
+Ciclo celular
+• Fases de división celular
+• Mitosis
+• Meiosis
+• Gametogénesis
+Genética molecular
+• ADN y ARN
+• Replicación
+• Transcripción
+• Traducción
+• Mecanismos de control genético
+• Mutación
+Herencia mendeliana
+• Herencia autosómica dominante
+• Herencia autosómica recesiva
+• Herencia autosómica con limitación sexual
+• Herencia ligada al cromosoma X, dominante y recesiva
+• Árbol genealógico, simbología, construcción e interpretación
+Herencia multifactorial
+• Malformaciones congénitas
+• Enfermedades sistémicas
+• Dermatoglifos
+Citogenética
+• Aspectos generales
+• Clasificación de los cromosomas
+• Cariotipo
+• Cromosomopatías numéricas
+• Síndrome de Down
+4
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+• Síndrome de Edwards
+• Síndrome de Patau
+• Trisomía 8
+• Trisomía 22
+• Cromosomopatías estructurales
+• Síndrome de Du cri du chat
+• Síndrome de Wolf
+• Cromosomopatías sexuales
+• Síndrome de Turner
+• Síndrome de Klinefelter
+• Trisomía X
+• Síndrome de XYY
+• Cromatina X, generalidades, hipótesis de Mary Lyon
+Estados intersexuales
+• Clasificación de Krebs
+• Clasificación de los intersexos
+• Síndrome de feminización testicular
+• Síndrome adrenogenital congénito
+• Hipospadias perineo-escrotal pseudovaginal
+Genética de los grupos sanguíneos
+• Sistema ABO
+• Sistema Rh
+• Subgrupos sanguíneos
+Asesoramiento genético
+• Definición y principios
+Diagnósticos prenatales
+• Amniocentesis
+• Ecografía
+• AFP sérica materna
+• DNA fetal libre
+Referencias bibliográficas:
+Jorge LB, Carey Jc, Bamshad MJ. Genetica Medica. 6a ed. Barccelona:Elsevier 2020
+5
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TEMAS DE EMBRIOLOGIA
+• Conceptos generales
+• Definición, etapas, historia Embriogenesis, Embriologia moderna, Señalización
+molecular
+• Organos reproductores masculinos y femeninos
+• Ovulo y espermatozoo,ovogénesis y espermatogénesis
+• Celula germinativa primordial
+• Anormalidad en los gametos
+• Fecundación humana
+• Tipos de terapia reproductiva asistida además de especial
+Primera semana de desarrollo
+• Modificaciones del aparato genital femenino, ciclo ovárico, ciclo uterino
+• Fases de la menstruación
+• Fecundación y gametogénesis
+• Determinación del sexo, cromosomas X y Y
+• Segmentación
+• Formación de blastocitos
+• Sitios anormales de implantación
+• Modificaciones del cigoto
+• Trompas uterinas
+• Utero
+• Morula
+• Cigoto
+Segunda y tercera semanas de desarrollo
+• Desarrollo del trofoblasto
+• Endodermo
+• Saco vitelino primitivo y secundario
+• Formación del celoma y el mesodermo
+• Formación de la notocorda
+• Linea primitiva
+• Nudo de Hender
+• Amnios
+• Corión
+• Alantoides
+• Vellosidades coriales primitivas, secundarias y anormales
+• Formación del disco germinativo bilaminar
+• Embrión ante la segunda semana del embarazo por día
+• Tercera semana del embarazo discco germinativo trilaminar
+• Linea primitiva
+• Gastrulación de las hojas embrionarias
+• Deferenciación de los solitas
+• Formación del tubo neural
+Cuarta, quinta, sexta, séptima y octava semanas de desarrollo
+• Período embrionario
+• Hojas germinativas
+• Derivados de las hojas germinativas
+• Aspectos externos del embrión durante el segundo mes de desarrollo
+6
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Novena a cuadragesima semana de desarrollo
+• Periodo fetal
+• El cordón umbilical
+• Tipos de placentas
+• Funciones de la placenta
+• Longitud y peso del feto durante el período fetal
+• Diferentes etapas del desarrollo fetal
+• Enfermedades que alteran al feto
+• Bajo peso, líquido amniótico, excesos o disminución
+Consideraciones generales sobre las malformaciones congénitas
+• Etiologías
+• Relación de las malformaciones con los genes y los cromosomas
+• Diagnóstico prenatal
+Manifestaciones de las malformaciones congénitas en los distintos aparatos y
+sistemas
+• Aparato digestivo
+• Aparato respiratorio
+• Aparato cardiovascular
+• Aparato génito urinario
+• Sistema nervioso
+• Sistema esquelético y muscular
+• Origen embrionario de los huesos y tipos de células
+• Desarrollo del riñon definitivo
+• Malformación de las gónadas
+Otros
+• Formación de cavidades corporales
+• Desarrollo de cabeza y cuello
+• Formación de neurocraneo, cara, arcos braquiales, faringes, lengua, tiroides,
+paratiroides
+• Desarrollo del aparato circulatorio, venas, arterias, corazón
+• Desarrollo oídos , ojos , piel
+• Desarrollo embriológico del sistema nervioso y principales malformaciones
+Referencias bibliográficas:
+Saldler TW. Langman: Embriologia médica. 13 a ed. Barcelona: Wolters Kluwer 2016.
+7
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TEMAS DE ANATOMÍA
+Constitución del sistema de vida de relación.
+• Definición
+• Esqueleto de la cabeza
+• Esqueleto del tórax
+• Esqueleto de los miembros superiores
+• Esqueleto de la pelvis
+• Esqueleto de los miembros inferiores
+Articulaciones
+• Tipos de articulaciones
+• Anfiartrosis
+• Sinartrosis
+• Diartrosis
+Sistema muscular
+• Clasificación de los músculos según su función
+• Características de los músculos
+• Músculos de la cabeza y el cuello
+• Músculos del tronco
+• Músculos de las extremidades superiores
+• Músculos de las extremidades inferiores
+Órganos de los sentidos
+• Órganos de la visión
+• Órganos de la audición
+• Órganos del olfato
+• Órganos del gusto
+• Órganos del tacto: piel
+Sistema Nervioso.
+• Sistema nervioso central
+• Sistema nervioso periférico
+• Sistemas nerviosos simpático y parasimpático
+Aparato digestivo
+• Cavidad oral y faringe; relaciones, división, irrigación
+• Esófago; partes, histología, inervación e irrigación
+• Estómago y duodeno; relaciones, división, irrigación e inervación
+• Intestino delgado; relaciones, división, irrigación
+• Colon y recto; relaciones, división, irrigación e inervación
+• Peritoneo parietal y peritoneo visceral
+• Glándulas anexas al aparato digestivo: glándulas salivales, hígado,
+páncreas; relaciones, irrigación.
+8
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Aparato respiratorio
+• Vías respiratorias superiores: nariz, laringe, tráquea
+• Vías respiratorias inferiores: bronquios, bronquiolos, alvéolos
+• Pulmones y pleura; relaciones, irrigación
+Aparato circulatorio
+• Arterias; origen y terminación, ramas colaterales y terminales, capilares
+arteriales
+• Venas: origen y terminación, afluentes, capilares venosos
+• Vasos linfáticos, Gran Conducto Torácico, grupos ganglionares
+• Corazón, cavidades, válvulas, sistema coronario
+• Pericardio
+Aparato urinario
+• Riñones; estructura, relaciones, irrigación, sistema tubular
+• Sistema pielocalicial, uréteres
+• Vejiga, relaciones
+• Uretra masculina y uretra femenina,
+Aparato genital.
+• Órganos genitales masculinos internos y externos
+• Órganos genitales femeninos internos y externos
+Rouvière H, Delmas A. Anatomía humana. Descriptiva, topográfica y funcional.
+11.ª ed. Tomo 2, Tronco. Masson, 2005
+TEMAS DE FISIOLOGIA
+FISIOLOGIA CELULAR
+Homeostasis y señalización celular
+• Bases de la regulación fisiológica
+• Tipos de comunicación y señalización
+• Bases moleculares de la señalización celular
+Membrana Plasmática
+Transporte de membrana y potencial de membrana en reposo
+• Estructura de la membrana plasmática
+• Mecanismos de transporte de solutos
+• Movimientos del agua através de la membrana plasmática
+Potencial de acción, transmisión sináptica y mantenimiento de la función nervioso
+• Estructura neuronal
+• Potenciales de acción
+9
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+• Transmisión sináptica
+• Neurotransmisión
+Fisiología Sensitiva
+• Sistema Sensitivo
+• Sistema somatosensitivo
+• Sistema Visual
+• Sistema auditivo
+• Sistema Vestibular
+• Sistema gustativo y olfativo
+Sistema motor
+• El esqueleto como estructura para el movimiento
+• Función Vestibular
+• Elementos del sistema nervioso para el control del movimiento
+• Médula espinal en el control del movimiento
+• Influencias supraespinales en el control motor
+• Función de la corteza cerebral en el control motor
+• Ganglios basales y control del movimiento
+• El cerebro en el control del movimiento
+Sistema nervioso autónomo
+• Sistema nervioso simpático
+• Sistema nervioso parasimpático
+• Control del sistema nervioso autónomo
+Funciones integradoras del sistema nervioso central
+• Hipátalamo
+• Actividad eléctrica cerebral
+• Elementos funcionales del prosencéfalo
+• Capacidades cognitivas superiores
+Musculo esquelético y liso
+• Musculo esqueletico
+• Moto neuronas y acoplamientos excitación-contracción en el músculo esquélético
+• Mecánica de la contracción del musculo esquélético
+• Músculo liso
+HEMATOLOGIA
+Componentes de la sangre
+• Funciones hematológicas
+• Hemoderivados solubles y pruebas
+• Elementos de la hematopoyesis y pruebas
+• Eritrocitos
+• Leucocitos
+• Hematopoyesis
+• Coagulación Sanguínea
+INMUNOLOGIA
+Inmunología, interacción entre órganos y homeostasis
+• Elementos del Sistema inmunitario
+• Activación del Sistema inmunitario
+• Detección del Sistema inmunitario
+• Defensas del Sistema inmunitario
+• Respuesta celular y humoral
+• Inflamacioión aguda y cronica
+10
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+• Inflamación crônica
+• Trastornos inmunitarios
+• Neuroendoinmunología
+FISIOLOGIA CARDIOVASCULAR
+Aparato cardiovascular y hemodinámica
+• Organización funcional
+• Física de la contención y el movimiento sanguíneo
+• Dinámica física del flujo sanguíneo
+• Distribución de la presión, flujo, la velocidad, y el volumen sanguíneo
+Actividad eléctrica del corazón
+• Electrofisiología del músculo cardiaco
+• Electrocardiograma
+Mecánica del músculo cardíaco y la bomba cardíaca
+• Acoplamiento de la excitación y la contracción cardíaca
+• Ciclo cardíaco
+• Factores determinantes del rendimiento miocárdico
+• Gasto cardiaco
+• Determinación del gasto cardíaco
+• Técnicas de diagnóstico por la imagen para determinar estructuras cardiacas, volúmenes,
+circulación sanguínea y gasto cardíaco
+Circulación sistémica
+• Factores determinantes de las presiones arteriales
+• Determinación de la presión arterial
+• Volumen sanguíneo periférico y central
+• Acoplamiento de las funciones vascular y cardíaca
+Microcirculación y sistema linfático
+• Elementos del Sistema capilar
+• Sistema linfático
+• Intercambio de materiales entre la vasculatura y los tejidos
+• Regulación de la resistencia del sistema capilar
+Circulaciones especiales
+• Circulación coronaria
+• Circulación cerebral
+• Circulación del intestino delgado
+• Circulación hepática
+• Circulación del musculo esquelético
+• Circulación cutánea
+• Circulaciones fetal y placentaria
+Mecanismo de control en la función circulatoria
+• Control neurovegetativo del aparato circulatorio
+• Control hormonal del aparato cardiovascular
+11
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+FISIOLOGÍA RESPIRATORIA
+Ventilación y mecánica de la respiración
+• Relaciones funcionales y estructurales del pulmón
+• Presiones pulmonares y flujo de aire en la respiración
+• Espirometría y volúmenes pulmonares
+• Propiedades mecánicas de los pulmones y la pared torácica
+• Flujo de aire y trabajo respiratorio
+Transferencia y transporte de gases
+• Difusión de gases y absorción
+• Capacidad de difusión
+• Transporte de gases por la sangre
+• Causas respiratorias de la hipoxemia
+Circulación pulmonar y ventilación/perfusión
+• Organización funcional
+• Características hemodinámicas
+• Intercambio de líquidos en los capilares pulmonares
+• Distribución del flujo sanguíneo en los pulmones
+• Anastomosis y mezcla venosa
+• Circulación bronquial
+Control de la ventilación
+• Generación del patrón respiratorio
+• Reflejos pulmonares y de la pared torácica
+• Control de la respiración por retroalimentación
+• Quimio respuestas a las alteraciones de oxígeno y dióxido de carbono
+• Control de la respiración durante el sueño
+• Control de la respiración en ambientes inusuales
+FISIOLOGÍA RENAL Y LÍQUIDOS CORPORALES
+Función renal
+• Estructura y función: generalidades
+• Formación de la orina
+• Flujo sanguíneo renal
+• Filtración glomerular
+• Transporte en el túbulo proximal
+• Transporte tubular en el asa de Henle
+• Transporte tubular en la nefrona distal
+• Concentración y dilución urinarias
+• Defectos hereditarios en las células epiteliales del túbulo renal
+Regulación de líquidos y equilibrio hidroelectrolítico
+• Compartimentos de líquidos corporales
+• Equilibrio de fluidos
+• Equilibrio del sodio
+• Equilibrio de potasio
+• Equilibrio del calcio
+• Equilibrio del magnesio
+• Equilibrio del fosfato
+• Vías urinarias
+12
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Homeostasis acidobásica
+• Principios básicos de la química acidobásica
+• Producción de ácidos
+• Regulación del pH sanguíneo
+• Regulación del pH intracelular
+• Alteraciones del equilibrio acido básico
+FISIOLOGÍA GASTROINTESTINAL
+Neurogastroenterologia y motilidad
+• Musculatura del aparato digestivo
+• Control neuronal de las funciones digestivas
+• Transmisión sináptica en el sistema nervioso entérico
+• Motoneuronas entéricas
+• Patrones de motilidad gastrointestinal
+• Motilidad esofágica
+• Motilidad gástrica
+• Motilidad del intestino delgado
+• Motilidad del intestino grueso
+Secreción, digestión y absorción gastrointestinales
+• Secreción de saliva
+• Secreción gástrica
+• Secreción pancreática
+• Secreción biliar
+• Secreción intestinal
+• Digestión y absorción de carbohidratos
+• Digestión y absorción de lípidos
+• Digestión y absorción de proteínas
+• Absorción de vitaminas
+• Absorción de electrolitos y minerales
+• Absorción de agua
+Fisiología hepática
+• Estructura y función hepáticas
+• Metabolismo de los fármacos en el hígado
+• Metabolismo energético en el hígado
+• Metabolismo de las proteínas y de los aminoácidos en el hígado
+• El hígado como órgano de almacenamiento
+• Funciones endócrinas del hígado
+REGULACIÓN DE LA TEMPERATURA Y FISIOLOGÍA DEL EJERCICIO
+Regulación de la temperatura corporal
+• Temperatura corporal y transferencia de calor
+• Equilibrio entre producción y pérdida de calor
+• Índice metabólico y producción de calor en reposo
+• Disipación de calor
+• Control termorregulador
+• Respuestas termorreguladoras durante el ejercicio
+• Aclimatación al calor
+• Respuestas al frío
+• Aspectos clínicos de la termorregulación
+13
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Fisiología del ejercicio
+• Absorción de oxígeno y ejercicio
+• Respuestas cardiovasculares al ejercicio
+• Respuestas respiratorias al ejercicio
+• Respuestas del músculo esquelético y de los huesos al ejercicio
+• Respuestas gastrointestinales, metabólicas y endocrinas al ejercicio
+• Edad y respuestas inmunitarias al ejercicio
+FISIOLOGÍA ENDOCRINA
+Mecanismos de control endocrino
+• Conceptos generales del control endocrino
+• Clases de hormonas
+• Mecanismos de acción hormonales
+Hipotálamo e hipófisis
+• Eje hipotálamo-hipofisario
+• Hormonas de la neurohipófisis
+• Hormonas de la adenohipófisis
+Glándula tiroides
+• Anatomía funcional
+• Síntesis, secreción y metabolismo de las hormonas tiroideas
+• Mecanismo de acción de las hormonas tiroideas
+• Función de las hormonas tiroideas
+Glándulas suprarrenales
+• Anatomía funcional
+• Metabolismo de las hormonas de la corteza suprarrenal
+• Hormonas de la médula suprarrenal
+Páncreas endocrino
+• Islotes de Langerhans
+• Influencia de la insulina y el glucagón en los combustibles metabólicos
+Regulación endocrina del calcio, el fosfato y la homeostasis ósea
+• Visión general del calcio y el fosfato en el organismo
+• Metabolismo del calcio y el fosfato
+• Regulación del calcio y el fosfato plasmáticos
+BIBLIOGRAFIA:
+FISIOLOGÍA MÉDICA Fundamentos de Medicina Clínica, Rodney A Rhoades, David R.
+Bell. 47ª edicion,Wolters Kluwer/Lippincott Williams&Wilkins, Barcelona, 2012,
+Guyton y Hall. TRATADO DE FISIOLOGIA MEDICA. 13va Edición, Elsevier, Barcelona,
+2016
+TEMAS DE PARASITOLOGIA
+Amebiasis intestinal
+• Conccepto general
+• Diagnóstico y tratamiento
+• Pronóstico
+• Absceso hepático amebiano
+14
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Giardiásis intestinal
+• Concepto general
+• Diagnóstico y tratamiento
+Coccidiosis intestinal
+• Concepto general
+• Diagnóstico y tratamiento
+Toxoplasmosis
+• Concepto general
+• Diagnóstico y tratamiento
+• Toxoplasmosis y embarazo
+• Toxoplasmosis congénita
+Filariosis
+• Concepto general
+• Diagnóstico y tratamiento
+Paludismo y malaria
+• Concepto general
+• Diagnóstico y tratamiento
+• Paludismo y transfusiones
+Criptoporidiasis
+• Concepto general
+• Diagnóstico y tratamiento
+Blastocitosis
+• Concepto general
+• Diagnóstico y tratamiento
+Nematodos (ascarisis , tricocefalosis, uncinariasis)
+• Concepto general
+• Diagnóstico y tratamiento
+Enterobiosis ( oxiuriasis)
+• Concepto general
+• Diagnóstico y tratamiento
+Cestodiasis intestinales
+Tenia solium y tenia saginata
+• Concepto general
+• Diagnóstico y tratamiento
+15
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Cestodiasis tisulares (cisticercosis)
+• Concepto general
+• Diagnóstico y tratamiento
+Referencias Bibliograficas
+• Sanchez Vega JT Parasitologia médica. 1 a ed. Ciudad Mexico: Mendez Editores,
+2023
+.
+TEMAS DE BIOQUÍMICA
+Conceptos fundamentales de la Bioquímica.
+• Bioquímica y medicina
+• Agua y pH.
+HARPER Bioquímica ilustrada. 29ª Edición. Edit Mgraw-Hill Interamericana, Mexico. 2013
+Estructura y funciones de proteínas y enzimas.
+• Aminoácidos y péptidos
+Proteínas: determinación de la estructura primaria.
+• Ordenes de estructuras superiores
+• Mioglobina y hemoglobina
+• Enzimas: Mecanismos de acción
+• Cinética y regulación de actividades
+HARPER Bioquímica ilustrada. 29ª Edición. Edit Mgraw-Hill Interamericana, Mexico. 2013
+El metabolismo
+• Las biomoléculas, composición
+• Síntesis y degradación de las biomoléculas
+• El metabolismo, anabolismo y catabolismo
+• El ATP y su importancia en los procesos metabólicos
+Respiración celular
+• Definición
+• Importancia de la respiración celular
+• Productos de la respiración celular
+• Las mitocondrias, estructura general y función
+El ciclo de Krebs
+• Carácter anfibiótico del ciclo de Krebs
+• Insumos del ciclo de Krebs
+• Ubicación celular del ciclo de Krebs
+• Enzimas y co-factores que participan en el ciclo de Krebs
+• Distintos momentos del ciclo de Krebs
+• Liberación de CO2 en el ciclo de Krebs
+16
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+• Balance de materia y energía en la oxidación de la acetil CoA hasta la
+producción
+• de CO2 y H2O
+La cadena respiratoria.
+• Objetivo
+• El transporte de electrones, transportadores
+• Bloqueo de la cadena respiratoria
+La fosforilación
+• Definición de la fosforilación oxidativa
+• Condiciones generales para la fosforilación oxidativa
+• Inhibidores y desacoplantes de la fosforilación oxidativa
+Ciclos anaeróbicos.
+• Ciclo de Embder-Meyerhoff
+• Ciclo de Cori o del ácido láctico
+Metabolismo de los carbohidratos
+• Principales carbohidratos en la dieta del humano
+• Monosacáridos, disacáridos y polisacáridos
+• Digestión y absorción de los carbohidratos
+• Glucogénesis y glucogenólisis
+• Defectos enzimáticos del metabolismo de los
+carbohidratos, galactosemia, intolerancia a la fructosa
+• Diabetes mellitus
+Metabolismo de los lípidos
+• Principales lípidos en la dieta del humano
+• Grasas simples y grasas complejas
+• Los ácidos grasos esenciales y no-esenciales
+• Lipogénesis y lipolisis
+• Oxidación de los ácidos grasos, beta-oxidación
+• Síntesis de los esteroides, el colesterol
+• Transporte de los lípidos, lipoproteínas
+• Principales alteraciones del metabolismo de los lípidos
+Metabolismo de las proteínas
+• Principales proteínas en la dieta del humano
+• Monopéptidos, dipéptidos, polipéptidos
+• Los aminoácidos esenciales y no esenciales
+• Síntesis y degradación de los compuestos nitrogenados
+• Digestión y absorción de las proteínas, enzimas proteolíticas
+• Transaminación, desaminación oxidativa
+• Función de las proteínas, hormonas, proteínas estructurales
+17
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Metabolismo de los nucleótidos
+• Bases isoaloxazínicas, purínicas y pirimidínicas (nucleótidos)
+• Funciones de las bases nitrogenadas
+• Síntesis de los nucleótidos
+• Síntesis de los ácidos nucleicos, ADN y ARN
+• Principales alteraciones del metabolismo de los nucleótidos
+José Laguna. Bioquímica de Laguna. 6ta Edición. 2007. Editora, Manual Moderno.
+Harper. Bioquímica ilustrada. 28va edición. 2009. Mc Graw Hill. Lange
+HARPER Bioquímica ilustrada. 29ª Edición. Edit Mgraw-Hill Interamericana, México. 2013
+TEMAS DE HISTOLOGÍA
+Los tejidos básicos.
+• Tejido epitelial, funciones: absorción, digestión, protección, excreción,
+secreción, sensitiva
+• Tejido conectivo
+• Tejido adiposo, abundante en los neonatos
+• Tejido cartilaginoso
+• Tejido óseo, matriz ósea,
+• Tejido muscular
+• Tejido nervioso
+• Hormonas que regulan el crecimiento óseo
+• Contracción muscular, electrolitos que actúan
+• Función de los pericitos y células madres adulta
+• Placa epifisiaria
+• Unión musculotendinosa
+• Glándulas endocrinas y exocrinas
+Vasos sanguíneos
+• Gemación
+• Capas tisulares de los vasos sanguíneos, función
+• Sistema de conducción del corazón, marcapaso natural
+Piel
+• Capas de la piel
+• Anexos cutáneos
+• Glándulas apócrinas
+Órganos linfáticos.
+• Ganglios
+• El bazo
+• Vasos linfáticos, estructura
+18
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+• Timocitos y subfunción
+Aparato digestivo
+• Capas histológicas del aparato digestivo, cuál de ellas forma esfínteres
+• Glándulas anexas al aparato digestivo
+• Hígado
+• Vesícula biliar
+• Páncreas exócrino y endocrino
+Aparato respiratorio
+• Capas histológicas del aparato respiratorio
+• Histología alvéolo-capilar, agente tensoactivo
+• Regiones de la cavidad nasal y epitelio respiratorio
+• Establecer diferencia entre pliegue vocal y vestibular
+Aparato urinario
+• Capas histológicas del aparato urinario
+• Histología del riñón
+• Histología de la vejiga urinaria
+• Segmentos de la neurona
+• Mesangio y función
+• Aparato Yuxtaglomerular
+• Función tubular renal
+Aparato genital
+• Histología del aparato genital masculino
+• Testículo, estructura del espermatozoide maduro
+• Barrera Hematotesticular
+• Células de Sertoli
+• Histología del aparato genital femenino
+• Útero, ciclo ovarico
+• Ovarios
+• Próstata
+• Ovulación
+• Cervix
+Sistema Nervioso.
+• Histología de los órganos del sistema nervioso central
+• Histología del tejido nervioso periférico
+Bibliografía
+ROSS Histología. Texto y Atlas, Correlación con Biología molecular y celular.Wojciecg Pawlina. 7ma
+Edición, Edit Wolters Kluwer, Barcelona 2016.
+19
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TEMAS DE ANATOMÍA PATOLÓGICA
+Lesión y muerte celular.
+• Adaptación celular
+• Reparación celular
+• Inflamación
+• Lesión por radicales libres
+• Respuestas celulares al estrés y agresiones tóxicas:
+• Lesiones virales
+• Acumulaciones intracelulares
+• Adaptación al crecimiento
+Lesiones tisulares.
+• La célula como unidad de salud y enfermedad
+• Mantenimiento de las poblaciones celulares
+• Edema
+• Metaplasia
+• Anaplasia
+• Necrosis
+Inflamación y reparación:
+• Inflamación aguda
+• Inflamación crónica
+• Efectos sistémicos de la inflamación
+• Reparación de tejidos
+Neoplasias.
+• Concepto y clasificación de neoplasias
+• Diagnóstico diferencial entre neoplasias benignas y malignas
+• Sistema TMN
+• Uso práctico de técnicas diagnósticas
+Trastornos hemodinámicos:
+• Edema
+• Trastornos hemorrágicos y trombosis
+• Embolias
+•
+Aparato cardiovascular.
+• Enfermedad vascular hipertensiva
+• Infarto Arteriosclerosis
+• Cardiopatías isquémicas
+• Cardiopatías valvulares
+20
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Aparato respiratorio.
+• Enfermedades Obstructivas pulmonares
+• Neumonías vírales y bacteriana
+• Asma bronquial
+• Tuberculosis
+• Neoplasias pulmonares
+Aparato digestivo y órganos anexos.
+• Lesiones esofágicas
+• Gastritis, úlcera gástrica, neoplasias
+• Hepatitis, cirrosis
+• Neoplasias hepáticas
+• Colecistitis crónica, colecistitis aguda
+• Úlcera duodenal
+• Pólipos colon
+• Enteritis regional
+• Pancreatitis aguda, pancreatitis crónica, Neoplasias pancreáticas
+• Neoplasias de colon y recto
+• Mala absorción y diarrea, enterocolitis
+• Diabetes
+• Lesiones hepaticas inducidas por fármacos y tóxicas
+• irrosis hepatica
+• Hepatopatía alcohólica
+• Síndrome poliposos digestivos
+• Hepatitis viricas
+Aparato urinario.
+• Glomerulonefritis
+• Pielonefritis
+• Hidronefrosis
+• Tumor de Wilms
+• Neoplasias renales
+• Neoplasias ureterales
+• Neoplasias vesicales
+Aparato genital masculino.
+• Lesiones del pene
+• Lesiones de la próstata, hiperplasia y cáncer de próstata
+• Lesiones de los testículos, neoplasias
+• Lesiones de enfermedades de transmisión sexual
+21
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Aparato genital femenino
+• Lesiones de la vulva
+• Cuello uterino, citología
+• Lesiones por HPV
+• Lesiones del endometrio
+• Lesiones de los ovarios
+• Detección y prevención del cáncer cervical
+• Lesiones premalignas y malignas del cuello uterino
+• Enfermedad trofoblástica de la gestación
+Mamas
+• Fibroadenoma de mama
+• Lesiones inflamatorias
+• Necrosis grasa
+• Neoplasias benignas de la mama
+• Adenocarcinoma mamario
+Sistema nervioso (SNC) :
+• Neoplasias del SNC
+• Parkinson Alzheimer
+• Neurofibomas
+Robbins y Cotran, R., Kumar. Patología estructural y funcional, 9na. Edición, 2015,
+Madrid, Elsevier. España, S. A.
+TEMAS DE MICROBIOLOGÍA
+Fisiología microbiana.
+• Bacterias
+• Virus
+• Rickettsia • Hongos
+Interacción huésped-microbio.
+• Resistencia natural a la enfermedad
+• Virulencia microbiana
+• Factores predisponentes a la infección
+• Conceptos fundamentales sobre inmunidad
+Control microbiológico ambiental.
+• Esterilización
+• Desinfección
+• Asepsia y antisepsia
+22
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Quimioterapia.
+• Sensibilidad y resistencia
+• Mecanismo de acción de los principales antibióticos
+• Bacterias Gram + y Gram –
+• Toxicidad antibiótica
+• Quimioterapia antibacteriana
+• Quimioterapia antiviral
+• Quimioterapia antimicótica
+Diagnóstico de laboratorio de las infecciones.
+• Antibiograma
+• Cultivo viral
+• Determinaciones indirectas
+Características de las infecciones bacterianas.
+• Neisseria
+• Enterobaterias
+• Vibrión cólera
+• Helicobacter pylori
+• Clamidia
+• Bacterias anaeróbicas
+• Treponema Borrelia
+• Leptospiras
+• Mycobacterium tuberculosis
+Enfermedades micóticas
+• Micosis superficiales
+• Micosis profundas
+Infecciones virales.
+• Hepatitis, A, B y C
+• Hepatitis no-A, no-B yno-C
+• Herpes humano
+• Virus de la Inmunodeficiencia Humana
+• Virus del Papiloma Humano
+• Coronavirus
+Enterobiosis (oxiuriasis).
+• Concepto general
+• Diagnóstico y tratamiento.
+23
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Teniasis:.
+• Tenia solium y Tenia saginata
+• Diagnóstico y tratamiento
+TEMAS DE FARMACOLOGÍA
+Principios generales de la Farmacología.
+• Farmacocinética, absorción y eliminación de los fármacos
+• Mecanismos de acción de los fármacos
+• Relación entre la concentración y el efecto de los fármacos
+• Principios de terapéutica
+• Principios de toxicología, la intoxicación
+Fármacos que actúan en las uniones sinápticas.
+• Neurotransmisión
+• Antagonistas de los receptores muscarínicos
+• Anticolinesterasas
+Fármacos que actúan en la unión neuromuscular.
+• Agonistas de los receptores de la 5-hidroxitriptamina
+• Antagonistas de los receptores de la 5-hidroxitriptamina
+Fármacos que actúan en el sistema nervioso central.
+• Anestésicos generales
+• Gases terapéuticos, O2, CO2, NO2
+• Hipnóticos sedantes
+• Fármacos de uso psiquiátrico, anti-bipolares
+• Antiepilépticos
+• Antimigrañosos
+• Analgésicos opiáceos y sus antagonistas
+• Adicción y abuso de sustancias adictivas
+Fármacos anti-inflamatorios.
+• Antagonistas de la histamina y la bradicinina
+• Eicosanoides, factores activadores de las plaquetas
+• Analgésicos-antipiréticos-antiinflamatorios
+• Fármacos anti gotosos
+Fármacos que inciden en la función renal y cardiovascular.
+• Diuréticos
+• Vasopresina
+• Renina y angiotensina
+• Fármacos anti isquémicos cardíacos
+• Antihipertensivos
+• Fármacos contra la insuficiencia cardíaca
+• Anti arrítmicos
+• Fármacos hipolipidémicos
+24
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Fármacos que inciden en la función gastrointestinal.
+• Antiácidos
+• Bloqueadores H2
+• Inhibidores de la bomba de protones
+• Fármacos que inciden en la motilidad gastrointestinal
+• Enzimas digestivas
+Fármacos que inciden en la motilidad uterina.
+• Inhibidores de la motilidad uterina
+• Estimuladores de la motilidad uterina
+Quimioterapia de las parasitosis.
+• Fármacos anti protozoarios
+• Tratamiento farmacológico del paludismo, la
+leishmaniasis, la tripanosomiasis, la amebiasis, giardiasis,
+tricomoniasis
+• Fármacos antihelmínticos
+Fármacos antibacterianos.
+• Consideraciones generales
+• Sulfonamidas, trimetroprim-sulfametoxazol
+• Quinolonas
+• Betalactámicos, penicilina, cefalosporinas
+• Amino glucósidos
+• Tetraciclinas, cloranfenicol, eritromicina
+• Fármacos antituberculosos
+Otros fármacos antimicrobianos
+• Antimicóticos
+• Antivirales
+Fármacos con acción hematopoyética.
+• Cianocobalamina
+• Ácido fólico
+• Hierro
+• Hormonas hipofisarias
+• Hormonas tiroideas, fármacos antitiroideos
+• Estrógenos y progestágenos
+• Andrógenos
+• Glucocorticoides
+• Mineralocorticoides
+• Inhibidores supra-adrenocorticales
+• Insulina, hipoglucemiantes orales
+25
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Fármacos que inciden en el metabolismo del calcio.
+• Calcio y fosfato
+• Colecalciferol
+• arathormona
+• Calcitonina
+TEMAS DE SALUD PÚBLICA Y EPIDEMIOLOGIA
+La salud pública
+• Concepto general
+• Importancia
+• Funciones
+• Rectoría y atención
+Atención primaria en salud
+• Definición
+• Historia
+• Elementos conceptuales de la atención primaria en salud
+• Organización de las actividades en atención primaria
+• Promoción de la salud
+• Prevención de las enfermedades
+• El equipo de atención primaria
+Epidemiología
+• Definición
+• Utilidad
+• Categorías epidemiológicas
+• Objeto de la epidemiología
+• Técnicas y ciencias auxiliares
+El binomio salud enfermedad como hecho social
+• Reproducción social, categorías
+• Perfil epidemiológico
+• Valores, elementos que potencian la salud
+• Mediaciones
+Indicadores de salud
+• Principales indicadores
+• Indicadores más utilizados
+• Selección de los indicadores
+Factores asociados a la enfermedad
+• Agente causal
+• Variantes del agente causal
+• Huésped
+• Fundamentos de la tríada ecológica
+26
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Vigilancia epidemiológica
+• Fundamentos e importancia de un sistema epidemiológico
+• Componentes y actividades de un sistema epidemiológico
+• Tipos de vigilancia epidemiológica
+• Patologías objeto de vigilancia en la R.D.
+• Pandemia por coronavirus.
+Sistema dominicano de seguridad social
+• Descripción
+• Regímenes de SDSS
+• Cobertura
+• Forma de financiamiento
+• Modalidades de ofertas y/o prestación de servicios
+• Cobertura del Seguro de Riesgo Laborales.
+27
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+REFERENCIAS PRIMERA PARTE
+Referencias de los temas de salud pública (no limitativa)
+Jeuregui Reina, Cesar Alberto- Suarez, paulina, Promoción de la Salud y
+Prevención de las Enfermedades, enfoque en salud familiar, 2da. Edición 2004,
+Bogotá, Colombia, Editorial Medica Panamericana.
+Martínez Navarro, Salud pública, 2da. Edición, 1998, Sevilla, España, Editora
+McGraw Hill Interamericana de España, S.A.
+Martin Zurro, A.- Cano Pérez, J.F., Compendio de Atención Primaria, 1ra. Edición,
+2000, Madrid; España, Editora Elsevier.
+Referencias de los temas de Genética (no limitativas):
+Jorde, Lynn B., Carey, Jhon C., Bamshad, Michael. Genetica Médica, 4da. Ed. Madrid
+Harcourt-Mosby 2011.
+Thompson y Thompson. Genética en Medicina. 7ma Ed. Madrid. 2008, 578p.
+Referencias de los temas de Embriología (no limitativas):
+Langman, J., Embriología Médica, 14va. Edición, 2019, México, D. F., Editora Médica
+Panamericana, S. A. (Sadler).
+Embriología Clínica, última edición, Keith L.moore. 10ma edición.
+Referencias de los temas de Anatomía (no limitativas):
+Rouviere, H., Anatomía humana descriptiva y topográfica, 11va. Edición, 2005, Editado
+por Masson.
+Moore. Anatomia con orintacion clinica. 7va. Edición. 2013. Editora Wolters Kluwer
+Referencias de los temas de Bioquímica (no limitativas):
+Jose Laguna. Bioquimica de Laguna. 6ta Edicion. 2007. Editora, Manual Moderno.
+Harper. Bioquimica ilustrada. 28va edición. 2009. Mc Graw hill. Lange
+HARPER Bioquímica ilustrada. 29ª Edición. Edit Mgraw-Hill Interamericana, Mexico.
+2013
+28
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Referencias de los temas de Fisiología (no limitativas):.
+Gayton, A., Hall, J., Tratado de Fisiología Médica, 13va. Edición, 2016, Madrid,
+España, Editora Elsevier. España, S. A.
+Referencias de los temas de Histología (no limitativas):
+Ross. Histologia. Texto y Atlas. Correlacion con biología molecular y celular. 7ª. Edicion.
+2015. Wolters Kluw
+Referencias de Farmacología
+Goodman y Gilman. Las bases farmacológicas de la terapéutica. 13va. Edición. 2011. Mc
+Graw Hill. Educación. México.
+Referencia Inmunología
+Rojas. Inmunología de Rojas. 16va edición. 2012. Corporación investigaciones bilógicas.
+Colombia
+Referencias de los temas de Anatomía Patológica (no limitativas):
+Robbins y Cotran, R., Kumar. Patología estructural y funcional, 9na. Edición, 2015,
+Madrid, Elsevier. España, S. A.
+Referencias de los temas de Biología (no limitativas):
+Gerald karp. Biologia, celular y molecular. Conceptos y experimentos. 7ma edición.
+2013. Editora Mc Graw Hill. Mexicana
+Referencias de los temas de Salud Pública (no limitativas)
+Martínez Navarro, Salud Pública, 2da. Edición, 1998, Sevilla, España, Editora McGraw
+Hill Interamericana de España, S. A.
+Referencias Semiológicas
+Argente, Alvarez. Semiologia Médica. Fisiologia, Semiotectica y propedéutica. 2da
+ediccion. 2013. Editora Médica Panamericana. Argentina.
+Bates. Guia de exploración física e histológica. 11ª. Edición. 2013. Editora Wolters
+kluwer. EEUU.
+Referencias Microbiología y Parasitologia
+W. Jhon Spicer. Microbiologia clínica y efermedades infecciosas. Segunda edición.
+Editora Elsevier.
+Botero. Restrepo. Parasitosis Humana. Quita edición. Corporacion para
+Investigaciones biológicas.
+Jawetz, Melnick & Adelberg. Microbiología Médica. 28a edicion. McGraw Hill
+Interamericana, Mexico, 2020
+29
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+SEGUNDA PARTE
+TEMAS DE PEDIATRIA
+Recién nacido
+• Recién nacido normal
+• Visión global sobre mortalidad y morbilidad
+• Vínculo entre el lactante y sus progenitores
+• Prematuridad y bajo peso
+• Sepsis neonatal
+• Infecciones congénitas (complejo TORCH)
+Hiperbilirrubinemia neonatal
+• Definición
+• Etiología
+• diagnóstico
+• Manifestaciones clínicas y tratamiento
+• Ictericia fisiológica (neonatal)
+• Kerniterus
+Hijo de madre diabética
+• Definición
+• Etiología
+• Fisiolopatología
+• Manifestaciones clínicas
+• Pronóstico
+• Tratamiento
+Hipoglucemia neonatal
+• Definición
+• Etiología
+• Fisiolopatología
+• Manifestaciones clinícas
+• Pronóstico
+• Tratamiento
+Lactancia materna
+• Anatomía y fisiología de las mamas
+• Coposición de la leche materna
+• Calostro
+• Ventajas, beneficios
+• Técnicas de amamantamiento o latancia
+• Preparación de la futura madre
+• Determinación del aporte de leche adecuado
+• Ablactación, destete,alimentación complemetaria
+• Ictericia secundaria a lactancia materna
+30
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Motivos que interfieren con la lactancia materna
+• Pezón plano
+• Pezón invertido
+• Dolor de pezón
+• Regurgitación
+• Mastitis
+Patrón general de crecimiento, desarrollo y conducta
+• característica del crecimiento: período prenatal, período de lactancia (neonatal,
+lactante menor, mayor) primera infancia (presescolar , escolar ) final infancia
+(adolescencia temprana, media , tardía)
+• crecimiento en el primer año de vida ( velocidad de crecimiento)
+• hitos del desarrollo durante los dos primeros años de vida
+• interpretación de las curvas de crecimiento
+Inmunización
+• Normas- programa ampliado de inmunización PAI ( ministerio de salud publica
+• Inmunización pasiva
+• Inmunización activa
+• Seguimiento de la seguridad de las vacunas
+• Calendario o ezquema de inmunización recomendado
+• Precauciones y contraindicaciones
+Malnutrición proteica caloría y proteica normocalorica
+• Definición
+• Etiología
+• Manifestaciones clínicas
+• Datos de laboratorio
+• Diagnóstico diferencial
+• Complicación
+• Tratamiento
+• Prevención
+• Obesidad y sobrepeso
+• Definición
+• Epidemiología
+• Etiología
+• Manifestaciones clínicas
+• Datos de laboratorio
+• Diagnóstico diferencial
+• Complicación
+• Tratamiento
+• Prevención
+Infecciones respiratorias
+▪ Neumonía
+▪ Asma
+• Bronquiolitis (virus sincitial respiratorio
+31
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Parasitosis malaria, leptospirosis, toxoplasmosis, filariasis, amebiasis, ascaris,
+giardiasis
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Infecciones sistémicas en pediatría:
+• Meningitis bacteriana aguda
+• Neumonía
+• Otitis media
+• Faringoamigdalitis
+• Sepsis
+• VIH
+• Tuberculosis
+Enfermedades prevenibles por vacunas
+• Tetanos ( clostridium tetani)
+• Difteria
+• Rabia-hidrofobia
+• Tuberculosis (microbacteriun tuberculosis)
+• Sífilis
+• Sarampión
+• Rubeola
+• Parotiditis
+• Tosferiana
+• Varicela
+• Influenza A y B
+• Virus del herpes simple
+• Rotavirus
+Dengue
+• Definición
+• Etiología
+• Clasificación
+• Diagnóstico
+• Pruebas de laboratorio
+• Tratamiento
+• Complicaciones
+• Pronóstico
+• Prevención
+• Diagnóstico diferencial
+32
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Estafilococos (del grupo A y grupo B)
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+EDA ( Gastroenteritis )
+• Definición
+• Etiología
+• Epidemiologia
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Amebiasis
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Shigella
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Salmonella
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+33
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Cólera
+• Definición
+• Etioloíia
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Escherichia Coli
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Anemia ferropenica
+• Definición
+• Etiología
+• Epidemiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Hipotiroidismo
+• Hipotiroidismo congénito
+• Definición
+• Etiología
+• Defectos transporte de yodo
+• Yodo radioctivo
+• Manifestaciones clínicas
+• Datos de laboratorio
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Pronóstico
+Crisis comiciales en la infancia
+• Definición
+• Etiología
+• Manifestaciones clínicas
+• Clasificación de las crisis convulsivas
+• Crisis parciales
+• Crisis ausencia
+• Crisis febriles
+• Mecanismos de crisis epilépticas
+• Tratamiento de la epilepsia
+• Diagnóstico
+• Complicaciones
+• Pronóstico
+34
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Virus de Inmunodeiciencia Humana (HIV)
+• Definición
+• Etiología
+• Epidemiología
+• Clasificación de virus
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+• Pronóstico
+Hepatitis viral
+• Diagnóstico diferencial
+• Hepatitis A,B, C
+• Etiología
+• Epidemiología
+• Patogenia
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Estreptococo del grupo A
+• Definición
+• Etiología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Complicaciones
+• Prevención
+Urgencias pediátricas
+• RCP pediatría
+• Anafilaxia
+• Convulsiones
+• Deshidratación
+• Crisis asmática
+• Intoxicaciones
+• Alteraciones hidro electrolíticas
+• Sepsis, septicemia , shock séptico
+• Trauma y quemaduras
+Referencias bibliográficas :
+Kliogman RM, ST Geme JW III, BLUM NJ SHAH SS, TASKER RC, editores
+. Nelson, tratado de pediatria 21a ed. Barcelona: Elsevier 2020.
+Normas programa ampliado de inmunizacion PAI ( ministerio de salud publica)
+35
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TERCERA PARTE
+TEMAS DE OBSTETRICIA Y GINECOLOGÍA
+Aspectos generales de la obstetricia
+• Estadísticas vitales
+• Indicadores de la atención obstétrica
+• Temas de actualidad en obstetricia
+Asesoramiento preconcepcional
+• Sesión de asesoramiento
+• Historia clínica
+• Enfermedades Genéticas
+• Antecedentes Reproductivos
+• Edad de los Padres
+• Antecedentes Personales no Patológicos
+• Pruebas de Detección
+Atención prenatal
+• Diagnóstico de embarazo
+• Valoración prenatal inicial
+• Consultas prenatales subsiguientes
+• Nutrición
+• Preocupaciones frecuentes
+Líquido amniótico
+• Volumen normal del líquido amniótico
+• Fisiología
+• Valoración ecográfica
+• Polihidramnios
+• Oligoamnios
+Teratología, teratógenos y agentes fetotóxicos
+• Teratología
+• Criterios para establecer la teratogenicidad
+* Asesoría para la exposición a teratógeno
+• Teratógenos conocidos y sospechosos.
+Trastornos fetales
+• Anemia fetal
+• Trombocitopenia fetal
+• Hidropesía fetal
+36
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Valoración prenatal
+• Movimientos fetales
+• Respiración fetal
+• Perfil biofísico
+• Volumen de líquido amniótico
+Complicaciones al principio del embarazo
+• Nomenclatura
+• Aborto espontáneo del primer trimestre
+• Aborto recurrente
+• Aborto del segundo trimestre
+• Técnicas para el aborto
+• Consecuencias del aborto electivo
+Embarazo ectópico
+• Embarazo tubárico
+• Embarazo intersticial
+Enfermedad trofoblástica gestacional
+• Mola hidatiforme
+• Neoplasia trofoblástica gestacional
+• Embarazos futuros
+Fisiología del trabajo de parto
+• Fases del parto
+• Procesos fisiológicos y bioquímicos que regulan el parto
+Trabajo de parto normal
+• Mecanismo del trabajo de parto
+• Características del trabajo de parto normal
+• Atención del trabajo de parto normal
+• Protocolos de atención para el trabajo de parto normal
+Valoración durante el parto
+• Sufrimiento fetal
+• Vigilancia de la actividad uterina
+Parto vaginal
+• Tipo de parto
+• Preparación para el parto
+• Posición occípito anterior
+• Posición occípito posterior persistente
+• Posición occípito transversa
+• Distocia de hombros
+• Tercera fase del trabajo de parto
+37
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Muerte fetal
+• Definición de muerte fetal
+• Causas de muerte fetal
+• Factores de riesgo de la muerte fetal
+• Valoración del mortinato
+• Aspectos psicológicos
+• Tratamiento de mujeres con antecedente de mortinato
+Puerperio
+• Involución del aparato reproductor
+• Vías urinarias
+• Peritoneo y pared abdominal
+• Parámetros hematológicos e hipervolemia del embarazo
+• Mamas y lactancia
+• Atención de la madre durante el puerperio
+• Atención domiciliaria
+Complicaciones puerperales
+• Fiebre puerperal
+• Infección urinaria
+• Infecciones de las incisiones abdominales
+• Abscesos de los anexos y peritonitis
+• Flemón parametrial
+• Tromboflebitis pélvica aséptica
+• Infecciones perineales
+• Síndrome de choque toxico
+• Infecciones mamarias
+Anticoncepción
+• Grupo de anticonceptivos que solo contienen progestágenos
+• Anticonceptivos hormonales
+• Métodos de barrera
+• Métodos basados en el conocimiento de la fecundidad
+• Espermicidas
+• Anticoncepción de urgencia
+• Anticoncepción puerperal
+Trastornos hipertensivos
+• Terminología y diagnóstico
+• Incidencia y factores de riesgo
+• Etiopatogenia
+• Fisiopatología
+• Predicción y prevención
+• Tratamiento
+• Consecuencias a largo plano
+Hemorragia obstétrica
+• Consideraciones generales
+• Causas de hemorragia obstétrica
+• Coagulopatía de consumo
+• Tratamiento de la hemorragia
+38
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Trabajo de parto prematuro
+• Definición de prematuro
+• Causas de parto prematuro
+• Diagnóstico
+• Prevención de parto prematuro
+Embarazo postérmino
+• Cálculo de la edad gestacional mediante la fecha de la última menstruación
+• Incidencia
+• Mortalidad perinatal
+• Fisiopatología
+• Complicaciones
+• Tratamiento
+Embarazo múltiple
+• Mecanismo de la gestación múltiple
+• Diagnóstico de la gestación múltiple
+• Complicaciones del embarazo
+• Complicaciones fetales singulares
+• Desigualdad de crecimiento en fetos gemelos
+• Muerte fetal
+• Cuidado prenatal y atención preparto.
+Enfermedades cardiovasculares
+• Consideraciones fisiológicas del embarazo
+• Diagnóstico de cardiopatía
+• Consideraciones de manejo preparto
+• Valvulopatía cardiaca
+• Cardiopatía congénita
+• Hipertensión pulmonar
+• Insuficiencia cardiaca
+• Endocarditis infecciosa.
+Hipertensión crónica
+• Consideraciones generales
+• Diagnóstico y valoración durante el embarazo
+• Efectos secundarios en el embarazo
+• Fármacos antihipertensivos
+• Tratamiento hipertensivo durante el embarazo
+• Hipertensión agravada por el embarazo o preeclampsia superpuesta
+• Valoración fetal
+• Parto
+• Hipertensión posparto
+Trastornos pulmonares
+• Asma
+• Bronquitis aguda
+• Neumonía
+• Tuberculosis
+39
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Nefropatías y uropatías
+• Cambios del aparato urinario causados por el embarazo
+• Infecciones urinarias
+• Nefrolitiasis
+• Lesiones de vías urinarias bajas
+Enfermedades hematológicas
+• Anemia ferropénica
+• Anemia de las enfermedades crónicas
+• Anemia megaloblástica
+• Anemia hemolítica
+• Anemia aplásica e hipoplásica
+• Hemoglobinopatías
+Diabetes mellitus
+• Tipos de diabetes
+• Diabetes pregestacional
+• Diabetes gestacional
+• Detección y diagnóstico
+• Efectos sobre la madre y el feto
+• Tratamiento
+Infecciones de transmisión sexual
+• Sífilis
+• Gonorrea
+• Infecciones por chlamydia
+• Virus del herpes simple
+• Cancroide
+• Virus del papiloma humano
+• Vaginitis
+• Virus de inmunodeficiencia humana
+Enfermedades benignas del aparato reproductor femenino
+• Edad prepuberal
+• Edad adolescentes
+• Edad reproductiva
+• Edad posmenopáusica
+Miomas uterinos (LEIOMIOMAS)
+• Orígenes de los miomas uterinos
+• Síntomas
+• Diagnóstico
+• Fecundidad
+• Miomas y embarazo
+• Tratamiento
+40
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Dolor pélvico y dismenorrea
+• Definiciones
+• dolor agudo
+• Dolor cíclico: dismenorrea primaria y secundaria
+• Endometriosis
+• Dolor pélvico crónico
+Enfermedad intraepitelial del cuello uterino, la vagina y la vulva
+• Neoplasia cervical intraepitelial
+• Neoplasia vaginal intraepitelial
+• Enfermedad intraepitelial de la vulva
+Enfermedad benigna de la mama
+• Detección
+• Estudio de tejido mamario: histología y citología
+• Trastornos benignos de la mama
+• Situaciones mamarias que requieren estudio
+Trastornos de las vías urinarias inferiores
+• Fisiología de la misión
+• Incontinencia urinaria
+• Trastornos de la micción y síndromes dolorosos vesicales
+Pubertad
+• Desarrollo puberal normal
+• Alteraciones del desarrollo puberal
+• Genitales ambiguos al nacer
+Amenorrea
+• Amenorrea sin caracteres sexuales secundarios
+• Amenorrea con caracteres sexuales secundarios y alteraciones en la anatomía
+pélvica
+• Amenorrea con caracteres sexuales secundarios y anatomía pélvica normal
+Menopausia
+• Aspecto de la salud tras la menopausia
+• Uso del tratamiento hormonal
+• Disfunción sexual
+Cáncer de cuello uterino y de vagina
+• Cáncer de cuello uterino
+• Carcinoma de vagina
+41
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Cáncer de mama
+• Factores predisponentes
+• Diagnóstico
+• Anatomía patológica y evolución natural
+• Cáncer de mama especiales
+• Cáncer de mama en el embarazo
+Bibliografía Obstetricia y Ginecología
+Ginecología. Berek y Nova. Wolters Kluwer. 15 ed. 2012
+Williams, Obstetricia Mc Graw Hill Interamericana , Mexico. 26va. Edic.
+2026
+42
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+CUARTA PARTE
+TEMAS DE MEDICINA INTERNA
+Temas generales de medicina interna
+• Dolor
+• Generalidades
+• Sistema sensitivo del dolor
+• Mecanismos periféricos
+• Sensibilización
+• Vías centrales del dolor
+• Mecanismos del dolor
+• Tratamiento
+P 87-94 Harrison T. Harrison Principios de Medicina Interna. Vol 1 19na ed.
+Distrito Nacional, Mexico: Mc-Graw-HILL; (2016).
+Alteración de la temperatura corporal
+• Fiebre
+• Generalidades
+• Fiebre e hipertermia
+• Patogenia de la fiebre
+• Pruebas de laboratorio
+• Tratamiento
+P. 123 -126 Harrison T. Harrison Principios de Medicina Interna. Vol 1 19na ed.
+Distrito Nacional, Mexico: Mc-Graw-HILL; (2016).
+Fiebre de origen desconocido
+• Definición
+• Etiología y epidemiología
+• Diagnóstico diferencial
+• Estudio del paciente
+• Diagnóstico
+• Tratamiento
+PP. 141 -142 Harrison T. Harrison Principios de Medicina Interna. Vol 1 19na ed.
+Distrito Nacional, Mexico: Mc-Graw-HILL; (2016).
+Principios de inmunología e inflamación
+• Sistema inmunitario innato
+• Sistema inmunitario adaptativo
+PP. 2103-2113 Harrison T. Harrison Principios de Medicina Interna. Vol 1 19na
+ed. Distrito Nacional, Mexico: Mc-Graw-HILL; (2016).
+43
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Enfermedades cardiovasculares
+• Insuficiencia cardíaca:
+• Definición
+• Etiología
+• Generalidades
+• Patogenia
+• Mecanismos básicos
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+Sección 4, Enfermedades del Corazón, PP. 1500-1516
+Enfermedades del endocardio y miocardio:
+• Definición
+• Fisiopatología
+• Miocarditis
+• Definición
+• Biopatologia
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Miocardiopatía dilatada
+• Definición
+• Fisiopatología
+• Diagnóstico
+• Tratamiento
+PP: 1553-1570 Medicina Interna Harrison
+Hipertensión arterial
+• Definición
+• Fisiopatología
+• Diagnóstico
+• Tratamiento
+PP 445- 458 Goldman-Cecil Vo. 1
+Síndrome coronario agudo: Angina inestable e IAM sin elevación ST
+• Definición
+• Fisiopatología
+• Ruptura de la placa
+• Formación del trombo
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1593-1598 Harrison, principios de Medicina Interna
+44
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+IAM con elevación ST
+• Definición
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento.
+PP: 1599-1611 Harrison, principios de Medicina Interna
+Endocarditis infecciosa
+• Definición
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 816-827 Harrison, Principios de Medicina Interna
+Enfermedades del aparato respiratorio
+• Asma
+• Definición
+• Mediadores de la respuesta asmática aguda
+• Cambios fisiológicos en el asma
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1669-1681 Harrison, Principios de Medicina Interna
+EPOC
+• Definición
+• Tabaquismo
+• Otras exposiciones ambientales
+• Fisiopatología (Enfisema, bronquitis y bronquiolitis crónica)
+• Patogenia
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1700-1707 Harrison Principios de Medicina Interna
+Perspectiva general de la neumonía:
+• Definición
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 803-813 Harrison Principios de Medicina Interna
+45
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Embolia pulmonar
+• Definición
+• Manifestaciones clínicas
+• Diagnóstico
+• Prevención
+• Tratamiento
+PP: 478-488 Golman-Cecil Tratado de Medicina Interna
+Enfermedades renales y genitourinarias
+Adaptación del riñón a la lesión
+• Lesión renal aguda:
+• Definición
+• Lesión renal aguda intrínseca
+• Lesión renal aguda postrenal
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+46
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Glomerulopatías/Síndrome nefrótico:
+• Definición
+• Biopatología
+• Patogenia de las glomerulopatías
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1799-1850 Harrison, Principios de Medicina Interna
+Insuficiencia renal crónica
+• Definición
+• Biopatología
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 801-813 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedades gastrointestinales
+• Hemorragia digestiva alta y baja
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 842-847 Goldman- Cecil,Tratado de Medicina Interna
+Enfermedad péptica acida
+• Definiciones
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 873-883 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedad inflamatoria intestinal
+• Definición
+• Biopatología
+• Fisiopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP. 1947-1965 Harrison Principios de Medicina Interna
+47
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Enfermedades hematológicas
+• Aproximación de las anemias
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Anemias microciticas e hipocromicas
+• Anemia ferropénica
+• Generalidades
+• Epidemiologia
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP:1030-1042 Goldman-Cecil Tratado de Medicina Interna
+Drepanocitosis y otras hemoglobinopatías
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• PP.1063-1070 Goldman-Cecil Tratado de Medicina Interna
+Anemias megaloblásticas
+• Definición
+• Biopatologia
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• PP:1071-1079 Goldman-Cecil Tratado de Medicina Interna
+Oncología
+• Síndromes mielodisplásicos
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1206-1213 Goldman-Cecil, Tratado de Medicina Interna
+Leucemia mieloide aguda y crónica
+• Definición
+• Determinantes
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1213-1232, Golman-Cecil Tratado de Medicina Interna
+48
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Enfermedades nutricionales
+Desnutrición proteico-calórica
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1401-1403 Goldman-Cecil, Tratado de Medicina Interna
+Trastornos de la alimentación
+• Definición
+• Anorexia nerviosa
+• Bulimia nerviosa
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1417-1420 Goldman-Cecil, Tratado de Medicina Interna
+Obesidad
+• Definición
+• Biopatología
+• Fisiopatología
+• Diagnóstico
+• Tratamiento
+PP: 1420-1429 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedades endocrinas
+• Diabetes insípida
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1460-1464 Goldman-Cecil Tratado de Medicina Interna
+Hipotiroidismo
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico y tratamiento
+PP: 1467-1469 Goldman-Cecil, Tratado de Medicina Intern
+49
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+•
+Tirotoxicosis
+• Generalidades
+• Patogenia
+• Manifestaciones clínicas
+• Estudios de laboratorio
+• Diagnóstico diferencial
+Exceso de glucocorticoides: Síndrome de Cushing
+• Generalidades
+• Manifestaciones clínicas
+• Diagnóstico Diferencial
+• Tratamiento
+PP: 1469-1475 Goldman-Cecil, Tratado de Medicina Interna
+Diabetes Mellitus
+• Definición
+• Biopatología de la diabetes
+• Manifestaciones clínicas diabetes tipo 1 y 2
+• Tratamiento
+PP:2399-2422 Harrison Principios de Medicina Interna
+Enfermedades de la alergia e inmunología clínica
+• Anafilaxia sistémica
+• Definición
+• Biopatología
+• Fisiopatología
+• Diagnóstico
+• Tratamiento
+PP:1656-1660 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedades reumáticas
+• Artrosis
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1700-1705 Goldman-Cecil, Tratado de Medicina Interna
+Artritis reumatoide
+• Definición
+• Etiología
+• Patogenia
+• Manifestaciones clínicas
+• Diagnóstico
+Tratamiento
+PP: 1711-1719 Goldman-Cecil, Tratado de Medicina Interna
+50
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Lupus eritematoso sistémico
+• Definición
+• Biopatología
+• Desencadenantes ambientales, inmunitarios
+• Autoanticuerpos
+• Inmunocomplejos y complemento
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 1727-1736 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedades infecciosas
+• Tétanos
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Prevención
+• Tratamiento
+PP 984-987 Harrison, Principios de Medicina Interna
+Cólera y otras infecciones por Vibrio
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1061-1066 Harrison, Principios de Medicina Interna
+Sífilis
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1132-1140,Harrison, Principios de Medicina Interna
+Leptospirosis
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1140-1145, Harrison, Principios de Medicina Interna
+51
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Tuberculosis
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP 1102-1122,Harrison, Principios de Medicina Interna
+Paludismo
+• Definición
+• Organismo patógeno
+• Epidemiologia
+• Biopatología
+Rasgos patogénicos de los parásitos del paludismo
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 2079-2084 Goldman-Cecil, Tratado de Medicina Interna
+Toxoplasmosis
+• Definición
+• Organismo patógeno
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 2098-2105 Goldman-Cecil, Tratado de Medicina Interna
+Arbovirus causantes de síndromes febriles y exantemáticos (Dengue)
+• Definición
+• Organismo patógeno
+• Epidemiologia
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 2226-20231 Goldman-Cecil, Tratado de Medicina Interna
+Infecciones por Coronavirus
+• COVID 19
+PP: 2167-2169 Goldman-Cecil Tratado de Medicina Interna
+52
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Neurología
+• Enfermedad cerebrovascular isquémica
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico / Tiempo Cerebro conceptualización
+• Tratamiento
+PP: 2398-2409 Goldman-Cecil, Tratado de Medicina Interna
+Enfermedad cerebrovascular hemorrágica
+• Definición
+• Epidemiologia y Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 2410-2418 Goldman-Cecil, Tratado de Medicina Interna
+Meningitis bacteriana, viral y otras
+• Definición
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+• Absceso cerebral
+• Definición
+• Epidemiologia
+• Biopatología
+• Manifestaciones clínicas
+• Diagnóstico
+• Tratamiento
+PP: 883-896 Harrison, Principios de Medicina Interna
+53
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Temas de psiquiatría
+Trastorno del Estado de Ánimo
+• Biología de los Trastornos psiquiatricos
+• Trastorno Depresivo mayor
+• Episodio Maniaco
+• Episodio Mixto
+• Trastorno depresivo inducido por sustancia / medicamentos
+• Trastornos Depresivo por Enfermedad Medica
+Trastornos Psicóticos
+• Definición
+• Esquizofrenia
+• Trastornos psicóticos por Enfermedad Medica
+• Trastornos psicóticos inducido por sustancias
+• Trastornos Delirante
+Trastornos de Ansiedad
+• Definición
+• Trastornos de ansiedad generalizado
+• Trastorno de Pánico
+• Trastornos Somatomorfos
+• Trastornos de ansiedad debido a otra afección medica
+Trastorno obsesivo- compulsivo
+• Definición
+• Trastorno Dismórfico Corporal
+• Trastorno de estrés postraumático
+PP: 2708-2723 Harrison, Principios de Medicina Interna
+54
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Bibliografía de Medicina Interna
+-Goldman L, Schafer A. Goldman-Cecil Tratado de Medicina Interna. Vol. 1 y 2.
+26ta ed. Barcelona, España: Elsevier;2020.
+-Harrison T. Harrison Principios de Medicina Interna. Vol 1 y 2. Edicion 21va
+ed.: Mc-Graw-HILL; Mexico (2023).
+-Manual Diagnóstico y Estadístico de los trastornos Mentales DSM-5 Asociación
+Americana de Psiquiatría ( APA )
+-Guía Latinoamericana de Diagnóstico Psiquiátrico ( www. Psiquiatraspm.org.mx)
+APAL. Guadalajara, 2004
+-Manual Diagnóstico y estadístico de los Trastornos Mentales, 4ta, edición, texto
+revisado, ( DSM lV- TR ), Editorial Masson
+55
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+QUINTA PARTE
+TEMAS DE CIRUGIA GENERAL Y AREAS AFINES
+LOS TEMAS FUERON ORGANIZADOS SIGUIENDO EL TEXTO DE SABISTON, Y
+RELACIONADOS CON SCHWARTZ
+SHOCK, ELECTROLITOS Y LIQUIDOS
+• Fisiología del shock
+• Reanimación
+• Electrolitos
+Sabiston. Capítulo 4. Pág. 44 a 62.
+Schwartz. Capítulo 5. Pág. 141 a 151
+CICATRIZACION DE LAS HERIDAS
+• Lesión y respuesta de los tejidos
+• Fase de la cicatrización
+• Cicatrizaciones anómalas
+• Relación entre la inmunidad y la cicatrización
+• Apósitos de heridas
+Sabiston. Capítulo 6. Pág. 119 a 137.
+Schwartz. Capítulo 9. Pág. 272 a 294
+COMPLICACIONES QUIRURGICAS
+• Complicaciones de la herida
+• Regulación térmica
+• Complicaciones respiratorias
+• Complicaciones cardiacas
+• Complicaciones renales
+Sabiston. Capítulo 12. Pág. 238 a 259.
+Schwartz. Capítulo 6. Pág. 169 a 177
+56
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TRATAMIENTO DE LOS TRAUMATISMOS AGUDOS
+• Valoración de las lesiones
+• Atención prehospitalaria de los traumatismos
+• Valoración inicial y tratamiento
+• Tratamiento de lesiones especificas
+Sabiston. Capítulo 18. Pág. 388 a 425.
+Schwartz. Capitulo. 7. Pág. 183 a 225
+ATENSION DE URGENCIA DE LAS LESIONES MUSCULOS ESQUELETICAS
+• Epidemiologia de lesiones ortopédicas
+• Evaluación del paciente
+• Lesiones ortopédicas dependientes del tiempo
+• Síndrome compartimental agudo
+• Disrupción del anillo pélvico
+• Lesiones espinales
+• Luxaciones
+• Lesiones vasculares
+• Fracturas comunes de los huesos largos
+Sabiston. Capítulo 19. Pág. 440 a 476.
+Schwartz. Capitulo. 7. Pág. 234 a 240
+QUEMADURAS
+• Fisiopatología de las quemaduras
+• Tratamiento inicial de las quemaduras
+• Lesiones por inhalación
+• Cuidados de las heridas
+• Quemaduras eléctricas y químicas
+Sabiston. Capítulo 20. Pág. 484 a 502.
+Schwartz. Capítulo 8. Pág. 251 a 260
+57
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+MELANOMAS Y NEOPLASIAS MALIGNAS CUTANEAS
+• Melanoma cutáneo
+• Canceres de piel distintos del melanoma
+Sabiston. Capítulo 31. Pág. 705 a 731.
+Schwartz. Capítulo 16. Pág. 530 a 536
+SARCOMA DE TEJIDOS BLANDOS
+• Sarcoma del tronco y las extremidades
+• Sarcomas retroperitoneales y viscerales
+Sabiston. Capítulo 32. Pág. 734 a 750.
+Schwartz. Capítulo 16. Pág. 535 a 536.
+TUMORES OSEOS
+• Tumores óseos benignos
+• Sarcomas esqueléticos
+• Metástasis esquelética
+Sabiston. Capítulo 33. Pag. 754 a 767.
+Schwartz. Capítulo 43. Pag. 1910 a 1914.
+CABEZA Y CUELLO
+• Cuello
+• Cavidad oral
+• Orofaringe
+• Hipofaringe
+• Laringe
+• Glándulas salivales
+• Cavidad nasal y senos pafranasales
+• Oído y hueso temporal
+Sabiston. Capítulo 34. Pag. 778 a 797.
+Schwartz. Capítulo 18. Pag. 613 a 653.
+58
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+ENFERMEDADES DE LA MAMA
+• Anatomía
+• Desarrollo y fisiología de la mama
+• Diagnósticos de las enfermedades
+• Pruebas de imagen
+• Pacientes de altos riesgos
+• Tumores benignos de la mama
+• Epidemiologia y Anatomía patológica del cáncer de mama
+• Interpretación de los resultados de estudios clínicos
+Sabiston. Capítulo 35. Pág. 809 a 834.
+Schwartz. Capítulo 17. Pág. 541 a 567
+TIROIDES
+• Anatomía
+• Fisiología de la glándula tiroides
+• Pruebas de diagnóstico por imágenes en la patología tiroidea
+• Trastornos del metabolismo
+• Enfermedad tiroidea benigna
+• Cáncer de tiroides
+• tiroidectomia
+Sabiston. Capítulo 37. Pág. 875 a 910.
+Schwartz. Capítulo 38. Pag. 1625 a 1645
+GLANDULAS PARATIROIDEAS
+• Anatomía quirúrgica de la glándula paratiroidea
+• Fisiología paratiroidea
+• Hipoparatiroidismo
+• Hiperparatiroidismo primario, secundario y terciario
+• Enfermedades hereditarias
+• Cáncer paratiroideo
+Sabiston. Capítulo 38. Pág. 924 a 937
+Schwartz. Capítulo 38. Pág. 11663 a 1681
+59
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+ESOFAGO
+• Anatomía
+• Fisiología
+• Diagnostico y tratamiento de los trastornos de la motilidad esofágica
+• Trastornos diverticulares
+• Enfermedad de reflujo gastroesofágico
+• Trastornos benignos adquiridos del esófago
+• Tumores benignos del esófago
+• Cáncer de esófago
+Sabiston. Capítulo 42. Pág. 1014 a 1040.
+Schwartz. Capítulo 25. Pág. 947 a 1018
+ENFERMEDADES POR REFLUJO GASTROESOFAGICO Y HERNIA DEL HIATO
+• Enfermedad por reflujo.
+• Fisiopatología
+• Presentación clínica
+• Pruebas diagnosticas
+• Endoscopia
+• Hernias paraesofágicas
+Sabiston. Capítulo 43. Pág. 1056 a 1064.
+Schwartz. Capítulo 25. Pág. 1015 a 1088
+PARED ABDOMINAL, OMBLIGO, PERITONEO, MESENTERIO, EPIPLON Y
+RETROPERITONEO
+• Pared abdominal y ombligo
+• Peritoneo y cavidad peritoneal
+• Mesenterio y epiplón
+• Retroperitoneo
+Sabiston. Capítulo 44 Pág. 1080 a 1101
+Schwartz. Capítulo 35 Pág. 1549 a 1562
+60
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+HERNIAS
+• Hernias inguinales
+• Hernias femorales
+• Problemas especiales
+• Complicaciones y resultados
+• Hernias ventrales
+• Hernias inusuales
+Sabiston. Capítulo 45. Pág. 1105 a 1130.
+Schwartz. Capítulo 37. Pág. 1599 a 1621
+ABDOMEN AGUDO
+• Anatomía y fisiología
+• Anamnesis
+• Exploración física
+• Pruebas analíticas
+• Pruebas de diagnóstico por imágenes
+• Diagnostico diferencial
+Sabiston Capítulo 46. Pág. 1134 a 1143.
+Schwartz. Capítulo. Distribuidos por temas
+RADIOLOGÍA BÁSICA Método programado para el prendizaje,
+FORA, J L Del Cura, J D Aquerreta, F Sendra, J M Carreira,Edit
+Medica Panamericana, S. A., Madrid, 2021, Cap 16 Diagnóstico por
+imagen del aparato digestivo pag307 a 336.
+HEMORRAGIA DIGESTIVA AGUDA
+• Tratamiento agudo de los pacientes con una hemorragia digestiva
+• Causas especificas de hemorragia digestiva alta
+• Hemorragia digestiva baja aguda
+Sabiston. Capítulo 47. Pág. 1150 a 1164.
+Schwartz. Capítulo 26. Pág. 1120 a 1136
+61
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+ESTOMAGO
+• Anatomía
+• Fisiología
+• Enfermedades por ulceras pépticas
+• Gastritis por estrés
+• Síndrome pos gastrectomía
+• Cáncer gástrico
+• Otras lesiones gástricas
+Sabiston. Capítulo 49. Pág. 1196 a 1237
+Schwartz. Capítulo 26. Pág. 1115 a 1155
+INTESTINO DELGADO
+• Anatomía
+• Fisiología
+• Motilidad
+• Función endocrina
+• Función inmunitaria
+• Obstrucción
+• Enfermedades inflamatorias e infecciosas
+• Neoplasias
+• Enfermedades diverticulares
+• Síndrome de intestin corto
+Sabiston. Capítulo 50. Pág. 1240 a 1296.
+Schwartz. Capítulo 28. Pág. 1122 a 1155
+APENDICE
+• Anatomía
+• Apendicitis
+• Tratamiento de la apendicitis
+• Tratamiento no quirúrgico de la apendicitis
+• Apendicitis en problemas especiales
+• Neoplasias del apéndice
+Sabiston. Capítulo 51. Pág. 1301 a 1315.
+Schwartz. Capítulo 30. Pág. 1332 a 1340
+62
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+COLON Y RECTO
+• Anatomía del colon, recto y suelo de la pelvis
+• Fisiología del colon
+• Enfermedad diverticular
+• Obstrucciones del intestino grueso
+• Enfermedad inflamatoria intestinal
+• Colitis infecciosas
+• Colitis isquémica
+• Colitis ulcerativa
+• Neoplasias
+• Pólipos colorrectales
+• Cáncer rectal
+• Trastorno del suelo pélvico y estreñimiento
+Sabiston. Capítulo 52. Pág. 1320 a 1392.
+Schwartz. Capítulo 29. Pág. 1264 a 1309
+ANO
+• Anatomía
+• Trastornos benignos frecuentes del ano
+• Neoplasias
+Sabiston. Capítulo 53. Pág. 1401 a 1422.
+Schwartz. Capítulo 29. Pag. 1310 a 1323
+HIGADO
+• Anatomía y fisiología
+• Hipertensión portal
+• Enfermedades infecciosas
+• Neoplasias
+• Hemobilia
+• Hepatitis viral y el cirujano
+Sabiston. Capítulo 54. Pág. 1425 a 1486.
+Schwartz. Capítulo 31. Pág. 1346 a 1379.
+63
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+VIAS BILIARES
+• Anatomía y fisiología
+• Fisiopatología del árbol biliar
+• Enfermedad biliar benigna
+• Enfermedad biliar maligna
+• Tumores metástasis
+Sabiston. Capítulo 55. Pág. 1489 a 1523.
+Schwartz. Capítulo 32. Pág. 1393 a 1421.
+PANCREAS EXOCRINO
+• Neoplasias quísticas del páncreas
+• Adenocarcinoma del páncreas exocrino
+• Traumatismo pancreático
+Sabiston. Capítulo 56. Pág. 1528 a 1563.
+Schwartz. Capítulo 33. Pág. 1435 a 1483.
+BAZO
+• Anatomía esplénica
+• Funciones esplénicas
+• Esplenectomía
+• Neoplasias malignas
+• Trastornos benignos diversos
+• Traumatismo esplénico
+Sabiston. Capítulo 57. Pág. 1566 a 1579
+Schwartz. Capítulo 34. Pág. 1522a 1541
+64
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+PULMON, PARED TORACICA, PLEURA, Y MEDIASTINO
+• Anatomía
+• Pulmón
+• Cáncer pulmonar
+• Tráquea
+• Infecciones pulmonares
+• Hemoptisis masiva
+• Enfisema y neumopatia masiva
+• Metástasis pulmonar
+• Tumores pulmonares diversos
+• Pared torácica
+• Pleura
+• Síndrome de la abertura torácica superior
+• Mediastino
+Sabiston Capítulo 58. Pág. 1584 a 1637.
+Schwartz. Capítulo 19. Pág. 661 a 743
+AORTA
+• Síndromes aórticos agudos
+• Patologia, tratamento y resultados
+• Traumatismo cerrados de aorta torácica
+Sabiston. Capítulo 62. Pág. 1747 a 1754
+Schwartz. Capítulo 22. Pág. 853 a 881
+ENFERMEDAD ARTERIAL PERIFERICA
+• Epidemiologia
+• Presentaciones e história clínica del paciente
+• Fisiopatologia y anatomia
+• Evaluacion del paciente com uma enfermedad periférica.
+• Tratamento médico
+Sabiston. Capítulo 63. Pág. 1767 a 1770
+Schwartz. Capítulo 23. Pág. 898 a 969
+65
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+TRAUMATISMO VASCULARES
+• Mecanismo de lesión
+• Manifestaciones clínica
+• Diagnostico
+• Lesión vascular mínima y tratamiento conservador
+Sabiston. Capítulo 64. Pag. 1792 a 1795
+Schwartz. Capítulo 7. Pág. 183
+ENFERMEDADES VENOSAS
+• Anatomia
+• Insuficiência venosa
+• Trombosis venosa profunda
+• Tromboflebites superficial
+Sabiston. Capítulo 65. Pag. 1812 a 1831.
+Schwartz. Capítulo 24. Pág. 981 a 1002
+SISTEMA LINFATICO
+• Embriologia y anatomia
+• Funcion y estrutura
+• Fisiopatologia
+• Diagnostico diferencial
+• Clasificacion
+• Pruebas diagnostica
+• Tratamiento
+• Quilotorax
+• Quiloperitoneo
+• Tumores del sistema linfático
+Sabiston. Capítulo 66. Pag. 1834 a 1841
+Schwartz. Capítulo 24. Pág. 1001 a 1003
+66
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+CIRUGIA PEDIATRICA
+• Fisiologia neonatal
+• Líquido, eletrólitos y nutricion
+• Lesiones de cabeza y cuello
+• Afecciones diafragmática
+• Anomalia bronco pulmonares
+• Afecciones del tubo digestivo
+• Afecciones hepatopancreatobiliares
+• Afecciones de la pared abdominal
+• Deformidades de La pared torácica
+• Afecciones de la via genitourinario
+• Tumores sólidos pediátricos
+• Traumatismo pediátricos
+Sabiston. Capítulo 67. Pag. 1844 a 1879.
+Schwartz. Capítulo 39. Pág. 1710 a 1752
+NEUROCIRUGIA
+• Dinâmica intracraneal
+• Transtorno cerebrovasculares
+• Tumores del sistema nervioso central
+• Tumores cerebrales primários
+• Lesiones cerebrales traumáticas
+• Trastornos degenerativos de la Columna vertebral
+• Hidrocefalia
+• Infeciones Del sistema nervioso central
+Sabiston. Capítulo 68. Pág. 1883 a 1909.
+Schwartz. Capítulo 42. Pág. 1831 a 1872
+CIRUGIA UROLOGICA
+• Enfermedades infecciosas urológicas
+• Disfuncion miccional
+• Hiperplasia prostática
+• Disfuncion reprodutiva y sexual
+• Urolitiasis
+• Traumatismo urológicos
+• Oncologia urológica
+Sabiston. Capítulo 74. Pág. 2061 a 2095.
+Schwartz. Capítulo 40. Pág. 1761 a 1776
+67
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+BIBLIOGRAFIA :
+Sabiston,
+Tratado de Cirurgia.
+Fundamentos biológicos de La prática quirugicas moderna.
+Townsend.
+21.a Edicion. Elsevier. España. 2022`
+Schwartz, Princípios de Cirurgia. Onceava Edicion
+F. Charles Brunicardi Mc Graw Hill. 2020
+68
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+O B S E R V A C I Ó N
+Recomendamos emplear de manera interactiva el material
+bibliográfico contenido en esta guía temática a fines de
+complementar los conocimientos en los diferentes temas.
+El contenido de los diferentes libros de texto puede
+complementarse unos con otros
+Bibliografía
+Genética (no limitativas):
+1. Jorde, Lynn B., Carey, Jhon C., Bamshad, Michael. Genética Médica, 4da. Ed.
+Madrid Harcourt-Mosby 2011.
+2. Thompson y Thompson. Genética en Medicina. 7ma Ed. Madrid. 2008,
+578p.
+Embriología (no limitativas):
+3. Langman, J., Embriología Médica, 14va. Edición, 2019, México, D. F., Editora
+Médica Panamericana, S. A. (Sadler).
+4. Embriología Clínica, última edición, Keith L.moore. 10ma edición.
+Anatomía (no limitativas):
+5. Rouviere, H., Anatomía humana descriptiva y topográfica, 11va. Edición, 2005,
+Editado por Masson.
+6. Moore. Anatomía con orientación clínica. 7va. Edición. 2013. Editora Wolters
+Kluwer
+69
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Bioquímica (no limitativas):
+7. José Laguna. Bioquímica de Laguna. 6ta Edición. 2007. Editora, Manual
+Moderno. Harper. Bioquímica ilustrada. 28va edición. 2009. Mc Graw hill.
+Lange
+8. HARPER Bioquímica ilustrada. 29ª Edición. Edit Mgraw-Hill Interamericana,
+México. 2013
+Fisiología (no limitativas):.
+9. Gayton, A., Hall, J., Tratado de Fisiología Médica, 13va. Edición, 2016, Madrid,
+España, Editora Elsevier. España, S. A.
+Histología (no limitativas):
+10. Ross. Histología. Texto y Atlas. Correlación con biología molecular y celular.
+7ª. Edición. 2015. Wolters Kluw
+Farmacología
+11. Goodman y Gilman. Las bases farmacológicas de la terapéutica. 13va. Edición. 2011.
+Mc Graw Hill. Educación. México.
+Inmunología
+12. Rojas. Inmunología de Rojas. 16va edición. 2012. Corporación investigaciones
+bilógicas. Colombia
+Anatomía Patológica (no limitativas):
+13. Robbins y Cotran, R., Kumar. Patología estructural y funcional, 9na. Edición,
+2015, Madrid, Elsevier. España, S. A.
+Biología celular y molecular (no limitativas):
+14. Gerald karp. Biología, celular y molecular. Conceptos y experimentos. 7ma
+edición. 2013. Editora Mc Graw Hill. Mexicana
+70
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+Salud Pública (no limitativas)
+15. Martínez Navarro, Salud Pública, 2da. Edición, 1998, Sevilla, España, Editora
+McGraw Hill Interamericana de España, S. A.
+Semiologia
+16. Argente, Alvarez. Semiologia Médica. Fisiologia, Semiotectica y propedéutica.
+2da edicion. 2013. Editora Médica Panamericana. Argentina.
+17. Bates. Guia de exploración física e histológica. 11ª. Edición. 2013. Editora
+Wolters kluwer. EEUU.
+Microbiología y Parasitologia
+18. W. Jhon Spicer. Microbiología clínica y enfermedades infecciosas. Segunda
+edición. Editora Elsevier.
+19. Botero. Restrepo. Parasitosis Humana. Quita edición. Corporación para
+Investigaciones biológicas.
+20. Jawetz, Melnick & Adelberg. Microbiologia Médica. 28a edición. McGraw Hill
+Interamericana, México, 2020
+Pediatría
+21. Kliogman RM, ST Geme JW III, BLUM NJ SHAH SS, TASKER RC, editors
+Nelson, tratado de pediatría 21a ed. Barcelona: Elsevier 2020.
+22. Normas programa ampliado de inmunización PAI ( ministerio de salud publica)
+Obstetricia y Ginecología
+23. Ginecología. Berek y Nova. Wolters Kluwer. 15 ed. 2012
+24. Williams, Obstetricia Mc Graw Hill Interamericana , México.
+26va. Edic. 2026
+Medicina Interna
+25. Goldman L, Schafer A. Goldman-Cecil Tratado de Medicina Interna. Vol. 1 y 2.
+a. 26ta ed. Barcelona, España: Elsevier;2020.
+b. Harrison T. Harrison Principios de Medicina Interna. Vol 1 y 2. Edición 21va
+ed.: Mc-Graw-HILL; Mexico (2023).
+26. Manual Diagnóstico y Estadístico de los trastornos Mentales DSM-5 Asociación
+Americana de Psiquiatría ( APA )
+71
+Guía Temática: Material de estudio para el Examen Nacional Único para Aspirantes a
+Plazas de Residencias Médicas, 2026
+27. Guía Latinoamericana de Diagnóstico Psiquiátrico ( www. Psiquiatraspm.org.mx) APAL.
+Guadalajara, 2004
+28. Manual Diagnóstico y estadístico de los Trastornos Mentales, 4ta, edición, texto
+revisado, ( DSM lV- TR ), Editorial Masson
+Cirugía y áreas afines
+29. Sabiston, Tratado de Cirugía. Fundamentos biológicos de La práctica quirúrgicas
+moderna.Townsend. 21.a Edición. Elsevier. España. 2022`
+30. Schwartz, Princípios de Cirurgia. Onceava Edición F. Charles Brunicardi Mc Graw
+Hill. 2020
+72

@@ -1,0 +1,444 @@
+{
+ "asig": "neuro",
+ "temas": [
+  {
+   "id": "neuro-01",
+   "nombre": "Neurología",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 16 veces.",
+   "guia": [
+    "Enfermedad cerebrovascular isquémica",
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico / Tiempo Cerebro conceptualización",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Hemiplejia izquierda brusca en un hipertenso: territorio de la arteria cerebral media derecha.",
+     "preguntas": [
+      "2024-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La levodopa es el tratamiento principal de la enfermedad de Parkinson.",
+     "preguntas": [
+      "2024-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bradicinesia, rigidez, temblor de reposo e inestabilidad postural = parkinsonismo (enfermedad de Parkinson).",
+     "preguntas": [
+      "2025-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor paroxístico punzante en labios, encías y mentón = neuralgia del trigémino.",
+     "preguntas": [
+      "2025-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrilación auricular no reumática es la causa más frecuente de ictus cardioembólico.",
+     "preguntas": [
+      "2025-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una convulsión es un episodio paroxístico por descargas neuronales anormales y sincrónicas.",
+     "preguntas": [
+      "2021-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis focal se origina en una red neuronal de un solo hemisferio.",
+     "preguntas": [
+      "2021-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis generalizada empieza en un punto y se extiende enseguida a ambos hemisferios.",
+     "preguntas": [
+      "2021-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parálisis de Bell es la forma más común de parálisis facial.",
+     "preguntas": [
+      "2021-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bradicinesia con rigidez o temblor = síndrome parkinsoniano.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ictus de la arteria cerebral media da debilidad facial y braquial contralateral y hemianopsia homónima.",
+     "preguntas": [
+      "2022-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Afectación de motoneurona superior e inferior = esclerosis lateral amiotrófica.",
+     "preguntas": [
+      "2022-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bradicinesia con rigidez o temblor = síndrome parkinsoniano.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AIT es disfunción neurológica breve por isquemia sin lesión tisular.",
+     "preguntas": [
+      "2026-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrilación auricular es la causa más frecuente de ictus cardioembólico.",
+     "preguntas": [
+      "2026-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Confusión y ataxia en un alcohólico = síndrome de Wernicke.",
+     "preguntas": [
+      "2026-072"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ictus isquémico",
+     "puntos": [
+      "Arteria cerebral media: hemiparesia y hemihipoestesia facio-braquial contralateral, afasia (hemisferio dominante), hemianopsia.",
+      "Cerebral anterior: pierna. Posterior: hemianopsia. Lacunar: hipertensión.",
+      "Cardioembólico: la fibrilación auricular es la causa más frecuente.",
+      "AIT: disfunción breve sin infarto en imagen; alto riesgo de ictus precoz.",
+      "Trombólisis intravenosa en las primeras 4,5 horas; trombectomía en oclusión de gran vaso."
+     ]
+    },
+    {
+     "titulo": "Epilepsia",
+     "puntos": [
+      "Crisis: descarga neuronal anormal y sincrónica.",
+      "Focal: se origina en un hemisferio. Generalizada: afecta a ambos desde el inicio.",
+      "Estado epiléptico: benzodiacepina y luego antiepiléptico intravenoso."
+     ]
+    },
+    {
+     "titulo": "Movimiento y neuromuscular",
+     "puntos": [
+      "Parkinson: bradicinesia con temblor de reposo o rigidez; levodopa.",
+      "ELA: signos de primera y segunda motoneurona.",
+      "Miastenia: debilidad fluctuante, ptosis; anticuerpos contra receptor de acetilcolina.",
+      "Guillain-Barré: debilidad ascendente arrefléxica; disociación albuminocitológica; inmunoglobulina o plasmaféresis."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Parálisis de Bell: la parálisis facial más frecuente; corticoides.",
+      "Neuralgia del trigémino: carbamazepina.",
+      "Wernicke: confusión, ataxia, oftalmoplejía en alcohólicos; tiamina antes de la glucosa.",
+      "Migraña: triptanes; profilaxis con betabloqueantes, topiramato o anti-CGRP."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La clasificación ILAE 2025 reduce los tipos de crisis a 21 y mantiene las clases focal, generalizada, desconocida y no clasificada.",
+     "fuente": "ILAE 2025 · Clasificación de crisis (Clinical Epileptology)",
+     "url": "https://scholars.duke.edu/publication/1691860",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Episodio paroxístico producido por descargas anormales, excesivas o actividad neuronal sincrónica en el cerebro.",
+     "r": "Convulsiones"
+    },
+    {
+     "p": "¿Cuál de las siguientes opciones corresponde a la definición de convulsión focal?",
+     "r": "Se originan a partir de una red neuronal ya sea localizada y circunscrita en un hemisferio cerebral o de distribución más amplia pero dentro del mismo hemisferio"
+    },
+    {
+     "p": "El tipo de convulsión que se caracteriza porque se originan en el mismo punto del encéfalo, pero conectan de inmediato y con rapidez las redes neuronales en ambos hemisferios cerebrales.",
+     "r": "Crisis generalizada"
+    },
+    {
+     "p": "Es la forma más común de la parálisis facial:",
+     "r": "Parálisis de Bell"
+    },
+    {
+     "p": "Es el conjunto de manifestaciones que incluyen bradicinesia con rigidez, temblor o ambos elementos.",
+     "r": "Síndrome parkinsoniano"
+    },
+    {
+     "p": "¿Cuáles de las siguientes manifestaciones se producen en el ictus isquémico por oclusión de la arteria cerebral media?",
+     "r": "Debilidad braquial y facial contralateral, hemianopsia homónima contralateral, afasia, desviación de la mirada conjugada ipsilateral."
+    },
+    {
+     "p": "Smith W. S., Johnston S. C., Hemphill J. C., III. Enfermedades Cerebrovasculares. En: Kasper D, Hauser S, Jameson J, Fauci A, Longo D, Loscalzo J. Harrison Principios de Medicina Interna. 19na edición. USA. McGraw-Hill. 2015. p. 2573 Enfermedad neurológica que se caracteriza por afectación tanto de la neurona motora superior como la neurona motora inferior:",
+     "r": "Esclerosis lateral amiotrófica"
+    },
+    {
+     "p": "Es el conjunto de manifestaciones que incluyen bradicinesia con rigidez, temblor o ambos elementos",
+     "r": "Síndrome parkinsoniano"
+    },
+    {
+     "p": "Paciente masculino de 75 años, con AMC de hipertensión de 30 años de evolución, quien se encontraba estable hasta hace 30 min, cuando escuchaba la radio; comenzó a presentar disartria, parálisis en hemisferio izquierdo y confusión por lo que es traído a emergencia por su esposa. En base a la historia del paciente, ¿cuál sería la arteria cerebral más probablemente afectada?",
+     "r": "Arteria cerebral media derecha"
+    },
+    {
+     "p": "¿Cuál es el tratamiento principal de la enfermedad de Parkinson?",
+     "r": "Levodopa"
+    },
+    {
+     "p": "Al conjunto de manifestaciones que incluyen bradicinesia con rigidez, temblor en reposo, trastorno de la marcha con inestabilidad postural se le llama:",
+     "r": "Enfermedad de Parkinson"
+    },
+    {
+     "p": "Un paciente de 40 años consulta por dolor intenso, paroxístico, frecuente y punzante en labios, encías, carrillos y mentón. El dolor persiste durante algunos segundos e incluso se ha presentado durante varios minutos, pero sin mostrar déficit sensorial en el área afectada. Su sospecha diagnóstica es:",
+     "r": "Neuralgia del trigémino"
+    },
+    {
+     "p": "Constituye la causa más frecuente de enfermedad cardioembólica es la:",
+     "r": "Fibrilación auricular no reumáticá"
+    },
+    {
+     "p": "Episodio breve de disfunción neurológica resultante de isquemia cerebral focal sin evidencia de una lesión tisular correspondiente.",
+     "r": "Ataque isquémico transitorio"
+    },
+    {
+     "p": "Es la causa aislada más frecuente de accidente cerebrovascular isquémico cardioembólico:",
+     "r": "Fibrilación auricular"
+    },
+    {
+     "p": "Juan es un paciente masculino de 54 años, quién es traído a urgencias debido a presentar confusión, alteraciones de la marcha de tipo ataxia, confusión, nistagmo horizontal y parálisis de la mirada. Su esposa niega que tenga alguna enfermedad, pero admite que consume grandes cantidades de alcohol desde hace varios años. ¿Cuál sería el diagnóstico más probable del paciente?",
+     "r": "Síndrome de Wernicke"
+    }
+   ]
+  },
+  {
+   "id": "neuro-02",
+   "nombre": "Enfermedad cerebrovascular hemorrágica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Epidemiologia y Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La penumbra isquémica es tejido con disfunción reversible alrededor del núcleo del infarto.",
+     "preguntas": [
+      "2025-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TC de cráneo diferencia el ictus isquémico del hemorrágico.",
+     "preguntas": [
+      "2016-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oclusión brusca de un vaso intracraneal produce un ictus isquémico.",
+     "preguntas": [
+      "2021-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El putamen es la localización más común de la hemorragia cerebral hipertensiva.",
+     "preguntas": [
+      "2022-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemorragia intracerebral",
+     "puntos": [
+      "Causa principal: hipertensión (ganglios basales, tálamo, protuberancia, cerebelo).",
+      "Angiopatía amiloide en ancianos: hemorragias lobares.",
+      "Clínica: déficit focal brusco con cefalea, vómitos, bajo nivel de conciencia.",
+      "TC sin contraste: prueba inicial.",
+      "Bajar la presión sistólica (objetivo hacia 140), revertir anticoagulación, cirugía en hemorragia cerebelosa grande."
+     ]
+    },
+    {
+     "titulo": "Hemorragia subaracnoidea",
+     "puntos": [
+      "Rotura de aneurisma: «la peor cefalea de mi vida», rigidez de nuca.",
+      "TC; si es negativa y la sospecha persiste, punción lumbar (xantocromía).",
+      "Nimodipino para prevenir el vasoespasmo; tratar el aneurisma (embolización o clipaje).",
+      "Complicaciones: resangrado, vasoespasmo (días 3-14), hidrocefalia, hiponatremia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AHA/ASA 2022 de hemorragia intracerebral considera de eficacia incierta medidas antes rutinarias como las medias de compresión, los antiepilépticos profilácticos y los corticoides.",
+     "fuente": "AHA/ASA 2022 · Guía de hemorragia intracerebral (MDedge)",
+     "url": "https://mdedge.com/familypracticenews/article/254788/stroke/updated-aha/asa-guideline-changes-care-spontaneous",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Para diferenciar un evento cerebro vascular trombótico agudo de uno hemorrágico. ¿Cuál procedimiento de imágenes sería el más utilizado?",
+     "r": "Tomografía computarizada de cráneo"
+    },
+    {
+     "p": "Trastorno neurológico que se produce por la oclusión repentina de un vaso intracraneal reduce el flujo sanguíneo en la región encefálica que irriga:",
+     "r": "Evento vasculo cerebral isquémico o apoplejía isquémica"
+    },
+    {
+     "p": "¿Cuál es la ubicación más común de la hemorragia intraparenquimatosa de causa hipertensiva?",
+     "r": "Putamen"
+    },
+    {
+     "p": "En los estudios de tomografía y resonancia se definen como la presencia de tejido isquémico, pero con disfunción ́ reversible que rodea a una zona central de infarto, corresponde a:",
+     "r": "Zona de penumbra isquémica"
+    }
+   ]
+  },
+  {
+   "id": "neuro-03",
+   "nombre": "Meningitis bacteriana, viral y otras",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Absceso cerebral",
+    "Definición",
+    "Epidemiologia",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "LCR con muchos polimorfonucleares y glucosa baja = meningitis bacteriana.",
+     "preguntas": [
+      "2018-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tríada clásica de la meningitis es fiebre, cefalea y rigidez de nuca.",
+     "preguntas": [
+      "2023-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etiología",
+     "puntos": [
+      "Neonatos: estreptococo del grupo B, E. coli, Listeria.",
+      "Niños y adultos: neumococo y meningococo; Haemophilus b raro por vacuna.",
+      "Mayores de 50 años, inmunodeprimidos: añadir Listeria.",
+      "Viral: enterovirus (la más frecuente). Encefalitis: herpes simple (aciclovir)."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Fiebre, cefalea, rigidez de nuca, alteración de conciencia; Kernig y Brudzinski.",
+      "Meningococo: púrpura y shock (Waterhouse-Friderichsen).",
+      "LCR bacteriano: neutrófilos, glucosa baja, proteínas altas. Viral: linfocitos, glucosa normal. Tuberculoso: linfocitos, glucosa baja, proteínas muy altas.",
+      "TC antes de la punción solo si hay focalidad, papiledema, inmunodepresión o convulsión."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Antibiótico empírico sin demora: ceftriaxona más vancomicina; ampicilina si se sospecha Listeria.",
+      "Dexametasona antes o con el antibiótico (neumococo).",
+      "Quimioprofilaxis de contactos de meningococo: rifampicina, ciprofloxacino o ceftriaxona."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS publicó en 2025 sus primeras guías de diagnóstico, tratamiento y cuidado de la meningitis, para niños mayores de 1 mes, adolescentes y adultos.",
+     "fuente": "OMS 2025 · Guías de meningitis",
+     "url": "https://www.who.int/news/item/10-04-2025-who-launches-first-ever-guidelines-on-meningitis-diagnosis--treatment-and-care",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente que acude a Emergencia por presentar fiebre, cefalea, sudoración, postración, náuseas y vómitos. En la exploración física se encuentra además importante rigidez de nuca y signos de Kerning y Brudzinski; al estudiar el líquido cefalorraquídeo se encuentran abundantes polimorfonucleares y glucorraquia disminuida. ¿En cuál de estas entidades debemos sospechar?",
+     "r": "Meningitis bacteriana"
+    },
+    {
+     "p": "¿Cuál de estas manifestaciones corresponde a la triada clásica de la meningitis?",
+     "r": "Fiebre, cefalea y rigidez de nuca"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-072": "neuro-02",
+  "2018-076": "neuro-03",
+  "2021-075": "neuro-01",
+  "2021-076": "neuro-01",
+  "2021-077": "neuro-01",
+  "2021-078": "neuro-02",
+  "2021-079": "neuro-01",
+  "2021-080": "neuro-01",
+  "2022-063": "neuro-01",
+  "2022-064": "neuro-01",
+  "2022-068": "neuro-02",
+  "2022-163": "neuro-01",
+  "2023-063": "neuro-03",
+  "2024-069": "neuro-01",
+  "2024-075": "neuro-01",
+  "2025-061": "neuro-01",
+  "2025-062": "neuro-01",
+  "2025-071": "neuro-01",
+  "2025-080": "neuro-02",
+  "2026-064": "neuro-01",
+  "2026-065": "neuro-01",
+  "2026-072": "neuro-01"
+ }
+}

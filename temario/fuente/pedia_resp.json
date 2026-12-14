@@ -1,0 +1,490 @@
+{
+ "asig": "pedia_resp",
+ "temas": [
+  {
+   "id": "pedia_resp-01",
+   "nombre": "Infecciones respiratorias",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 34 veces.",
+   "guia": [
+    "Neumonía",
+    "Asma",
+    "Bronquiolitis (virus sincitial respiratorio"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La epiglotitis es una emergencia por el riesgo de obstrucción súbita de la vía aérea.",
+     "preguntas": [
+      "2024-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante la sospecha de epiglotitis: asegurar la vía aérea (intubación) y dar antibiótico.",
+     "preguntas": [
+      "2024-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, los senos maxilares se neumatizan hacia los 4 años.",
+     "preguntas": [
+      "2024-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El resfriado común es el principal factor predisponente de la sinusitis a cualquier edad.",
+     "preguntas": [
+      "2024-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus respiratorio sincitial es la primera causa de bronquiolitis en lactantes.",
+     "preguntas": [
+      "2024-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las complicaciones más frecuentes de la gripe en niños pequeños son la otitis media y la neumonía.",
+     "preguntas": [
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secreción nasal anterior purulenta es un criterio mayor de sinusitis aguda en niños.",
+     "preguntas": [
+      "2025-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neumonía es la principal causa de muerte en menores de 5 años en el mundo.",
+     "preguntas": [
+      "2025-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tos perruna nocturna en un niño de 3 años = laringotraqueobronquitis (crup).",
+     "preguntas": [
+      "2025-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunodepresión indica ingreso en un niño menor de 6 meses con neumonía.",
+     "preguntas": [
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tos seca y las sibilancias intermitentes son lo más común del asma.",
+     "preguntas": [
+      "2017-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los virus del resfriado se transmiten por contacto directo.",
+     "preguntas": [
+      "2018-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ir a guardería multiplica por 2-3 el riesgo de otitis media.",
+     "preguntas": [
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sibilancias, roncus y atrapamiento aéreo bilateral en un lactante = bronquiolitis.",
+     "preguntas": [
+      "2021-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Haemophilus influenzae tipo b se ha vuelto raro como causa de neumonía gracias a la vacuna.",
+     "preguntas": [
+      "2021-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumococo es la causa bacteriana más frecuente de neumonía en niños.",
+     "preguntas": [
+      "2021-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de la aguja (punta de lápiz) en la radiografía de cuello = crup.",
+     "preguntas": [
+      "2021-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pneumoniae es la causa más frecuente de otitis media.",
+     "preguntas": [
+      "2021-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, mialgias, escalofríos, cefalea y coriza = gripe.",
+     "preguntas": [
+      "2021-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gripe se trata con antivirales en los casos indicados.",
+     "preguntas": [
+      "2021-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gripe se previene con la vacuna.",
+     "preguntas": [
+      "2021-239"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La otitis media es la complicación más frecuente de la gripe en niños pequeños.",
+     "preguntas": [
+      "2021-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rinorrea, tos, odinofagia, cefalea y fiebre en un lactante: el examen da infección por coronavirus.",
+     "preguntas": [
+      "2022-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VRS es la primera causa de bronquiolitis y neumonía viral en menores de 1 año.",
+     "preguntas": [
+      "2022-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neumonía con empiema se trata con antibióticos y drenaje con tubo de tórax.",
+     "preguntas": [
+      "2022-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pneumoniae es un agente destacado de la sinusitis bacteriana aguda.",
+     "preguntas": [
+      "2022-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para prevenir otitis externas recurrentes, el examen da evitar la natación.",
+     "preguntas": [
+      "2022-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunodepresión indica ingreso en un niño con neumonía.",
+     "preguntas": [
+      "2022-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neumonía con criterios de gravedad: ingreso y antibiótico.",
+     "preguntas": [
+      "2022-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La laringotraqueomalacia es la causa más frecuente de estridor congénito.",
+     "preguntas": [
+      "2023-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La otitis media es la complicación más frecuente de la gripe en niños pequeños.",
+     "preguntas": [
+      "2023-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El virus respiratorio sincitial es la primera causa de bronquiolitis en menores de 1 año.",
+     "preguntas": [
+      "2026-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El asma es una enfermedad pulmonar crónica de etiología variable.",
+     "preguntas": [
+      "2026-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La taquipnea es el signo más habitual de neumonía en niños.",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vía alta",
+     "puntos": [
+      "Resfriado común: virus (rinovirus, coronavirus); contagio por contacto directo; tratamiento sintomático.",
+      "Otitis media aguda: neumococo la causa bacteriana más frecuente; la guardería aumenta el riesgo. Amoxicilina a dosis altas.",
+      "Sinusitis: secreción nasal purulenta persistente; el resfriado es el principal predisponente. Los senos maxilares y etmoidales existen desde el nacimiento.",
+      "Faringoamigdalitis estreptocócica: penicilina o amoxicilina para prevenir la fiebre reumática."
+     ]
+    },
+    {
+     "titulo": "Estridor",
+     "puntos": [
+      "Crup (laringotraqueobronquitis): parainfluenza; tos perruna, estridor inspiratorio, signo de la aguja. Dexametasona; adrenalina nebulizada si es moderado-grave.",
+      "Epiglotitis: Haemophilus influenzae tipo b (rara gracias a la vacuna); fiebre alta, babeo, posición de trípode. Asegurar la vía aérea en quirófano y antibiótico. No explorar la garganta.",
+      "Laringomalacia: la causa más frecuente de estridor congénito."
+     ]
+    },
+    {
+     "titulo": "Bronquiolitis",
+     "puntos": [
+      "Virus respiratorio sincitial: la primera causa en menores de 1 año.",
+      "Catarro seguido de tos, taquipnea, sibilancias, crepitantes y atrapamiento aéreo.",
+      "Diagnóstico clínico. Tratamiento de soporte: lavados nasales, oxígeno si satura poco, hidratación.",
+      "No se recomiendan broncodilatadores, corticoides, adrenalina ni fisioterapia de forma rutinaria."
+     ]
+    },
+    {
+     "titulo": "Neumonía",
+     "puntos": [
+      "Principal causa infecciosa de muerte en menores de 5 años en el mundo.",
+      "La taquipnea es el signo más útil.",
+      "Bacteriana más frecuente: neumococo. Mycoplasma en escolares.",
+      "Ingreso si es menor de 6 meses, inmunodeprimido, hipoxemia, dificultad respiratoria o mala tolerancia oral.",
+      "Empiema: antibiótico y drenaje con tubo de tórax.",
+      "Gripe: complicaciones más frecuentes en niños pequeños, otitis y neumonía; prevención con vacuna; oseltamivir en casos indicados."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AAP mantiene que los corticoides sistémicos, el salbutamol, la adrenalina y la fisioterapia torácica no están indicados en la bronquiolitis.",
+     "fuente": "AAP · Guía de bronquiolitis (American Family Physician)",
+     "url": "https://www.aafp.org/afp/2015/0415/p578",
+     "anio": 2014
+    },
+    {
+     "texto": "Para prevenir el VRS se recomienda vacunar a la embarazada entre las semanas 32 y 36 o dar al lactante un anticuerpo de acción larga (nirsevimab); la mayoría no necesita ambos.",
+     "fuente": "CDC · Inmunización frente al VRS en lactantes",
+     "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+     "anio": 2025
+    },
+    {
+     "texto": "La AAP recomienda una dosis de inmunización frente al VRS a todo menor de 8 meses en su primera temporada si la madre no fue vacunada.",
+     "fuente": "AAP · Administración de nirsevimab",
+     "url": "https://www.aap.org/en/patient-care/respiratory-syncytial-virus-rsv-prevention/nirsevimab-administration/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La tos seca y las sibilancias espiratorias intermitentes son los síntomas más comunes de:",
+     "r": "Asma bronquial"
+    },
+    {
+     "p": "Los virus responsables del resfriado común se diseminan a través de:",
+     "r": "Contacto directo"
+    },
+    {
+     "p": "El riesgo de otitis media es de 2-3 veces mayor en los niños que acuden a:",
+     "r": "Guarderías"
+    },
+    {
+     "p": "Lactante de 6 meses, sin antecedentes de enfermedad previa, presenta rinorrea hialina de 3 días, fiebre leve y tos seca persistente de 2 días de evolución. Al examen físico visualizamos tiraje subcostal y se auscultan sibilantes bilaterales y estertores roncus. En la radiografía de tórax PA se evidencia atrapamiento de aire bilateral. ¿Cuál es el diagnóstico de este niño?",
+     "r": "Bronquiolitis"
+    },
+    {
+     "p": "Agente causal importante de neumonía en niños pero que ha pasado a ser infrecuente por el uso de vacunas efectivas",
+     "r": "Haemophilus influenzae tipo B"
+    },
+    {
+     "p": "Una de las siguientes es la causa bacteriana más frecuente de neumonía en niños, usted como médico general del Sistema Nacional de Salud, ¿Cual considera usted?",
+     "r": "Neumococo"
+    },
+    {
+     "p": "Masculino de 1 año, quien presenta tos leve, febrículas y faringitis durante 3 días. Al quinto día del cuadro, es llevado por emergencias ahora con dificultad respiratoria de 2 días manifestada por respiración rápida, estridor espiratorio y tos perruna que empeora en las noches. A su llegada, se le realiza una Radiografía AP y lateral de cuello en donde se observa signo de la aguja. ¿Cuál sería su diagnóstico más probable?",
+     "r": "Crup"
+    },
+    {
+     "p": "Las causas más frecuentes de Otitis media son debido a:",
+     "r": "Estreptococos pneumonie"
+    },
+    {
+     "p": "Niño de 3 años de edad con historia desde hace 2 días presenta predominio de síntomas sistémicos como fiebre, mialgias, escalofríos, cefalea, malestar general, anorexia, y coriza, luego del examen físico podemos pensar que presenta:",
+     "r": "Gripe"
+    },
+    {
+     "p": "El tratamiento más adecuado en el caso anterior:",
+     "r": "Antivirales"
+    },
+    {
+     "p": "La prevención más adecuada en el caso anterior:",
+     "r": "Vacunas"
+    },
+    {
+     "p": "La complicación más frecuente de la gripe en los niños pequeños es:",
+     "r": "Otitis media"
+    },
+    {
+     "p": "Lactante es llevado a emergencia por presentar rinorrea, tos, dolor faríngeo, malestar general, cefalea y fiebre se puede pensar que tiene:",
+     "r": "Infección por Coronavirus"
+    },
+    {
+     "p": "El virus respiratorio sincitial (VRS) es la primera causa de:",
+     "r": "Bronquiolitis y neumonía viral en niños menores de 1 año"
+    },
+    {
+     "p": "En niños, ante una neumonía complicada con empiema. El pilar del tratamiento consiste en:",
+     "r": "Antibióticos y drenaje mediante toracostomía con tubo de tórax"
+    },
+    {
+     "p": "Entre los patógenos bacterianos que producen sinusitis bacteriana aguda en niños y adolescentes destacan:",
+     "r": "Streptococcus Pneumoniae"
+    },
+    {
+     "p": "La prevención de la otitis externa en los pacientes con tendencia a las recidivas es:",
+     "r": "No practicar natación"
+    },
+    {
+     "p": "El siguiente es un factor indicativo de la necesidad de ingreso en niños con neumonía:",
+     "r": "Inmunodepresión"
+    },
+    {
+     "p": "1,336 . Paciente femenina, escolar de 6 años de edad, la cual nos llega vía emergencia con historia de fiebre de 3 días de evolución, termometrada en 39.5°C, tos y dolor torácico de 2 días de evolución. A la evaluación se encuentra paciente quejumbrosa, con dificultad respiratoria moderada y a nivel pulmonar se auscultan estertores crepitantes dispersos en ambos campos pulmonares. Se diagnóstica paciente con neumonía adquirida en la comunidad, su conducta a seguir seria:",
+     "r": "Ingresar paciente y colocar antibioterapia correspondiente"
+    },
+    {
+     "p": "Laringotraqueomalacia en el niño es la:",
+     "r": "Causa más frecuente de estridor congénito"
+    },
+    {
+     "p": "La complicación más frecuente de la gripe en los niños pequeños es:",
+     "r": "Otitis media"
+    },
+    {
+     "p": "¿Cuál infección es considerada una emergencia médica, dado el riesgo de obstrucción súbita de las vías aéreas?",
+     "r": "Epiglotitis."
+    },
+    {
+     "p": "¿Cuál es el tratamiento indicado en un paciente que usted sospeche de una epiglotitis?",
+     "r": "Antibiótico e intubación endotraqueal."
+    },
+    {
+     "p": "¿A qué edad se neumatizan lo senos maxilares?",
+     "r": "A los 4 años."
+    },
+    {
+     "p": "¿Cuál es el principal factor predisponente para el desarrollo de sinusitis en todas las edades?",
+     "r": "Resfriado común."
+    },
+    {
+     "p": "La primera causa de bronquiolitis en los lactantes es:",
+     "r": "Virus sincitial respiratorio"
+    },
+    {
+     "p": "Las complicaciones más frecuentes en los procesos gripales en niños pequeños son:",
+     "r": "Otitis media y neumonía"
+    },
+    {
+     "p": "¿Cuál de los siguientes síntomas se considera un criterio mayor para el diagnóstico de sinusitis aguda en niños?",
+     "r": "Secreción nasal anterior purulenta"
+    },
+    {
+     "p": "¿Cuál de las siguientes patologías es la principal causa de muerte a nivel mundial en niños menores de 5 años?",
+     "r": "Neumonía"
+    },
+    {
+     "p": "Paciente masculino de 3 años y 2 meses, que acude vía emergencias en brazos de su madre por presentar tos perruna que empeora en la noche de 2 días de evolución, al examen físico presenta rinorrea, dificultad respiratoria leve, con retracciones subcostales y estridor inspiratorio ¿Cuál es el probable diagnóstico de este paciente?",
+     "r": "Laringotraqueobronquitis"
+    },
+    {
+     "p": "El siguiente es un factor indicativo de la necesidad de ingreso en niños menores de 6 meses con neumonía:",
+     "r": "Inmunodepresión"
+    },
+    {
+     "p": "La primera causa de bronquiolitis en los niños menores de un año es:",
+     "r": "Virus sincitial respiratorio"
+    },
+    {
+     "p": "El Asma es:",
+     "r": "Enfermedad pulmonar crónica de etiología variable"
+    },
+    {
+     "p": "¿Cuál de los siguientes signos y síntomas es más habitual de neumonía?",
+     "r": "Taquipnea"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-038": "pedia_resp-01",
+  "2018-040": "pedia_resp-01",
+  "2021-036": "pedia_resp-01",
+  "2021-039": "pedia_resp-01",
+  "2021-129": "pedia_resp-01",
+  "2021-131": "pedia_resp-01",
+  "2021-135": "pedia_resp-01",
+  "2021-224": "pedia_resp-01",
+  "2021-237": "pedia_resp-01",
+  "2021-238": "pedia_resp-01",
+  "2021-239": "pedia_resp-01",
+  "2021-240": "pedia_resp-01",
+  "2022-022": "pedia_resp-01",
+  "2022-126": "pedia_resp-01",
+  "2022-133": "pedia_resp-01",
+  "2022-137": "pedia_resp-01",
+  "2022-140": "pedia_resp-01",
+  "2022-230": "pedia_resp-01",
+  "2022-233": "pedia_resp-01",
+  "2023-021": "pedia_resp-01",
+  "2023-032": "pedia_resp-01",
+  "2024-021": "pedia_resp-01",
+  "2024-022": "pedia_resp-01",
+  "2024-023": "pedia_resp-01",
+  "2024-024": "pedia_resp-01",
+  "2024-029": "pedia_resp-01",
+  "2024-031": "pedia_resp-01",
+  "2025-022": "pedia_resp-01",
+  "2025-030": "pedia_resp-01",
+  "2025-034": "pedia_resp-01",
+  "2025-040": "pedia_resp-01",
+  "2026-031": "pedia_resp-01",
+  "2026-032": "pedia_resp-01",
+  "2026-033": "pedia_resp-01"
+ }
+}

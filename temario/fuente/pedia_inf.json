@@ -1,0 +1,2193 @@
+{
+ "asig": "pedia_inf",
+ "temas": [
+  {
+   "id": "pedia_inf-01",
+   "nombre": "Inmunización",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Normas- programa ampliado de inmunización PAI ( ministerio de salud publica",
+    "Inmunización pasiva",
+    "Inmunización activa",
+    "Seguimiento de la seguridad de las vacunas",
+    "Calendario o ezquema de inmunización recomendado",
+    "Precauciones y contraindicaciones"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La vacuna conjugada con toxoide tetánico se pone a los 2, 4, 6 y 12-15 meses.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al recién nacido se le pone la vacuna de la hepatitis B.",
+     "preguntas": [
+      "2016-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción anafiláctica previa contraindica cualquier vacuna.",
+     "preguntas": [
+      "2018-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El prematuro se vacuna a la edad cronológica, salvo la dosis de hepatitis B al nacer (según su peso).",
+     "preguntas": [
+      "2021-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los países en desarrollo siguen el calendario de la OMS.",
+     "preguntas": [
+      "2021-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna de la gripe se empieza a los 6 meses.",
+     "preguntas": [
+      "2022-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los países en desarrollo siguen el calendario de la OMS.",
+     "preguntas": [
+      "2022-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DTP se pone a los 2, 4, 6 y 15-18 meses, con refuerzo a los 4-6 años.",
+     "preguntas": [
+      "2023-030"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Inmunización activa y pasiva",
+     "puntos": [
+      "Activa: el propio organismo produce anticuerpos tras una vacuna o la infección. Tarda en actuar y deja memoria.",
+      "Pasiva: se reciben anticuerpos ya formados (de la madre por la placenta o la leche, o inmunoglobulinas). Protege enseguida pero dura poco.",
+      "La IgG cruza la placenta; la lactancia aporta IgA secretora."
+     ]
+    },
+    {
+     "titulo": "Tipos de vacunas",
+     "puntos": [
+      "Vivas atenuadas: BCG, polio oral, SRP (sarampión, rubéola y paperas), varicela, fiebre amarilla, rotavirus. Contraindicadas en inmunodeprimidos graves y embarazadas.",
+      "Inactivadas, de subunidades, toxoides y conjugadas: hepatitis B, DTP, Hib, neumococo, polio inactivada, VPH, gripe inactivada.",
+      "Las conjugadas consiguen respuesta en menores de 2 años frente a bacterias encapsuladas."
+     ]
+    },
+    {
+     "titulo": "Programa Ampliado de Inmunización (PAI)",
+     "puntos": [
+      "Al nacer: BCG y hepatitis B (en las primeras 24 horas).",
+      "Serie primaria a los 2, 4 y 6 meses: DTP con Hib, hepatitis B y polio (combinadas), neumococo y rotavirus.",
+      "SRP al año y refuerzo a los 18 meses o en la etapa preescolar; refuerzos de DTP a los 18 meses y 4-6 años.",
+      "Falsas contraindicaciones: catarro leve, fiebre baja, antibiótico en curso, prematuridad (se vacuna por edad cronológica).",
+      "Los eventos supuestamente atribuibles a la vacunación (ESAVI) se notifican y se investigan."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La República Dominicana introdujo en 2025 la vacuna hexavalente acelular en el esquema nacional, en sustitución progresiva de la pentavalente.",
+     "fuente": "OPS 2025 · República Dominicana introduce la vacuna hexavalente",
+     "url": "https://www.paho.org/es/noticias/6-5-2025-republica-dominicana-celebra-sva-2025-con-introduccion-vacuna-hexavalente",
+     "anio": 2025
+    },
+    {
+     "texto": "En octubre de 2025 el MSP incorporó la vacuna antineumocócica conjugada de 20 serotipos (Prevenar 20) al esquema nacional.",
+     "fuente": "OPS 2025 · República Dominicana incorpora Prevenar 20",
+     "url": "https://www.paho.org/es/noticias/26-10-2025-republica-dominicana-incorpora-vacuna-prevenar-20-al-esquema-nacional",
+     "anio": 2025
+    },
+    {
+     "texto": "Según OMS y UNICEF, el 15 % de los niños dominicanos no ha completado su esquema de vacunación.",
+     "fuente": "UNICEF República Dominicana · Llamado a reforzar la confianza en las vacunas",
+     "url": "https://www.unicef.org/dominicanrepublic/comunicados-prensa/una-dosis-de-buenas-noticias-unicef-hace-llamado-global-reforzar-la-confianza-en-las-vacunas"
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué vacuna recomendaría aplicar a un bebé recién nacido?",
+     "r": "Hepatitis B"
+    },
+    {
+     "p": "Una contraindicación general para todas las vacunas es:",
+     "r": "Reacción anafiláctica"
+    },
+    {
+     "p": "Los lactantes pre términos puede ser vacunados a la misma edad cronológica que los nacidos a término, exceptuando la:",
+     "r": "La dosis al nacer de vacuna de la Hepatitis B"
+    },
+    {
+     "p": "Las vacunas se utilizan para prevenir enfermedades infecciosas en todo el mundo. Los países en desarrollo siguen el esquema de:",
+     "r": "La mayoría de los países siguen los calendarios de la organización mundial de la Salud"
+    },
+    {
+     "p": "¿A qué edad se recomienda comenzar a aplicar la vacuna de la gripe en los niños?",
+     "r": "6 meses"
+    },
+    {
+     "p": "Las vacunas se utilizan para prevenir enfermedades infecciosas en todo el mundo. Los países en desarrollo siguen el esquema de:",
+     "r": "La mayoría de los países siguen los calendarios de la Organización Mundial de la Salud"
+    },
+    {
+     "p": "Elija la respuesta CORRECTA con respecto al calendario de inmunizaciones de vacunas recomendado:",
+     "r": "La serie de vacunas de DPT está indicada a los 2, 4, 6, 15-18 meses y 4-6 años."
+    },
+    {
+     "p": "En cuál de estos esquemas se administra la vacuna conjugada a toxoide tetánico:",
+     "r": "2,4,6 y 12-15 meses"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-02",
+   "nombre": "Parasitosis malaria, leptospirosis, toxoplasmosis, filariasis, amebiasis, ascaris, giardiasis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 17 veces.",
+   "guia": [
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La malaria se diagnostica viendo el parásito en el frotis de sangre periférica.",
+     "preguntas": [
+      "2024-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxoplasmosis aguda adquirida se manifiesta sobre todo con adenopatías.",
+     "preguntas": [
+      "2025-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incubación de la leptospirosis es de 7 a 12 días, según el examen.",
+     "preguntas": [
+      "2025-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre alta, cefalea, ictericia, mialgias y orina oscura y escasa = leptospirosis.",
+     "preguntas": [
+      "2016-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxoplasmosis congénita se transmite por vía transplacentaria.",
+     "preguntas": [
+      "2016-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coriorretinitis, hidrocefalia y calcificaciones cerebrales forman la tríada de la toxoplasmosis congénita.",
+     "preguntas": [
+      "2017-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trichuris trichiura puede causar prolapso rectal en niños.",
+     "preguntas": [
+      "2017-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las leptospiras entran por heridas de la piel o por las mucosas.",
+     "preguntas": [
+      "2018-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La giardiasis se relaciona con retraso del crecimiento.",
+     "preguntas": [
+      "2022-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La malaria se diagnostica viendo el parásito en el frotis de sangre periférica.",
+     "preguntas": [
+      "2022-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ascaris se transmite sobre todo por vía mano-boca.",
+     "preguntas": [
+      "2022-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las uncinarias causan anemia y desnutrición proteica en niños.",
+     "preguntas": [
+      "2022-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trichuris trichiura puede causar prolapso rectal.",
+     "preguntas": [
+      "2022-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La malaria puede pasar al feto a través de la placenta.",
+     "preguntas": [
+      "2022-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ictericia, insuficiencia renal, anemia y trombopenia tras exposición = síndrome de Weil (leptospirosis grave).",
+     "preguntas": [
+      "2022-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leptospirosis la causan bacterias del género Leptospira.",
+     "preguntas": [
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ascariasis es la helmintiasis más frecuente en zonas tropicales.",
+     "preguntas": [
+      "2023-028"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Malaria",
+     "puntos": [
+      "Plasmodium transmitido por el mosquito Anopheles hembra. En la isla de La Española circula P. falciparum.",
+      "Fiebre, escalofríos, anemia, esplenomegalia. Diagnóstico con gota gruesa y frotis (trofozoítos en anillo) o prueba rápida.",
+      "Puede transmitirse a través de la placenta.",
+      "P. falciparum no complicado en La Española: cloroquina (sigue siendo sensible), más primaquina en dosis única baja.",
+      "Malaria grave: artesunato intravenoso."
+     ]
+    },
+    {
+     "titulo": "Leptospirosis",
+     "puntos": [
+      "Leptospira, por contacto con agua o tierra contaminada con orina de roedores; aumenta tras inundaciones.",
+      "Fase bacteriémica con fiebre, mialgias (sobre todo en pantorrillas) e inyección conjuntival.",
+      "Síndrome de Weil: ictericia, insuficiencia renal y hemorragias.",
+      "Tratamiento: doxiciclina o amoxicilina en las formas leves; penicilina G o ceftriaxona en las graves."
+     ]
+    },
+    {
+     "titulo": "Toxoplasmosis",
+     "puntos": [
+      "Toxoplasma gondii; heces de gato, carne poco cocida.",
+      "Congénita: tríada de Sabin (coriorretinitis, hidrocefalia, calcificaciones intracraneales difusas).",
+      "Tratamiento congénito: pirimetamina, sulfadiazina y ácido folínico."
+     ]
+    },
+    {
+     "titulo": "Helmintos y protozoos intestinales",
+     "puntos": [
+      "Ascaris lumbricoides: el helminto más frecuente en zonas tropicales. Paso pulmonar (síndrome de Löffler) y obstrucción intestinal en infestaciones masivas. Albendazol o mebendazol.",
+      "Giardia: diarrea crónica, malabsorción y esteatorrea. Metronidazol, tinidazol o nitazoxanida.",
+      "Filariasis linfática (Wuchereria bancrofti): linfedema; en La Española existe programa de eliminación con tratamiento masivo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda dos vacunas contra la malaria por P. falciparum (RTS,S y R21) en niños de zonas endémicas, en cuatro dosis desde los 5 meses de edad.",
+     "fuente": "OMS · Vacunas contra la malaria (actualización de 2023)",
+     "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Masculino de 16 años de edad viene a emergencia presentando: temperatura oral de 39.5 °C, cefalea, ictericia, mialgia. Además presenta orina oscura y escasa. ¿Cúal es el diagnóstico más probable?",
+     "r": "Leptospirosis"
+    },
+    {
+     "p": "¿Cuál de las siguientes es la vía de transmisión de la toxoplasmosis congénita?",
+     "r": "Transplacentaria"
+    },
+    {
+     "p": "La siguiente triada es característica de la toxoplasmosis congénita:",
+     "r": "Corioretinitis, hidrocefalia y calcificaciones cerebrales"
+    },
+    {
+     "p": "La parasitosis por trichuris trichiura que habita el intestino grueso presenta en niños de manera característica una de estas manifestaciones:",
+     "r": "Prolapso rectal"
+    },
+    {
+     "p": "Las leptospiras entran en el huésped humano a través de:",
+     "r": "Heridas de la piel o por las"
+    },
+    {
+     "p": "La Giardiasis se ha relacionado con:",
+     "r": "Retraso del crecimiento"
+    },
+    {
+     "p": "El diagnóstico de la malaria se establece con la identificación de los parásitos mediante un:",
+     "r": "Identificación de parásitos por frotis de sangre periférica"
+    },
+    {
+     "p": "La infección por Áscaris se puede presentar en edad preescolar o escolar temprana, se transmite por:",
+     "r": "La contaminación es sobre todo por vía mano-boca"
+    },
+    {
+     "p": "Cuál de estos parásitos ocasiona anemia y desnutrición proteica en los niños:",
+     "r": "Uncinarias"
+    },
+    {
+     "p": "¿Cuál de estos parásitos ocasiona prolapso rectal?",
+     "r": "Trichuris Trichiuras"
+    },
+    {
+     "p": "La malaria puede ser transmitida al feto por:",
+     "r": "A través de la placenta"
+    },
+    {
+     "p": "Paciente masculino de 10 años de edad, el cual nos llega vía emergencia con historia de fiebre de 4 días de evolución, cefalea intensa, malestar general, náuseas, vómitos, mialgias intensas debilitantes en especial en las extremidades inferiores, ictericia, dolor abdominal, hepatomegalia palpable, oligúrico, con hematuria y proteinuria en el análisis de orina, paciente luce letárgico. hemograma: glóbulos blancos: 12,000 mm3, granulocitos 55%, linfocitos 43%, hemoglobina: 10g/dl, hematocrito: 31%, plaquetas: 101xmm3. Urea: 60mg/dl, creatinina: 0.4mg/dl. Su diagnóstico más probable para esta paciente seria:",
+     "r": "Síndrome de Weil"
+    },
+    {
+     "p": "La Leptospirosis está causada por:",
+     "r": "Bacterias del género leptospira"
+    },
+    {
+     "p": "Es la helmintiasis más prevalente en humanos y la más frecuente en las áreas tropicales donde las condiciones medioambientales son óptimas para la maduración de los huevos en la tierra",
+     "r": "Ascariasis"
+    },
+    {
+     "p": "El diagnóstico de la malaria se establece por la identificación de los parásitos:",
+     "r": "En un frotis de sangre periférica"
+    },
+    {
+     "p": "La manifestación más frecuente de la toxoplasmosis aguda adquirida es:",
+     "r": "El aumento de tamaño de uno o de unos pocos ganglios linfáticos cervicales"
+    },
+    {
+     "p": "Período de incubación en leptospirosis:",
+     "r": "7-12 días"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-03",
+   "nombre": "Infecciones sistémicas en pediatría",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 22 veces.",
+   "guia": [
+    "Meningitis bacteriana aguda",
+    "Neumonía",
+    "Otitis media",
+    "Faringoamigdalitis",
+    "Sepsis",
+    "VIH",
+    "Tuberculosis"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La infección bacteriana grave más común entre 1 y 3 meses es la pielonefritis (infección urinaria).",
+     "preguntas": [
+      "2024-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La punción lumbar es el paso clave del diagnóstico de meningitis.",
+     "preguntas": [
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Streptococcus pneumoniae es el agente más frecuente de la meningitis bacteriana.",
+     "preguntas": [
+      "2025-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La meningitis piógena se confirma con el análisis del líquido cefalorraquídeo.",
+     "preguntas": [
+      "2016-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, letargo y petequias en un niño sugieren meningitis aguda.",
+     "preguntas": [
+      "2017-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falta de control prenatal es un factor de riesgo frecuente de sífilis congénita.",
+     "preguntas": [
+      "2017-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, adenopatías cervicales y membranas blanquecinas amigdalares = mononucleosis infecciosa.",
+     "preguntas": [
+      "2018-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma más eficaz de prevenir la tuberculosis del recién nacido es tratar bien a la madre.",
+     "preguntas": [
+      "2021-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tinción de Gram del LCR es positiva en la mayoría de las meningitis bacterianas.",
+     "preguntas": [
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis es, según el examen, la segunda causa de muerte por enfermedad infecciosa en el mundo.",
+     "preguntas": [
+      "2021-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acceso limitado a recursos (control prenatal) es el factor materno más asociado a sífilis congénita.",
+     "preguntas": [
+      "2021-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis no tratada en el embarazo se transmite al feto en casi el 100 % de los casos (sífilis precoz).",
+     "preguntas": [
+      "2021-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prevenir la sífilis en mujeres fértiles evita la sífilis congénita.",
+     "preguntas": [
+      "2021-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis no tratada en el embarazo se transmite al feto en casi el 100 % (sífilis precoz).",
+     "preguntas": [
+      "2022-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratar pronto la infección meningocócica previene secuelas graves.",
+     "preguntas": [
+      "2022-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tinción de Gram del LCR es positiva en la mayoría de las meningitis bacterianas.",
+     "preguntas": [
+      "2022-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los niños con anemia falciforme tienen el mayor riesgo de infección neumocócica.",
+     "preguntas": [
+      "2022-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más común de fiebre aguda en pediatría es infecciosa.",
+     "preguntas": [
+      "2022-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Haemophilus influenzae se transmite sobre todo por contacto directo (gotas).",
+     "preguntas": [
+      "2022-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre de 3 semanas sin causa tras estudio = fiebre de origen desconocido.",
+     "preguntas": [
+      "2022-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de tuberculosis materna activa, se separa al recién nacido hasta descartarla.",
+     "preguntas": [
+      "2023-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperpirexia es una temperatura mayor de 41 °C.",
+     "preguntas": [
+      "2026-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fiebre en el niño",
+     "puntos": [
+      "La causa más común de fiebre aguda es infecciosa, casi siempre viral.",
+      "Hiperpirexia: más de 41 °C.",
+      "Fiebre de origen desconocido: más de 8 días (o 3 semanas según la definición clásica) sin causa tras estudio inicial.",
+      "Menores de 3 meses con fiebre: valoración completa por riesgo de infección bacteriana grave."
+     ]
+    },
+    {
+     "titulo": "Meningitis bacteriana",
+     "puntos": [
+      "Neonatos: estreptococo del grupo B, E. coli, Listeria. Después del mes: neumococo y meningococo; Hib en no vacunados.",
+      "Clínica: fiebre, cefalea, rigidez de nuca, vómitos; en lactantes, fontanela abombada e irritabilidad.",
+      "LCR: muchos neutrófilos, glucosa baja y proteínas altas.",
+      "Tratamiento empírico: ceftriaxona (más vancomicina por neumococo resistente); en neonatos, ampicilina con cefotaxima o gentamicina. Dexametasona antes del antibiótico en la meningitis por Hib y neumococo.",
+      "Secuela más frecuente: sordera neurosensorial."
+     ]
+    },
+    {
+     "titulo": "Neumonía, otitis y faringitis",
+     "puntos": [
+      "Neumonía bacteriana: neumococo es el principal. La taquipnea es el mejor signo.",
+      "Criterios de ingreso: hipoxemia, tiraje, menor de 3-6 meses, inmunodepresión, mal estado general.",
+      "Los niños con anemia falciforme tienen gran riesgo de infección neumocócica (asplenia funcional).",
+      "Otitis media aguda: neumococo, Haemophilus no tipable y Moraxella; amoxicilina a dosis altas."
+     ]
+    },
+    {
+     "titulo": "Tuberculosis y VIH",
+     "puntos": [
+      "Tuberculosis infantil: casi siempre por contacto con un adulto bacilífero. Diagnóstico difícil: PPD o IGRA, radiografía y aspirado gástrico.",
+      "La BCG protege de las formas graves (miliar y meníngea), no de la infección."
+     ]
+    },
+    {
+     "titulo": "Sepsis",
+     "puntos": [
+      "Sepsis: infección con disfunción orgánica que pone en riesgo la vida.",
+      "Primera hora: oxígeno, accesos, cultivos, antibiótico de amplio espectro y bolos de líquido cristaloide si hay hipoperfusión (con cautela donde no hay cuidados intensivos)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los criterios de Phoenix (2024) definen la sepsis pediátrica como infección con al menos 2 puntos en una escala de disfunción respiratoria, cardiovascular, de coagulación o neurológica, y el shock séptico como sepsis con al menos 1 punto cardiovascular.",
+     "fuente": "Criterios de Phoenix · JAMA 2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38245897/",
+     "anio": 2024
+    },
+    {
+     "texto": "La OMS publicó en 2025 sus primeras guías globales de meningitis, que cubren diagnóstico, antibioterapia, tratamiento adyuvante y cuidado de las secuelas.",
+     "fuente": "OMS 2025 · Guías de diagnóstico, tratamiento y cuidado de la meningitis",
+     "url": "https://www.who.int/news/item/10-04-2025-who-launches-first-ever-guidelines-on-meningitis-diagnosis--treatment-and-care",
+     "anio": 2025
+    },
+    {
+     "texto": "La OMS recomienda tratar 4 meses (en vez de 6) la tuberculosis no grave sensible en niños de 3 meses a 16 años, según el ensayo SHINE.",
+     "fuente": "OMS 2022 · Tuberculosis en niños y adolescentes, módulo 5",
+     "url": "https://tbksp.who.int/en/node/3022",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El diagnóstico de meningitis piógena aguda en niños se confirma mediante:",
+     "r": "Análisis del líquido céfaloraquídeo."
+    },
+    {
+     "p": "Niño de 2 años es traido a la consulta por presentar fiebre, anorexia, síntomas de infección de vías respiratorias superiores, síntomas gastrointestinales, letargo, petequias, con estos hallazgos podemos pensar en:",
+     "r": "Meningitis Aguda"
+    },
+    {
+     "p": "Es un factor de riesgo visto con gran frecuencia asociado con sífilis congénita:",
+     "r": "Falta de atención prenatal"
+    },
+    {
+     "p": "Masculino de 12 años quien se queja de malestar general, cansancio, fiebre de varios días de evolución, dolor abdominal en hipocondrio izquierdo y mialgia de 10 días de evolución. Antecedentes de calendario inmunización completo. A la exploración presenta: adenopatía generalizada con predominio cervical anterior, posterior y submaxilar. A nivel faringoamigdalar se observan membranas blanquecinas. ¿Cuál es su diagnóstico?",
+     "r": "Mononucleosis infecciosa"
+    },
+    {
+     "p": "El modo más eficaz para prevenir la infección y la enfermedad de la tuberculosis en el recién nacido y lactante consiste en:",
+     "r": "Tratamiento adecuado a la madre"
+    },
+    {
+     "p": "La tinción de Gram del L.C.R. es un resultado positivo en la mayoría de los pacientes:",
+     "r": "Meningitis bacteriana"
+    },
+    {
+     "p": "La segunda causa de muerte por una enfermedad infecciosa en el mundo se estima que es por:",
+     "r": "Tuberculosis"
+    },
+    {
+     "p": "Los factores maternos asociados con más frecuencia de sífilis congénita son:",
+     "r": "El acceso limitado a los recursos"
+    },
+    {
+     "p": "La sífilis no tratada durante el embarazo tiene una tasa de transmisión vertical de:",
+     "r": "Próximo al 100%"
+    },
+    {
+     "p": "La prevención de la sífilis en las mujeres en edad fértil está ligada a la atención primaria y evita la:",
+     "r": "Sífilis congénita"
+    },
+    {
+     "p": "La sífilis no tratada durante el embarazo tiene una tasa de transmisión vertical de:",
+     "r": "Próximo al 100%"
+    },
+    {
+     "p": "El tratamiento precoz de las infecciones meningocócicas puede:",
+     "r": "Prevenir la aparición de secuelas graves"
+    },
+    {
+     "p": "La mayoría de pacientes con meningitis bacteriana la tinción de Gram del Líquido Cefalorraquídeo da:",
+     "r": "Resultado positivo en la mayoría de los pacientes"
+    },
+    {
+     "p": "Los niños en mayor riesgo de infección neumocócicas son:",
+     "r": "Paciente con anemia falciforme"
+    },
+    {
+     "p": "La causa de fiebre en pediatría se puede clasificar en cuatro categorías principales, ¿cuál de estas es la más común de fiebre aguda?",
+     "r": "Infecciosa"
+    },
+    {
+     "p": "1,334. El modo más frecuente de transmisión de haemophilus influenzae es por:",
+     "r": "Contacto directo"
+    },
+    {
+     "p": "Paciente masculino lactante mayor de 1 año de edad, el cual nos llega vía emergencia con historia de fiebre de 1 mes de evolución, termometrada en un centro de salud de su comunidad, oscilando entre 38-39°C. Ha sido evaluado de manera ambulatoria e intrahospitalaria durante 3 semanas, pero aún no se tiene causa identificada. Según la clasificación de fiebre, nuestro paciente cursa con:",
+     "r": "Fiebre de origen desconocido"
+    },
+    {
+     "p": "Si sospecha que una madre gestante tiene tuberculosis en el momento, usted debe:",
+     "r": "Separar al recién nacido de la madre hasta que esta se realice radiografías de tórax"
+    },
+    {
+     "p": "La infección bacteriana grave más común en niños de 1 a 3 meses es:",
+     "r": "Pielonefritis"
+    },
+    {
+     "p": "¿Cuál es el paso más importante en el diagnóstico de la meningitis?",
+     "r": "Punción lumbar"
+    },
+    {
+     "p": "¿Cuál de los siguientes microorganismos continúa siendo el agente identificado con mayor frecuencia en meningitis de causa bacteriana?",
+     "r": "Streptococcus pneumoniae"
+    },
+    {
+     "p": "Se denomina hiperpirexia a una temperatura corporal:",
+     "r": "Mayor de 41ºC"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-04",
+   "nombre": "Enfermedades prevenibles por vacunas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 11 veces.",
+   "guia": [
+    "Tetanos ( clostridium tetani)",
+    "Difteria",
+    "Rabia-hidrofobia",
+    "Tuberculosis (microbacteriun tuberculosis)",
+    "Sífilis",
+    "Sarampión",
+    "Rubeola",
+    "Parotiditis",
+    "Tosferiana",
+    "Varicela",
+    "Influenza A y B",
+    "Virus del herpes simple",
+    "Rotavirus"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La prevención primaria de la rabia es vacunar a todos los animales domésticos.",
+     "preguntas": [
+      "2024-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, tos, conjuntivitis, enantema y exantema céfalo-caudal = sarampión: medidas de soporte y vitamina A.",
+     "preguntas": [
+      "2025-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La panencefalitis esclerosante subaguda es una complicación tardía del sarampión con deterioro neurológico progresivo.",
+     "preguntas": [
+      "2025-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bordetella pertussis produce la tos ferina.",
+     "preguntas": [
+      "2016-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las manchas de Koplik son características del sarampión.",
+     "preguntas": [
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre alta y exantema rosado en el tronco al ceder la fiebre = exantema súbito.",
+     "preguntas": [
+      "2018-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rabia afecta sobre todo a jóvenes pobres.",
+     "preguntas": [
+      "2018-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Faringitis con pseudomembranas nasales o faríngeas = difteria.",
+     "preguntas": [
+      "2021-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevención primaria de la rabia es vacunar a todos los animales domésticos.",
+     "preguntas": [
+      "2022-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bordetella pertussis produce la tos ferina.",
+     "preguntas": [
+      "2022-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Febrícula, conjuntivitis, dolor faríngeo y adenopatías cervicales = rubéola, según el examen.",
+     "preguntas": [
+      "2026-025"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tétanos y difteria",
+     "puntos": [
+      "Tétanos: toxina de Clostridium tetani (tetanospasmina) que bloquea la inhibición motora. Trismo, risa sardónica y opistótonos.",
+      "Tétanos neonatal: por cuidado del cordón sin higiene en hijos de madre no vacunada.",
+      "Tratamiento: inmunoglobulina antitetánica, metronidazol, cuidado de la herida y control de espasmos.",
+      "Difteria: membrana grisácea adherida en faringe, cuello de toro; la toxina causa miocarditis y neuropatía. Antitoxina y penicilina o eritromicina."
+     ]
+    },
+    {
+     "titulo": "Tos ferina",
+     "puntos": [
+      "Bordetella pertussis. Fases catarral, paroxística (tos en accesos con gallo inspiratorio y vómitos) y de convalecencia.",
+      "En lactantes pequeños: apneas y cianosis; linfocitosis marcada.",
+      "Tratamiento y profilaxis de contactos: azitromicina.",
+      "La vacuna dTpa en el embarazo protege al recién nacido."
+     ]
+    },
+    {
+     "titulo": "Exantemas virales",
+     "puntos": [
+      "Sarampión: fiebre alta, tos, coriza, conjuntivitis, manchas de Koplik y exantema cefalocaudal. Complicaciones: neumonía (principal causa de muerte), encefalitis y panencefalitis esclerosante subaguda. Vitamina A.",
+      "Rubéola: febrícula, adenopatías retroauriculares y occipitales, exantema leve. Congénita: sordera, cataratas, cardiopatía (ductus).",
+      "Varicela: lesiones en distintos estadios («cielo estrellado»). No dar aspirina (síndrome de Reye).",
+      "Parotiditis: inflamación parotídea; complicaciones: orquitis, meningitis, pancreatitis."
+     ]
+    },
+    {
+     "titulo": "Rabia",
+     "puntos": [
+      "Mordedura de animal infectado; encefalitis casi siempre mortal una vez hay síntomas (hidrofobia).",
+      "Profilaxis tras la exposición: lavado abundante de la herida, vacuna e inmunoglobulina en las exposiciones graves.",
+      "La prevención primaria es vacunar a los perros y gatos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2025 los casos de sarampión en las Américas se multiplicaron por 31 frente a 2024, con 11 313 casos y 23 muertes hasta septiembre. La OPS pide un 95 % de cobertura con dos dosis.",
+     "fuente": "OPS 2025 · Llamado a reforzar la vacunación frente al sarampión",
+     "url": "https://www.paho.org/en/news/19-9-2025-paho-intensifies-call-strengthen-vaccination-light-rising-measles-cases-americas",
+     "anio": 2025
+    },
+    {
+     "texto": "La OMS acorta la profilaxis antirrábica tras la exposición a una semana: vacuna intradérmica en dos sitios los días 0, 3 y 7.",
+     "fuente": "OMS 2018 · Documento de posición sobre vacunas antirrábicas",
+     "url": "https://www.who.int/teams/control-of-neglected-tropical-diseases/rabies/pep-recommendations",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Normas Programa ampliado de inmunización (PAI). Ministerio de Salud Pública y Asistencia Social. Santo Domingo, República Dominicana; 2008. ¿Cuál es el microorganismo encargado de producir la tos ferina?",
+     "r": "Bordetella pertussis"
+    },
+    {
+     "p": "Las manchas de Koplik son características de:",
+     "r": "Sarampión"
+    },
+    {
+     "p": "Niño de 18 meses de edad, acude a consulta por presentar exantema que ha apareció en la a mañana de forma brusca. Los padres dicen que los días anteriores había presentado fiebre y que hace unas 24 horas se observó un exantema máculo papuloso de color rosado que principalmente en el tronco. ¿Cuál es su diagnóstico?",
+     "r": "Exantema súbito"
+    },
+    {
+     "p": "La rabia está presente en todos los continentes y afecta de forma predominante a:",
+     "r": "Jóvenes pobres"
+    },
+    {
+     "p": "Un niño de 6 años es recibido en la emergencia de pediatría por cuadro de febrículas, al examen físico se encuentra faringitis y placas pseudomembranosas alojadas en cavidad nasal o faríngea.",
+     "r": "Difteria"
+    },
+    {
+     "p": "La prevención primaria de la infección por rabia consiste en:",
+     "r": "Vacunación de todos los animales domésticos"
+    },
+    {
+     "p": "¿Cuál es el microorganismo que produce la tosferina?",
+     "r": "Bordetella Perlussis"
+    },
+    {
+     "p": "La prevención primaria de la infección por rabia canina consiste en:",
+     "r": "Vacunación de todos los animales domésticos"
+    },
+    {
+     "p": "Un niño de 2 años llega al servicio de emergencia con fiebre alta, tos, enantema y conjuntivitis. Al examen físico, se observa una erupción maculopapular que comienza en la cara y se extiende al resto del cuerpo. ¿Cuál es la opción diagnóstica más probable y cuál sería el tratamiento más apropiado?",
+     "r": "Sarampión; medidas sintomáticas y administrar vitamina A."
+    },
+    {
+     "p": "Niño de 9 años, previamente saludable, comienza a presentar cambios de conducta, deterioro cognitivo o del rendimiento escolar, irritabilidad, disminución de la atención o episodios de ira. En la historia clínica, se menciona que el paciente contrajo sarampión a los 2 años y no recibió vacunas luego de los 6 meses de edad. Basado en esta información, ¿cuál sería el diagnóstico más probable?",
+     "r": "Panencefalitis esclerosante subaguda"
+    },
+    {
+     "p": "¿Cuál es el diagnóstico más probable en un niño con febrícula, eritema ocular, dolor faríngeo, malestar general, cefalea y linfadenopatía cervical?",
+     "r": "Rubéola"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-05",
+   "nombre": "Dengue",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Clasificación",
+    "Diagnóstico",
+    "Pruebas de laboratorio",
+    "Tratamiento",
+    "Complicaciones",
+    "Pronóstico",
+    "Prevención",
+    "Diagnóstico diferencial"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Muchas muertes por dengue grave se deben a la sobrehidratación.",
+     "preguntas": [
+      "2024-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo de incubación del dengue es de 1 a 7 días, según el examen.",
+     "preguntas": [
+      "2024-037"
+     ],
+     "nota": "Otras fuentes dan de 3 a 14 días (habitualmente 4-7)."
+    },
+    {
+     "texto": "En el dengue, la sobrehidratación puede causar insuficiencia cardiaca.",
+     "preguntas": [
+      "2024-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hepatomegalia dolorosa con signos de fuga plasmática en un niño febril = dengue grave (fiebre hemorrágica).",
+     "preguntas": [
+      "2021-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el dengue con shock, el tratamiento es la reposición rápida de líquidos intravenosos.",
+     "preguntas": [
+      "2021-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dengue se previene evitando el almacenamiento de agua (criaderos del Aedes).",
+     "preguntas": [
+      "2021-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el dengue hemorrágico son frecuentes las petequias en frente y extremidades.",
+     "preguntas": [
+      "2022-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muchas muertes por dengue grave se deben a la sobrehidratación.",
+     "preguntas": [
+      "2023-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente y transmisión",
+     "puntos": [
+      "Virus del dengue (4 serotipos, flavivirus), transmitido por Aedes aegypti.",
+      "Una segunda infección por otro serotipo aumenta el riesgo de dengue grave (potenciación por anticuerpos)."
+     ]
+    },
+    {
+     "titulo": "Fases y clasificación",
+     "puntos": [
+      "Fase febril (2-7 días), fase crítica (al ceder la fiebre, por fuga plasmática) y fase de recuperación.",
+      "Clasificación OMS: dengue sin signos de alarma, con signos de alarma y grave.",
+      "Signos de alarma: dolor abdominal intenso, vómitos persistentes, acumulación de líquidos, sangrado de mucosas, letargia, hepatomegalia, hematocrito en aumento con plaquetas en caída.",
+      "Dengue grave: shock por fuga plasmática, hemorragia grave o daño de órgano."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "Primeros 5 días: antígeno NS1 o PCR. Después: IgM.",
+      "Prueba del torniquete, hemograma seriado (hematocrito y plaquetas).",
+      "Paracetamol; evitar AINE y aspirina.",
+      "Con signos de alarma: cristaloides intravenosos con control del hematocrito.",
+      "Muchas muertes se deben a sobrehidratación en la fase de recuperación, cuando el líquido vuelve al espacio intravascular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS publicó en 2025 sus primeras guías integradas de manejo clínico de dengue, chikungunya, Zika y fiebre amarilla, con recomendaciones para casos ambulatorios y hospitalizados.",
+     "fuente": "OMS 2025 · Guías de manejo clínico de las arbovirosis",
+     "url": "https://www.who.int/publications/i/item/9789240111110",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Niño de 9 años llega a emergencias con historial de presentar fiebre de comienzo bruscos malestar general, vómitos, cefalea, anorexia y tos. Petequias diseminadas en la frente y las extremidades, equimosis, y hemorragias en los sitios de punción venosa. A la exploración física se palpa el hígado de 4-6 cm por debajo del reborde costal derecho, presión diastólica aumentada. ¿Usted cómo médico general, en que diagnóstico pensaría?",
+     "r": "Fiebre hemorrágica y dengue"
+    },
+    {
+     "p": "¿Qué tratamiento le indicaría al niño?",
+     "r": "Reposición intravenoso rápida de líquidos y electrolitos"
+    },
+    {
+     "p": "¿De qué manera se pudo haber prevenido esta patología?",
+     "r": "Evitar almacenamiento de agua"
+    },
+    {
+     "p": "En la fiebre hemorrágica dengue son frecuentes:",
+     "r": "Las petequias diseminadas por la frente y las extremidades"
+    },
+    {
+     "p": "Muchos de los fallecimientos ocurridos en los pacientes con fiebre hemorrágica por dengue se deben a:",
+     "r": "Sobrehidratación"
+    },
+    {
+     "p": "Muchos de los fallecimientos ocurridos en los pacientes con fiebre hemorrágica por dengue se deben a:",
+     "r": "Sobrehidratación"
+    },
+    {
+     "p": "El periodo de incubación del dengue es de:",
+     "r": "1 a 7 días"
+    },
+    {
+     "p": "En el manejo de los líquidos en el dengue se debe evitar la hiperhidratación que puede contribuir a:",
+     "r": "Insuficiencia cardíaca"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-06",
+   "nombre": "Estafilococos (del grupo A y grupo B)",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El impétigo es una infección cutánea vesiculosa que evoluciona a costra, sobre todo en niños.",
+     "preguntas": [
+      "2018-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Staphylococcus aureus",
+     "puntos": [
+      "Coco grampositivo en racimos, catalasa y coagulasa positivo.",
+      "Infecciones de piel (impétigo ampolloso, forúnculos, abscesos), osteomielitis, artritis séptica, neumonía con neumatoceles, endocarditis.",
+      "Toxinas: síndrome de la piel escaldada (exfoliatinas), shock tóxico, intoxicación alimentaria.",
+      "Causa importante de infección neonatal.",
+      "Tratamiento: oxacilina o cefazolina; si es resistente a meticilina (SARM), vancomicina o clindamicina. Los abscesos se drenan."
+     ]
+    },
+    {
+     "titulo": "Estreptococo del grupo B (S. agalactiae)",
+     "puntos": [
+      "Principal causa de sepsis y meningitis neonatal.",
+      "Precoz (primeros 7 días): transmisión vertical; asociada a rotura prolongada de membranas, prematuridad y fiebre intraparto. Neumonía y sepsis.",
+      "Tardía (de 1 semana a 3 meses): meningitis.",
+      "Prevención: cribado materno y profilaxis intraparto con penicilina o ampicilina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG recomienda el cribado universal del estreptococo del grupo B con cultivo vaginorrectal entre las semanas 36 0/7 y 37 6/7 (antes empezaba en la 35), válido hasta las 41 semanas.",
+     "fuente": "ACOG Committee Opinion 797 (2020) y AAP 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33649090/",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es una infección de la piel, inicialmente vesiculosa, que evoluciona a costra y que afecta sobre todo a los niños:",
+     "r": "Impétigo"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-07",
+   "nombre": "EDA ( Gastroenteritis )",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiologia",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Giardia lamblia se transmite sobre todo por agua contaminada.",
+     "preguntas": [
+      "2016-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las infecciones gastrointestinales se transmiten por vía fecal-oral.",
+     "preguntas": [
+      "2021-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las infecciones gastrointestinales se transmiten por vía fecal-oral.",
+     "preguntas": [
+      "2022-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la diarrea secretora, agua y electrolitos pasan a la luz intestinal.",
+     "preguntas": [
+      "2022-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diarrea es la causa más frecuente de shock hipovolémico en niños en el mundo.",
+     "preguntas": [
+      "2022-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los virus son la causa más frecuente de diarrea en menores de 2 años.",
+     "preguntas": [
+      "2023-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diarrea del destete aparece hacia los 6 meses.",
+     "preguntas": [
+      "2023-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El megacolon congénito no produce diarrea (produce estreñimiento).",
+     "preguntas": [
+      "2026-035"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etiología y mecanismos",
+     "puntos": [
+      "Los virus son la causa más frecuente en menores de 2 años; el rotavirus es el clásico en lactantes no vacunados.",
+      "Diarrea secretora: el agua y los electrolitos salen a la luz intestinal (cólera, E. coli enterotoxigénica).",
+      "Diarrea invasiva (disentería): sangre y moco (Shigella, Campylobacter, Salmonella, E. coli enteroinvasiva, amebas).",
+      "Transmisión fecal-oral."
+     ]
+    },
+    {
+     "titulo": "Valoración de la deshidratación",
+     "puntos": [
+      "Plan A (sin deshidratación): más líquidos y seguir alimentando en casa.",
+      "Plan B (algún grado): sales de rehidratación oral 75 ml/kg en 4 horas.",
+      "Plan C (grave o shock): Ringer lactato o salino intravenoso, 100 ml/kg.",
+      "La diarrea es la causa más frecuente de shock hipovolémico en niños en el mundo."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Sales de rehidratación oral de baja osmolaridad.",
+      "Zinc 10-14 días: 10 mg/día en menores de 6 meses y 20 mg/día en mayores.",
+      "No suspender la lactancia ni la alimentación.",
+      "Antibiótico solo en disentería, cólera grave o sospecha de giardiasis o amebiasis; no antidiarreicos en niños.",
+      "Prevención: lactancia materna, agua segura, lavado de manos y vacuna del rotavirus.",
+      "Diarrea del destete: hacia los 6 meses, al introducir alimentos y agua contaminados."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "OMS y UNICEF recomiendan sales de baja osmolaridad y zinc 10-14 días en la diarrea infantil: el zinc acorta el episodio y reduce los episodios de los 2-3 meses siguientes.",
+     "fuente": "OMS · eLENA, zinc en la diarrea",
+     "url": "https://www.who.int/tools/elena/bbc/zinc-diarrhoea",
+     "anio": 2004
+    },
+    {
+     "texto": "UNICEF recoge que la OMS propone una dosis menor de zinc (5 mg al día hasta 14 días) para reducir efectos adversos como los vómitos.",
+     "fuente": "UNICEF · Actualización del mercado de SRO y zinc",
+     "url": "https://www.unicef.org/supply/market-update-oral-rehydration-salts-ors-and-zinc"
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El mayor vehículo de transmisión de infecciones por giardia lamblia es:",
+     "r": "Agua contaminada"
+    },
+    {
+     "p": "La diseminación de infección del tracto gastro-intestinal, ¿A través de que vía se realiza?",
+     "r": "Vía fecal oral"
+    },
+    {
+     "p": "La diseminación de infecciones del tracto gastrointestinal se realiza a través de la vía:",
+     "r": "Por vía fecal-oral"
+    },
+    {
+     "p": "La diarrea secretora se caracteriza por flujos de agua y electrolitos a:",
+     "r": "Luz intestinal"
+    },
+    {
+     "p": "La causa más frecuente de shock hipovolémico en los niños en todo el mundo se debe en la mayoría de los casos a:",
+     "r": "Diarrea"
+    },
+    {
+     "p": "La causa más frecuente de diarrea en menores de 2 años es:",
+     "r": "Virus"
+    },
+    {
+     "p": "La diarrea del destete ocurre:",
+     "r": "A los 6 meses"
+    },
+    {
+     "p": "¿Cuál de las siguientes condiciones no produce diarrea?",
+     "r": "Megacolon congénito"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-08",
+   "nombre": "Amebiasis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La amebiasis en niños se diagnostica con el examen coprológico.",
+     "preguntas": [
+      "2016-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea con sangre y tenesmo en un niño: Entamoeba histolytica, según el examen.",
+     "preguntas": [
+      "2017-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amebiasis se adquiere al ingerir quistes de E. histolytica.",
+     "preguntas": [
+      "2018-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amebiasis se contagia sobre todo por alimentos o agua contaminados.",
+     "preguntas": [
+      "2022-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente y transmisión",
+     "puntos": [
+      "Entamoeba histolytica; quistes por agua o alimentos contaminados.",
+      "Hay que distinguirla de E. dispar, no patógena e indistinguible al microscopio."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Portador asintomático, colitis amebiana (disentería con sangre y moco, úlceras «en botón de camisa») y ameboma.",
+      "Absceso hepático amebiano: fiebre y dolor en hipocondrio derecho; lóbulo derecho; contenido en «pasta de anchoas»."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "Heces (trofozoítos con hematíes fagocitados), antígeno o PCR; serología en el absceso.",
+      "Tratamiento: metronidazol o tinidazol (acción tisular y en la luz), seguidos de un amebicida luminal (paromomicina, yodoquinol).",
+      "El absceso rara vez necesita drenaje."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por medio de cuál de estos estudios de laboratorio podemos diagnosticar una amebiasis en niños?",
+     "r": "Coprológico"
+    },
+    {
+     "p": "Un escolar de 7 años de edad es traido a la sala de emergencia por presentar dolor abdominal, cólico, fiebre y diarrea. A partir de las informaciones que la madre ofrece, llegamos a la conclusión de que además presenta evacuaciones con estrias de sangre y tenesmo. ¿ Cuál es el microorganismo más probable causante de estas manifestaciones clínicas?",
+     "r": "Entamoeba hystolítica"
+    },
+    {
+     "p": "La enfermedad producida por E. Histolytica es ocasiona por:",
+     "r": "Ingestión de los quistes del parásito."
+    },
+    {
+     "p": "Las vías más frecuentes de contaminación de amebiasis son:",
+     "r": "Alimentos o el agua contaminada"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-09",
+   "nombre": "Shigella",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente",
+     "puntos": [
+      "Shigella: bacilo gramnegativo muy contagioso; bastan unas pocas bacterias.",
+      "S. dysenteriae tipo 1 produce toxina Shiga y puede causar síndrome urémico hemolítico."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Fiebre alta, dolor cólico, tenesmo y disentería.",
+      "Convulsiones febriles en niños pequeños (encefalopatía).",
+      "Complicaciones: síndrome urémico hemolítico, prolapso rectal, artritis reactiva."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Rehidratación y antibiótico en la disentería: azitromicina, ciprofloxacino o ceftriaxona según la resistencia local.",
+      "Las resistencias son frecuentes: guiarse por el antibiograma."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los CDC alertaron en 2023 del aumento de Shigella extremadamente resistente (XDR), resistente a azitromicina, ciprofloxacino, ceftriaxona, cotrimoxazol y ampicilina.",
+     "fuente": "CDC 2023 · Alerta HAN sobre Shigella XDR",
+     "url": "https://cdc.gov/han/2023/han00486.html",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "pedia_inf-10",
+   "nombre": "Salmonella",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Salmonela no tifoidea",
+     "puntos": [
+      "Gastroenteritis por huevos, aves o reptiles. Fiebre, diarrea y dolor abdominal.",
+      "No se dan antibióticos en la forma leve: prolongan el estado de portador.",
+      "Sí en menores de 3 meses, inmunodeprimidos, drepanocitosis o bacteriemia.",
+      "En la drepanocitosis, Salmonella es causa clásica de osteomielitis."
+     ]
+    },
+    {
+     "titulo": "Fiebre tifoidea",
+     "puntos": [
+      "Salmonella Typhi; solo humana; agua y alimentos contaminados.",
+      "Fiebre progresiva, bradicardia relativa, roséola, hepatoesplenomegalia, estreñimiento o diarrea.",
+      "Diagnóstico: hemocultivo en la primera semana.",
+      "Complicaciones: hemorragia y perforación intestinal (íleon) en la 3.ª semana.",
+      "Tratamiento: ceftriaxona o azitromicina; resistencias crecientes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda la vacuna conjugada contra la fiebre tifoidea en una sola dosis desde los 6 meses en países endémicos, con campañas de rescate hasta los 15 años.",
+     "fuente": "OMS 2018 · Recomendación de la vacuna conjugada contra la fiebre tifoidea",
+     "url": "https://www.who.int/news/item/03-04-2018-who-recommends-use-of-first-typhoid-conjugate-vaccine",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "pedia_inf-11",
+   "nombre": "Cólera",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 13 veces.",
+   "guia": [
+    "Definición",
+    "Etioloíia",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El cólera se transmite sobre todo por agua contaminada.",
+     "preguntas": [
+      "2024-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo distintivo del cólera son las heces profusas en «agua de arroz» con olor a pescado.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el cólera grave las pérdidas fecales pueden llegar a 500-1000 ml por hora.",
+     "preguntas": [
+      "2025-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea profusa sin fiebre con olor a pescado en una niña = cólera.",
+     "preguntas": [
+      "2016-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fontanela y ojos hundidos, sin lágrimas, pulso filiforme = cólera grave (deshidratación grave).",
+     "preguntas": [
+      "2017-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control del cólera se basa en agua segura y saneamiento.",
+     "preguntas": [
+      "2018-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los únicos huéspedes conocidos del cólera son los seres humanos.",
+     "preguntas": [
+      "2021-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoglucemia es común en niños con cólera.",
+     "preguntas": [
+      "2021-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rehidratación es el pilar del tratamiento del cólera porque reduce la mortalidad.",
+     "preguntas": [
+      "2021-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las instalaciones sanitarias son clave para prevenir el cólera.",
+     "preguntas": [
+      "2021-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rehidratación en el cólera disminuye la mortalidad.",
+     "preguntas": [
+      "2022-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cólera tiende a producir brotes.",
+     "preguntas": [
+      "2023-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cólera se controla con agua segura y mejor higiene.",
+     "preguntas": [
+      "2023-038"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente y epidemiología",
+     "puntos": [
+      "Vibrio cholerae O1 y O139. La toxina colérica activa la adenilato ciclasa y causa diarrea secretora.",
+      "Agua y alimentos contaminados; tiende a producir brotes donde faltan agua segura y saneamiento.",
+      "En La Española llegó en 2010 a Haití y reapareció en 2022."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Diarrea acuosa abundante e indolora en «agua de arroz», vómitos y deshidratación rápida.",
+      "Puede matar en horas por shock hipovolémico."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y control",
+     "puntos": [
+      "La rehidratación es lo que reduce la mortalidad: sales orales y, en casos graves, Ringer lactato intravenoso.",
+      "Antibiótico en casos con deshidratación moderada o grave: dosis única de doxiciclina o azitromicina (de elección en niños).",
+      "Zinc en niños.",
+      "Control: agua segura, saneamiento e higiene; vacuna oral en brotes y zonas de riesgo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En el rebrote de cólera de Haití de 2022, la República Dominicana confirmó casos importados.",
+     "fuente": "OMS 2022 · Disease Outbreak News, cólera en Haití",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON427",
+     "anio": 2022
+    },
+    {
+     "texto": "Por la escasez mundial de vacuna oral, el grupo internacional de coordinación pasó en los brotes de dos dosis a una sola dosis, menos eficaz en niños pequeños.",
+     "fuente": "OPS 2022 · Evaluación de riesgo del cólera en La Española",
+     "url": "https://paho.org/sites/default/files/2023-01/final2022decemberrisk-assessmentcholerahispaniolaen.pdf",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Femenina de 8 años acude a emergencia por diarrea profusa sin fiebre con olor a pescado. ¿Cuál es su impresión diagnóstica?",
+     "r": "Cólera"
+    },
+    {
+     "p": "Lactante llega a emergencia con una deshidratación que se manifiesta por disminución de la diuresis, fontanelas hundidas, ojos hundidos, ausencia de lágrimas, sequedad de mucosa oral, pulso filiforme, taquicardia debemos pensar que estamos frente a una:",
+     "r": "Enfermedad grave de cólera"
+    },
+    {
+     "p": "En la prevención de la enfermedad diarreica por cólera, los principales pilares de control son:",
+     "r": "Disponibilidad de un suministro"
+    },
+    {
+     "p": "Los únicos huéspedes conocidos del cólera son:",
+     "r": "Son seres humanos"
+    },
+    {
+     "p": "¿Cuál de estas entidades es común con niños con cólera?",
+     "r": "Hipoglicemia"
+    },
+    {
+     "p": "La rehidratación es el pilar fundamental del tratamiento en paciente con cólera. ¿Por qué?",
+     "r": "Disminuye la mortalidad"
+    },
+    {
+     "p": "En la prevención del cólera es importante tener:",
+     "r": "Instalaciones sanitarias"
+    },
+    {
+     "p": "La rehidratación es el pilar fundamental del tratamiento en paciente de cólera. ¿Cuál de las siguientes condiciones evitaría?",
+     "r": "Disminuye la mortalidad"
+    },
+    {
+     "p": "El cólera es una de las enfermedades que tiene mayor propensión a producir:",
+     "r": "Brotes"
+    },
+    {
+     "p": "Los principales pilares en el control del cólera son:",
+     "r": "Suministro de agua segura y mejora de la higiene"
+    },
+    {
+     "p": "Los principales modos de transmisión del cólera son:",
+     "r": "Consumo de agua contaminadas"
+    },
+    {
+     "p": "La marca distintiva de la enfermedad del cólera es:",
+     "r": "Heces profusas en “agua de arroz” con olor a pescado"
+    },
+    {
+     "p": "Paciente femenina de 10 años, con diarrea de inicio abrupto acuosa profusa, con pródromo de anorexia y molestias abdominales, con heces con apariencia de agua de arroz, con pérdidas de heces indoloras y muy profusas. Se le diagnostica colera grave, que volumen de perdidas por heces fecales se debería esperar?",
+     "r": "Entre 500 a 1000 ml por hora"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-12",
+   "nombre": "Escherichia Coli",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Escherichia coli es el germen más frecuente de la infección urinaria en pediatría.",
+     "preguntas": [
+      "2016-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En países en desarrollo, Escherichia coli enteropatógena es causa importante de diarrea aguda.",
+     "preguntas": [
+      "2022-239"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patotipos diarreicos",
+     "puntos": [
+      "Enterotoxigénica (ETEC): diarrea acuosa; la causa más frecuente de diarrea del viajero y muy común en niños de países en desarrollo.",
+      "Enteropatógena (EPEC): diarrea en lactantes, lesiones de adherencia y borrado.",
+      "Enteroinvasiva (EIEC): disentería parecida a la shigelosis.",
+      "Enterohemorrágica o productora de toxina Shiga (STEC, O157:H7): diarrea sanguinolenta y síndrome urémico hemolítico.",
+      "Enteroagregativa (EAEC): diarrea persistente."
+     ]
+    },
+    {
+     "titulo": "Síndrome urémico hemolítico",
+     "puntos": [
+      "Tríada: anemia hemolítica microangiopática (esquistocitos), trombocitopenia e insuficiencia renal aguda.",
+      "La causa más frecuente de insuficiencia renal aguda en niños pequeños.",
+      "En la diarrea por STEC no se dan antibióticos ni antidiarreicos: aumentan el riesgo de síndrome urémico hemolítico."
+     ]
+    },
+    {
+     "titulo": "Otras infecciones",
+     "puntos": [
+      "E. coli es la primera causa de infección urinaria y, junto al estreptococo del grupo B, de sepsis y meningitis neonatal (cepas K1)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cúal es el microorganismo más frecuentemente implicado en la infección del tracto urinario en la edad pediatrica?",
+     "r": "Escherichia coli"
+    },
+    {
+     "p": "En países en vías de desarrollo la causa más importante de diarrea aguda es debida a:",
+     "r": "Echerichia coli enteropatógeno"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-13",
+   "nombre": "Virus de Inmunodeiciencia Humana (HIV)",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Clasificación de virus",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención",
+    "Pronóstico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En pediatría, el VIH se adquiere sobre todo por transmisión vertical de madre a hijo.",
+     "preguntas": [
+      "2016-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de reconstitución inmune en niños con VIH da fiebre, tos y nuevas lesiones cutáneas.",
+     "preguntas": [
+      "2021-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VIH puede transmitirse verticalmente por la lactancia materna.",
+     "preguntas": [
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el VIH puede evitarse con fármacos profilácticos.",
+     "preguntas": [
+      "2022-025"
+     ],
+     "nota": "No existe vacuna eficaz contra el VIH; la prevención es farmacológica (profilaxis) y conductual."
+    },
+    {
+     "texto": "Casi todo el VIH infantil se debe a transmisión vertical.",
+     "preguntas": [
+      "2022-128"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Transmisión",
+     "puntos": [
+      "Casi todo el VIH infantil se debe a transmisión vertical: en el embarazo, el parto o la lactancia.",
+      "Sin intervención, la transmisión es del 15-45 %; con tratamiento materno y carga viral indetectable, baja a menos del 1-2 %."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "En menores de 18 meses los anticuerpos pueden ser maternos: el diagnóstico se hace con PCR (prueba virológica).",
+      "Desde los 18 meses, serología."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Retraso del crecimiento, candidiasis oral persistente, linfadenopatías, hepatoesplenomegalia, parotiditis, infecciones bacterianas repetidas.",
+      "Neumonía por Pneumocystis jirovecii en lactantes: profilaxis con cotrimoxazol.",
+      "Neumonitis intersticial linfoide."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y prevención",
+     "puntos": [
+      "Tratamiento antirretroviral a todos los niños con VIH, cuanto antes.",
+      "Prevención: tratamiento antirretroviral de la madre, profilaxis del recién nacido y alimentación segura."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda el dolutegravir como base del tratamiento de primera línea en niños desde las 4 semanas y 3 kg. El ensayo ODYSSEY mostró que es superior a las pautas anteriores.",
+     "fuente": "OMS 2021 · Resultados del ensayo ODYSSEY",
+     "url": "https://www.who.int/news/item/16-07-2021-new-findings-from-the-odyssey-trial-confirm-superiority-of-dolutegravir-based-art-in-young-children",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La ruta principal de infección en la población pedíatrica por el VIH-1 es:",
+     "r": "Transmisión vertical de madre a hijo"
+    },
+    {
+     "p": "El síndrome inflamatorio de reconstitución inmunitaria, en los niños con infección por VIH, que reciben tratamiento antirretroviral de gran actividad, pueden desarrollar el síndrome inflamatorio de reconstitución inmunitaria (SIRI), dentro de sus manifestaciones más comunes en los niños:",
+     "r": "Fiebre, tos, nuevas lesiones cutáneas"
+    },
+    {
+     "p": "La transmisión vertical de VIH puede ocurrir:",
+     "r": "A través de la lactancia materna"
+    },
+    {
+     "p": "La enfermedad de VIH puede evitarse mediante:",
+     "r": "Fármacos profilácticos o vacunación"
+    },
+    {
+     "p": "Casi todas las infecciones por VIH en la infancia se deben a:",
+     "r": "Transmisión vertical"
+    }
+   ]
+  },
+  {
+   "id": "pedia_inf-14",
+   "nombre": "Hepatitis viral",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Diagnóstico diferencial",
+    "Hepatitis A,B, C",
+    "Etiología",
+    "Epidemiología",
+    "Patogenia",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hepatitis A",
+     "puntos": [
+      "Transmisión fecal-oral. En niños pequeños suele ser asintomática o leve; en adultos más ictericia.",
+      "No se cronifica. Diagnóstico: IgM anti-VHA.",
+      "Prevención: higiene, agua segura y vacuna."
+     ]
+    },
+    {
+     "titulo": "Hepatitis B",
+     "puntos": [
+      "Transmisión perinatal, sanguínea y sexual.",
+      "Cuanto más joven, más riesgo de cronicidad: hasta el 90 % de los infectados al nacer.",
+      "Marcadores: HBsAg (infección), anti-HBc IgM (aguda), anti-HBs (inmunidad), HBeAg (replicación).",
+      "Hijo de madre HBsAg positiva: vacuna en las primeras 12-24 horas más inmunoglobulina."
+     ]
+    },
+    {
+     "titulo": "Hepatitis C",
+     "puntos": [
+      "Sobre todo por vía vertical en niños; cronifica a menudo.",
+      "Los antivirales de acción directa son eficaces también en niños desde los 3 años."
+     ]
+    },
+    {
+     "titulo": "Signos de gravedad",
+     "puntos": [
+      "Hepatitis fulminante: tiempo de protrombina alargado que no corrige con vitamina K, encefalopatía, hipoglucemia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías OMS 2024 de hepatitis B amplían la profilaxis con tenofovir en embarazadas para evitar la transmisión vertical, además de la vacuna al nacer.",
+     "fuente": "OMS 2024 · Guías de prevención, diagnóstico y tratamiento de la hepatitis B",
+     "url": "https://www.who.int/news/item/29-03-2024-who-publishes-updated-guidelines-on-hepatitis-b",
+     "anio": 2024
+    },
+    {
+     "texto": "La OMS señala que la cobertura mundial de la dosis de vacuna de hepatitis B al nacer es solo del 45 %.",
+     "fuente": "OMS 2024 · Nota sobre las nuevas guías de hepatitis B",
+     "url": "https://www.who.int/news/item/29-03-2024-who-publishes-updated-guidelines-on-hepatitis-b",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "pedia_inf-15",
+   "nombre": "Estreptococo del grupo A",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 8 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El estreptococo beta hemolítico del grupo A es la bacteria más común en la faringitis bacteriana.",
+     "preguntas": [
+      "2025-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre reumática sigue a una infección por estreptococo beta hemolítico del grupo A.",
+     "preguntas": [
+      "2016-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El impétigo en guarderías lo produce sobre todo el estreptococo del grupo A, según el examen.",
+     "preguntas": [
+      "2021-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estreptococo del grupo A es causa frecuente de faringitis.",
+     "preguntas": [
+      "2021-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estreptococo del grupo A es la causa más frecuente de faringitis bacteriana.",
+     "preguntas": [
+      "2022-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratar la faringitis estreptocócica con penicilina previene la fiebre reumática.",
+     "preguntas": [
+      "2022-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cultivo faríngeo da el diagnóstico de certeza de la faringitis estreptocócica.",
+     "preguntas": [
+      "2022-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estreptococo del grupo A causa la fiebre reumática.",
+     "preguntas": [
+      "2026-021"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Faringoamigdalitis",
+     "puntos": [
+      "El estreptococo del grupo A (S. pyogenes) es la causa bacteriana más frecuente de faringitis, sobre todo de 5 a 15 años.",
+      "Fiebre, odinofagia, exudado, adenopatías cervicales dolorosas, sin tos ni rinorrea.",
+      "Diagnóstico: prueba rápida de antígeno; el cultivo faríngeo es la referencia.",
+      "Tratamiento: penicilina o amoxicilina 10 días, o penicilina benzatina en dosis única. Previene la fiebre reumática."
+     ]
+    },
+    {
+     "titulo": "Otras infecciones",
+     "puntos": [
+      "Escarlatina: exantema áspero «en papel de lija», lengua aframbuesada, líneas de Pastia.",
+      "Impétigo, erisipela, celulitis, fascitis necrosante y shock tóxico estreptocócico."
+     ]
+    },
+    {
+     "titulo": "Complicaciones no supurativas",
+     "puntos": [
+      "Fiebre reumática (2-3 semanas tras una faringitis): criterios de Jones. Mayores: carditis, poliartritis migratoria, corea de Sydenham, eritema marginado y nódulos subcutáneos.",
+      "Glomerulonefritis postestreptocócica: tras faringitis o infección de piel; hematuria, edema e hipertensión con C3 bajo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2022 varios países europeos notificaron un aumento de la infección invasiva por estreptococo del grupo A y de la escarlatina, con muertes, sobre todo en menores de 10 años.",
+     "fuente": "OMS 2022 · Disease Outbreak News, escarlatina y estreptococo del grupo A invasivo",
+     "url": "https://www.who.int/Emergencies/Disease-Outbreak-News/Item/2022-DON429",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La fiebre reumática es un cuadro asociado al antecedente de infección por:",
+     "r": "Streptococcus beta hemolíticos del grupo A"
+    },
+    {
+     "p": "Las infecciones o infestaciones cutáneas más frecuentes en los niños de centro de cuidados infantil es el impétigo producido por:",
+     "r": "Estreptococos del grupo A"
+    },
+    {
+     "p": "Una causa muy frecuente de la infección de la vía respiratoria superior es debido a:",
+     "r": "Estreptococo del grupo A"
+    },
+    {
+     "p": "La causa más frecuente de faringitis bacteriana es debido a:",
+     "r": "Estreptococo Grupo A"
+    },
+    {
+     "p": "El tratamiento de la faringitis por estreptococo grupo A con penicilina es eficaz en la prevención de:",
+     "r": "Fiebre Reumática"
+    },
+    {
+     "p": "El diagnóstico clínico de certeza de las faringitis por estreptococos del grupo A se hace por:",
+     "r": "Cultivo faríngeo"
+    },
+    {
+     "p": "¿Cuál es la bacteria más comúnmente asociada con la infección faríngea bacteriana?",
+     "r": "Streptococcus B hemoliticos grupo A"
+    },
+    {
+     "p": "¿Cuál es la causa más común de fiebre reumática en niños?",
+     "r": "Infección por Streptococcus del grupo A"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-024": "pedia_inf-15",
+  "2016-025": "pedia_inf-13",
+  "2016-026": "pedia_inf-01",
+  "2016-027": "pedia_inf-04",
+  "2016-028": "pedia_inf-11",
+  "2016-029": "pedia_inf-12",
+  "2016-030": "pedia_inf-02",
+  "2016-034": "pedia_inf-08",
+  "2016-035": "pedia_inf-02",
+  "2016-036": "pedia_inf-03",
+  "2016-038": "pedia_inf-07",
+  "2017-021": "pedia_inf-04",
+  "2017-024": "pedia_inf-02",
+  "2017-028": "pedia_inf-08",
+  "2017-035": "pedia_inf-03",
+  "2017-036": "pedia_inf-02",
+  "2017-037": "pedia_inf-11",
+  "2017-039": "pedia_inf-03",
+  "2018-021": "pedia_inf-04",
+  "2018-026": "pedia_inf-06",
+  "2018-028": "pedia_inf-03",
+  "2018-031": "pedia_inf-08",
+  "2018-035": "pedia_inf-04",
+  "2018-036": "pedia_inf-02",
+  "2018-038": "pedia_inf-11",
+  "2018-039": "pedia_inf-01",
+  "2021-021": "pedia_inf-03",
+  "2021-032": "pedia_inf-03",
+  "2021-034": "pedia_inf-01",
+  "2021-035": "pedia_inf-01",
+  "2021-037": "pedia_inf-07",
+  "2021-038": "pedia_inf-15",
+  "2021-127": "pedia_inf-13",
+  "2021-221": "pedia_inf-05",
+  "2021-222": "pedia_inf-05",
+  "2021-223": "pedia_inf-05",
+  "2021-225": "pedia_inf-15",
+  "2021-227": "pedia_inf-11",
+  "2021-228": "pedia_inf-04",
+  "2021-229": "pedia_inf-11",
+  "2021-230": "pedia_inf-11",
+  "2021-231": "pedia_inf-11",
+  "2021-232": "pedia_inf-03",
+  "2021-234": "pedia_inf-03",
+  "2021-235": "pedia_inf-03",
+  "2021-236": "pedia_inf-03",
+  "2022-021": "pedia_inf-03",
+  "2022-023": "pedia_inf-05",
+  "2022-024": "pedia_inf-13",
+  "2022-025": "pedia_inf-13",
+  "2022-026": "pedia_inf-08",
+  "2022-027": "pedia_inf-02",
+  "2022-028": "pedia_inf-02",
+  "2022-029": "pedia_inf-02",
+  "2022-030": "pedia_inf-02",
+  "2022-031": "pedia_inf-02",
+  "2022-032": "pedia_inf-01",
+  "2022-035": "pedia_inf-03",
+  "2022-039": "pedia_inf-03",
+  "2022-125": "pedia_inf-11",
+  "2022-127": "pedia_inf-04",
+  "2022-128": "pedia_inf-13",
+  "2022-129": "pedia_inf-02",
+  "2022-130": "pedia_inf-02",
+  "2022-131": "pedia_inf-07",
+  "2022-132": "pedia_inf-02",
+  "2022-135": "pedia_inf-01",
+  "2022-136": "pedia_inf-07",
+  "2022-138": "pedia_inf-15",
+  "2022-139": "pedia_inf-15",
+  "2022-222": "pedia_inf-04",
+  "2022-224": "pedia_inf-03",
+  "2022-225": "pedia_inf-15",
+  "2022-227": "pedia_inf-03",
+  "2022-228": "pedia_inf-03",
+  "2022-232": "pedia_inf-03",
+  "2022-237": "pedia_inf-07",
+  "2022-239": "pedia_inf-12",
+  "2023-027": "pedia_inf-07",
+  "2023-028": "pedia_inf-02",
+  "2023-029": "pedia_inf-03",
+  "2023-030": "pedia_inf-01",
+  "2023-031": "pedia_inf-07",
+  "2023-037": "pedia_inf-11",
+  "2023-038": "pedia_inf-11",
+  "2023-039": "pedia_inf-05",
+  "2024-025": "pedia_inf-04",
+  "2024-026": "pedia_inf-05",
+  "2024-027": "pedia_inf-03",
+  "2024-028": "pedia_inf-01",
+  "2024-035": "pedia_inf-11",
+  "2024-036": "pedia_inf-11",
+  "2024-037": "pedia_inf-05",
+  "2024-038": "pedia_inf-05",
+  "2024-040": "pedia_inf-02",
+  "2025-023": "pedia_inf-15",
+  "2025-024": "pedia_inf-04",
+  "2025-025": "pedia_inf-02",
+  "2025-026": "pedia_inf-02",
+  "2025-032": "pedia_inf-11",
+  "2025-033": "pedia_inf-04",
+  "2025-036": "pedia_inf-03",
+  "2025-038": "pedia_inf-03",
+  "2026-021": "pedia_inf-15",
+  "2026-025": "pedia_inf-04",
+  "2026-035": "pedia_inf-07",
+  "2026-037": "pedia_inf-03"
+ }
+}

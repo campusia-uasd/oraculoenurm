@@ -1,0 +1,644 @@
+{
+ "asig": "anestesia",
+ "temas": [
+  {
+   "id": "anestesia-01",
+   "nombre": "Shock, electrolitos y liquidos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Fisiología del shock",
+    "Reanimación",
+    "Electrolitos"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 4. Pág. 44 a 62",
+    "Schwartz. Capítulo 5. Pág. 141 a 151"
+   ],
+   "hechos": [
+    {
+     "texto": "El shock es la incapacidad del organismo para cubrir las necesidades metabólicas de las células.",
+     "preguntas": [
+      "2025-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock hipovolémico es el más común en el paciente quirúrgico o traumatizado.",
+     "preguntas": [
+      "2017-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reanimación con líquidos es el tratamiento inicial del shock.",
+     "preguntas": [
+      "2017-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pérdida del tono vasomotor periférico produce shock neurogénico.",
+     "preguntas": [
+      "2018-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock séptico es un shock distributivo.",
+     "preguntas": [
+      "2021-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión arterial y la frecuencia cardiaca indican shock pero son poco sensibles.",
+     "preguntas": [
+      "2021-291"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo O Rh negativo es el donante universal.",
+     "preguntas": [
+      "2023-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El halotano puede producir depresión cardiaca, arritmias y necrosis hepática.",
+     "preguntas": [
+      "2023-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta inflamatoria masiva cumpliendo criterios = SIRS.",
+     "preguntas": [
+      "2026-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock hipovolémico es el más frecuente en traumatizados y operados.",
+     "preguntas": [
+      "2026-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Shock",
+     "puntos": [
+      "Fallo circulatorio con hipoperfusión tisular.",
+      "Hipovolémico: el más frecuente en trauma y cirugía.",
+      "Distributivo: séptico, anafiláctico, neurogénico (hipotensión con bradicardia por pérdida del tono simpático).",
+      "Cardiogénico y obstructivo (taponamiento, neumotórax a tensión, embolia).",
+      "Presión arterial y frecuencia cardiaca son poco sensibles; lactato y diuresis ayudan."
+     ]
+    },
+    {
+     "titulo": "Sepsis",
+     "puntos": [
+      "Sepsis: disfunción orgánica por respuesta desregulada a la infección (SOFA 2 o más).",
+      "Shock séptico: vasopresores para PAM de 65 o más y lactato mayor de 2 pese a líquidos.",
+      "Antibiótico en la primera hora, hemocultivos, líquidos, noradrenalina."
+     ]
+    },
+    {
+     "titulo": "Líquidos y electrolitos",
+     "puntos": [
+      "Cristaloides de primera elección; balanceados (Ringer lactato).",
+      "Hiponatremia: corregir lentamente (riesgo de desmielinización osmótica).",
+      "Transfusión: O negativo, donante universal de hematíes."
+     ]
+    },
+    {
+     "titulo": "Anestésicos",
+     "puntos": [
+      "Halotano: depresión miocárdica, arritmias, hepatitis.",
+      "Propofol, ketamina (mantiene presión, broncodilatador), etomidato (estable hemodinámicamente)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La campaña Surviving Sepsis 2021 prefiere cristaloides balanceados frente al suero salino y rebaja a sugerencia débil los 30 ml/kg iniciales.",
+     "fuente": "Surviving Sepsis 2021 · Cambios frente a 2016 (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246868",
+     "anio": 2021
+    },
+    {
+     "texto": "La noradrenalina es el vasopresor de primera línea; si no basta, se añade vasopresina en lugar de subir la dosis.",
+     "fuente": "SCCM · Guías Surviving Sepsis 2021",
+     "url": "https://sccm.org/sepsisguidelines",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La causa más común de choque en el paciente quirúrgico o traumatizado es:",
+     "r": "Hipovolémico"
+    },
+    {
+     "p": "Es el procedimiento terapéutico inicial al momento de hacer el diagnóstico de choque (shock):",
+     "r": "Reanimación con líquidos"
+    },
+    {
+     "p": "La disminución en la perfusión tisular como consecuencia de la pérdida del tono vasomotor en el lecho arterial periférico constituye un shock (choque):",
+     "r": "Neurogénico"
+    },
+    {
+     "p": "¿Cuál de los siguientes es un ejemplo de Shock distributivo?",
+     "r": "Séptico"
+    },
+    {
+     "p": "¿Cuáles son los parámetros clínicos indicativos, pero insensibles del estado de shock?",
+     "r": "Tensión Arterial y Frecuencia cardíaca"
+    },
+    {
+     "p": "¿Qué tipo de sangre se le considera el donador universal?",
+     "r": "O Rh negativo"
+    },
+    {
+     "p": "¿Cuál de estos anestésicos inhalatorio y de eliminación lenta debido a su uso prolongado puede producir: depresión cardiaca, arritmia, necrosis hepática?",
+     "r": "Halotano"
+    },
+    {
+     "p": "Es la incapacidad del organismo para cubrir las necesidades metabólicas de las células y las consecuencias subsiguientes:",
+     "r": "Estado de Shock"
+    },
+    {
+     "p": "Un varón de 45 años ingresa al servicio de urgencias tras un accidente de tráfico. Presenta una frecuencia cardiaca de 110 latidos/min, frecuencia respiratoria de 24 respiraciones/min y una cuenta de leucocitos de 14.000/μl1. En el estudio genómico, se observa una alteración masiva en la expresión de genes de leucocitos. ¿Cuál es el diagnóstico clínico inicial de este paciente según los criterios de respuesta sistémica?",
+     "r": "Síndrome de respuesta inflamatoria sistémica (SIRS)."
+    },
+    {
+     "p": "Causa más frecuente del estado de shock en pacientes traumatizados y posoperatorios:",
+     "r": "Hipovolémico"
+    }
+   ]
+  },
+  {
+   "id": "anestesia-02",
+   "nombre": "Complicaciones quirúrgicas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 9 veces.",
+   "guia": [
+    "Complicaciones de la herida",
+    "Regulación térmica",
+    "Complicaciones respiratorias",
+    "Complicaciones cardiacas",
+    "Complicaciones renales"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 12. Pág. 238 a 259",
+    "Schwartz. Capítulo 6. Pág. 169 a 177"
+   ],
+   "hechos": [
+    {
+     "texto": "Una herida contaminada abre vías respiratorias, digestivas o genitourinarias con fuga no controlada.",
+     "preguntas": [
+      "2017-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herida eritematosa con pus y sangre tras laparotomía: fístula enterocutánea, según el examen.",
+     "preguntas": [
+      "2021-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La profilaxis antibiótica reduce la infección del sitio quirúrgico.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación preoperatoria identifica comorbilidades que afectan al resultado quirúrgico.",
+     "preguntas": [
+      "2021-282"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticoagulantes deben suspenderse antes de una cirugía electiva.",
+     "preguntas": [
+      "2021-293"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estafilococos infectan con más frecuencia las heridas quirúrgicas limpias.",
+     "preguntas": [
+      "2021-297"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estafilococo coagulasa negativo es el germen más frecuente de los dispositivos.",
+     "preguntas": [
+      "2021-298"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herida con pus y sangre tras laparotomía: el examen da fístula enterocutánea.",
+     "preguntas": [
+      "2022-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el estreptococo betahemolítico del grupo A se aísla con más frecuencia de las prótesis.",
+     "preguntas": [
+      "2023-087"
+     ],
+     "nota": "En las infecciones de prótesis predominan los estafilococos (S. aureus y coagulasa negativos)."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valoración preoperatoria",
+     "puntos": [
+      "Identificar comorbilidades; clasificación ASA.",
+      "Suspender anticoagulantes antes de cirugía electiva (puente con heparina si alto riesgo trombótico).",
+      "Ayuno: 2 horas líquidos claros, 6 horas comida ligera."
+     ]
+    },
+    {
+     "titulo": "Infección del sitio quirúrgico",
+     "puntos": [
+      "Herida limpia, limpia-contaminada (se abre víscera sin fuga), contaminada (fuga o trauma reciente), sucia.",
+      "Profilaxis antibiótica (cefazolina) en los 60 minutos previos a la incisión.",
+      "Estafilococos: principales en heridas limpias; coagulasa negativos en dispositivos."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Fiebre posoperatoria: atelectasia (primeras 24-48 horas), infección urinaria, herida (5-7 días), trombosis, fármacos.",
+      "Dehiscencia, evisceración, fístula enterocutánea.",
+      "Íleo, retención urinaria, delirio, tromboembolismo (profilaxis)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS desaconseja rasurar con cuchilla la zona quirúrgica: si hay que quitar vello, solo con maquinilla eléctrica, y recomienda antiséptico de clorhexidina en alcohol.",
+     "fuente": "OMS 2016 · Guías mundiales de prevención de infección quirúrgica (Healio)",
+     "url": "https://www.healio.com/news/infectious-disease/20161103/who-releases-recommendations-for-preventing-ssis",
+     "anio": 2016
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Comprenden las heridas en la que se interesa una víscera hueca, como las vías respiratorias, digestivas o genitourinarias, con flora bacteriana endógena bajo circunstancias no controladas y con fuga de contenido:",
+     "r": "Heridas contaminadas"
+    },
+    {
+     "p": "Un masculino de 50 años en su quinto día de post quirúrgico de una laparotomía abdominal de emergencia por traumatismo, presenta fiebre, la herida se observa eritematosa, al retirar algunas suturas cutáneas el cirujano evidencia secreción purulenta con un poco de sangre. ¿Cuál sería la causa probable?",
+     "r": "Fistula entero cutáneo"
+    },
+    {
+     "p": "¿Cuál es la modalidad preventiva más adecuada para evitar o disminuir la probabilidad de infección del sitio quirúrgico?",
+     "r": "Administración profiláctica de antibióticos"
+    },
+    {
+     "p": "Su objetivo principal es identificar y cuantificar las comorbilidades que puedan impactar en el resultado quirúrgico:",
+     "r": "Evaluación preoperatoria"
+    },
+    {
+     "p": "¿Cuál de los siguientes fármacos se debe suspender antes de una cirugía electiva debido a sus riesgos de complicaciones posoperatorias?",
+     "r": "Anticoagulantes"
+    },
+    {
+     "p": "¿Cuáles de los siguientes gérmenes infectan con más frecuencia las heridas quirúrgicas limpias?",
+     "r": "Género estafilococos"
+    },
+    {
+     "p": "Los microorganismos patogénicos que se inoculan con más frecuencia de los dispositivos colocados a un paciente son:",
+     "r": "Estafilococo coagulasa negativo"
+    },
+    {
+     "p": "Un masculino de 42 años en su 3er día de post quirúrgico de una laparotomía abdominal de control de daño, presenta fiebre, la herida se observa eritematosa, al retirar algunas suturas cutáneas el cirujano evidencia secreción purulenta con un poco de sangre. Cuál sería la causa probable?",
+     "r": "Fistula entero cutáneo"
+    },
+    {
+     "p": "Dentro de los microorganismos patogénicos que se aislan con más frecuencia de los dispositivos (prótesis) colocados a un paciente son:",
+     "r": "Estreptococo Bhemolítico del grupo A"
+    }
+   ]
+  },
+  {
+   "id": "anestesia-03",
+   "nombre": "Tratamiento de los traumatismos agudos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 18 veces.",
+   "guia": [
+    "Valoración de las lesiones",
+    "Atención prehospitalaria de los traumatismos",
+    "Valoración inicial y tratamiento",
+    "Tratamiento de lesiones especificas"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 18. Pág. 388 a 425",
+    "Schwartz. Capitulo. 7. Pág. 183 a 225"
+   ],
+   "hechos": [
+    {
+     "texto": "Traumatismo abdominal cerrado con shock hipovolémico: sospechar rotura esplénica.",
+     "preguntas": [
+      "2025-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Traumatismo facial grave con dificultad respiratoria: vía aérea quirúrgica (cricotiroidotomía).",
+     "preguntas": [
+      "2016-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arritmia es la consecuencia más común del traumatismo cardiaco cerrado.",
+     "preguntas": [
+      "2018-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un politraumatizado, lo primero es la vía aérea con control cervical.",
+     "preguntas": [
+      "2021-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Traumatismo con hemorragia retroperitoneal de zona 1 e inestabilidad: exploración quirúrgica.",
+     "preguntas": [
+      "2021-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor torácico y dificultad respiratoria tras traumatismo, con murmullo conservado = fracturas costales.",
+     "preguntas": [
+      "2021-284"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El movimiento paradójico de un segmento del tórax = tórax inestable (volet costal).",
+     "preguntas": [
+      "2021-292"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La equimosis periumbilical en un traumatizado sugiere lesión de un órgano retroperitoneal.",
+     "preguntas": [
+      "2021-294"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Opacidad pulmonar por hemorragia y edema tras traumatismo = contusión pulmonar.",
+     "preguntas": [
+      "2021-296"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el traumatizado con shock cardiogénico, el examen da como causa el embolismo aéreo.",
+     "preguntas": [
+      "2021-300"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de Glasgow estadifica la gravedad del traumatismo craneoencefálico.",
+     "preguntas": [
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La equimosis periumbilical en un traumatizado sugiere lesión retroperitoneal.",
+     "preguntas": [
+      "2022-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Traumatizado hipotenso con tórax claro: ecografía FAST.",
+     "preguntas": [
+      "2022-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ojos espontáneos (4), confuso (4) y localiza el dolor (5) = Glasgow 13.",
+     "preguntas": [
+      "2022-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herida torácica con hipotensión y murmullo conservado = taponamiento cardiaco.",
+     "preguntas": [
+      "2022-282"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor torácico al respirar tras un golpe, con murmullo conservado y estable = fractura de costillas.",
+     "preguntas": [
+      "2022-289"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disnea, hipotensión y tráquea desviada al lado sano tras trauma = neumotórax a tensión.",
+     "preguntas": [
+      "2026-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trauma abdominal cerrado, según el examen, el hígado es la víscera sólida más lesionada.",
+     "preguntas": [
+      "2026-100"
+     ],
+     "nota": "Muchas series dan el bazo como la víscera más lesionada en el trauma cerrado; el hígado lo es en el penetrante."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valoración primaria",
+     "puntos": [
+      "A: vía aérea con control cervical. B: respiración. C: circulación y control de hemorragia. D: neurológico (Glasgow, pupilas). E: exposición.",
+      "Vía aérea quirúrgica (cricotiroidotomía) si no se puede intubar (traumatismo facial grave).",
+      "Ecografía FAST en el hipotenso."
+     ]
+    },
+    {
+     "titulo": "Tórax",
+     "puntos": [
+      "Neumotórax a tensión: hipotensión, tráquea desviada al lado sano, ausencia de murmullo; descompresión inmediata.",
+      "Taponamiento: hipotensión, ingurgitación yugular, ruidos apagados; pericardiocentesis o toracotomía.",
+      "Tórax inestable: movimiento paradójico; contusión pulmonar debajo.",
+      "Hemotórax masivo: más de 1500 ml o 200 ml/h; toracotomía.",
+      "Contusión cardiaca: arritmias."
+     ]
+    },
+    {
+     "titulo": "Abdomen y pelvis",
+     "puntos": [
+      "Bazo e hígado son las vísceras sólidas más lesionadas en el trauma cerrado; el ENURM ha dado el hígado como respuesta.",
+      "Inestable con FAST positiva: laparotomía.",
+      "Fractura de pelvis: la que más shock produce; faja pélvica.",
+      "Retroperitoneo zona 1 (central): exploración siempre."
+     ]
+    },
+    {
+     "titulo": "Cabeza",
+     "puntos": [
+      "Glasgow 8 o menos: intubar.",
+      "Evitar hipotensión e hipoxia (lesión secundaria)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La 11.ª edición del ATLS (2025) cambia ABCDE por xABCDE: primero se controla la hemorragia exanguinante externa, antes que la vía aérea.",
+     "fuente": "ACS 2025 · Lanzamiento del ATLS 11",
+     "url": "https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/",
+     "anio": 2025
+    },
+    {
+     "texto": "El ATLS 11 refuerza la reanimación de control de daños con hipotensión permisiva y transfusión precoz de hemoderivados.",
+     "fuente": "JournalFeed 2026 · Novedades del ATLS 11",
+     "url": "https://journalfeed.org/article-a-day/2026/new-atls-update-what-you-need-to-know/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Procedimiento de elección para mantener la vía aérea permeable que usted recomendaría para manejar un paciente de 31 años de edad, quien nos llega a emergencia luego de un accidente de motocicleta. Presenta un Glasgow de 13/15, fracturas múltiples de cara y manifiesta dificultad respiratoria:",
+     "r": "Cricotiroidotomía"
+    },
+    {
+     "p": "La consecuencia más común que resulta del trauma toráxico cerrado en el área cardíaca es:",
+     "r": "Arritmia"
+    },
+    {
+     "p": "Usted como médico general le llega a su emergencia un paciente poli traumatizado. ¿Cuál debe ser su primera conducta a tomar frente a este caso?",
+     "r": "Permeabilizar la vía aérea con control de la columna cervical"
+    },
+    {
+     "p": "Un paciente de 32 años que sufrió un traumatismo cerrado de abdomen, presenta en la TAC un Hematoma en la parte central del retroperitoneo. El paciente se encuentra lúcido, eupneico, con una T.A de 90/50 mm Hg y un Hematocrito de 32%. - ¿Cuál de las siguientes conductas adoptaría?",
+     "r": "Exploración quirúrgica"
+    },
+    {
+     "p": "Paciente masculino de 44 años de edad, viene a emergencia luego de recibir trauma cerrado en hemitórax izquierdo al ser agredido con un bate de beisbol. Presenta dolor en hemitórax afectado y dificultad para respirar. TA=120/80 mmHg. Al examen físico murmullo vesicular presente bilateral. ¿Cuál es el diagnóstico más probable de este paciente?",
+     "r": "Fractura de costillas"
+    },
+    {
+     "p": "Esta condición ocurre cuando se fracturan tres o más costillas contiguas en al menos dos sitios. Puede ser evidente el movimiento paradójico de este segmento en pacientes con ventilación espontánea, por la presión intrapleural negativa durante la inspiración.",
+     "r": "Tórax flácido"
+    },
+    {
+     "p": "Al examinar el abdomen de un paciente politraumatizado encontramos una coloración violácea periumbilical. ¿A cuál de estos eventos correspondería?",
+     "r": "Trauma de un órgano retroperitoneal"
+    },
+    {
+     "p": "Paciente masculino de 20 años, es traído a emergencia por trauma torácico. Presenta dificultad respiratoria. La tomografía muestra una imagen de tejido hiperdenso por la hemorragia del espacio aéreo y el edema asociado a nivel pulmonar. ¿Cuál sería su primer diagnóstico?",
+     "r": "Contusión pulmonar"
+    },
+    {
+     "p": "Al asistir a un paciente traumatizado descubres signos y síntomas de shock cardiogénico producto de las lesiones traumáticas. Cuál de los siguientes diagnósticos es el que con mayor probabilidad está causando el cuadro de shock cardiogénico.",
+     "r": "Embolismo aéreo"
+    },
+    {
+     "p": "¿Cuál es el criterio que se utiliza para estatificar la gravedad del trauma craneoencefálico?",
+     "r": "Escala de Glasgow"
+    },
+    {
+     "p": "Al examinar el abdomen de un paciente politraumatizado encontramos una coloración violácea periumbilical. ¿A cuál de estos eventos correspondería?",
+     "r": "Trauma de un órgano retroperitoneal"
+    },
+    {
+     "p": "Mientras estas de servicio en el hospital llega un paciente con herida de arma blanca en hemitórax izquierdo con presión arterial sistólica de 85 mm Hg, que mejora ligeramente con la administración de soluciones por vía intravenosa. La radiografía de tórax muestra campos pulmonares claros. ¿Cuál de las siguientes medidas es la más apropiada?",
+     "r": "Sonografía focalizada para evaluación del trauma (FAST)"
+    },
+    {
+     "p": "Recibes un masculino de 27 años de edad, traído por el 911, con historia de haberlo socorrido de la escena de un accidente automovilístico y al examen físico encuentras que este paciente abre los ojos de manera espontánea, está confundido y puede localizar el dolor. ¿Qué puntuación tiene este paciente en la escala de coma de Glasgow?",
+     "r": "13"
+    },
+    {
+     "p": "Masculino de 33 años edad, viene a emergencia luego de recibir herida por arma blanca en hemitórax izquierdo. Presenta sensación de falta de aire y TA 80/40 mmHg. Al examen físico murmullo vesicular presente bilateral. ¿Cuál es el diagnóstico más probable en este paciente?",
+     "r": "Taponamiento cardiaco"
+    },
+    {
+     "p": "Masculino de 44 años edad, viene a emergencia luego de recibir trauma cerrado en hemitórax izquierdo al ser agredido con un bate de beisbol. Presenta dolor en hemitórax afectado y dificultad para respirar. Tensión arterial TA= 120/80 mmHg. Al examen físico murmullo vesicular presente bilateral. ¿Cuál es el diagnóstico más probable en este paciente?",
+     "r": "Fractura de costillas"
+    },
+    {
+     "p": "Paciente masculino de 20 años; motorista, que presenta tras accidente de tráfico, traumatismo abdominal contuso con shock hipovolémico, dolor y distensión abdominales. En el lavado peritoneal aparece hemoperitoneo. El diagnóstico más probable será:",
+     "r": "Rotura esplénica."
+    },
+    {
+     "p": "Un paciente con traumatismo de tórax presenta dificultad respiratoria, hipotensión y desviación de la tráquea hacia el lado sano. ¿Cuál es el diagnóstico clínico inmediato?",
+     "r": "Neumotórax a tensión."
+    },
+    {
+     "p": "En el trauma cerrado de abdomen, la víscera sólida más frecuentemente lesionada es:",
+     "r": "Hígado"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-085": "anestesia-03",
+  "2017-084": "anestesia-02",
+  "2017-088": "anestesia-01",
+  "2017-095": "anestesia-01",
+  "2018-090": "anestesia-01",
+  "2018-091": "anestesia-03",
+  "2021-085": "anestesia-03",
+  "2021-086": "anestesia-03",
+  "2021-087": "anestesia-02",
+  "2021-089": "anestesia-01",
+  "2021-092": "anestesia-02",
+  "2021-282": "anestesia-02",
+  "2021-284": "anestesia-03",
+  "2021-291": "anestesia-01",
+  "2021-292": "anestesia-03",
+  "2021-293": "anestesia-02",
+  "2021-294": "anestesia-03",
+  "2021-296": "anestesia-03",
+  "2021-297": "anestesia-02",
+  "2021-298": "anestesia-02",
+  "2021-300": "anestesia-03",
+  "2022-081": "anestesia-03",
+  "2022-093": "anestesia-03",
+  "2022-094": "anestesia-03",
+  "2022-192": "anestesia-03",
+  "2022-195": "anestesia-02",
+  "2022-282": "anestesia-03",
+  "2022-289": "anestesia-03",
+  "2023-081": "anestesia-01",
+  "2023-087": "anestesia-02",
+  "2023-096": "anestesia-01",
+  "2025-081": "anestesia-01",
+  "2025-094": "anestesia-03",
+  "2026-081": "anestesia-01",
+  "2026-083": "anestesia-03",
+  "2026-089": "anestesia-01",
+  "2026-100": "anestesia-03"
+ }
+}

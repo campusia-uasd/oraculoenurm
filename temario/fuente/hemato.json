@@ -1,0 +1,473 @@
+{
+ "asig": "hemato",
+ "temas": [
+  {
+   "id": "hemato-01",
+   "nombre": "Enfermedades hematológicas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 11 veces.",
+   "guia": [
+    "Aproximación de las anemias",
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Anemias microciticas e hipocromicas",
+    "Anemia ferropénica",
+    "Generalidades",
+    "Epidemiologia",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La neutropenia se debe a menor producción medular, marginación o secuestro, o destrucción periférica.",
+     "preguntas": [
+      "2025-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas AB Rh positivo son receptores universales.",
+     "preguntas": [
+      "2016-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las plaquetas se renuevan cada 7 a 10 días.",
+     "preguntas": [
+      "2017-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas AB Rh positivo son receptores universales.",
+     "preguntas": [
+      "2018-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia hemolítica se debe a mayor destrucción de eritrocitos.",
+     "preguntas": [
+      "2018-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uncinariasis crónica produce sobre todo déficit de hierro.",
+     "preguntas": [
+      "2021-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anemia ferropénica en un varón sin causa aparente sugiere hemorragia digestiva.",
+     "preguntas": [
+      "2022-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La protoporfirina eritrocitaria se eleva en la ferropenia y en la intoxicación por plomo.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemólisis intravascular crónica con exacerbaciones = hemoglobinuria paroxística nocturna.",
+     "preguntas": [
+      "2022-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de vitamina K alarga el TTPa y el tiempo de protrombina.",
+     "preguntas": [
+      "2022-270"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ferropenia es la causa más común de anemia microcítica.",
+     "preguntas": [
+      "2026-075"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anemias",
+     "puntos": [
+      "Microcítica: ferropenia (la más frecuente), talasemia, enfermedad crónica, sideroblástica.",
+      "En un varón o mujer posmenopáusica con ferropenia, buscar sangrado digestivo.",
+      "Normocítica: enfermedad crónica, renal, hemólisis, hemorragia aguda.",
+      "Macrocítica: déficit de B12 o folato, alcohol, hepatopatía, hipotiroidismo."
+     ]
+    },
+    {
+     "titulo": "Hemólisis",
+     "puntos": [
+      "Reticulocitos altos, LDH alta, bilirrubina indirecta alta, haptoglobina baja.",
+      "Hemoglobinuria paroxística nocturna: hemólisis intravascular, trombosis, citopenias.",
+      "Autoinmune: Coombs directo positivo."
+     ]
+    },
+    {
+     "titulo": "Hemostasia",
+     "puntos": [
+      "Plaquetas: vida de 7-10 días.",
+      "Déficit de vitamina K: alarga TP y TTPa.",
+      "Hemofilia A (factor VIII) y B (IX): TTPa alargado.",
+      "Von Willebrand: el trastorno hereditario de la coagulación más frecuente.",
+      "PTI: plaquetas bajas aisladas."
+     ]
+    },
+    {
+     "titulo": "Transfusión",
+     "puntos": [
+      "AB Rh+: receptor universal. O−: donante universal de hematíes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía OMS 2024 mantiene los umbrales de anemia salvo en niños de 6 a 23 meses (10,5 g/dl) y ajusta la hemoglobina por altitud y tabaquismo.",
+     "fuente": "OMS 2024 · Umbrales de hemoglobina (Guideline Central)",
+     "url": "https://guidelinecentral.com/guideline/3534081",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Las personas con el siguiente grupo sanguíneo son conocidas como receptores universales:",
+     "r": "AB Rh positivo"
+    },
+    {
+     "p": "Las plaquetas se renuevan cada:",
+     "r": "7 a 10 días"
+    },
+    {
+     "p": "¿Cuál de estos grupos sanguíneos es considerado como receptor universales?",
+     "r": "AB Rh positivo"
+    },
+    {
+     "p": "La causa primaria de la anemia hemolítica es:",
+     "r": "Incremento en la destrucción de los eritrocitos"
+    },
+    {
+     "p": "La consecuencia principal de la infección crónica por uncinarias en pacientes adultos es la siguiente:",
+     "r": "Deficiencia de hierro"
+    },
+    {
+     "p": "La presencia de anemia ferropénica en un varón adulto, sin ninguna causa aparente es sugestivo de: ¿Cuál de los siguientes trastornos?",
+     "r": "Hemorragia del tubo digestivo"
+    },
+    {
+     "p": "La protoporfirina IX es un intermediario necesario para la síntesis del grupo hemo que se eleva en cuales de las siguientes condiciones",
+     "r": "Anemia ferropénica e intoxicación por plomo"
+    },
+    {
+     "p": "Alvin C. Powers Diabetes mellitus: diagnóstico, clasificación y fisiopatología, En: Harrinson, principios de medicina interna. 19na edición, Estados Unidos: McGraw-Hill; 2015 Cap. 417 Pág. 2399 Anemia hemolítica crónica adquirida caracterizada por hemólisis intravascular persistente sujeta a exacerbaciones recurrentes:",
+     "r": "Hemoglobinuria paroxística nocturna"
+    },
+    {
+     "p": "La deficiencia de vitamina K puede ocasionar:",
+     "r": "Tiempo de tromboplastina parcial activada (APTT) y el tiempo de protrombina (de Quick) prolongados Principios de medicina interna de"
+    },
+    {
+     "p": "Puede deberse a la menor producción medular, al aumento de marginación con o sin secuestro esplénico o al incremento de la destrucción de las células periféricas:",
+     "r": "Neutropenia"
+    },
+    {
+     "p": "¿Cuál es la causa más común de anemia microcítica en adultos?",
+     "r": "Deficiencia de hierro"
+    }
+   ]
+  },
+  {
+   "id": "hemato-02",
+   "nombre": "Drepanocitosis y otras hemoglobinopatías",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "PP.1063-1070 Goldman-Cecil Tratado de Medicina Interna"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La electroforesis de hemoglobina confirma la drepanocitosis.",
+     "preguntas": [
+      "2018-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor torácico, fiebre, tos y desaturación en la anemia falciforme = síndrome torácico agudo.",
+     "preguntas": [
+      "2021-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor torácico, fiebre, tos y desaturación en la anemia falciforme = síndrome torácico agudo.",
+     "preguntas": [
+      "2022-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Drepanocitosis",
+     "puntos": [
+      "Herencia autosómica recesiva; sustitución de glutámico por valina en la cadena beta (HbS).",
+      "Hematíes falciformes con la desoxigenación: hemólisis y vasooclusión.",
+      "Crisis dolorosas, síndrome torácico agudo, secuestro esplénico, ictus, priapismo.",
+      "Autoesplenectomía: riesgo de infecciones por encapsulados (neumococo), osteomielitis por Salmonella.",
+      "Crisis aplásica por parvovirus B19.",
+      "Tratamiento: hidroxiurea (sube HbF), vacunas, penicilina profiláctica, transfusiones, Doppler transcraneal."
+     ]
+    },
+    {
+     "titulo": "Talasemias",
+     "puntos": [
+      "Beta: déficit de cadenas beta; mayor (Cooley) con transfusiones y quelación.",
+      "Alfa: según número de genes; hidrops fetal con 4 genes.",
+      "Microcitosis con hierro normal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2023 las primeras terapias génicas para la drepanocitosis (Casgevy y Lyfgenia) en mayores de 12 años; Casgevy es el primer fármaco aprobado con edición CRISPR.",
+     "fuente": "FDA 2023 · Primeras terapias génicas para la drepanocitosis",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La prueba que confirma el diagnóstico de falcemia es:",
+     "r": "Electroforesis de hemoglobina"
+    },
+    {
+     "p": "Manifestación clínica que se caracteriza por dolor precordial, taquipnea, fiebre, tos y desaturación arterial de oxígeno. En el contexto de una anemia falciforme:",
+     "r": "Síndrome torácico agudo"
+    },
+    {
+     "p": "Manifestación clínica que se caracteriza por dolor precordial, taquipnea, fiebre, tos y desaturación arterial de oxígeno. En el contexto de una anemia falciforme",
+     "r": "Síndrome torácico agudo (STA)"
+    }
+   ]
+  },
+  {
+   "id": "hemato-03",
+   "nombre": "Anemias megaloblásticas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Biopatologia",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "PP:1071-1079 Goldman-Cecil Tratado de Medicina Interna"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Una prueba de Schilling alterada indica mala absorción de cobalamina (vitamina B12).",
+     "preguntas": [
+      "2024-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Déficit de B12: anemia perniciosa (anticuerpos anti-factor intrínseco y anti-células parietales), gastrectomía, metformina, veganos, Diphyllobothrium.",
+      "Déficit de folato: dieta, alcohol, embarazo, metotrexato."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Anemia macrocítica con neutrófilos hipersegmentados; pancitopenia.",
+      "B12: degeneración combinada subaguda de la médula (cordones posteriores y laterales), glositis.",
+      "Folato: sin clínica neurológica.",
+      "Ácido metilmalónico alto solo en déficit de B12; homocisteína alta en ambos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "B12 intramuscular (oral a dosis altas es alternativa).",
+      "No dar folato solo si hay déficit de B12: empeora la clínica neurológica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Un paciente llego a consulta con anemia, se le realizo la prueba de Schilling, que reportó positivo, por lo que se determinó que la causa es por una absorción deficiente de:",
+     "r": "Cobalamina"
+    }
+   ]
+  },
+  {
+   "id": "hemato-04",
+   "nombre": "Oncología",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Síndromes mielodisplásicos",
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Adenopatías cervicales múltiples de crecimiento lento en un anciano sugieren linfoma folicular.",
+     "preguntas": [
+      "2024-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad es el factor de riesgo más importante para el cáncer.",
+     "preguntas": [
+      "2024-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adenocarcinoma es un cáncer de pulmón no microcítico.",
+     "preguntas": [
+      "2025-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Linfomas",
+     "puntos": [
+      "Hodgkin: células de Reed-Sternberg, adultos jóvenes, adenopatías cervicales, síntomas B.",
+      "No Hodgkin: difuso de células B grandes (el más frecuente), folicular, Burkitt (MYC, «cielo estrellado»)."
+     ]
+    },
+    {
+     "titulo": "Mieloma múltiple",
+     "puntos": [
+      "Proliferación de células plasmáticas: hipercalcemia, insuficiencia renal, anemia, lesiones óseas líticas (CRAB).",
+      "Pico monoclonal, Bence Jones."
+     ]
+    },
+    {
+     "titulo": "Oncología general",
+     "puntos": [
+      "Síndrome de lisis tumoral: hiperuricemia, hiperpotasemia, hiperfosfatemia, hipocalcemia; hidratación, alopurinol o rasburicasa.",
+      "Neutropenia febril: antibiótico de amplio espectro urgente.",
+      "Compresión medular: corticoides y radioterapia o cirugía."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Paciente masculino de 70 años, con historia de ser granjero de pollos, llega a la consulta por presentar linfadenopatía cervical múltiple de aparición reciente; tamaño variables, no dolorosas y móviles, sin otro signo o síntoma relevante en la anamnesis de este. Sospecharías que el paciente puede tener:",
+     "r": "Linfoma folicular"
+    },
+    {
+     "p": "¿Cuál de los siguientes es el factor de riesgo más importante para el cáncer?",
+     "r": "Edad"
+    },
+    {
+     "p": "Según la OMS, cual de estas variedades de cancer de pulmón se considera no microcíticos?",
+     "r": "Adenocarcinoma"
+    }
+   ]
+  },
+  {
+   "id": "hemato-05",
+   "nombre": "Leucemia mieloide aguda y crónica",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Determinantes",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leucemia mieloide aguda",
+     "puntos": [
+      "Adultos; más del 20 % de blastos.",
+      "Bastones de Auer.",
+      "Leucemia promielocítica (M3, t(15;17)): coagulación intravascular diseminada; ácido transretinoico y trióxido de arsénico."
+     ]
+    },
+    {
+     "titulo": "Leucemia mieloide crónica",
+     "puntos": [
+      "Cromosoma Filadelfia t(9;22), gen BCR-ABL.",
+      "Leucocitosis con todas las formas mieloides, esplenomegalia, basofilia.",
+      "Inhibidores de tirosina cinasa (imatinib).",
+      "Fases: crónica, acelerada y crisis blástica."
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "puntos": [
+      "Leucemia linfoblástica aguda: la más frecuente en niños.",
+      "Leucemia linfática crónica: la más frecuente en adultos de países occidentales; manchas de Gumprecht."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-063": "hemato-01",
+  "2017-062": "hemato-01",
+  "2018-077": "hemato-01",
+  "2018-078": "hemato-02",
+  "2018-080": "hemato-01",
+  "2021-061": "hemato-02",
+  "2021-179": "hemato-01",
+  "2022-066": "hemato-01",
+  "2022-165": "hemato-01",
+  "2022-166": "hemato-02",
+  "2022-176": "hemato-01",
+  "2022-270": "hemato-01",
+  "2024-062": "hemato-04",
+  "2024-068": "hemato-03",
+  "2024-070": "hemato-04",
+  "2025-077": "hemato-01",
+  "2025-079": "hemato-04",
+  "2026-075": "hemato-01"
+ }
+}

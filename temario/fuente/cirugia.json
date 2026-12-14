@@ -1,0 +1,2590 @@
+{
+ "asig": "cirugia",
+ "temas": [
+  {
+   "id": "cirugia-01",
+   "nombre": "Esófago",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 12 veces.",
+   "guia": [
+    "Anatomía",
+    "Fisiología",
+    "Diagnostico y tratamiento de los trastornos de la motilidad esofágica",
+    "Trastornos diverticulares",
+    "Enfermedad de reflujo gastroesofágico",
+    "Trastornos benignos adquiridos del esófago",
+    "Tumores benignos del esófago",
+    "Cáncer de esófago"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 42. Pág. 1014 a 1040",
+    "Schwartz. Capítulo 25. Pág. 947 a 1018"
+   ],
+   "hechos": [
+    {
+     "texto": "Disfagia progresiva a sólidos y pérdida de peso en un fumador: carcinoma de esófago.",
+     "preguntas": [
+      "2025-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El leiomioma es el tumor benigno más frecuente del esófago.",
+     "preguntas": [
+      "2025-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago de Barrett puede degenerar en adenocarcinoma.",
+     "preguntas": [
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esfínter esofágico inferior hipertónico que no se relaja = acalasia.",
+     "preguntas": [
+      "2021-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La instrumentación (endoscopia) es la causa más frecuente de perforación esofágica.",
+     "preguntas": [
+      "2022-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disfagia, regurgitación, halitosis y ruidos cervicales = divertículo de Zenker.",
+     "preguntas": [
+      "2022-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acalasia es la relajación incompleta del esfínter esofágico inferior.",
+     "preguntas": [
+      "2022-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esofagomiotomía es el tratamiento más eficaz a largo plazo de la acalasia.",
+     "preguntas": [
+      "2022-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esófago torácico está en el mediastino posterior.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disfagia, regurgitación, pérdida de peso y halitosis: el examen da acalasia.",
+     "preguntas": [
+      "2022-288"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad por reflujo causa la mayoría de las esofagitis y el esófago de Barrett.",
+     "preguntas": [
+      "2023-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ardor retroesternal que asciende y empeora con comidas = pirosis.",
+     "preguntas": [
+      "2026-091"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anatomía y fisiología",
+     "puntos": [
+      "El esófago mide unos 25 cm. Tiene tres estrecheces: cricofaríngeo, bronquio izquierdo con cayado aórtico, y hiato diafragmático.",
+      "El esófago torácico va por el mediastino posterior.",
+      "No tiene serosa, por eso las suturas son más frágiles y los tumores se extienden antes.",
+      "El tercio superior es músculo estriado; los dos inferiores, liso."
+     ]
+    },
+    {
+     "titulo": "Trastornos motores",
+     "puntos": [
+      "Acalasia: falta de relajación del esfínter esofágico inferior y ausencia de peristalsis, por pérdida de neuronas inhibidoras del plexo mientérico.",
+      "Clínica: disfagia a sólidos y líquidos desde el inicio, regurgitación y pérdida de peso.",
+      "Esofagograma: esófago dilatado con estrechez distal en «pico de pájaro». La manometría de alta resolución confirma el diagnóstico.",
+      "Antes de tratar, endoscopia para descartar seudoacalasia por tumor de la unión.",
+      "Tratamiento: dilatación neumática, miotomía de Heller laparoscópica con fundoplicatura parcial, o miotomía endoscópica (POEM). La toxina botulínica es para quien no puede operarse.",
+      "En Latinoamérica, la enfermedad de Chagas produce un cuadro idéntico."
+     ]
+    },
+    {
+     "titulo": "Divertículos",
+     "puntos": [
+      "Zenker: divertículo falso de pulsión en el triángulo de Killian, por encima del cricofaríngeo. Disfagia alta, regurgitación de comida no digerida, halitosis y ruidos al tragar.",
+      "Tratamiento del Zenker: miotomía del cricofaríngeo con o sin resección, abierta o endoscópica.",
+      "Epifrénicos: distales, de pulsión, asociados a trastornos motores."
+     ]
+    },
+    {
+     "titulo": "Lesiones adquiridas y tumores",
+     "puntos": [
+      "La causa más frecuente de perforación esofágica es la instrumentación endoscópica.",
+      "Síndrome de Boerhaave: rotura transmural tras vómitos intensos; dolor torácico, enfisema subcutáneo y sepsis. Urgencia quirúrgica.",
+      "Mallory-Weiss: desgarro de la mucosa de la unión esofagogástrica tras vómitos; sangrado que suele ceder solo.",
+      "Cáusticos: los álcalis causan necrosis por licuefacción, más profunda. Endoscopia precoz; no inducir el vómito.",
+      "Leiomioma: el tumor benigno más frecuente del esófago.",
+      "Carcinoma epidermoide: tercio medio, tabaco y alcohol. Adenocarcinoma: tercio distal, reflujo, Barrett y obesidad."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACG 2020 considera la dilatación neumática, la miotomía de Heller laparoscópica y la POEM igual de eficaces en la acalasia de tipos I y II. Recomienda añadir una fundoplicatura a la miotomía para controlar el reflujo.",
+     "fuente": "ACG 2020 · Guía de diagnóstico y tratamiento de la acalasia",
+     "url": "https://guidelinecentral.com/guideline/308242",
+     "anio": 2020
+    },
+    {
+     "texto": "La manometría de alta resolución define tres subtipos de acalasia (clasificación de Chicago), que orientan el pronóstico y la elección del tratamiento.",
+     "fuente": "ACG 2020 · Acalasia (Vaezi et al.)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32773454/",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El esófago de Barret se considera una patología pre maligna, suele ser propenso a degenerar en un:",
+     "r": "Adenocarcinoma"
+    },
+    {
+     "p": "Enfermedad de etiología desconocida caracterizada por Relajación incompleta del esfínter esofágico inferior, Ausencia de peristalsis en el cuerpo esofágico, Presión del LES elevada ≤ 26 mmHg además de un incremento de las presiones basales intraesofágicas en relación con la basal gástrica.",
+     "r": "Acalasia"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de perforación esofágica?",
+     "r": "Instrumentación y/o endoscopía"
+    },
+    {
+     "p": "Paciente femenina de 23 años con disfagia, regurgitación, halitosis, tumefacción del cuello, ruidos ingurgitantés después de comer; ¿Su diagnóstico más probable será?",
+     "r": "Divertículo de Zenker"
+    },
+    {
+     "p": "Masculino de 52 años de edad quien consulta por presentar dolor torácico intermitente de larga data, pérdida de peso de 4 meses de evolución, disfagia de igual data, se indica un esofagograma que muestra un esófago dilatado y una imagen en pico de pájaro, por lo que se establece diagnóstico presuntivo de acalasia. ¿Cómo se define fisiopatológicamente este trastorno?",
+     "r": "Relajación incompleta del esfínter esofágico inferior"
+    },
+    {
+     "p": "¿Cuál de los siguientes constituye el tratamiento más efectivo y seguro a largo plazo en los pacientes con acalasia?:",
+     "r": "Esofagomiotomía"
+    },
+    {
+     "p": "El esófago a nivel torácico, topográficamente, en cuál de las divisiones del mediastino se localiza:",
+     "r": "Posterior"
+    },
+    {
+     "p": "Femenina de 28 años edad, viene a consulta por disfagia progresiva, dolor torácico. regurgitación y pérdida de peso. Encontramos halitosis al examinar la paciente; Indice de masa corporal (IMC- 20) ¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Acalasia"
+    },
+    {
+     "p": "Principal causa desencadenante de esofagitis, esófago de Barret y de la mayor parte de las patologías esofágica:",
+     "r": "Enfermedad por reflujo esofágico"
+    },
+    {
+     "p": "Paciente masculino de 50 años con antecedentes de tabaquismo presenta disfagia progresiva para sólidos, tos crónica, dolor en el pecho y pérdida de peso. La endoscopia revela una lesión estenosante en el tercio medio del esófago. ¿Cuál es el diagnóstico más probable?",
+     "r": "Carcinoma de esófago"
+    },
+    {
+     "p": "¿Cuál es el tumor benigno más frecuente del esófago?",
+     "r": "Leiomioma"
+    },
+    {
+     "p": "Paciente masculino de 35 años de edad, acude a la consulta por presentar molestia retroesternal tipo ardoroso, que comienza en el epigastrio y se irradia hacia arriba. Refiere que a menudo se agrava con la comida, alimentos picantes o grasa. Este síntoma recibe el nombre de:",
+     "r": "Pirosis"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-02",
+   "nombre": "Enfermedades por reflujo gastroesofágico y hernia del hiato",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Enfermedad por reflujo.",
+    "Fisiopatología",
+    "Presentación clínica",
+    "Pruebas diagnosticas",
+    "Endoscopia",
+    "Hernias paraesofágicas"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 43. Pág. 1056 a 1064",
+    "Schwartz. Capítulo 25. Pág. 1015 a 1088"
+   ],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología del reflujo",
+     "puntos": [
+      "Fallo de la barrera antirreflujo: esfínter esofágico inferior hipotenso, relajaciones transitorias y hernia de hiato.",
+      "Contribuyen la obesidad, el embarazo, el vaciamiento gástrico lento y un aclaramiento esofágico pobre."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Síntomas típicos: pirosis (ardor retroesternal ascendente que empeora tras comer) y regurgitación.",
+      "Atípicos o extraesofágicos: tos crónica, asma, laringitis, dolor torácico no cardiaco.",
+      "Signos de alarma que obligan a endoscopia: disfagia, odinofagia, pérdida de peso, sangrado, anemia, vómitos.",
+      "La pH-metría de 24 horas (o impedancia-pH) confirma el reflujo cuando la endoscopia es normal.",
+      "Complicaciones: esofagitis, estenosis péptica, esófago de Barrett (metaplasia intestinal) y adenocarcinoma."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Medidas: perder peso, elevar la cabecera, no cenar tarde.",
+      "Inhibidores de la bomba de protones (IBP) antes del desayuno.",
+      "Cirugía: fundoplicatura de Nissen laparoscópica, en quien responde a los IBP pero no los quiere o no los tolera, o con regurgitación persistente."
+     ]
+    },
+    {
+     "titulo": "Hernia de hiato",
+     "puntos": [
+      "Tipo I (por deslizamiento): la más frecuente; la unión esofagogástrica sube al tórax.",
+      "Tipos II-IV (paraesofágicas): el fundus u otros órganos suben junto al esófago. Riesgo de vólvulo y estrangulación; si dan síntomas, se operan."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACG 2022 recomienda una prueba empírica de 8 semanas con IBP en pirosis y regurgitación sin alarma, e intentar retirarlo si responde. Si no responde, endoscopia tras suspender el IBP 2-4 semanas.",
+     "fuente": "ACG 2022 · Guía de enfermedad por reflujo gastroesofágico",
+     "url": "https://cm.healio.com/news/gastroenterology/20211122/acg-updates-guidelines-for-gerd-diagnosis-management",
+     "anio": 2022
+    },
+    {
+     "texto": "La AGA aconseja hacer de entrada una prueba objetiva de reflujo sin medicación, y no una prueba empírica con IBP, cuando solo hay síntomas extraesofágicos.",
+     "fuente": "AGA 2022 · Clinical Practice Update sobre ERGE",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9838103",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "cirugia-03",
+   "nombre": "Pared abdominal, ombligo, peritoneo, mesenterio, epiplón y retroperitoneo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Pared abdominal y ombligo",
+    "Peritoneo y cavidad peritoneal",
+    "Mesenterio y epiplón",
+    "Retroperitoneo"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 44 Pág. 1080 a 1101",
+    "Schwartz. Capítulo 35 Pág. 1549 a 1562"
+   ],
+   "hechos": [
+    {
+     "texto": "La presión intraabdominal normal es de 5 a 7 mmHg.",
+     "preguntas": [
+      "2025-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ascitis con más de 100 leucocitos/ml y un solo germen sin perforación = peritonitis primaria.",
+     "preguntas": [
+      "2021-084"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pared abdominal y ombligo",
+     "puntos": [
+      "Hematoma de la vaina del recto: rotura de la arteria epigástrica inferior; masa dolorosa que no cruza la línea media. Signo de Fothergill.",
+      "Diástasis de rectos: separación de los rectos sin defecto fascial; no es una hernia.",
+      "Anomalías umbilicales: persistencia del uraco (salida de orina) o del conducto onfalomesentérico (salida de contenido intestinal).",
+      "Tumor desmoide: fibromatosis agresiva de la pared, asociada al embarazo y a la poliposis adenomatosa familiar."
+     ]
+    },
+    {
+     "titulo": "Peritoneo",
+     "puntos": [
+      "Peritonitis primaria (bacteriana espontánea): en cirróticos con ascitis; monomicrobiana, sin perforación. Más de 250 neutrófilos/mm³ en el líquido. Tratamiento médico.",
+      "Peritonitis secundaria: por perforación o inflamación de una víscera; polimicrobiana; tratamiento quirúrgico (control del foco) y antibióticos.",
+      "Peritonitis terciaria: persistente tras un tratamiento adecuado, en pacientes críticos.",
+      "Mesotelioma peritoneal y seudomixoma peritoneal (ascitis mucinosa, casi siempre de origen apendicular)."
+     ]
+    },
+    {
+     "titulo": "Retroperitoneo",
+     "puntos": [
+      "Fibrosis retroperitoneal: atrapa los uréteres y causa hidronefrosis; idiopática o por fármacos (metisergida).",
+      "Sarcomas retroperitoneales: el liposarcoma es el más frecuente. Masa grande y silente; tratamiento quirúrgico con márgenes.",
+      "Hematoma retroperitoneal traumático: zona 1 (central) se explora siempre; zonas 2 y 3 según el mecanismo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Miguelina de 52 años quien está siendo sometida a diálisis peritoneal por insuficiencia renal llega a urgencias por presentar dolor a la palpación y contractura abdominal difusa sin datos localizados, sin neumoperitoneo en Radiografía simple de abdomen de pie, presencia de más de 100 leucocitos/ml y batería Gram positiva en el líquido obtenido mediante paracentesis. Esta paciente presenta un cuadro de:",
+     "r": "Peritonitis primaria"
+    },
+    {
+     "p": "¿Cuál es la presión intraabdominal normal?",
+     "r": "5 a 7 mmHg"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-04",
+   "nombre": "Hernias",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 13 veces.",
+   "guia": [
+    "Hernias inguinales",
+    "Hernias femorales",
+    "Problemas especiales",
+    "Complicaciones y resultados",
+    "Hernias ventrales",
+    "Hernias inusuales"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 45. Pág. 1105 a 1130",
+    "Schwartz. Capítulo 37. Pág. 1599 a 1621"
+   ],
+   "hechos": [
+    {
+     "texto": "La hernia de Grynfeltt se limita por la 12.ª costilla, el oblicuo interno y los músculos paravertebrales.",
+     "preguntas": [
+      "2025-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia inguinal directa sale medial a los vasos epigástricos inferiores, por el triángulo de Hesselbach.",
+     "preguntas": [
+      "2025-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una hernia con compromiso vascular del contenido es una hernia estrangulada.",
+     "preguntas": [
+      "2016-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia inguinal directa sale a través de la fascia transversalis.",
+     "preguntas": [
+      "2016-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia femoral sale por el anillo y el canal femoral.",
+     "preguntas": [
+      "2017-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una hernia que no se reduce es una hernia incarcerada.",
+     "preguntas": [
+      "2017-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una hernia que contiene un divertículo de Meckel es una hernia de Littré.",
+     "preguntas": [
+      "2018-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un divertículo de Meckel en un saco herniario es una hernia de Littré.",
+     "preguntas": [
+      "2021-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hernia que empuja la punta del dedo desde atrás (dorso) con Valsalva = hernia directa.",
+     "preguntas": [
+      "2021-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia femoral aparece por debajo del ligamento inguinal.",
+     "preguntas": [
+      "2021-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bulto inguinal doloroso que no se reduce con dolor abdominal = hernia encarcelada.",
+     "preguntas": [
+      "2021-283"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia inguinal indirecta recorre oblicuamente el conducto del anillo interno al externo.",
+     "preguntas": [
+      "2021-287"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa inguinal indolora de meses en un adulto: el examen da hernia inguinal directa.",
+     "preguntas": [
+      "2022-280"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hernias inguinales",
+     "puntos": [
+      "Indirecta: sale por el anillo inguinal profundo, lateral a los vasos epigástricos inferiores. Es la más frecuente en ambos sexos y en niños (persistencia del conducto peritoneovaginal).",
+      "Directa: sale por el triángulo de Hesselbach, medial a los vasos epigástricos; por debilidad de la pared posterior, en adultos mayores.",
+      "Triángulo de Hesselbach: vasos epigástricos inferiores, borde lateral del recto y ligamento inguinal.",
+      "Los factores de riesgo son el sexo masculino, la edad, los antecedentes familiares, la hernia contralateral y el bajo peso."
+     ]
+    },
+    {
+     "titulo": "Hernia femoral",
+     "puntos": [
+      "Sale por debajo del ligamento inguinal, medial a la vena femoral.",
+      "Más frecuente en mujeres, aunque en ellas la inguinal indirecta sigue siendo la más común.",
+      "Tiene el mayor riesgo de estrangulación: se opera siempre y pronto."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Incarcerada: no se reduce. Estrangulada: con compromiso vascular; dolor, piel roja y signos sistémicos. Cirugía urgente.",
+      "Hernia de Richter: solo queda atrapado un borde de la pared intestinal; puede estrangularse sin obstrucción.",
+      "Hernia de Littré: contiene un divertículo de Meckel. Hernia de Amyand: contiene el apéndice.",
+      "Tras la cirugía, el dolor inguinal crónico es la complicación más frecuente; la recidiva es menos frecuente con malla."
+     ]
+    },
+    {
+     "titulo": "Hernias ventrales",
+     "puntos": [
+      "Umbilical: en niños suele cerrarse sola antes de los 4-5 años.",
+      "Epigástrica: por la línea alba, entre ombligo y xifoides.",
+      "Incisional (eventración): tras laparotomía; riesgo con infección de la herida, obesidad y tabaco.",
+      "Spiegel: por la línea semilunar, bajo la arcuata."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "HerniaSurge recomienda reparar con malla, abierta o laparoscópica, y acepta la espera vigilada en varones con hernia inguinal asintomática o con síntomas mínimos.",
+     "fuente": "HerniaSurge 2018 · Guías internacionales de hernia inguinal",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29330835/",
+     "anio": 2018
+    },
+    {
+     "texto": "La misma guía sugiere reparar pronto las hernias femorales con malla por vía laparoendoscópica, y esperar en la embarazada, en la que la tumefacción inguinal suele ser una variz del ligamento redondo.",
+     "fuente": "HerniaSurge 2018 · Resumen en PubMed",
+     "url": "https://www.pubmed.gov/29330835/",
+     "anio": 2018
+    },
+    {
+     "texto": "HerniaSurge actualizó en 2023 diez capítulos de la guía con 39 afirmaciones y 32 recomendaciones nuevas.",
+     "fuente": "HerniaSurge 2023 · Actualización (BJS Open)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Cuando en una hernia se compromete la vascularidad del orgáno que protruye, se denomina:",
+     "r": "Estrangulada"
+    },
+    {
+     "p": "Sobre las hernias inguinales directas, elija la respuesta correcta:",
+     "r": "Se manifiesta través de la fascia transversalis"
+    },
+    {
+     "p": "Se trata de la protrusión de la grasa preperitoneal o de una víscera intraperitoneal a través de un punto débil de la fascia transversalis y desde ahí hacia el anillo y canal femoral:",
+     "r": "Hernia femoral"
+    },
+    {
+     "p": "Una hernia que no se reduce se describe como una hernia:",
+     "r": "Incarcerada"
+    },
+    {
+     "p": "Cuando el contenido del saco encontrado en una hernia inguinal es un divertículo de Meckel, se le llama:",
+     "r": "Hernia de Littre"
+    },
+    {
+     "p": "Durante una cirugía de herniorrafía inguinal se encuentra en el saco herniario un divertículo de Meckel, se conoce como:",
+     "r": "Hernia de Littre"
+    },
+    {
+     "p": "Euclides de 60 años de edad, fue llevado a su consulta con historia de masa a nivel inguinal derecho, la cual se reduce de manera espontánea. Al examen físico se introduce dedo examinador por anillo inguinal profundo (interno) se le pide al paciente realizar maniobra de Valsalva y el contenido se palpa en el dorso del dedo. ¿Qué tipo de Hernia inguinal sugiere el examen físico que presenta el paciente?",
+     "r": "Directa"
+    },
+    {
+     "p": "¿Cuál de las siguientes Hernias inguinales aparecen debajo del ligamento inguinal?",
+     "r": "Femoral"
+    },
+    {
+     "p": "Paciente masculino de 35 años, viene a emergencia por dolor abdominal de más de 8 horas de evolución. Con fiebre, leucocitosis e inestabilidad hemodinámica. Al examen físico, encontramos dolor abdominal. Abultamiento en región inguinal izquierda, doloroso a la palpación. ¿Cuál sería su diagnóstico de elección?",
+     "r": "Hernia encarcelada"
+    },
+    {
+     "p": "Son aquellas hernias cuyo saco atraviesa oblicuamente el anillo inguinal interno en dirección al anillo inguinal externo.",
+     "r": "Hernia inguinal indirecta"
+    },
+    {
+     "p": "Femenina de 22 años edad, viene a la consulta por una masa, no dolorosa, en la ingle derecha de tres meses de evolución. ¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Hernia inguinal directa"
+    },
+    {
+     "p": "Las hernias lumbares más comunes son la que aparecen en el triángulo lumbar superior llama de Grynfeltt; ¿cuáles son sus límites?",
+     "r": "12da costilla. Músculo oblicuo interno, musculo paravertebrales"
+    },
+    {
+     "p": "Sobre las hernias inguinales directas, elija la respuesta correcta:",
+     "r": "Se sitúa medial al anillo inguinal interno y de los vasos epigástricos inferiores."
+    }
+   ]
+  },
+  {
+   "id": "cirugia-05",
+   "nombre": "Abdomen agudo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Anatomía y fisiología",
+    "Anamnesis",
+    "Exploración física",
+    "Pruebas analíticas",
+    "Pruebas de diagnóstico por imágenes",
+    "Diagnostico diferencial"
+   ],
+   "lectura": [
+    "Sabiston Capítulo 46. Pág. 1134 a 1143",
+    "Schwartz. Capítulo. Distribuidos por temas"
+   ],
+   "hechos": [
+    {
+     "texto": "Dolor abdominal intenso con abdomen blando y sin irritación peritoneal sugiere embolia mesentérica.",
+     "preguntas": [
+      "2016-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía de tórax de pie (neumoperitoneo) confirma la úlcera péptica perforada.",
+     "preguntas": [
+      "2016-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía de tórax de pie confirma la úlcera péptica perforada (neumoperitoneo).",
+     "preguntas": [
+      "2017-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rebote positivo con aire subdiafragmático = úlcera péptica perforada.",
+     "preguntas": [
+      "2023-084"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dolor visceral y parietal",
+     "puntos": [
+      "Dolor visceral: mal localizado, en la línea media (epigastrio si viene del intestino anterior, periumbilical del medio, hipogastrio del posterior).",
+      "Dolor parietal: bien localizado, por irritación del peritoneo parietal; empeora con el movimiento.",
+      "Dolor referido: el diafragma refiere al hombro (signo de Kehr en la rotura esplénica)."
+     ]
+    },
+    {
+     "titulo": "Exploración",
+     "puntos": [
+      "Defensa, rigidez en tabla (perforación), signo de rebote (Blumberg).",
+      "Signo de Murphy: colecistitis. Psoas y obturador: apendicitis retrocecal o pélvica.",
+      "Tacto rectal y, en la mujer, exploración pélvica."
+     ]
+    },
+    {
+     "titulo": "Pruebas",
+     "puntos": [
+      "Prueba de embarazo en toda mujer en edad fértil.",
+      "Radiografía de tórax de pie: neumoperitoneo bajo el diafragma en la perforación.",
+      "Ecografía: vía biliar, ginecología y niños. TC: el estudio más útil en el adulto."
+     ]
+    },
+    {
+     "titulo": "Úlcera perforada",
+     "puntos": [
+      "Dolor epigástrico súbito e intenso con abdomen en tabla y aire libre.",
+      "Tratamiento: cirugía con cierre y parche de epiplón (Graham), antibióticos, IBP y erradicar Helicobacter pylori."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Femenina de 60 años, cardiópata conocida en tratamiento por fibrilación auricular crónica, acude a emergencia refiriendo dolor periumbilical intenso y contínuo irradiado a epigastrio y de comienzo brusco hace unas 2 horas. A la exploración la paciente está estable y con sensación de mucho dolor abdominal aunque el abdomen aparece blando, depresible y sin signos de irritación peritoneal. ¿Cuál es el diagnóstico más probable para esta paciente?",
+     "r": "Embolia mesentérica"
+    },
+    {
+     "p": "Paciente femenina de 45 años de edad, que llega a emergencia a las 3:00 am con dolor abdominal; anteriormente tratada con AINES por patologías reumatoideas. Presenta al examen físico signos clínicos de irritación peritoneal; si se sospecha como diagnóstico, úlcera péptica perforada. ¿Cuál de estos estudios sería el ideal para confirmar el diagnóstico?",
+     "r": "Radiografía de tórax de pie"
+    },
+    {
+     "p": "Paciente femenina de 45 años de edad que llega a emergencia a las 5:00 am con dolor abdominal, anteriormente tratada con AINES por patologías reumatoideas. Presenta al examen físico signos clínicos de irritación peritoneal; si se sospecha como diagnóstico úlcera péptica perforada; ¿cuál de estos estudios sería el ideal para confirmar el diagnóstico?",
+     "r": "Radiografía de torax simple de pie"
+    },
+    {
+     "p": "Paciente masculino de 32 años que llega a sala de emergencia del Hospital Dr. Ney Arias Lora con cuadro de dolor abdominal generalizado de 3 días de evolución y fiebre; refiere haber tomado diclofenac por más de 1 mes para tratar de aliviar un dolor que había iniciado en epigastrio pero que ahora se ha tornado generalizado; al examen físico presenta signo de rebote positivo y en los hallazgos radiográficos presencia de aire subdiafragmatico. ¿Cuál es su sospecha diagnostica?",
+     "r": "Ulcera péptica perforada"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-06",
+   "nombre": "Hemorragia digestiva aguda",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Tratamiento agudo de los pacientes con una hemorragia digestiva",
+    "Causas especificas de hemorragia digestiva alta",
+    "Hemorragia digestiva baja aguda"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 47. Pág. 1150 a 1164",
+    "Schwartz. Capítulo 26. Pág. 1120 a 1136"
+   ],
+   "hechos": [
+    {
+     "texto": "Desgarro en la unión esofagogástrica tras vómitos = síndrome de Mallory-Weiss.",
+     "preguntas": [
+      "2021-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemorragia es la causa más frecuente de muerte por úlcera péptica.",
+     "preguntas": [
+      "2026-097"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Manejo inicial",
+     "puntos": [
+      "Dos vías venosas gruesas, reposición de volumen y valoración de la gravedad.",
+      "Hemorragia alta: proximal al ángulo de Treitz. Hematemesis y melenas.",
+      "Escala de Glasgow-Blatchford para decidir el alta o el ingreso; Rockall tras la endoscopia.",
+      "Endoscopia: diagnóstica y terapéutica."
+     ]
+    },
+    {
+     "titulo": "Causas de hemorragia alta",
+     "puntos": [
+      "Úlcera péptica: la causa más frecuente. Forrest Ia (chorro) y Ib (rezuma) y IIa (vaso visible) necesitan tratamiento endoscópico.",
+      "La úlcera de la cara posterior del bulbo duodenal sangra de la arteria gastroduodenal.",
+      "Varices esofágicas: octreótido, antibiótico profiláctico (ceftriaxona) y ligadura endoscópica; TIPS si falla.",
+      "Mallory-Weiss, esofagitis, lesión de Dieulafoy (arteria grande submucosa) y tumores."
+     ]
+    },
+    {
+     "titulo": "Hemorragia baja",
+     "puntos": [
+      "Adultos jóvenes: hemorroides y fisuras. Mayores: divertículos y angiodisplasias.",
+      "La hemorragia diverticular suele venir del colon derecho y ceder sola.",
+      "Un sangrado «bajo» masivo con inestabilidad puede ser alto: se descarta con endoscopia alta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACG 2021 propone transfundir con hemoglobina por debajo de 7 g/dl, dar eritromicina antes de la endoscopia y hacerla en las primeras 24 horas. Si el Glasgow-Blatchford es 0-1, el paciente puede irse a casa con seguimiento.",
+     "fuente": "ACG 2021 · Guía de hemorragia digestiva alta y úlcera (resumen de Guideline Central)",
+     "url": "https://guidelinecentral.com/guideline/325721",
+     "anio": 2021
+    },
+    {
+     "texto": "Si la úlcera resangra tras la hemostasia endoscópica, se repite la endoscopia antes que operar o embolizar; si falla, embolización transarterial.",
+     "fuente": "ACG 2021 · Hemorragia digestiva alta (Laine et al.)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente masculino, de 45 años de edad, acude al servicio de urgencias tras presentar hematemesis, melena, datos de hipovolemia, e hipo de 2 días de evolución. Como antecedentes de importancia refirió consumo de alcohol alrededor 1 litro de ron y 3 cervezas diarias. Durante la endoscopía diagnóstica se identificó en la unión esofagogástrica, un coágulo adherente a la mucosa de 5 mm, ¿Cuál de estas patologías corresponde a este caso clínico?",
+     "r": "Desgarro de Mallory Weiss"
+    },
+    {
+     "p": "Es la causa más frecuente de muerte relacionada con úlcera péptica:",
+     "r": "Hemorragia."
+    }
+   ]
+  },
+  {
+   "id": "cirugia-07",
+   "nombre": "Estómago",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Anatomía",
+    "Fisiología",
+    "Enfermedades por ulceras pépticas",
+    "Gastritis por estrés",
+    "Síndrome pos gastrectomía",
+    "Cáncer gástrico",
+    "Otras lesiones gástricas"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 49. Pág. 1196 a 1237",
+    "Schwartz. Capítulo 26. Pág. 1115 a 1155"
+   ],
+   "hechos": [
+    {
+     "texto": "La anemia perniciosa aumenta el riesgo de cáncer gástrico.",
+     "preguntas": [
+      "2018-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "H. pylori es la causa principal de úlcera gástrica y duodenal.",
+     "preguntas": [
+      "2021-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las úlceras gástricas son más frecuentes en la curvatura menor.",
+     "preguntas": [
+      "2021-200"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anatomía y fisiología",
+     "puntos": [
+      "Irrigación por ramas del tronco celíaco: gástricas izquierda y derecha, gastroepiploicas y gástricas cortas.",
+      "Células parietales (fondo y cuerpo): ácido clorhídrico y factor intrínseco. Células principales: pepsinógeno. Células G del antro: gastrina."
+     ]
+    },
+    {
+     "titulo": "Úlcera péptica",
+     "puntos": [
+      "Causas principales: Helicobacter pylori y AINE.",
+      "Úlcera duodenal: dolor que mejora al comer. Gástrica: empeora al comer; hay que biopsiar para descartar cáncer.",
+      "Complicaciones: hemorragia (la más frecuente y la principal causa de muerte), perforación y obstrucción pilórica.",
+      "Síndrome de Zollinger-Ellison: gastrinoma con úlceras múltiples o atípicas y diarrea."
+     ]
+    },
+    {
+     "titulo": "Cáncer gástrico",
+     "puntos": [
+      "Adenocarcinoma: tipo intestinal (asociado a Helicobacter pylori y gastritis atrófica) y difuso (células en anillo de sello, linitis plástica).",
+      "Signos de diseminación: ganglio de Virchow (supraclavicular izquierdo), de la hermana María José (umbilical), tumor de Krukenberg (ovario).",
+      "Tratamiento: gastrectomía con linfadenectomía D2 y quimioterapia perioperatoria.",
+      "GIST: tumor mesenquimal con mutación de KIT; tratamiento con cirugía e imatinib."
+     ]
+    },
+    {
+     "titulo": "Síndromes posgastrectomía",
+     "puntos": [
+      "Dumping precoz: 15-30 minutos tras comer; síntomas vasomotores y digestivos por paso rápido de contenido hiperosmolar.",
+      "Dumping tardío: 2-3 horas; hipoglucemia reactiva.",
+      "Anemia por déficit de B12 y de hierro."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACG 2024 recomienda como primera línea frente a Helicobacter pylori la terapia cuádruple con bismuto durante 14 días y desaconseja la triple con claritromicina si no se conoce la sensibilidad.",
+     "fuente": "ACG 2024 · Guía de tratamiento de Helicobacter pylori (resumen del ACG)",
+     "url": "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/",
+     "anio": 2024
+    },
+    {
+     "texto": "En el cáncer gástrico resecable localmente avanzado, la quimioterapia perioperatoria FLOT alargó la supervivencia frente a ECF/ECX en el ensayo FLOT4.",
+     "fuente": "Al-Batran et al. · Lancet 2019 (FLOT4)",
+     "url": "https://www.nature.com/articles/s41571-019-0215-3",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes factores implica un mayor riesgo para desarrollar cáncer gástrico?",
+     "r": "Anemia perniciosa"
+    },
+    {
+     "p": "Causa principal de úlceras gástricas y duodenales.",
+     "r": "H. pylori"
+    },
+    {
+     "p": "¿Cuál es la localización más frecuente de las úlceras gástrica?",
+     "r": "Curvatura menor"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-08",
+   "nombre": "Intestino delgado",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 22 veces.",
+   "guia": [
+    "Anatomía",
+    "Fisiología",
+    "Motilidad",
+    "Función endocrina",
+    "Función inmunitaria",
+    "Obstrucción",
+    "Enfermedades inflamatorias e infecciosas",
+    "Neoplasias",
+    "Enfermedades diverticulares",
+    "Síndrome de intestin corto"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 50. Pág. 1240 a 1296",
+    "Schwartz. Capítulo 28. Pág. 1122 a 1155"
+   ],
+   "hechos": [
+    {
+     "texto": "La función principal del intestino delgado es la absorción de nutrientes.",
+     "preguntas": [
+      "2024-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Crohn puede afectar el intestino delgado y causar malabsorción.",
+     "preguntas": [
+      "2024-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distensión asimétrica y niveles hidroaéreos en paciente no operado: vólvulo intestinal.",
+     "preguntas": [
+      "2016-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La invaginación es la entrada de un segmento de intestino en otro.",
+     "preguntas": [
+      "2017-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía de abdomen confirma la obstrucción del intestino delgado, según el examen.",
+     "preguntas": [
+      "2017-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los adenomas son la neoplasia benigna más común del intestino delgado, según el examen.",
+     "preguntas": [
+      "2017-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gammagrafía con tecnecio-99m es la prueba más precisa para el divertículo de Meckel.",
+     "preguntas": [
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor abdominal intenso con fibrilación auricular y asas edematosas = isquemia mesentérica.",
+     "preguntas": [
+      "2021-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La embolia arterial es la causa más frecuente de isquemia mesentérica aguda.",
+     "preguntas": [
+      "2021-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, los adenomas son la neoplasia benigna más común del intestino delgado.",
+     "preguntas": [
+      "2021-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Crohn puede afectar todo el tubo digestivo, de la boca al ano.",
+     "preguntas": [
+      "2021-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El íleo paralítico se trata limitando la ingesta oral y corrigiendo la causa.",
+     "preguntas": [
+      "2021-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bridas o adherencias son la causa más frecuente de obstrucción intestinal.",
+     "preguntas": [
+      "2022-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El íleo es la causa más frecuente de retraso del alta tras cirugía abdominal.",
+     "preguntas": [
+      "2022-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pregunta de dolor abdominal con datos incompletos en el documento.",
+     "preguntas": [
+      "2022-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distensión abdominal asimétrica de 48 horas: el examen da vólvulo intestinal.",
+     "preguntas": [
+      "2022-284"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los vómitos son el síntoma dominante de la obstrucción intestinal proximal.",
+     "preguntas": [
+      "2022-296"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor abdominal desproporcionado a la exploración en un vasculópata = isquemia mesentérica aguda.",
+     "preguntas": [
+      "2026-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los adenomas son la neoplasia benigna más común del intestino delgado.",
+     "preguntas": [
+      "2026-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arteria mesentérica superior es la más afectada en la isquemia mesentérica aguda.",
+     "preguntas": [
+      "2026-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo del grano de café es característico del vólvulo.",
+     "preguntas": [
+      "2026-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El íleon terminal es el sitio más afectado en la enfermedad de Crohn.",
+     "preguntas": [
+      "2026-099"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Obstrucción intestinal",
+     "puntos": [
+      "Las adherencias son la causa más frecuente de obstrucción del intestino delgado; le siguen las hernias.",
+      "En el colon, la causa más frecuente es el cáncer; luego el vólvulo y los divertículos.",
+      "Clínica: dolor cólico, vómitos (más precoces y prominentes cuanto más proximal), distensión y ausencia de gases y heces.",
+      "Radiografía: asas dilatadas con niveles hidroaéreos. La TC confirma y busca signos de isquemia.",
+      "Tratamiento: dieta absoluta, sonda nasogástrica y sueros. Cirugía si hay estrangulación, peritonitis o no mejora.",
+      "Íleo paralítico: distensión sin punto de obstrucción; la causa más frecuente de retraso del alta tras una laparotomía."
+     ]
+    },
+    {
+     "titulo": "Isquemia mesentérica",
+     "puntos": [
+      "Aguda: dolor intenso desproporcionado a la exploración en un paciente con fibrilación auricular o aterosclerosis.",
+      "La arteria mesentérica superior es la más afectada; la embolia es la causa más común.",
+      "Angio-TC urgente; revascularización y resección del intestino necrótico."
+     ]
+    },
+    {
+     "titulo": "Otras enfermedades",
+     "puntos": [
+      "Enfermedad de Crohn: el íleon terminal es el lugar más afectado. Se operan las complicaciones (estenosis, fístulas, abscesos), con resecciones económicas.",
+      "Divertículo de Meckel: regla de los 2 (2 % de la población, a 2 pies de la válvula ileocecal, 2 tipos de mucosa ectópica, más en menores de 2 años). Hemorragia indolora en niños.",
+      "Tumores: el adenoma es el benigno más frecuente; entre los malignos, los neuroendocrinos (carcinoides) y el adenocarcinoma. El carcinoide con metástasis hepáticas da síndrome carcinoide.",
+      "Intestino corto: menos de 200 cm de intestino delgado; diarrea y malnutrición."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías de Bolonia recomiendan estudiar la obstrucción por bridas con TC y contraste hidrosoluble oral, y empezar por tratamiento no quirúrgico, que funciona en la mayoría.",
+     "fuente": "WSES 2017 · Guías de Bolonia de obstrucción por adherencias",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29946347/",
+     "anio": 2018
+    },
+    {
+     "texto": "Si el contraste hidrosoluble llega al colon en una radiografía en 24 horas, la obstrucción suele resolverse sin cirugía.",
+     "fuente": "WSES · Guías de Bolonia (versión 2010)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3037327/",
+     "anio": 2011
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Masculino de 72 años presenta dolor abdominal tipo cólico, constipación de 4 días de evolución y distensión abdominal asimétrica. Nunca ha sido operado, presenta imagen radiográfica con niveles hidroaéreos en escalera. Diga su diagnóstico.",
+     "r": "Vólvulo intestinal"
+    },
+    {
+     "p": "¿ Cuándo una porción del intestino se introduce en la luz de su segmento más proximal se llama?",
+     "r": "Invaginación"
+    },
+    {
+     "p": "Método diagnóstico que confirma la obstrucción del intestino delgado:",
+     "r": "Radiografía"
+    },
+    {
+     "p": "Neoplasia benigna más común del intestino delgado:",
+     "r": "Adenomas"
+    },
+    {
+     "p": "La prueba diagnóstica más precisa para el divertículo de Meckel es:",
+     "r": "Gammagrafía con 99m Tc-pernetacto"
+    },
+    {
+     "p": "Mujer de 75 años con demencia es traída por sus cuidadores por dolor abdominal importante con deterioro del estado general y distensión abdominal. Analítica con leucocitosis, hematocrito elevado, insuficiencia renal y acidosis metabólica. El ECG muestra fibrilación auricular. La tomografía abdominal detecta asas de intestino delgado edematizadas. ¿Cuál es su diagnóstico más probable?",
+     "r": "Isquemia mesentérica"
+    },
+    {
+     "p": "Señale cuál de las siguientes es la causa más frecuente de isquemia mesentérica aguda:",
+     "r": "Embolia arterial"
+    },
+    {
+     "p": "En el intestino delgado, la neoplasia benigna más común es:",
+     "r": "Adenomas"
+    },
+    {
+     "p": "Enfermedad dinámica que caracteriza por exacerbaciones y remisiones, puede afectar cualquier parte del tubo digestivo, de la boca hasta el ano.",
+     "r": "Enfermedad de Crohn"
+    },
+    {
+     "p": "¿En qué consiste tratamiento del íleo paralitico?",
+     "r": "Limitar la ingesta oral y corregir el factor desencadenante subyacente"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de obstrucción intestinal?",
+     "r": "Bridas o adherencias"
+    },
+    {
+     "p": "Es la causa más frecuente por la cual se retrasa el alta del paciente después de operaciones del abdomen.",
+     "r": "Íleo"
+    },
+    {
+     "p": "Masculino de 70 años edad, viene a emergencia por dolor abdominal acompañado de distensión abdominal asimétrica, de 48 horas de evolución. ¿Cuál es el diagnóstico más probable que pueda explicar el cuadro clínico que presenta este paciente?",
+     "r": "Vólvulo intestinal"
+    },
+    {
+     "p": "¿Cuál es el síntoma más prominente en obstrucciones proximales?",
+     "r": "Vómitos"
+    },
+    {
+     "p": "¿Cuál es la función principal del intestino delgado?",
+     "r": "Absorción de nutrientes"
+    },
+    {
+     "p": "¿Cuál de las siguientes afecciones puede afectar el intestino delgado y provocar malabsorción de nutrientes?",
+     "r": "Enfermedad de Crohn"
+    },
+    {
+     "p": "Paciente masculino con edad de 60 años. Historia de enfermedad vascular ateroesclerótica Viene por calambres abdominales y dolor abdominal intenso desproporcionado al examen físico. ¿Cuál sería su diagnóstico más probable?",
+     "r": "Isquemia mesentérica aguda"
+    },
+    {
+     "p": "Neoplasia benigna más común del intestino delgado:",
+     "r": "Adenomas"
+    },
+    {
+     "p": "Es el vaso afectado más a menudo en isquemia mesentérica aguda:",
+     "r": "Arteria mesentérica superior."
+    },
+    {
+     "p": "¿Qué hallazgo radiológico es característico de la obstrucción intestinal por vólvulo?",
+     "r": "Signo del grano de café"
+    },
+    {
+     "p": "¿Cuál de estos es el sitio más frecuentemente afectado en una enfermedad de Crohn?",
+     "r": "Íleon terminal"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-09",
+   "nombre": "Apéndice",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 15 veces.",
+   "guia": [
+    "Anatomía",
+    "Apendicitis",
+    "Tratamiento de la apendicitis",
+    "Tratamiento no quirúrgico de la apendicitis",
+    "Apendicitis en problemas especiales",
+    "Neoplasias del apéndice"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 51. Pág. 1301 a 1315",
+    "Schwartz. Capítulo 30. Pág. 1332 a 1340"
+   ],
+   "hechos": [
+    {
+     "texto": "Dolor periumbilical que migra a fosa ilíaca derecha con Blumberg positivo = apendicitis aguda.",
+     "preguntas": [
+      "2024-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Áscaris puede asociarse a apendicitis aguda.",
+     "preguntas": [
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El absceso periapendicular es la secuela más común de la apendicitis perforada.",
+     "preguntas": [
+      "2025-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción de la luz por fecalitos es la causa principal de apendicitis en adultos.",
+     "preguntas": [
+      "2016-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apendicitis aguda es la patología extrauterina quirúrgica más frecuente en el embarazo.",
+     "preguntas": [
+      "2017-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apendicitis típica comienza con dolor periumbilical.",
+     "preguntas": [
+      "2018-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción en asa cerrada es el denominador común de la apendicitis.",
+     "preguntas": [
+      "2021-285"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Escherichia coli es el anaerobio facultativo más aislado en la apendicitis.",
+     "preguntas": [
+      "2021-286"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Signo de Dunphy: el dolor en fosa ilíaca derecha aumenta al toser.",
+     "preguntas": [
+      "2022-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor pélvico brusco con náuseas en mitad de ciclo, sin fiebre: el examen da torsión de ovario.",
+     "preguntas": [
+      "2022-285"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo el apéndice asciende y el dolor puede localizarse en el flanco derecho.",
+     "preguntas": [
+      "2022-291"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenitis mesentérica es lo que más se confunde con apendicitis en niños.",
+     "preguntas": [
+      "2022-292"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción de la luz es el factor etiológico principal de la apendicitis.",
+     "preguntas": [
+      "2023-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de Blumberg es dolor a la descompresión brusca en el punto de McBurney.",
+     "preguntas": [
+      "2023-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor apendicular inicial periumbilical se debe a la inflamación del peritoneo visceral.",
+     "preguntas": [
+      "2026-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología y clínica",
+     "puntos": [
+      "Causa principal: obstrucción de la luz (hiperplasia linfoide en jóvenes, fecalito en adultos).",
+      "Secuencia típica: dolor periumbilical (visceral), anorexia, náuseas y luego dolor en fosa ilíaca derecha (parietal).",
+      "Signos: McBurney, Blumberg (rebote), Rovsing (dolor en la derecha al presionar la izquierda), psoas, obturador y Dunphy (dolor al toser).",
+      "Escalas: Alvarado, AIR y Adult Appendicitis Score."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico por imagen",
+     "puntos": [
+      "Ecografía primero en niños y embarazadas; TC en adultos con dudas.",
+      "Diagnóstico diferencial en niños: adenitis mesentérica (la más confundida). En mujeres: embarazo ectópico, torsión de ovario, enfermedad pélvica inflamatoria."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Apendicectomía, preferiblemente laparoscópica, con antibiótico profiláctico.",
+      "Plastrón o absceso: antibióticos y drenaje percutáneo; apendicectomía diferida según el caso.",
+      "Embarazo: el apéndice sube con el útero y el dolor puede estar en el flanco derecho. La apendicitis es la urgencia quirúrgica no obstétrica más frecuente."
+     ]
+    },
+    {
+     "titulo": "Neoplasias",
+     "puntos": [
+      "Tumor neuroendocrino (carcinoide): el más frecuente del apéndice. Menor de 2 cm en la punta: basta la apendicectomía.",
+      "Neoplasias mucinosas: pueden causar seudomixoma peritoneal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En el ensayo CODA, el antibiótico no fue inferior a la apendicectomía a 30 días, pero unas 3 de cada 10 personas acabaron operadas en 90 días, más si había apendicolito.",
+     "fuente": "CODA Collaborative · NEJM 2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33017106/",
+     "anio": 2020
+    },
+    {
+     "texto": "A los cuatro años de CODA, casi la mitad del grupo de antibióticos se había operado. El Colegio Americano de Cirujanos acepta los antibióticos como opción para la mayoría tras hablarlo con el paciente.",
+     "fuente": "Universidad de Washington · Resultados finales de CODA",
+     "url": "https://newsroom.uw.edu/news/antibiotics-appendicitis-study-findings-finalized"
+    },
+    {
+     "texto": "La guía WSES 2020 propone usar escalas (AIR, Adult Appendicitis Score) para identificar a los pacientes de bajo riesgo y reducir imágenes y apendicectomías en blanco, y no diagnosticar en la embarazada solo con la clínica.",
+     "fuente": "WSES 2020 · Guías de Jerusalén de apendicitis aguda",
+     "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-020-00306-3/tables/3",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Factor causal más predominante en el desarrollo de la apendicitis aguda en los pacientes adultos:",
+     "r": "Obstrucción de la luz por fecalitos"
+    },
+    {
+     "p": "Es la enfermedad extrauterina que se presenta con mayor frecuencia durante el embarazo y que requiere tratamiento quirúrgico:",
+     "r": "Apendicitis aguda"
+    },
+    {
+     "p": "¿Cómo inicia el cuadro clínico en la apendicitis aguda típica?",
+     "r": "Dolor periumbilical"
+    },
+    {
+     "p": "El denominador común en todas las causas de apendicitis:",
+     "r": "Obstrucción en asa cerrada"
+    },
+    {
+     "p": "Principal Agente causal anaerobio facultativo aislado en apendicitis :",
+     "r": "Echerichia coli"
+    },
+    {
+     "p": "¿Cuál de los siguientes signos asociados con apendicitis aguda está correctamente descrito?",
+     "r": "Signo de Dunphy: dolor en fosa iliaca derecha que se hace más intenso al toser."
+    },
+    {
+     "p": "Femenina de 30 años edad, viene a emergencia por dolor abdominal de aparición repentina en fosa iliaca derecha, asociada a nauseas, no historia de fiebre. Fecha última menstruación hace 3 semanas, normal. TA 130/70 mmHg. ¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Torsión de ovario"
+    },
+    {
+     "p": "Cuál de los siguientes enunciados es cierto en relación a la apendicitis durante el embarazo",
+     "r": "El dolor se localiza en el flanco derecho durante el embarazo"
+    },
+    {
+     "p": "La afección que con mayor frecuencia se confunde con apendicitis aguda en los niños es:",
+     "r": "Adenitis mesentérica"
+    },
+    {
+     "p": "¿Cuál es el factor etiológico predominante en la apendicitis?",
+     "r": "Obstrucción de la luz"
+    },
+    {
+     "p": "El signo de Blumberg es positivo cuando:",
+     "r": "El paciente refiere dolor a la descompresión brusca en el punto de McBurney"
+    },
+    {
+     "p": "Femenina de 28 años. Consulta por dolor abdominal agudo en el cuadrante inferior derecho. Sin antecedentes de enfermedades gastrointestinales previas. Historia Actual: El paciente presenta dolor abdominal agudo que comenzó en la región periumbilical y migra al cuadrante inferior derecho. El dolor se ha intensificado en las últimas horas y se acompaña de pérdida de apetito. Sin antecedentes de fiebre ni vómitos. Examen Físico: Tensión arterial: 120/80 mmHg. Frecuencia cardiaca: 90 latidos por minuto. Signo de Blumberg y McBurney positivos a la palpación en el cuadrante inferior derecho. Laboratorio: Leucocitos elevados en el hemograma. ¿Cuál es la condición más probable en esta paciente?",
+     "r": "Apendicitis aguda."
+    },
+    {
+     "p": "¿Cuál de estos parásitos se asocia a la apendicitis aguda?",
+     "r": "Áscaris"
+    },
+    {
+     "p": "¿Cuál es la secuela más común de la apendicitis perforada?",
+     "r": "Absceso periapendicular"
+    },
+    {
+     "p": "El dolor migratorio característico de la apendicitis se explica por:",
+     "r": "Inflamación del peritoneo visceral"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-10",
+   "nombre": "Colon y recto",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 18 veces.",
+   "guia": [
+    "Anatomía del colon, recto y suelo de la pelvis",
+    "Fisiología del colon",
+    "Enfermedad diverticular",
+    "Obstrucciones del intestino grueso",
+    "Enfermedad inflamatoria intestinal",
+    "Colitis infecciosas",
+    "Colitis isquémica",
+    "Colitis ulcerativa",
+    "Neoplasias",
+    "Pólipos colorrectales",
+    "Cáncer rectal",
+    "Trastorno del suelo pélvico y estreñimiento"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 52. Pág. 1320 a 1392",
+    "Schwartz. Capítulo 29. Pág. 1264 a 1309"
+   ],
+   "hechos": [
+    {
+     "texto": "La TC de abdomen y pelvis confirma el diagnóstico de diverticulitis.",
+     "preguntas": [
+      "2024-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor abdominal y cambio del ritmo intestinal en un paciente de 64 años: sospechar cáncer colorrectal.",
+     "preguntas": [
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diverticulitis aguda no complicada se trata, según el examen, con hospitalización y antibióticos intravenosos.",
+     "preguntas": [
+      "2024-086"
+     ],
+     "nota": "Las guías actuales permiten tratar ambulatoriamente y sin antibiótico a muchos pacientes con diverticulitis no complicada."
+    },
+    {
+     "texto": "La función principal del intestino grueso es absorber agua y electrolitos.",
+     "preguntas": [
+      "2024-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El envejecimiento es un factor de riesgo conocido de cáncer de colon.",
+     "preguntas": [
+      "2024-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pólipo adenomatoso es precanceroso.",
+     "preguntas": [
+      "2024-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sangre en las heces es un síntoma común del cáncer de colon avanzado.",
+     "preguntas": [
+      "2024-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo del «grano de café» en la radiografía indica vólvulo de sigma.",
+     "preguntas": [
+      "2025-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma colorrectal es la neoplasia maligna más común del tubo digestivo.",
+     "preguntas": [
+      "2016-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diverticulosis son divertículos sin inflamación.",
+     "preguntas": [
+      "2017-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cáncer colorrectal es la principal causa de obstrucción del intestino grueso.",
+     "preguntas": [
+      "2018-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cambio del ritmo intestinal, pérdida de peso y rectorragia a los 70 años: la exploración de elección es la colonoscopia.",
+     "preguntas": [
+      "2021-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, úlceras profundas serpiginosas y fístulas corresponden a colitis ulcerosa.",
+     "preguntas": [
+      "2021-194"
+     ],
+     "nota": "Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn."
+    },
+    {
+     "texto": "El carcinoma colorrectal es la neoplasia maligna más frecuente del tubo digestivo.",
+     "preguntas": [
+      "2021-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea tras antibióticos = colitis por Clostridioides difficile.",
+     "preguntas": [
+      "2021-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, úlceras profundas serpiginosas y fístulas corresponden a colitis ulcerosa.",
+     "preguntas": [
+      "2022-100"
+     ],
+     "nota": "Úlceras serpiginosas profundas y fístulas son más propias de la enfermedad de Crohn."
+    },
+    {
+     "texto": "Anemia y masa en el lado derecho del colon en un adulto mayor = cáncer de colon derecho.",
+     "preguntas": [
+      "2022-281"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la obstrucción de colon distal no tratada, el ciego es lo que se perfora.",
+     "preguntas": [
+      "2023-090"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enfermedad diverticular",
+     "puntos": [
+      "Divertículos falsos (de pulsión), sobre todo en el sigma, por dieta pobre en fibra.",
+      "Diverticulitis: dolor en fosa ilíaca izquierda, fiebre y leucocitosis. Se confirma con TC.",
+      "Clasificación de Hinchey: I absceso pericólico, II absceso a distancia, III peritonitis purulenta, IV fecaloidea.",
+      "Abscesos grandes: drenaje percutáneo. Peritonitis: cirugía (Hartmann o resección con anastomosis).",
+      "Colonoscopia después del episodio para descartar cáncer si no hay una reciente."
+     ]
+    },
+    {
+     "titulo": "Vólvulo y obstrucción",
+     "puntos": [
+      "Vólvulo de sigma: en ancianos con estreñimiento; imagen en «grano de café». Se desvolvula por endoscopia y se reseca después.",
+      "Vólvulo de ciego: en jóvenes; tratamiento quirúrgico.",
+      "Seudoobstrucción (Ogilvie): dilatación sin obstáculo; neostigmina si el ciego supera unos 12 cm.",
+      "En la obstrucción de colon distal con válvula ileocecal competente, el ciego es el que se perfora."
+     ]
+    },
+    {
+     "titulo": "Enfermedad inflamatoria",
+     "puntos": [
+      "Colitis ulcerosa: desde el recto, continua, solo mucosa. La colectomía total con reservorio la cura.",
+      "Crohn: transmural, salteado, con fístulas y úlceras serpiginosas profundas.",
+      "Megacolon tóxico: urgencia; colectomía si no responde."
+     ]
+    },
+    {
+     "titulo": "Cáncer colorrectal",
+     "puntos": [
+      "Secuencia adenoma-carcinoma. Síndromes hereditarios: poliposis adenomatosa familiar (APC) y Lynch.",
+      "Colon derecho: anemia ferropénica y masa. Izquierdo: cambio del ritmo y obstrucción.",
+      "El CEA sirve para el seguimiento, no para el cribado.",
+      "Recto bajo: quimiorradioterapia neoadyuvante y escisión total del mesorrecto.",
+      "Colitis isquémica: en ancianos, en el ángulo esplénico (zona de Griffiths)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AGA aconseja usar antibióticos de forma selectiva, no sistemática, en la diverticulitis aguda no complicada leve en inmunocompetentes, y siempre en inmunodeprimidos.",
+     "fuente": "AGA 2021 · Clinical Practice Update de diverticulitis",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331",
+     "anio": 2021
+    },
+    {
+     "texto": "El USPSTF recomienda empezar el cribado de cáncer colorrectal a los 45 años en población de riesgo medio.",
+     "fuente": "USPSTF 2021 · Cribado de cáncer colorrectal",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/index.php/recommendation/colorectal-cancer-screening",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Afección maligna más común del tubo digestivo:",
+     "r": "Carcinoma colorectal"
+    },
+    {
+     "p": "Diverticulosis se refiere a:",
+     "r": "Diverticulos sin inflamación"
+    },
+    {
+     "p": "¿Cuál de las siguientes patologías es la principal causa de obstrucción del intestino grueso?",
+     "r": "Cáncer colorrectal"
+    },
+    {
+     "p": "Ante un paciente de 70 años con alteraciones del tránsito intestinal, pérdida de 5 kg. de peso en los dos últimos meses y rectorragias, la exploración de elección es:",
+     "r": "Colon"
+    },
+    {
+     "p": "Paciente masculino, de 35 años de edad, que llega al servicio de urgencias refiriendo que hace aproximadamente cuatro a cinco meses, presenta deposiciones líquidas y semi-pastosas, en ocasiones con presencia de sangre y flemas, acompañado en ocasiones de febrículas y fiebre de 39C, dolor abdominal, anorexia, astenia y pérdida de peso. Se tuvo en cuenta estudios de Hematología, Imagenología y Endoscopia la cual solo se observó afectado al colon izquierdo, presentando lesiones discontinuas, edema de la mucosa, úlceras profundas, serpiginosas y visualización de orificios fistulosos. Cuál de las siguientes opciones corresponde su diagnóstico?",
+     "r": "Colitis ulcerosa"
+    },
+    {
+     "p": "¿Cuál es la neoplasia maligna de mayor frecuencia del tubo digestivo?",
+     "r": "Carcinoma colorrectal"
+    },
+    {
+     "p": "Paciente femenina de 30 años de edad, es ingresa por diarrea liquidas, sanguinolentas, fétidas, sensibilidad abdominal a la palpación. Historia de tratamiento con antibioterapia por días anteriores al cuadro. ¿Cuál sería su diagnóstico probable?",
+     "r": "Colitis por Clostridium difficile"
+    },
+    {
+     "p": "Paciente femenina de 40 años de edad, que, al servicio de emergencias, refiriendo que hace aproximadamente cinco a meses, presenta deposiciones líquidas y semi-pastosas, en ocasiones con presencia de sangre y flemas, acompañado en ocasiones de febrículas y fiebre de 39C, dolor abdominal, anorexia, astenia y pérdida de peso. Se tuvo en cuenta estudios de hematología, imagenología y endoscopia la cual solo se observó afectado al colon izquierdo, presentando lesiones discontinuas, edema de la mucosa, úlceras profundas, serpiginosas y visualización de orificios fistulosos. ¿Cuál de las siguientes opciones corresponde su diagnóstico?",
+     "r": "Colitis ulcerosa"
+    },
+    {
+     "p": "Femenina de 82 años edad, viene a la consulta por cansancio y debilidad, presenta palidez de piel y mucosas, al examen físico presenta masa palpable, no dolorosa, en fosa iliaca derecha. Antecedentes personales patológicos: hipertensión arterial controlada con beta bloqueador. ¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Cáncer de colon derecho"
+    },
+    {
+     "p": "En caso de obstrucción intestinal no tratada a nivel de colon distal, la porción del tracto intestinal que se espera a perforarse es:",
+     "r": "Ciego"
+    },
+    {
+     "p": "¿Cuál es el estudio de elección para confirmar el diagnóstico de diverticulitis?",
+     "r": "Tomografía computarizada (TC) de abdomen y pelvis."
+    },
+    {
+     "p": "Paciente de 64 años, masculino. Consulta por dolor abdominal y cambios en los hábitos intestinales. No ha experimentado pérdida de peso significativa. Historia Actual: El paciente informa dolor abdominal tipo cólico, especialmente en el lado izquierdo del abdomen, asociado con episodios de diarrea intercalados con estreñimiento; además, ha notado la presencia de sangre en las heces en varias ocasiones. No hay antecedentes familiares significativos de enfermedades gastrointestinales. Examen Físico: Tensión arterial: 130/85 mmHg. Frecuencia cardiaca: 80 latidos por minuto. Se palpa una masa abdominal en el cuadrante inferior izquierdo. Laboratorio: Hemograma completo dentro de límites normales. Presencia de sangre oculta en las heces. Colonoscopia: Revela la presencia de pólipos adenomatosos en el colon descendente, así como una masa sólida en el recto. Dada la historia clínica y los hallazgos colonoscópicos, ¿cuál es el diagnóstico más probable en este paciente?",
+     "r": "Cáncer colorrectal."
+    },
+    {
+     "p": "Un paciente con enfermedad diverticular del colon presenta un episodio de diverticulitis aguda no complicado. ¿Cuál de las siguientes opciones es el enfoque de tratamiento inicial recomendado?",
+     "r": "Hospitalización y antibióticos intravenosos."
+    },
+    {
+     "p": "¿Cuál es la función principal del intestino grueso?",
+     "r": "Absorción de agua e intercambio de electrolitos"
+    },
+    {
+     "p": "¿Cuál de las siguientes opciones es un factor de riesgo conocido para el desarrollo de cáncer de colon?",
+     "r": "Envejecimiento"
+    },
+    {
+     "p": "¿Qué tipo de pólipo es considerado precanceroso y puede convertirse en cáncer de colon si no se trata?",
+     "r": "Adenomatoso"
+    },
+    {
+     "p": "¿Cuál es uno de los síntomas comunes del cáncer de colon en etapas avanzadas?",
+     "r": "Sangre en las heces"
+    },
+    {
+     "p": "¿Cuál es el signo radiológico en una radiografía simple de abdomen indicativo de vólvulo sigmoideo?",
+     "r": "Signo del grano de café"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-11",
+   "nombre": "Ano",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 10 veces.",
+   "guia": [
+    "Anatomía",
+    "Trastornos benignos frecuentes del ano",
+    "Neoplasias"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 53. Pág. 1401 a 1422",
+    "Schwartz. Capítulo 29. Pag. 1310 a 1323"
+   ],
+   "hechos": [
+    {
+     "texto": "Las hemorroides internas de grado III que no responden al tratamiento conservador pueden tratarse con ligadura con banda elástica.",
+     "preguntas": [
+      "2024-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fístula anal es la comunicación persistente entre el canal anal y la piel perianal.",
+     "preguntas": [
+      "2025-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una fístula es la comunicación anómala entre dos superficies epitelizadas.",
+     "preguntas": [
+      "2016-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las hemorroides que prolapsan y se reducen manualmente son de tercer grado.",
+     "preguntas": [
+      "2016-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor anal con la defecación e hipertonía del esfínter = fisura anal.",
+     "preguntas": [
+      "2021-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rectocele es la protrusión sacular de la cara anterior del recto.",
+     "preguntas": [
+      "2021-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorroides que prolapsan y se reducen manualmente = tercer grado.",
+     "preguntas": [
+      "2021-290"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorroides que prolapsan y se reducen manualmente = tercer grado.",
+     "preguntas": [
+      "2022-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor anal al defecar con hipertonía esfinteriana = fisura anal.",
+     "preguntas": [
+      "2022-286"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor anal al defecar: el examen da fisura anal.",
+     "preguntas": [
+      "2022-380"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemorroides",
+     "puntos": [
+      "Internas (sobre la línea pectínea): sangrado indoloro con la defecación.",
+      "Grados: I no prolapsan; II prolapsan y se reducen solas; III se reducen a mano; IV no se reducen.",
+      "Externas: bajo la línea pectínea; la trombosis da dolor intenso y un bulto azulado.",
+      "Tratamiento: fibra y líquidos; ligadura con banda en grados I-III; hemorroidectomía en grados III-IV o con componente externo.",
+      "La hemorroide externa trombosada en las primeras 72 horas puede extirparse."
+     ]
+    },
+    {
+     "titulo": "Fisura anal",
+     "puntos": [
+      "Desgarro del anodermo, casi siempre en la línea media posterior. Dolor intenso al defecar y sangrado escaso.",
+      "Hay hipertonía del esfínter interno.",
+      "Tratamiento: fibra, baños de asiento, nitroglicerina o diltiazem tópicos, toxina botulínica. Si es crónica: esfinterotomía lateral interna.",
+      "Una fisura lateral o múltiple sugiere Crohn, sífilis, VIH o tuberculosis."
+     ]
+    },
+    {
+     "titulo": "Abscesos y fístulas",
+     "puntos": [
+      "Origen en las glándulas anales (criptoglandular).",
+      "Un absceso se drena siempre; el antibiótico solo no basta.",
+      "Regla de Goodsall: orificios externos posteriores desembocan en la línea media posterior con trayecto curvo.",
+      "Quiste pilonidal: en el pliegue interglúteo, en jóvenes varones con mucho vello."
+     ]
+    },
+    {
+     "titulo": "Neoplasias",
+     "puntos": [
+      "Carcinoma epidermoide del ano: asociado al VPH y al VIH.",
+      "Tratamiento: quimiorradioterapia (protocolo de Nigro), no cirugía de entrada."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ASCRS 2024 considera la ligadura con banda la opción más eficaz en consulta y reserva la hemorroidectomía para las hemorroides externas o mixtas con prolapso de grados III-IV.",
+     "fuente": "ASCRS 2024 · Guía de hemorroides (resumen de Guideline Central)",
+     "url": "https://guidelinecentral.com/guideline/9150",
+     "anio": 2024
+    },
+    {
+     "texto": "En personas con VIH, tratar las lesiones intraepiteliales anales de alto grado redujo un 57 % el cáncer anal frente a vigilarlas.",
+     "fuente": "Ensayo ANCHOR · NEJM 2022",
+     "url": "https://www.hiv.gov/blog/people-hiv-treating-precancerous-anal-lesions-cuts-risk-anal-cancer-more-half",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La comunicación anómala entre dos superficies epitelizadas es una:",
+     "r": "Fistula"
+    },
+    {
+     "p": "Las hemorroides internas que tienen un componente de prolapso y que se reducen manualmente después de la defecación, son consideradas de:",
+     "r": "Tercer grado"
+    },
+    {
+     "p": "Paciente masculino de 44 años que viene a consulta por presentar sangre en las heces y dolor perianal; antecedentes de constipación. Al examen físico se dificulta el examen rectal por hipertonía esfinteriana. Usted que está en un centro de atención primaria. ¿Cuál es el diagnóstico de este paciente?",
+     "r": "Fisura anal"
+    },
+    {
+     "p": "Es una proyección sacular anómala de la cara anterior de recto, que se extiende desde la porción distal del recto hasta la parte distal del conducto anal:",
+     "r": "Retócele"
+    },
+    {
+     "p": "Las hemorroides internas que tienen un componente de prolapso y que se reducen manualmente después de la defecación, son consideradas de:",
+     "r": "Tercer grado"
+    },
+    {
+     "p": "Las hemorroides internas que tienen un componente de prolapso y que se reducen manualmente después de la defecación, son consideradas de:",
+     "r": "Tercer grado"
+    },
+    {
+     "p": "Femenina de 44 años edad, viene a consulta por presentar sangre en las heces y dolor perianal; antecedentes de constipación. Al examen físico se dificulta el examen rectal por hipertonía esfinteriana. ¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Fisura anal"
+    },
+    {
+     "p": "¿Cuál es el diagnóstico más probable en esta paciente?",
+     "r": "Fisura anal"
+    },
+    {
+     "p": "Un paciente con hemorroides internas de tercer grado que no responde al tratamiento conservador podría ser candidato a:",
+     "r": "Ligadura con banda elástica."
+    },
+    {
+     "p": "La comunicación persistente entre el canal anal y la piel perianal es:",
+     "r": "Fistula anal"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-12",
+   "nombre": "Hígado",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Anatomía y fisiología",
+    "Hipertensión portal",
+    "Enfermedades infecciosas",
+    "Neoplasias",
+    "Hemobilia",
+    "Hepatitis viral y el cirujano"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 54. Pág. 1425 a 1486",
+    "Schwartz. Capítulo 31. Pág. 1346 a 1379"
+   ],
+   "hechos": [
+    {
+     "texto": "Ascitis y «cabeza de medusa» con hemorragia: várices esofágicas sangrantes por hipertensión portal.",
+     "preguntas": [
+      "2018-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lesión hepática tabicada en el lóbulo derecho con el cuadro descrito = absceso hepático amebiano.",
+     "preguntas": [
+      "2021-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El absceso hepático amebiano se trata con metronidazol 750 mg cada 8 horas 10 días.",
+     "preguntas": [
+      "2021-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los abscesos hepáticos piógenos son más frecuentes en el lóbulo derecho.",
+     "preguntas": [
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemorragia por varices esofágicas es la principal causa de muerte por hipertensión portal.",
+     "preguntas": [
+      "2026-094"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anatomía",
+     "puntos": [
+      "Ocho segmentos de Couinaud, cada uno con su pedículo portal, arterial y biliar.",
+      "La vena porta aporta unos dos tercios del flujo; la arteria hepática, la mitad del oxígeno.",
+      "Maniobra de Pringle: clampar el ligamento hepatoduodenal para controlar el sangrado."
+     ]
+    },
+    {
+     "titulo": "Hipertensión portal",
+     "puntos": [
+      "Gradiente portal mayor de 10 mmHg es clínicamente significativo; mayor de 12 mmHg, riesgo de sangrado por varices.",
+      "La causa más frecuente es la cirrosis. En niños, la trombosis portal.",
+      "La hemorragia por varices es su complicación más grave y principal causa de muerte.",
+      "Prevención: betabloqueantes no selectivos (propranolol, carvedilol) o ligadura. Rescate: TIPS."
+     ]
+    },
+    {
+     "titulo": "Abscesos",
+     "puntos": [
+      "Absceso piógeno: por vía biliar, portal o hematógena; más en el lóbulo derecho. Drenaje percutáneo y antibióticos.",
+      "Absceso amebiano: Entamoeba histolytica; lóbulo derecho, «pasta de anchoas». Se trata con metronidazol; rara vez drenaje.",
+      "Quiste hidatídico: Echinococcus granulosus; quiste con vesículas hijas. Albendazol y cirugía o PAIR."
+     ]
+    },
+    {
+     "titulo": "Tumores",
+     "puntos": [
+      "Hemangioma: el tumor benigno más frecuente; no se biopsia.",
+      "Hiperplasia nodular focal: cicatriz central; no maligniza.",
+      "Adenoma: asociado a anticonceptivos; riesgo de sangrado y malignización.",
+      "Hepatocarcinoma: sobre cirrosis o hepatitis B; AFP elevada; diagnóstico por imagen típica (realce arterial y lavado).",
+      "Las metástasis (sobre todo colorrectales) son los tumores malignos hepáticos más frecuentes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El sistema BCLC 2022 actualiza la estadificación y el tratamiento del hepatocarcinoma: divide el estadio intermedio en tres grupos y renueva el tratamiento sistémico de primera línea.",
+     "fuente": "BCLC 2022 · Reig et al., Journal of Hepatology",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Femenina de 58 años de edad, conocida del departamento de gastroenterología por presentar hepatopatía secundaria a virus de la Hepatitis C, es traída vía emergencia por presentar hematemesis masiva, manejando los siguientes signos vitales: TA: 50/35 mmHg FC: 108 l/min, FR: 24 r/min; al examen físico se evidencia distensión abdominal marcada con signo de onda liquida positivo y signo de cabeza de medusa visible en región periumbilical. ¿Cuál es su consideración diagnóstica?",
+     "r": "Varices esofágicas sangrantes"
+    },
+    {
+     "p": "Pablo de 30 años de edad oriundo de una zona rural de Monte Plata quien llega vía consulta a la emergencia presentando un cuadro de dolor abdominal más acentuado en el hipocondrio derecho acompañado de fiebre. Al examen físico presenta hepatomegalia y en los análisis y estudios para clínicos nos trae un hemograma con una leucocitosis de 20,000 por 103/mm3, además ALT y AST están dentro de parámetros normales con una fosfatasa alcalina en 800 UI/L, un hemocultivo que reporta no crecimiento en 48 horas y una TAC abdominal en la cual se visualiza una imagen tabicada con zona de contraste en el lóbulo derecho. ¿Cuál sería su diagnóstico?",
+     "r": "Absceso Hepático Amebiano"
+    },
+    {
+     "p": "De acuerdo a la patología que presenta el paciente de la pregunta anterior, ¿Cuál es el tratamiento más adecuado para éste?",
+     "r": "Metronidazol 750 mg cada 8 horas por 10 días"
+    },
+    {
+     "p": "¿Cuál de los siguientes conceptos considerarías para orientarte en cuanto a la localización de este absceso?",
+     "r": "Los abscesos hepáticos piógenos se presentan con más frecuencia en el lóbulo derecho del hígado"
+    },
+    {
+     "p": "Cuál es la principal causa de morbilidad y mortalidad relacionada con hipertensión portal:",
+     "r": "Hemorragia por varices esofágicas."
+    }
+   ]
+  },
+  {
+   "id": "cirugia-13",
+   "nombre": "Vías biliares",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 13 veces.",
+   "guia": [
+    "Anatomía y fisiología",
+    "Fisiopatología del árbol biliar",
+    "Enfermedad biliar benigna",
+    "Enfermedad biliar maligna",
+    "Tumores metástasis"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 55. Pág. 1489 a 1523",
+    "Schwartz. Capítulo 32. Pág. 1393 a 1421"
+   ],
+   "hechos": [
+    {
+     "texto": "El tratamiento inicial de la colecistitis aguda incluye antibióticos, según el examen.",
+     "preguntas": [
+      "2024-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una lesión del conducto cístico en la colecistectomía, el examen indica hacer colangiografía intraoperatoria.",
+     "preguntas": [
+      "2024-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor en hipocondrio derecho tras comidas grasas, sin fiebre: colelitiasis sintomática.",
+     "preguntas": [
+      "2024-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ictericia con bilirrubina directa y fosfatasa alcalina altas sugiere coledocolitiasis.",
+     "preguntas": [
+      "2017-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Colangitis con cálculo en colédoco distal: CPRE.",
+     "preguntas": [
+      "2021-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado digestivo con ictericia tras manipular la vía biliar = hemobilia.",
+     "preguntas": [
+      "2021-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La angiografía arterial confirma la hemobilia.",
+     "preguntas": [
+      "2021-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La embolización transarterial es la primera línea de tratamiento de la hemobilia grave.",
+     "preguntas": [
+      "2021-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de Murphy es positivo en la mayoría de las colecistitis agudas.",
+     "preguntas": [
+      "2022-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecografía es el estudio de elección para la litiasis vesicular.",
+     "preguntas": [
+      "2022-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfatasa alcalina se eleva en la obstrucción de los canalículos biliares.",
+     "preguntas": [
+      "2022-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ictericia con acolia y coluria = coledocolitiasis.",
+     "preguntas": [
+      "2022-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cálculos biliares son la causa más común de obstrucción en la colangitis.",
+     "preguntas": [
+      "2026-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Litiasis biliar",
+     "puntos": [
+      "Factores de riesgo: mujer, edad fértil, obesidad, multiparidad, pérdida rápida de peso.",
+      "Cálculos de colesterol (los más frecuentes); pigmentarios negros (hemólisis, cirrosis) y marrones (infección).",
+      "La ecografía es la prueba de elección.",
+      "Cólico biliar: dolor en hipocondrio derecho de horas tras comidas grasas, sin fiebre."
+     ]
+    },
+    {
+     "titulo": "Colecistitis aguda",
+     "puntos": [
+      "Dolor persistente, fiebre y signo de Murphy. Ecografía: pared engrosada, líquido perivesicular y Murphy ecográfico.",
+      "Tratamiento: colecistectomía laparoscópica precoz. En el paciente grave: colecistostomía percutánea.",
+      "Colecistitis alitiásica: en pacientes críticos."
+     ]
+    },
+    {
+     "titulo": "Coledocolitiasis y colangitis",
+     "puntos": [
+      "Ictericia con coluria y acolia; fosfatasa alcalina y GGT altas.",
+      "La coledocolitiasis es la causa más frecuente de ictericia obstructiva.",
+      "Colangitis: tríada de Charcot (fiebre, ictericia, dolor); con hipotensión y confusión, péntada de Reynolds.",
+      "Tratamiento de la colangitis: antibióticos y drenaje biliar, preferiblemente por CPRE."
+     ]
+    },
+    {
+     "titulo": "Tumores",
+     "puntos": [
+      "Cáncer de vesícula: asociado a cálculos grandes y vesícula en porcelana.",
+      "Colangiocarcinoma: el de la bifurcación es el tumor de Klatskin. Riesgo: colangitis esclerosante primaria y parásitos.",
+      "Signo de Courvoisier: vesícula palpable e indolora con ictericia sugiere tumor periampular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías de Tokio 2018 proponen colecistectomía laparoscópica precoz en la colecistitis leve y moderada si el paciente la tolera, y ajustan la decisión a la gravedad y al riesgo quirúrgico.",
+     "fuente": "Tokyo Guidelines 2018 · Diagrama de manejo de la colecistitis aguda (resumen)",
+     "url": "https://www.jstage.jst.go.jp/article/tando/33/1/33_156/_article/-char/en",
+     "anio": 2018
+    },
+    {
+     "texto": "Las mismas guías gradúan la colangitis aguda en tres niveles; en el grado II el drenaje biliar precoz mejora el pronóstico.",
+     "fuente": "Tokyo Guidelines 2018 · Criterios diagnósticos y gravedad de la colangitis",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29032610/",
+     "anio": 2018
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente masculino de 35 años de edad que viene a consulta presentando dolor en hipocondrio derecho, ictericia y coluria de 30 días de evolución, se le realizan analíticas que reportan bilirrubina total de 10 mg/dl (indirecta en 3 mg/dl y la directa en 7mg/dl) y una fosfatasa alcalina de 450 mg/dl; en qué condición debo pensar como causante de este cuadro:",
+     "r": "Coledocolitiasis"
+    },
+    {
+     "p": "Paciente masculino de 40 años, con diagnóstico de colangitis aguda, que presenta calculo en el colédoco distal de 7 cm. ¿Cuál sería la conducta a seguir?",
+     "r": "Colangiopancreatografia retrógrada endoscópica"
+    },
+    {
+     "p": "Femenina de 36 años de edad quien llega por consulta presentando dolor en epigastrio acompañado de melena e ictericia con una semana de evolución. A la paciente se le había realizado una colecistectomía hace 3 meses, la cual según refiere se complicó durante el transquirúrgico siendo transfundida con 2 paquetes de sangre durante y después del procedimiento. De acuerdo al cuadro presentado, ¿Cuál es la sospecha diagnóstica de la paciente?",
+     "r": "Hemobilia"
+    },
+    {
+     "p": "Según el diagnóstico de sospecha de la pregunta anterior, ¿Cuál es la prueba idónea para confirmar el diagnóstico?",
+     "r": "Angiografía arterial"
+    },
+    {
+     "p": "Continuando la pregunta anterior, ya confirmado el diagnóstico, el cual se considera grave. ¿Cuál es la 1ra línea de tratamiento para esta paciente?",
+     "r": "Embolización trans arterial"
+    },
+    {
+     "p": "El signo de “Murphy” positivo:",
+     "r": "Se presenta en la mayor parte de pacientes con colecistitis aguda"
+    },
+    {
+     "p": "¿Cuál es el estudio de elección para diagnóstico de litiasis vesicular?",
+     "r": "Ecografía de abdomen superior"
+    },
+    {
+     "p": "Enzima hepática que se eleva cuando existe obstrucción de canalículos biliares:",
+     "r": "Fosfatasa alcalina"
+    },
+    {
+     "p": "Femenina de 38 años sin antecedentes de importancia, presenta dolor tipo cólico en el hipocondrio derecho de 3 días de evolución, acompañándose de náuseas y vómitos. 24 horas después de iniciado el cuadro, y sin referir mejoría de su dolor, la paciente describe la presencia de acolia y coluria. Con los datos mencionados, de las siguientes opciones, ¿Cuál consideraría como primera posibilidad diagnóstica?",
+     "r": "Colecisto-colédoco litiasis"
+    },
+    {
+     "p": "¿Cuál es el tratamiento inicial de elección para un paciente con colecistitis aguda?",
+     "r": "Antibióticos."
+    },
+    {
+     "p": "Un paciente de 67 años se somete a una colecistectomía laparoscópica. Durante la cirugía, se observa una lesión en el conducto cístico. ¿Cuál de las siguientes acciones es la más apropiada en este escenario?",
+     "r": "Realizar una colangiografía intraoperatoria."
+    },
+    {
+     "p": "Paciente femenina de 41 años, consulta por dolor en el cuadrante superior derecho del abdomen especialmente después de las comidas. No ha experimentado fiebre ni vómitos, sin tiene antecedentes de enfermedades gastrointestinales. El dolor abdominal ha estado presente durante los últimos seis meses y se describe como una sensación de ardor y presión. La intensidad y frecuencia del dolor ha aumentado gradualmente en las últimas semanas y se asocia con malestar después de ingerir alimentos grasos. Examen Físico: Tensión arterial: 120/80 mmHg, Frecuencia cardiaca: 78 l/min., Temp. 37.0°C. Examen abdominal revela dolor a la palpación en el cuadrante superior derecho sin signos de peritonitis. Laboratorio: Hemograma completo dentro de límites normales. Enzimas hepáticas ligeramente elevadas. Pregunta: Dada la historia clínica y los hallazgos. ¿Cuál es el diagnóstico más probable en este paciente?",
+     "r": "Colelitiasis sintomática."
+    },
+    {
+     "p": "Es la causa más común de obstrucción en la colangitis:",
+     "r": "Cálculos biliares."
+    }
+   ]
+  },
+  {
+   "id": "cirugia-14",
+   "nombre": "Páncreas exocrino",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Neoplasias quísticas del páncreas",
+    "Adenocarcinoma del páncreas exocrino",
+    "Traumatismo pancreático"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 56. Pág. 1528 a 1563",
+    "Schwartz. Capítulo 33. Pág. 1435 a 1483"
+   ],
+   "hechos": [
+    {
+     "texto": "El insulinoma es el tumor endocrino más común del páncreas.",
+     "preguntas": [
+      "2018-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tumores de la segunda porción del duodeno se tratan con duodenopancreatectomía (Whipple).",
+     "preguntas": [
+      "2021-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cálculos biliares y el alcohol son las causas más frecuentes de pancreatitis aguda.",
+     "preguntas": [
+      "2021-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El insulinoma es la neoplasia endocrina pancreática más común (tríada de Whipple).",
+     "preguntas": [
+      "2022-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El duodeno está en íntima relación con la cabeza del páncreas.",
+     "preguntas": [
+      "2022-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa epigástrica tras pancreatitis crónica = seudoquiste pancreático.",
+     "preguntas": [
+      "2022-293"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcohol y los cálculos biliares son las causas principales de pancreatitis aguda.",
+     "preguntas": [
+      "2022-299"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pancreatitis aguda",
+     "puntos": [
+      "Causas principales: cálculos biliares y alcohol. Otras: hipertrigliceridemia, CPRE, fármacos, hipercalcemia.",
+      "Diagnóstico con 2 de 3: dolor típico, lipasa o amilasa más de 3 veces lo normal, imagen compatible.",
+      "La hipocalcemia aparece en una cuarta parte de los casos y es signo de gravedad.",
+      "Signos de Grey Turner (flancos) y Cullen (periumbilical): hemorragia retroperitoneal.",
+      "Gravedad por fallo orgánico (clasificación de Atlanta revisada).",
+      "Complicaciones locales: colecciones, necrosis y seudoquiste (más de 4 semanas, con pared).",
+      "En la biliar leve, colecistectomía en el mismo ingreso."
+     ]
+    },
+    {
+     "titulo": "Neoplasias quísticas",
+     "puntos": [
+      "Cistoadenoma seroso: benigno, en mujeres mayores.",
+      "Neoplasia quística mucinosa: mujeres de mediana edad, cola del páncreas; potencial maligno.",
+      "Neoplasia mucinosa papilar intraductal (NMPI): las del conducto principal tienen más riesgo de cáncer."
+     ]
+    },
+    {
+     "titulo": "Adenocarcinoma de páncreas",
+     "puntos": [
+      "Dos tercios en la cabeza: ictericia indolora, pérdida de peso y vesícula palpable (Courvoisier).",
+      "CA 19-9 para el seguimiento.",
+      "Solo un 15-20 % es resecable al diagnóstico: duodenopancreatectomía cefálica (Whipple).",
+      "Quimioterapia adyuvante tras la resección."
+     ]
+    },
+    {
+     "titulo": "Tumores endocrinos",
+     "puntos": [
+      "Insulinoma: el más frecuente; tríada de Whipple (hipoglucemia, síntomas, mejoría con glucosa).",
+      "Gastrinoma: Zollinger-Ellison; en el triángulo del gastrinoma."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACG 2024 recomienda en la pancreatitis aguda una reposición de líquidos moderada con Ringer lactato, alimentación oral precoz en la leve y no dar antibióticos profilácticos en la grave.",
+     "fuente": "ACG 2024 · Manejo de la pancreatitis aguda (resumen de MDCalc)",
+     "url": "https://www.mdcalc.com/guidelines/10120/acg/management-acute-pancreatitis",
+     "anio": 2024
+    },
+    {
+     "texto": "En la pancreatitis biliar sin colangitis, el ACG prefiere el tratamiento médico a la CPRE precoz, y ya no considera que la necrosis infectada obligue a operar de urgencia.",
+     "fuente": "ACG 2024 · Pancreatitis aguda (HealthDay)",
+     "url": "https://www.physiciansweekly.com/post/evidence-based-approach-recommended-for-acute-pancreatitis-management",
+     "anio": 2024
+    },
+    {
+     "texto": "Tras resecar un adenocarcinoma de páncreas, el FOLFIRINOX modificado adyuvante dio una mediana de supervivencia de 53,5 meses, frente a 35,5 con gemcitabina.",
+     "fuente": "PRODIGE 24 · Resultados a 5 años, JAMA Oncology 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9437831",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El tumor endocrino más común de páncreas es el:",
+     "r": "Insulinoma"
+    },
+    {
+     "p": "¿Cuál es el tratamiento quirúrgico para pacientes que presentan tumores en la 2da porción del Duodeno?",
+     "r": "Pancreatoduodenectomia (Whipple)"
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de pancreatitis aguda?",
+     "r": "Cálculos biliares y consumo de alcohol"
+    },
+    {
+     "p": "Son las neoplasias endocrinas del páncreas más común suelen presentarse con un síndrome clínico típico conocido como tríada de Whipple.",
+     "r": "Insulinoma"
+    },
+    {
+     "p": "De los siguientes órganos, cual está íntimamente en relación con la cabeza del páncreas:",
+     "r": "Duodeno"
+    },
+    {
+     "p": "Estas frente a un paciente que llega por masa abdominal que se localiza en región supra umbilical, la cual le duele en ocasiones y como historia relevante refiere que estaba siendo diagnosticado y tratado por pancreatitis crónica en otro centro de salud. Cuál de los siguientes es el diagnóstico más probable",
+     "r": "Pseudoquistes"
+    },
+    {
+     "p": "¿Se asocia a causa de pancreatitis aguda?",
+     "r": "Consumo de alcohol, cálculos biliares"
+    }
+   ]
+  },
+  {
+   "id": "cirugia-15",
+   "nombre": "Bazo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Anatomía esplénica",
+    "Funciones esplénicas",
+    "Esplenectomía",
+    "Neoplasias malignas",
+    "Trastornos benignos diversos",
+    "Traumatismo esplénico"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 57. Pág. 1566 a 1579",
+    "Schwartz. Capítulo 34. Pág. 1522a 1541"
+   ],
+   "hechos": [
+    {
+     "texto": "Según el examen, el traumatismo es la indicación más frecuente de esplenectomía.",
+     "preguntas": [
+      "2024-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El traumatismo (o la lesión yatrógena) del bazo es la causa más frecuente de esplenectomía.",
+     "preguntas": [
+      "2021-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El traumatismo (o la lesión yatrógena) del bazo es la indicación más frecuente de esplenectomía.",
+     "preguntas": [
+      "2022-186"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anatomía y función",
+     "puntos": [
+      "El bazo se sitúa en el hipocondrio izquierdo, bajo las costillas 9-11; irrigado por la arteria esplénica.",
+      "Filtra hematíes viejos y bacterias encapsuladas y produce anticuerpos (IgM).",
+      "El bazo accesorio es frecuente (hasta un 15-30 %); puede causar recidiva tras esplenectomía por enfermedad hematológica."
+     ]
+    },
+    {
+     "titulo": "Esplenectomía",
+     "puntos": [
+      "La causa más frecuente de esplenectomía es el traumatismo (o la lesión yatrógena).",
+      "Indicaciones hematológicas: púrpura trombocitopénica inmune refractaria, esferocitosis hereditaria.",
+      "Tras la esplenectomía: trombocitosis y cuerpos de Howell-Jolly.",
+      "Sepsis fulminante posesplenectomía: por neumococo, meningococo y Haemophilus. Riesgo mayor en niños.",
+      "Vacunación frente a neumococo, meningococo y Haemophilus influenzae b, y gripe anual."
+     ]
+    },
+    {
+     "titulo": "Traumatismo esplénico",
+     "puntos": [
+      "El bazo es el órgano sólido más lesionado en el traumatismo cerrado.",
+      "Signo de Kehr: dolor en el hombro izquierdo.",
+      "Estable: manejo no quirúrgico con vigilancia o embolización. Inestable: esplenectomía.",
+      "En niños estables se evita la esplenectomía."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La WSES recomienda manejo no quirúrgico en el traumatismo esplénico del paciente estable y desaconseja la esplenectomía en el niño estable con lesión aislada.",
+     "fuente": "WSES 2017 · Clasificación y guías del traumatismo esplénico",
+     "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-017-0151-4/tables/4",
+     "anio": 2017
+    },
+    {
+     "texto": "El consenso WSES 2022 propone repetir la imagen (ecografía con contraste o TC) a las 48-72 horas en lesiones de grado AAST III o mayor tratadas sin cirugía, para detectar a tiempo complicaciones vasculares.",
+     "fuente": "WSES 2022 · Seguimiento del traumatismo esplénico con manejo no quirúrgico",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9560023",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Es la causa más frecuente por la cual se realiza una indicación de esplenectomía?",
+     "r": "Traumatismo al bazo o una lesión yatrogenia"
+    },
+    {
+     "p": "¿Es la causa más frecuente por la cual se realiza una indicación de esplenectomía?",
+     "r": "Traumatismo al bazo o una lesión yatrógena"
+    },
+    {
+     "p": "¿Cuál de las siguientes es la indicación más frecuente para la esplenectomía?",
+     "r": "Traumatismo"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-081": "cirugia-09",
+  "2016-083": "cirugia-04",
+  "2016-087": "cirugia-08",
+  "2016-088": "cirugia-05",
+  "2016-089": "cirugia-04",
+  "2016-090": "cirugia-05",
+  "2016-095": "cirugia-10",
+  "2016-096": "cirugia-11",
+  "2016-100": "cirugia-11",
+  "2017-086": "cirugia-04",
+  "2017-087": "cirugia-13",
+  "2017-091": "cirugia-08",
+  "2017-093": "cirugia-08",
+  "2017-096": "cirugia-05",
+  "2017-097": "cirugia-10",
+  "2017-098": "cirugia-08",
+  "2017-099": "cirugia-09",
+  "2017-100": "cirugia-04",
+  "2018-081": "cirugia-09",
+  "2018-082": "cirugia-04",
+  "2018-084": "cirugia-10",
+  "2018-088": "cirugia-07",
+  "2018-094": "cirugia-14",
+  "2018-099": "cirugia-12",
+  "2021-081": "cirugia-13",
+  "2021-082": "cirugia-04",
+  "2021-083": "cirugia-11",
+  "2021-084": "cirugia-03",
+  "2021-088": "cirugia-11",
+  "2021-090": "cirugia-04",
+  "2021-091": "cirugia-08",
+  "2021-093": "cirugia-12",
+  "2021-094": "cirugia-12",
+  "2021-095": "cirugia-04",
+  "2021-096": "cirugia-01",
+  "2021-097": "cirugia-13",
+  "2021-098": "cirugia-13",
+  "2021-099": "cirugia-13",
+  "2021-100": "cirugia-14",
+  "2021-181": "cirugia-08",
+  "2021-182": "cirugia-08",
+  "2021-183": "cirugia-10",
+  "2021-184": "cirugia-08",
+  "2021-189": "cirugia-07",
+  "2021-191": "cirugia-01",
+  "2021-192": "cirugia-08",
+  "2021-193": "cirugia-06",
+  "2021-194": "cirugia-10",
+  "2021-195": "cirugia-10",
+  "2021-196": "cirugia-15",
+  "2021-197": "cirugia-14",
+  "2021-198": "cirugia-08",
+  "2021-199": "cirugia-10",
+  "2021-200": "cirugia-07",
+  "2021-283": "cirugia-04",
+  "2021-285": "cirugia-09",
+  "2021-286": "cirugia-09",
+  "2021-287": "cirugia-04",
+  "2021-290": "cirugia-11",
+  "2022-088": "cirugia-01",
+  "2022-091": "cirugia-13",
+  "2022-097": "cirugia-08",
+  "2022-098": "cirugia-13",
+  "2022-099": "cirugia-08",
+  "2022-100": "cirugia-10",
+  "2022-181": "cirugia-13",
+  "2022-182": "cirugia-01",
+  "2022-183": "cirugia-13",
+  "2022-186": "cirugia-15",
+  "2022-187": "cirugia-14",
+  "2022-188": "cirugia-11",
+  "2022-189": "cirugia-01",
+  "2022-190": "cirugia-01",
+  "2022-191": "cirugia-01",
+  "2022-196": "cirugia-12",
+  "2022-197": "cirugia-14",
+  "2022-198": "cirugia-09",
+  "2022-199": "cirugia-08",
+  "2022-280": "cirugia-04",
+  "2022-281": "cirugia-10",
+  "2022-284": "cirugia-08",
+  "2022-285": "cirugia-09",
+  "2022-286": "cirugia-11",
+  "2022-288": "cirugia-01",
+  "2022-291": "cirugia-09",
+  "2022-292": "cirugia-09",
+  "2022-293": "cirugia-14",
+  "2022-296": "cirugia-08",
+  "2022-299": "cirugia-14",
+  "2022-380": "cirugia-11",
+  "2023-084": "cirugia-05",
+  "2023-086": "cirugia-09",
+  "2023-089": "cirugia-01",
+  "2023-090": "cirugia-10",
+  "2023-092": "cirugia-09",
+  "2024-081": "cirugia-13",
+  "2024-082": "cirugia-10",
+  "2024-083": "cirugia-10",
+  "2024-084": "cirugia-09",
+  "2024-085": "cirugia-13",
+  "2024-086": "cirugia-10",
+  "2024-087": "cirugia-11",
+  "2024-093": "cirugia-08",
+  "2024-094": "cirugia-10",
+  "2024-095": "cirugia-08",
+  "2024-096": "cirugia-10",
+  "2024-097": "cirugia-10",
+  "2024-098": "cirugia-10",
+  "2024-099": "cirugia-15",
+  "2024-100": "cirugia-13",
+  "2025-083": "cirugia-09",
+  "2025-084": "cirugia-11",
+  "2025-085": "cirugia-01",
+  "2025-087": "cirugia-01",
+  "2025-089": "cirugia-04",
+  "2025-092": "cirugia-04",
+  "2025-095": "cirugia-09",
+  "2025-096": "cirugia-10",
+  "2025-100": "cirugia-03",
+  "2026-085": "cirugia-08",
+  "2026-090": "cirugia-08",
+  "2026-091": "cirugia-01",
+  "2026-092": "cirugia-09",
+  "2026-093": "cirugia-13",
+  "2026-094": "cirugia-12",
+  "2026-096": "cirugia-08",
+  "2026-097": "cirugia-06",
+  "2026-098": "cirugia-08",
+  "2026-099": "cirugia-08"
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "asig": "histo",
+ "temas": [
+  {
+   "id": "histo-01",
+   "nombre": "Los tejidos básicos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Tejido epitelial, funciones: absorción, digestión, protección, excreción, secreción, sensitiva",
+    "Tejido conectivo",
+    "Tejido adiposo, abundante en los neonatos",
+    "Tejido cartilaginoso",
+    "Tejido óseo, matriz ósea,",
+    "Tejido muscular",
+    "Tejido nervioso",
+    "Hormonas que regulan el crecimiento óseo",
+    "Contracción muscular, electrolitos que actúan",
+    "Función de los pericitos y células madres adulta",
+    "Placa epifisiaria",
+    "Unión musculotendinosa",
+    "Glándulas endocrinas y exocrinas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.",
+     "preguntas": [
+      "2025-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.",
+     "preguntas": [
+      "2016-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.",
+     "preguntas": [
+      "2017-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eosinófilo tiene núcleo bilobulado.",
+     "preguntas": [
+      "2021-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eosinófilo tiene núcleo bilobulado y se eleva en las parasitosis.",
+     "preguntas": [
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo controla el crecimiento, la replicación y la muerte celular.",
+     "preguntas": [
+      "2026-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tejidos básicos",
+     "puntos": [
+      "Epitelial, conectivo, muscular y nervioso.",
+      "Epitelios: plano, cúbico, cilíndrico; simple, estratificado, pseudoestratificado, de transición."
+     ]
+    },
+    {
+     "titulo": "Célula",
+     "puntos": [
+      "Núcleo: controla crecimiento, replicación y muerte celular.",
+      "Mitocondrias, retículo, Golgi, lisosomas."
+     ]
+    },
+    {
+     "titulo": "Células sanguíneas",
+     "puntos": [
+      "Eosinófilo: núcleo bilobulado, gránulos rojos; aumenta en parasitosis y alergia.",
+      "Neutrófilo: núcleo multilobulado. Basófilo: gránulos azules."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Es el elemento forme de la sangre con núcleo bilobulado que se eleva en parasitosis intestinal.",
+     "r": "Eosinófilo"
+    },
+    {
+     "p": "Elemento forme de la sangre con núcleo bilobulado que se eleva en la parasitosis:",
+     "r": "Eosinófilo"
+    },
+    {
+     "p": "Un niño de 3 años es llevado a la consulta del pediatra por cuadro de diarrea de varios días de evolución de etiología parasitaria. El médico le indica un hemograma que reporta un elemento forme de la sangre con núcleo bilobulado. ¿Cuál de los siguientes considera usted estará elevado?",
+     "r": "Eosinófilo"
+    },
+    {
+     "p": "Es el elemento forme de la sangre con núcleo bilobulado que se eleva en parasitosis intestinal.",
+     "r": "Eosinófilo"
+    },
+    {
+     "p": "Es el elemento forme de la sangre con núcleo bilobulado que se eleva en parasitosis intestinal.",
+     "r": "Eosinófilo"
+    },
+    {
+     "p": "¿Cuál es la función principal del núcleo en la célula?",
+     "r": "Controlar el crecimiento, maduración, replicación o muerte celular"
+    }
+   ]
+  },
+  {
+   "id": "histo-02",
+   "nombre": "Vasos sanguíneos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Gemación",
+    "Capas tisulares de los vasos sanguíneos, función",
+    "Sistema de conducción del corazón, marcapaso natural"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vasos",
+     "puntos": [
+      "Capas: íntima, media, adventicia.",
+      "Arterias elásticas (aorta) y musculares.",
+      "Capilares: continuos, fenestrados, sinusoides (hígado, bazo, médula).",
+      "Venas: válvulas, media delgada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "histo-03",
+   "nombre": "Piel",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Capas de la piel",
+    "Anexos cutáneos",
+    "Glándulas apócrinas"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las glándulas de Montgomery están en la areola.",
+     "preguntas": [
+      "2023-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Piel",
+     "puntos": [
+      "Epidermis (estratos basal, espinoso, granuloso, lúcido, córneo), dermis e hipodermis.",
+      "Células: queratinocitos, melanocitos, Langerhans (presentan antígenos), Merkel.",
+      "Anexos: glándulas sudoríparas ecrinas y apocrinas, sebáceas, folículos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Las glándulas de Montgomery se localizan en:",
+     "r": "Areola del pezón"
+    }
+   ]
+  },
+  {
+   "id": "histo-04",
+   "nombre": "Órganos linfáticos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Ganglios",
+    "El bazo",
+    "Vasos linfáticos, estructura",
+    "Timocitos y subfunción"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Órganos linfáticos",
+     "puntos": [
+      "Timo: corteza y médula (corpúsculos de Hassall).",
+      "Ganglio: corteza (folículos B), paracorteza (T), médula.",
+      "Bazo: pulpa blanca (linfoide) y roja (filtra hematíes).",
+      "MALT: placas de Peyer en el íleon."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "histo-05",
+   "nombre": "Aparato digestivo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Capas histológicas del aparato digestivo, cuál de ellas forma esfínteres",
+    "Glándulas anexas al aparato digestivo",
+    "Hígado",
+    "Vesícula biliar",
+    "Páncreas exócrino y endocrino"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las placas de Peyer abundan en el íleon.",
+     "preguntas": [
+      "2017-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorción de los productos de la digestión se hace sobre todo en las vellosidades intestinales.",
+     "preguntas": [
+      "2018-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 85 % de las neoplasias de glándulas salivales se originan en la parótida.",
+     "preguntas": [
+      "2021-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vellosidades son la principal estructura de absorción intestinal.",
+     "preguntas": [
+      "2021-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tubo digestivo",
+     "puntos": [
+      "Capas: mucosa, submucosa, muscular, serosa o adventicia.",
+      "Esófago: epitelio plano estratificado no queratinizado.",
+      "Estómago: células parietales, principales.",
+      "Intestino delgado: vellosidades (principal estructura de absorción), criptas de Lieberkühn, células caliciformes y de Paneth; glándulas de Brunner en duodeno; placas de Peyer en íleon."
+     ]
+    },
+    {
+     "titulo": "Glándulas anexas",
+     "puntos": [
+      "Parótida: serosa; origen del 85 % de tumores salivales.",
+      "Hígado: lobulillo, hepatocitos, sinusoides, células de Kupffer.",
+      "Páncreas: acinos exocrinos e islotes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Las placas de Payer abundan más en:",
+     "r": "Ileon"
+    },
+    {
+     "p": "El sitio principal de absorción de los productos de la digestión está en:",
+     "r": "Las vellosidades"
+    },
+    {
+     "p": "¿Dónde se origina el 85 % de todas las neoplasias de las glándulas salivales?",
+     "r": "Glándula parótida"
+    },
+    {
+     "p": "Los seres humanos necesitan tener una buena absorción de los nutrientes que ingieren. ¿Cuál de estos sitios se considera es la principal estructura de absorción de los productos de la digestión?",
+     "r": "Las vellosidades"
+    }
+   ]
+  },
+  {
+   "id": "histo-06",
+   "nombre": "Aparato respiratorio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Capas histológicas del aparato respiratorio",
+    "Histología alvéolo-capilar, agente tensoactivo",
+    "Regiones de la cavidad nasal y epitelio respiratorio",
+    "Establecer diferencia entre pliegue vocal y vestibular"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La barrera hematogaseosa está en los tabiques alveolares.",
+     "preguntas": [
+      "2018-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neumocitos tipo II son precursores de los tipo I.",
+     "preguntas": [
+      "2022-110"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aparato respiratorio",
+     "puntos": [
+      "Vía de conducción: epitelio pseudoestratificado cilíndrico ciliado con células caliciformes.",
+      "Bronquiolos: sin cartílago; células de Club.",
+      "Alveolos: neumocitos tipo I (intercambio) y tipo II (surfactante, regeneración); macrófagos alveolares."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La barrera hemato-gaseosa se localiza en los:",
+     "r": "Tabiques alveolares"
+    },
+    {
+     "p": "Luego de haber estado en un fuego atrapado un hombre presenta quemadura por calor de los alveolos. Recibe auxilio en emergencia y es ingresado, 7 días después presenta dificultad respiratoria y muere. Se realiza una autopsia y se muestra una regeneración de las células alveolares. Las células precursoras de los neumocitos tipo I:",
+     "r": "Neumocitos tipo II"
+    }
+   ]
+  },
+  {
+   "id": "histo-07",
+   "nombre": "Aparato urinario",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Capas histológicas del aparato urinario",
+    "Histología del riñón",
+    "Histología de la vejiga urinaria",
+    "Segmentos de la neurona",
+    "Mesangio y función",
+    "Aparato Yuxtaglomerular",
+    "Función tubular renal"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Riñón",
+     "puntos": [
+      "Nefrona: glomérulo (endotelio fenestrado, membrana basal, podocitos), túbulos.",
+      "Túbulo proximal: ribete en cepillo.",
+      "Aparato yuxtaglomerular: células yuxtaglomerulares (renina) y mácula densa.",
+      "Vías urinarias: urotelio (epitelio de transición)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "histo-08",
+   "nombre": "Aparato genital",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Histología del aparato genital masculino",
+    "Testículo, estructura del espermatozoide maduro",
+    "Barrera Hematotesticular",
+    "Células de Sertoli",
+    "Histología del aparato genital femenino",
+    "Útero, ciclo ovarico",
+    "Ovarios",
+    "Próstata",
+    "Ovulación",
+    "Cervix"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Masculino",
+     "puntos": [
+      "Túbulos seminíferos: células de Sertoli (barrera, inhibina) y espermatogonias.",
+      "Células de Leydig: testosterona."
+     ]
+    },
+    {
+     "titulo": "Femenino",
+     "puntos": [
+      "Ovario: folículos primordiales, primarios, secundarios, de Graaf; cuerpo lúteo.",
+      "Endometrio: fase proliferativa y secretora.",
+      "Cérvix: unión escamocolumnar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "histo-09",
+   "nombre": "Sistema Nervioso",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Histología de los órganos del sistema nervioso central",
+    "Histología del tejido nervioso periférico"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema nervioso",
+     "puntos": [
+      "Neuronas y glía.",
+      "Astrocitos (barrera hematoencefálica), oligodendrocitos (mielina en SNC), células de Schwann (mielina periférica), microglía (macrófagos), ependimocitos.",
+      "Sustancia gris y blanca.",
+      "Nervio periférico: endoneuro, perineuro, epineuro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-015": "histo-01",
+  "2017-014": "histo-01",
+  "2017-018": "histo-05",
+  "2018-013": "histo-06",
+  "2018-014": "histo-05",
+  "2021-002": "histo-05",
+  "2021-012": "histo-01",
+  "2021-203": "histo-05",
+  "2022-006": "histo-01",
+  "2022-110": "histo-06",
+  "2023-002": "histo-03",
+  "2025-012": "histo-01",
+  "2026-011": "histo-01"
+ }
+}

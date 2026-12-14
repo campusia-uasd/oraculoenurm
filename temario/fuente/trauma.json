@@ -1,0 +1,151 @@
+{
+ "asig": "trauma",
+ "temas": [
+  {
+   "id": "trauma-01",
+   "nombre": "Atención de urgencia de las lesiones músculo-esqueléticas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Epidemiologia de lesiones ortopédicas",
+    "Evaluación del paciente",
+    "Lesiones ortopédicas dependientes del tiempo",
+    "Síndrome compartimental agudo",
+    "Disrupción del anillo pélvico",
+    "Lesiones espinales",
+    "Luxaciones",
+    "Lesiones vasculares",
+    "Fracturas comunes de los huesos largos"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 19. Pág. 440 a 476",
+    "Schwartz. Capitulo. 7. Pág. 234 a 240"
+   ],
+   "hechos": [
+    {
+     "texto": "La fractura intertrocantérea de cadera es del fémur.",
+     "preguntas": [
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rotación tridimensional de la columna es la escoliosis.",
+     "preguntas": [
+      "2023-095"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fracturas",
+     "puntos": [
+      "Abiertas: urgencia; antibiótico precoz, profilaxis antitetánica, desbridamiento (Gustilo).",
+      "Síndrome compartimental: dolor desproporcionado y con el estiramiento pasivo; fasciotomía.",
+      "Embolia grasa: fracturas de huesos largos; hipoxemia, confusión, petequias."
+     ]
+    },
+    {
+     "titulo": "Lesiones frecuentes",
+     "puntos": [
+      "Fractura de cadera en ancianos: cirugía precoz.",
+      "Escafoides: dolor en tabaquera anatómica; riesgo de necrosis.",
+      "Luxación anterior de hombro: la más frecuente; nervio axilar.",
+      "Supracondílea de húmero en niños: arteria braquial (Volkmann)."
+     ]
+    },
+    {
+     "titulo": "Niños",
+     "puntos": [
+      "Fracturas fisarias (Salter-Harris).",
+      "Pronación dolorosa (subluxación de la cabeza del radio)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Las fracturas intertrocantérica de cadera corresponde a uno de estos huesos:",
+     "r": "Fémur"
+    },
+    {
+     "p": "Paciente masculino de 22 años quien asiste a la consulta de cirugía de columna del Hospital Dr. Salvador B. Gautier a su evaluación presenta deformidad angular y rotación de la columna vertebral de forma tridimensional en los 3 planos del espacio (frontal, sagital y coronal). ¿De cuál de estas entidades padece?",
+     "r": "Escoliosis"
+    }
+   ]
+  },
+  {
+   "id": "trauma-02",
+   "nombre": "Sarcoma de tejidos blandos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Sarcoma del tronco y las extremidades",
+    "Sarcomas retroperitoneales y viscerales"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 32. Pág. 734 a 750",
+    "Schwartz. Capítulo 16. Pág. 535 a 536"
+   ],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sarcomas",
+     "puntos": [
+      "Tumores malignos mesenquimales; raros.",
+      "Más frecuentes: liposarcoma, leiomiosarcoma, sarcoma pleomorfo indiferenciado; rabdomiosarcoma en niños.",
+      "Masa profunda, mayor de 5 cm, que crece: sospecha.",
+      "RM y biopsia con aguja gruesa (en centro de referencia).",
+      "Metástasis pulmonares por vía hematógena.",
+      "Cirugía con márgenes amplios más radioterapia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "trauma-03",
+   "nombre": "Tumores óseos",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Tumores óseos benignos",
+    "Sarcomas esqueléticos",
+    "Metástasis esquelética"
+   ],
+   "lectura": [
+    "Sabiston. Capítulo 33. Pag. 754 a 767",
+    "Schwartz. Capítulo 43. Pag. 1910 a 1914"
+   ],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Benignos",
+     "puntos": [
+      "Osteocondroma: el más frecuente; metáfisis.",
+      "Osteoma osteoide: dolor nocturno que cede con aspirina.",
+      "Tumor de células gigantes: epífisis, «pompas de jabón»."
+     ]
+    },
+    {
+     "titulo": "Malignos",
+     "puntos": [
+      "Osteosarcoma: adolescentes, metáfisis de rodilla, triángulo de Codman, «sol naciente».",
+      "Sarcoma de Ewing: niños, diáfisis, «capas de cebolla», t(11;22).",
+      "Condrosarcoma: adultos, pelvis.",
+      "Mieloma múltiple: el tumor óseo primario maligno más frecuente en adultos.",
+      "Las metástasis son el tumor óseo maligno más frecuente (mama, próstata, pulmón, riñón, tiroides)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2023-094": "trauma-01",
+  "2023-095": "trauma-01"
+ }
+}

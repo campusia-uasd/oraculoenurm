@@ -1,0 +1,1165 @@
+{
+ "asig": "infecciosas",
+ "temas": [
+  {
+   "id": "infecciosas-01",
+   "nombre": "Alteración de la temperatura corporal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Fiebre",
+    "Generalidades",
+    "Fiebre e hipertermia",
+    "Patogenia de la fiebre",
+    "Pruebas de laboratorio",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "El centro termorregulador está en el hipotálamo anterior.",
+      "Fiebre: el punto de ajuste sube por pirógenos (IL-1, IL-6, TNF) que actúan a través de la prostaglandina E2.",
+      "Hipertermia: el punto de ajuste no cambia; falla la pérdida de calor. Los antipiréticos no sirven."
+     ]
+    },
+    {
+     "titulo": "Hipertermias",
+     "puntos": [
+      "Golpe de calor: temperatura mayor de 40 °C con alteración neurológica; enfriamiento rápido.",
+      "Hipertermia maligna: halotanos y succinilcolina; rigidez, hipercapnia; dantroleno.",
+      "Síndrome neuroléptico maligno: antipsicóticos; rigidez, fiebre, CPK alta; dantroleno o bromocriptina.",
+      "Síndrome serotoninérgico: clonus, hiperreflexia; ciproheptadina."
+     ]
+    },
+    {
+     "titulo": "Hipotermia",
+     "puntos": [
+      "Temperatura central menor de 35 °C. Onda J de Osborn en el ECG.",
+      "Recalentar; «nadie está muerto hasta que está caliente y muerto»."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "infecciosas-02",
+   "nombre": "Fiebre de origen desconocido",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Etiología y epidemiología",
+    "Diagnóstico diferencial",
+    "Estudio del paciente",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "Fiebre de 38,3 °C o más en varias ocasiones durante 3 semanas o más, sin diagnóstico tras un estudio inicial razonable.",
+      "Variantes: nosocomial, en neutropénicos y asociada al VIH."
+     ]
+    },
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Infecciones (tuberculosis, abscesos, endocarditis), neoplasias (linfomas), enfermedades inflamatorias (Still, arteritis de células gigantes) y misceláneas (fármacos, fiebre facticia).",
+      "En ancianos, la arteritis de células gigantes es causa importante."
+     ]
+    },
+    {
+     "titulo": "Estudio",
+     "puntos": [
+      "Historia detallada (viajes, animales, fármacos), exploración repetida.",
+      "Hemocultivos, serologías, imagen (TC, PET-TC), biopsias dirigidas.",
+      "Evitar tratamientos empíricos que oculten el diagnóstico, salvo gravedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "infecciosas-03",
+   "nombre": "Enfermedades infecciosas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 21 veces.",
+   "guia": [
+    "Tétanos",
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Prevención",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La erisipela es una inflamación roja brillante de inicio súbito con bordes indurados y bien delimitados.",
+     "preguntas": [
+      "2024-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una herida infectada en un dedo con el cuadro descrito sugiere tétanos, según el examen.",
+     "preguntas": [
+      "2016-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las excoriaciones son erosiones lineales por rascado.",
+     "preguntas": [
+      "2016-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento de la producción de grasa sebácea permite la expresión del acné en la adolescencia.",
+     "preguntas": [
+      "2017-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inflamación de los párpados es la blefaritis.",
+     "preguntas": [
+      "2018-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor neuropático (neuralgia posherpética) es la complicación más debilitante del herpes zóster.",
+     "preguntas": [
+      "2018-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Infiltrados pulmonares con eosinofilia por paso larvario de Ancylostoma = síndrome de Löffler.",
+     "preguntas": [
+      "2021-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Convulsiones con proglótides de Taenia solium = neurocisticercosis.",
+     "preguntas": [
+      "2021-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teniasis por Taenia solium se trata con praziquantel 10 mg/kg en dosis única.",
+     "preguntas": [
+      "2021-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Wuchereria bancrofti causa filariasis en zonas tropicales, incluido el Caribe.",
+     "preguntas": [
+      "2021-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea acuosa tras antibióticos = Clostridioides difficile.",
+     "preguntas": [
+      "2021-263"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Staphylococcus aureus es la causa más común de funiculitis (onfalitis) localizada.",
+     "preguntas": [
+      "2021-264"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Placa roja brillante de bordes indurados bien definidos = erisipela.",
+     "preguntas": [
+      "2021-265"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La celulitis es una infección de la piel con dolor, eritema, inflamación y calor.",
+     "preguntas": [
+      "2021-266"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estreptococos forman cadenas en medio líquido y son anaerobios facultativos.",
+     "preguntas": [
+      "2021-268"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tétanos lo causa la neurotoxina de Clostridium tetani y se previene con la vacuna.",
+     "preguntas": [
+      "2021-269"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osmielitis tras cirugía o traumatismo es más frecuente en los huesos largos.",
+     "preguntas": [
+      "2021-280"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Infiltrados pulmonares con eosinofilia por paso larvario de uncinarias = síndrome de Löffler.",
+     "preguntas": [
+      "2022-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los enterovirus causan exantemas, miocarditis, pericarditis y la enfermedad mano-pie-boca.",
+     "preguntas": [
+      "2022-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea acuosa con fiebre y deshidratación: el examen da rotavirus.",
+     "preguntas": [
+      "2022-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tétanos lo causa la toxina de Clostridium tetani y se previene con la vacuna.",
+     "preguntas": [
+      "2022-266"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Piel y partes blandas",
+     "puntos": [
+      "Erisipela: placa roja brillante con bordes elevados bien delimitados; estreptococo del grupo A; penicilina.",
+      "Celulitis: más profunda, bordes mal definidos; estreptococo y Staphylococcus aureus.",
+      "Fascitis necrosante: dolor desproporcionado, crepitación; cirugía urgente.",
+      "Impétigo: costras melicéricas; onfalitis por S. aureus.",
+      "Herpes zóster: la neuralgia posherpética es la complicación más debilitante."
+     ]
+    },
+    {
+     "titulo": "Toxinas de Clostridium",
+     "puntos": [
+      "Tétanos: toxina tetanospasmina; trismo, risa sardónica, opistótonos. Prevención con vacuna e inmunoglobulina en heridas de riesgo.",
+      "Botulismo: parálisis flácida descendente.",
+      "Clostridioides difficile: diarrea tras antibióticos; vancomicina oral o fidaxomicina."
+     ]
+    },
+    {
+     "titulo": "Otras infecciones frecuentes",
+     "puntos": [
+      "Osteomielitis: S. aureus; huesos largos tras cirugía o traumatismo.",
+      "Enterovirus: exantemas, miocarditis, pericarditis, mano-pie-boca.",
+      "Rotavirus: diarrea acuosa con fiebre y deshidratación en lactantes."
+     ]
+    },
+    {
+     "titulo": "Parásitos con clínica general",
+     "puntos": [
+      "Síndrome de Löffler: infiltrados pulmonares con eosinofilia por el paso pulmonar de larvas (Ascaris, uncinarias, Strongyloides).",
+      "Neurocisticercosis: convulsiones por quistes de Taenia solium.",
+      "Filariasis linfática: Wuchereria bancrofti; linfedema y elefantiasis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS clasifica los antibióticos en Access, Watch y Reserve, y los países se comprometieron a que en 2030 el 70 % del uso sea de antibióticos Access.",
+     "fuente": "OMS 2025 · Informe sobre el uso de antibióticos (AWaRe)",
+     "url": "https://www.who.int/news/item/29-04-2025-antibiotics-most-responsible-for-drug-resistance-are-overused---who-report",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Un obrero de zona franca se presenta a la emergencia con cuadro clínico de fiebre no cuantificada, astenia, rigidez y dolor en la región cervical que le imposibilita la masticación. Tres semanas atrás había presentado una herida cortante en un dedo de la mano derecha para lo cual le indicaron antibióticos; actualmente la herida luce infectada. Su diagnóstico de impresión es:",
+     "r": "Tétanos"
+    },
+    {
+     "p": "Son erosiones lineales y angulares que a veces están cubiertas de costra y son causadas por el rascado.",
+     "r": "Excoriación"
+    },
+    {
+     "p": "En cuanto al acné vulgar el factor que permite la expresión de la enfermedad en la adolescencia es el aumento de la:",
+     "r": "Producción de grasa por la glándula"
+    },
+    {
+     "p": "La inflamación de los parpados se llama:",
+     "r": "Blefaritis"
+    },
+    {
+     "p": "¿Cuál es la complicación más debilitante del herpes zoster?",
+     "r": "Dolor Neuropático"
+    },
+    {
+     "p": "Se trata de paciente masculino proveniente de la zona rural de La Vega de ocupación agricultor, el paciente al examen físico luce pálido taquicárdico, a la auscultación pulmonar presenta, sibilancias acompañadas de hemoptisis se realiza hemograma que revela una leucocitosis con predominio de eosinófilos, y anemia microcítica hipocrómica se realiza coprológico en el cual se encuentran larvas de Ancylostoma duodenal con los datos expuestos: ¿Cuál sería el diagnóstico de este paciente?",
+     "r": "Sindrome de Löffler"
+    },
+    {
+     "p": "Se trata de paciente masculino de 60 años de edad proveniente de Azua el cual es referido a consulta de neurología por presentar convulsiones, en los exámenes no se encuentran datos relevantes salvo proglótides correspondientes a taenia solium con estas características. ¿Cuál es la enfermedad que cursa este paciente?",
+     "r": "Neurocisticercosis"
+    },
+    {
+     "p": "De todos estos fármacos: Señale el utilizado en el tratamiento de la infección por taenia solium",
+     "r": "Prazicuantel (10 mg/kg) dosis única"
+    },
+    {
+     "p": "Es la filaria humana más extendida, afecta a unos 110 millones de personas y se distribuye por las regiones tropicales y subtropicales de Asia y las islas del Pacífico, África, Zonas de Sudamérica y la Cuenca del Caribe.",
+     "r": "Wuechereria bancrofti"
+    },
+    {
+     "p": "Masculino, 52 años estando ingresado en un hospital de Monte Cristi, inicia con un cuadro de diarrea acuosas, sin presencia de sangre en número de 7- 10/día. ¿Cuál es el patógeno probable que está produciendo la enfermedad diarreica?",
+     "r": "Clostridium difficile"
+    },
+    {
+     "p": "¿Es la causa más común de funiculitis localizada?",
+     "r": "Estafilococos áureus"
+    },
+    {
+     "p": "Patología que se caracteriza por un inicio súbito de inflamación color rojo encendido en el rostro o las extremidades. Cuyas características distintivas son márgenes indurados bien definidos rápida progresión y dolor intenso.",
+     "r": "Erisipela"
+    },
+    {
+     "p": "Afección inflamatoria aguda de la piel, caracterizada por dolor, eritema, inflamación y calor circunscritos. Puede ser causada por la flora autóctona que coloniza la piel y los anexos.",
+     "r": "Celulitis"
+    },
+    {
+     "p": "Son bacterias grampositivas esféricas u ovoideas que, de modo característico, forman cadenas cuando crecen en medios líquidos. La mayor son anaerobios facultativos, aunque se conocen algunos anaerobios estrictos.",
+     "r": "Estreptococos"
+    },
+    {
+     "p": "Enfermedad aguda manifestada por espasmo del musculo estriado y disfunción del sistema nervioso autónomo. ¿Lo ocasiona una potente neurotoxina generada por la bacteria Clostridium tetani y puede prevenirse por completo con la vacunación?",
+     "r": "Tétanos"
+    },
+    {
+     "p": "Es el lugar de localización más frecuente de la osteomielitis que se produce luego de una cirugía o traumatismo:",
+     "r": "Huesos largos"
+    },
+    {
+     "p": "Un masculino proveniente de la zona rural de Azua de ocupación agricultor, el paciente al examen físico luce pálido taquicárdico, a la auscultación pulmonar presenta, sibilancias acompañadas de hemoptisis, se realiza hemograma que revela una leucocitosis con predominio de eosinófilos, y anemia microcítica hipocrómica, se realiza coprológico en el cual se encuentran larvas de Ancylostoma duodenal con los datos expuestos ¿Cuál sería su diagnóstico?",
+     "r": "Síndrome de Löffler"
+    },
+    {
+     "p": "¿Cuál familia de patógenos es la causante de provocar manifestaciones como exantema, y afecciones como miocarditis, pericarditis y la enfermedad mano, boca, pie:",
+     "r": "Enterovirus"
+    },
+    {
+     "p": "Manuel, 26 años, diabético tipo 1 acude a la consulta por un cuadro de vómitos, evacuaciones diarreicas y acuosas acompañadas de fiebre de 39 grados y deshidratación moderada. ¿Cuál podría ser el patógeno que este causando el cuadro clínico en este paciente?",
+     "r": "Rotavirus"
+    },
+    {
+     "p": "Enfermedad aguda manifestada por espasmo del musculo estriado y disfunción del sistema nervioso autónomo. Lo ocasiona una potente neurotoxina generada por la bacteria Clostridium tetani y puede prevenirse por completo con la vacunación.",
+     "r": "Tétanos"
+    },
+    {
+     "p": "Patología que se caracteriza por un inicio súbito de inflamación color rojo encendido en el rostro o las extremidades cuyas características distintivas son márgenes indurados bien definidos rápida progresión y dolor intenso.",
+     "r": "Erisipela"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-04",
+   "nombre": "Cólera y otras infecciones por Vibrio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Las heces en «agua de arroz» son típicas del cólera.",
+     "preguntas": [
+      "2016-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente",
+     "puntos": [
+      "Vibrio cholerae O1 y O139; bacilo gramnegativo curvo y móvil.",
+      "La toxina colérica activa la adenilato ciclasa (AMPc alto) y produce secreción de cloro y agua.",
+      "Transmisión fecal-oral por agua contaminada."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Diarrea acuosa abundante en «agua de arroz», sin fiebre ni dolor importante.",
+      "Deshidratación grave en horas, acidosis e hipopotasemia."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Lo esencial es la rehidratación: sales de rehidratación oral; Ringer lactato intravenoso si es grave.",
+      "Antibiótico en los casos moderados-graves: acorta la diarrea.",
+      "Zinc en niños.",
+      "Vacuna oral en brotes; agua segura y saneamiento.",
+      "Vibrio vulnificus: celulitis y sepsis tras mariscos crudos en hepatópatas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El flujograma del GTFCC prefiere doxiciclina en dosis única para el cólera (200 mg en menores de 12 años, 300 mg en mayores) y deja la azitromicina como alternativa.",
+     "fuente": "GTFCC 2024 · Flujograma de manejo del cólera",
+     "url": "https://www.gtfcc.org/wp-content/uploads/2024/10/gtfcc-cholera-patient-treatment-flowchart-en.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la enfermedad que produce evacuaciones liquidas tipo heces en agua de arroz?",
+     "r": "Cólera"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-05",
+   "nombre": "Sífilis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La sífilis temprana se trata con penicilina G benzatina 2,4 millones UI en dosis única.",
+     "preguntas": [
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis secundaria se trata con penicilina G benzatina 2,4 millones UI en dosis única.",
+     "preguntas": [
+      "2016-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respuesta al tratamiento de la sífilis se vigila con el VDRL.",
+     "preguntas": [
+      "2017-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sífilis temprana se trata con penicilina G benzatina 2,4 MU en dosis única.",
+     "preguntas": [
+      "2023-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente y fases",
+     "puntos": [
+      "Treponema pallidum; no se cultiva.",
+      "Primaria: chancro indoloro con adenopatía regional.",
+      "Secundaria: exantema palmoplantar, condilomas planos, placas mucosas, alopecia.",
+      "Latente: sin síntomas (precoz menos de 1 año).",
+      "Terciaria: gomas, aortitis, neurosífilis (tabes dorsal, Argyll Robertson)."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Pruebas no treponémicas (VDRL, RPR): cuantitativas; sirven para el seguimiento.",
+      "Pruebas treponémicas (FTA-ABS, TPPA): confirman; quedan positivas de por vida.",
+      "Neurosífilis: VDRL en LCR."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Sífilis precoz: penicilina G benzatina 2,4 millones UI intramuscular, dosis única.",
+      "Tardía o de duración desconocida: 3 dosis semanales.",
+      "Neurosífilis: penicilina G cristalina intravenosa.",
+      "Embarazo: solo penicilina; si hay alergia, desensibilizar.",
+      "Reacción de Jarisch-Herxheimer: fiebre en las primeras 24 horas.",
+      "Sífilis congénita: Hutchinson, nariz en silla de montar, rinitis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Por la escasez de penicilina benzatina, el CDC pide reservarla para embarazadas y sífilis congénita, y tratar a los demás adultos con doxiciclina 14 días (precoz) o 28 días (tardía).",
+     "fuente": "CDC 2026 · Actualización sobre la escasez de Bicillin L-A",
+     "url": "https://www.cdc.gov/nchhstp/director-letters/bicillin-update.html",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el tratamiento de elección de la sífilis secundaria?",
+     "r": "2.4 millones de unidades en dosis única de penicilina G benzatínica vía intramuscular"
+    },
+    {
+     "p": "En la sífilis, la vigilancia al tratamiento se hace a través de:",
+     "r": "VDRL."
+    },
+    {
+     "p": "Terapia de elección para el tratamiento de la sífilis temprana:",
+     "r": "Penicilina G benzatínica 2.4 millones de unidades dosis única"
+    },
+    {
+     "p": "Terapia de elección para el tratamiento de la sífilis temprana:",
+     "r": "Penicilina G benzatínica 2.4 millones de unidades dosis única"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-06",
+   "nombre": "Leptospirosis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La profilaxis de la leptospirosis es doxiciclina 200 mg por vía oral una vez por semana.",
+     "preguntas": [
+      "2017-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, mialgias con dolor a la palpación muscular y afectación pulmonar = leptospirosis.",
+     "preguntas": [
+      "2018-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente",
+     "puntos": [
+      "Leptospira interrogans; espiroqueta.",
+      "Reservorio: roedores (ratas), perros, ganado; se elimina por la orina.",
+      "Contagio por agua o barro contaminados a través de piel lesionada o mucosas; inundaciones, agricultores."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Fase septicémica: fiebre, cefalea, mialgias intensas (pantorrillas), sufusión conjuntival.",
+      "Fase inmune: meningitis aséptica.",
+      "Enfermedad de Weil: ictericia, insuficiencia renal y hemorragias (pulmonar)."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "Serología (aglutinación microscópica), PCR.",
+      "Leve: doxiciclina o amoxicilina. Grave: penicilina G o ceftriaxona.",
+      "Profilaxis con doxiciclina en exposición de alto riesgo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La profilaxis con fármacos para la leptospirosis es:",
+     "r": "Doxiciclina 200mg/oral/1 vez por"
+    },
+    {
+     "p": "¿Cuál sería la posibilidad diagnóstica en un paciente, médico veterinario, que estuvo de visita de trabajo en una finca y 5 días después presenta: fiebre, dolor muscular a la palpación, estertores a la auscultación pulmonar, matidez a la percusión, exantema macular e hiperreflexia en los miembros inferiores?",
+     "r": "Leptospirosis"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-07",
+   "nombre": "Tuberculosis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 7 veces.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La tuberculosis es una enfermedad granulomatosa necrosante crónica por bacilo ácido-alcohol resistente.",
+     "preguntas": [
+      "2025-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cultivo en Löwenstein-Jensen da el diagnóstico definitivo de tuberculosis.",
+     "preguntas": [
+      "2016-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ganglios linfáticos son la localización más frecuente de la tuberculosis extrapulmonar.",
+     "preguntas": [
+      "2016-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ganglios linfáticos son la localización más frecuente de la tuberculosis extrapulmonar.",
+     "preguntas": [
+      "2022-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ganglios linfáticos son la localización extrapulmonar más frecuente de la tuberculosis.",
+     "preguntas": [
+      "2023-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis es la causa más común de hemoptisis en el mundo.",
+     "preguntas": [
+      "2023-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis sigue siendo la principal causa infecciosa de muerte en el mundo.",
+     "preguntas": [
+      "2026-066"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Agente",
+     "puntos": [
+      "Mycobacterium tuberculosis: bacilo ácido-alcohol resistente (Ziehl-Neelsen), aerobio, crecimiento lento.",
+      "Granuloma con necrosis caseosa.",
+      "Contagio por vía aérea."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Primaria: complejo de Ghon. Reactivación: lóbulos superiores, cavitación.",
+      "Tos de más de 2 semanas, fiebre vespertina, sudoración nocturna, pérdida de peso, hemoptisis.",
+      "Extrapulmonar: la ganglionar es la más frecuente; pleural, meníngea, miliar, Pott."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Baciloscopia y prueba molecular rápida (Xpert MTB/RIF), que detecta también resistencia a rifampicina.",
+      "Cultivo en Löwenstein-Jensen o medio líquido: el diagnóstico definitivo.",
+      "Infección latente: tuberculina o IGRA."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Pauta estándar: 2 meses de isoniazida, rifampicina, pirazinamida y etambutol, y 4 de isoniazida y rifampicina.",
+      "Isoniazida: hepatitis y neuropatía (dar piridoxina). Rifampicina: orina naranja, inductor enzimático. Etambutol: neuritis óptica. Pirazinamida: hiperuricemia.",
+      "Infección latente: isoniazida 6-9 meses o pautas cortas con rifamicinas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS calcula 10,6 millones de casos y 1,13 millones de muertes por tuberculosis en 2025; sigue siendo la primera causa de muerte por un solo agente infeccioso.",
+     "fuente": "OMS · Informe mundial de tuberculosis 2026 (hoja informativa)",
+     "url": "https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf",
+     "anio": 2026
+    },
+    {
+     "texto": "La OMS acortó a 4 meses el tratamiento de la tuberculosis no grave en niños y admite una pauta de 4 meses en adultos; para la multirresistente usa pautas orales de 6 meses con bedaquilina, pretomanid y linezolid.",
+     "fuente": "Mayo Clinic · Resumen de las guías OMS de tratamiento",
+     "url": "https://centerfortuberculosis.mayo.edu/resources/treatment-guidelines/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué técnica proporciona el diagnóstico definitivo de la infección por Mycobacterium tuberculosis?",
+     "r": "Cultivo en Medio de Löwenstein-"
+    },
+    {
+     "p": "¿En qué lugar del organismo se localiza con más frecuencia la tuberculosis extra pulmonar?",
+     "r": "Ganglios Linfáticos"
+    },
+    {
+     "p": "Localización más frecuente de tuberculosis extrapulmonar:",
+     "r": "Ganglios linfáticos"
+    },
+    {
+     "p": "Lugar en el que con mayor frecuencia se localiza la tuberculosis extrapulmonar:",
+     "r": "Ganglios linfáticos"
+    },
+    {
+     "p": "¿Cuál de estas enfermedades es la causa más común de hemoptisis a nivel mundial",
+     "r": "Tuberculosis pulmonar"
+    },
+    {
+     "p": "Es una enfermedad granulomatosa necrosante crónica con un singular estadio latente, causada por bacilo ácido-alcohol resistente y continúa siendo la principal enfermedad infecciosa causante de muerte en el mundo.",
+     "r": "Tuberculosis Pulmonar"
+    },
+    {
+     "p": "Es una enfermedad granulomatosa necrosante crónica con un singular estadio latente, causada por bacilo ácido-alcohol resistente y continua siendo la principal enfermedad infecciosa causante de muerte en el mundo.",
+     "r": "Tuberculosis Pulmonar"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-08",
+   "nombre": "Paludismo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Epidemiologia",
+    "Biopatología"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El examen microscópico de sangre periférica diagnostica rápidamente el paludismo.",
+     "preguntas": [
+      "2018-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, palidez y esplenomegalia en zona rural = malaria.",
+     "preguntas": [
+      "2023-073"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Epidemiología",
+     "puntos": [
+      "Plasmodium falciparum (el más grave), vivax, ovale, malariae y knowlesi.",
+      "Transmite el mosquito Anopheles hembra.",
+      "Haití y la frontera dominico-haitiana tienen transmisión de P. falciparum."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Fiebre cíclica con escalofríos, cefalea, anemia, esplenomegalia.",
+      "Malaria grave (falciparum): alteración de la conciencia, anemia grave, hipoglucemia, acidosis, insuficiencia renal, edema pulmonar, parasitemia alta."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "Gota gruesa y frotis; pruebas rápidas de antígeno.",
+      "No complicada: combinaciones con artemisinina; cloroquina donde sigue siendo sensible (como en La Española).",
+      "Grave: artesunato intravenoso.",
+      "Vivax y ovale: primaquina o tafenoquina para los hipnozoítos (descartar déficit de G6PD)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda dos vacunas contra la malaria en niños: RTS,S (2021) y R21/Matrix-M (2023).",
+     "fuente": "OMS 2023 · Recomendación de la vacuna R21/Matrix-M",
+     "url": "https://www.who.int/marshallislands/news/detail-global/02-10-2023-who-recommends-r21-matrix-m-vaccine-for-malaria-prevention-in-updated-advice-on-immunization",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la prueba de laboratorio que permite el diagnóstico rápido de infección por plasmodium, en la mayoría de los pacientes?",
+     "r": "Examen microscópico de sangre periférica"
+    },
+    {
+     "p": "Un paciente de 35 años llega a la emergencia del Hospital Central de las fuerzas armada con el siguiente cuadro clínico: Fiebre elevada, sudoración, cefalea, mialgia, escalofríos, fatiga. Al examen físico presenta palidez y a la palpación del abdomen presenta esplenomegalia; refiere además que vive en una zona rural; ¿Cuál de los siguientes seria su diagnóstico?",
+     "r": "Malaria"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-09",
+   "nombre": "Rasgos patogénicos de los parásitos del paludismo",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ciclo",
+     "puntos": [
+      "El mosquito inyecta esporozoítos que van al hígado (fase hepática).",
+      "Se liberan merozoítos que invaden hematíes (ciclo eritrocitario): trofozoítos y esquizontes.",
+      "Algunos dan gametocitos que toma el mosquito (ciclo sexual en el mosquito).",
+      "Vivax y ovale dejan hipnozoítos en el hígado: recaídas."
+     ]
+    },
+    {
+     "titulo": "Patogenia",
+     "puntos": [
+      "La rotura sincrónica de hematíes produce los accesos febriles.",
+      "Falciparum: hematíes con protuberancias que se adhieren al endotelio (citoadherencia, secuestro); malaria cerebral.",
+      "Vivax invade reticulocitos y necesita el antígeno Duffy."
+     ]
+    },
+    {
+     "titulo": "Protección",
+     "puntos": [
+      "Rasgo falciforme, talasemias, déficit de G6PD y ausencia del antígeno Duffy protegen frente a formas graves."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "infecciosas-10",
+   "nombre": "Toxoplasmosis",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Transmisión",
+     "puntos": [
+      "Toxoplasma gondii; huésped definitivo: el gato.",
+      "Contagio por carne poco cocinada, verduras o agua con ooquistes, y vía transplacentaria."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Inmunocompetente: casi siempre asintomática; adenopatías cervicales.",
+      "Inmunodeprimido (VIH con CD4 menor de 100): encefalitis con lesiones en anillo.",
+      "Congénita: coriorretinitis, hidrocefalia, calcificaciones intracraneales difusas.",
+      "Ocular: coriorretinitis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Pirimetamina más sulfadiazina más ácido folínico.",
+      "Embarazo antes de la infección fetal: espiramicina.",
+      "Profilaxis con cotrimoxazol en VIH con CD4 menor de 100."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "infecciosas-11",
+   "nombre": "Arbovirus causantes de síndromes febriles y exantemáticos (Dengue)",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Organismo patógeno",
+    "Epidemiologia",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Fiebre, cefalea y poliartralgias intensas = chikungunya.",
+     "preguntas": [
+      "2016-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre súbita, dolor retroorbitario, mialgias intensas y exantema = dengue.",
+     "preguntas": [
+      "2016-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre con mialgias intensas y exantema al ceder la fiebre = dengue.",
+     "preguntas": [
+      "2017-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, mialgias y exantema al ceder la fiebre = dengue.",
+     "preguntas": [
+      "2023-072"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dengue",
+     "puntos": [
+      "Flavivirus con 4 serotipos; transmite Aedes aegypti.",
+      "Fiebre súbita, cefalea, dolor retroorbitario, mialgias y artralgias, exantema.",
+      "Signos de alarma (al bajar la fiebre): dolor abdominal, vómitos persistentes, sangrado de mucosas, letargia, hepatomegalia, hematocrito en ascenso con plaquetas en descenso.",
+      "Dengue grave: fuga plasmática con shock, sangrado grave o daño de órganos; más riesgo en segunda infección por otro serotipo.",
+      "Tratamiento: líquidos y paracetamol; evitar AINE y aspirina."
+     ]
+    },
+    {
+     "titulo": "Chikungunya y Zika",
+     "puntos": [
+      "Chikungunya: fiebre con poliartralgias intensas, que pueden durar meses.",
+      "Zika: exantema, conjuntivitis; microcefalia congénita y Guillain-Barré."
+     ]
+    },
+    {
+     "titulo": "Fiebre amarilla",
+     "puntos": [
+      "Ictericia, hemorragias, insuficiencia renal; vacuna atenuada."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS publicó en 2025 sus primeras guías globales conjuntas de manejo clínico del dengue, chikungunya, Zika y fiebre amarilla.",
+     "fuente": "OMS 2025 · Guías de manejo clínico de arbovirosis",
+     "url": "https://www.who.int/news/item/10-07-2025-new-who-guidelines-for-clinical-management-of-arboviral-diseases--dengue--chikungunya--zika-and-yellow-fever",
+     "anio": 2025
+    },
+    {
+     "texto": "El SAGE de la OMS recomendó en 2023 la vacuna Qdenga para niños de 6 a 16 años en zonas donde el dengue es un problema importante.",
+     "fuente": "OMS 2023 · Rueda de prensa del SAGE",
+     "url": "https://www.who.int/multi-media/details/who-press-conference-on-global-health-issues---2-october-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Masculino de 22 años, Ebanista; acude a emergencia presentando: fiebre, cefalea, poliartralgias y cansancio. Orina ambarina clara, extendido de sangre periférica negativo. ¿Cúal es su diagnóstico de impresión?",
+     "r": "Chikungunya"
+    },
+    {
+     "p": "¿A qué entidad nosológica corresponde este cuadro clínico: fiebre de comienzo súbito, dolor retrorbitario, mialgias intensas y en ocasiones un exantema macular el primer día?",
+     "r": "Dengue"
+    },
+    {
+     "p": "En un paciente que presenta fiebre de comienzo súbito, cefalea, dolor de espalda, mialgias intensas y adenopatías en el cuello; varios días después cede la fiebre y aparece un exantema máculo papuloso en el tronco se debe pensar en:",
+     "r": "Dengue"
+    },
+    {
+     "p": "Paciente masculino de 18 años que llega a la emergencia del Hospital Jose María Cabral y Báez presentando: fiebre de comienzo súbito, cefalea, dolor de espalda, mialgias intensas y adenopatías en el cuello; varios días después cede la fiebre y aparece un exantema mácula papuloso en el tronco se debe pensar en:",
+     "r": "Dengue"
+    }
+   ]
+  },
+  {
+   "id": "infecciosas-12",
+   "nombre": "Infecciones por Coronavirus",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "COVID 19"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los coronavirus infectan animales y humanos; los murciélagos albergan la mayor variedad.",
+     "preguntas": [
+      "2025-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, la variante Delta del SARS-CoV-2 fue la más agresiva.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, ese virus persiste en las vías respiratorias 2 a 3 semanas.",
+     "preguntas": [
+      "2022-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La base frente al SARS-CoV-2 fueron mascarilla, distanciamiento, vacunas y soporte.",
+     "preguntas": [
+      "2022-262"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Virus",
+     "puntos": [
+      "Coronavirus: ARN monocatenario positivo con envoltura; reservorio en murciélagos.",
+      "SARS-CoV-2 entra por el receptor ECA2.",
+      "Variantes: Alfa, Delta (más grave), Ómicron (más contagiosa y menos grave)."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Fiebre, tos, anosmia, cansancio; neumonía con hipoxemia, SDRA.",
+      "Trombosis, miocarditis; COVID persistente.",
+      "Diagnóstico: PCR o test de antígeno."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y prevención",
+     "puntos": [
+      "Grave: oxígeno, dexametasona, tocilizumab o baricitinib.",
+      "Leve con alto riesgo: antivirales orales precoces.",
+      "Prevención: vacunación, ventilación, mascarilla en brotes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía viva de la OMS recomienda nirmatrelvir con ritonavir en la COVID-19 no grave con alto riesgo de ingreso, y corticoides con bloqueantes de IL-6 o baricitinib en la grave.",
+     "fuente": "OMS · Guía viva de tratamientos COVID-19 (resumen)",
+     "url": "https://academic.oup.com/view-large/437654836",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de las siguientes variantes del virus SARS CoV2 es considerada la más agresiva en la infección de Covid 19?",
+     "r": "Variante Delta"
+    },
+    {
+     "p": "El SARS-COV infecta las células de las vías respiratorias por medio de un receptor, el resultado es una enfermedad sistémica en que el virus aparece en la sangre, la orina y las heces. ¿Durante cuantos días persiste el virus en las vías respiratorias?",
+     "r": "2 a 3 semanas"
+    },
+    {
+     "p": "¿Cuál de los siguiente considera usted como la piedra Angular del tratamiento contra el SARS-CoV?",
+     "r": "Cubre bocas, distanciamiento social, vacunas y cuidados de sostén"
+    },
+    {
+     "p": "Son importantes patógenos tanto en animales como en humanos. Cabe destacar que los murciélagos albergan la mayor variedad de genotipos; en humanos son responsables del resfriado común y ocasionalmente de infecciones del trato respiratorio inferior, pueden provocar enfermedades humanas graves.",
+     "r": "Coronavirus"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-061": "infecciosas-05",
+  "2016-062": "infecciosas-07",
+  "2016-066": "infecciosas-11",
+  "2016-067": "infecciosas-03",
+  "2016-071": "infecciosas-07",
+  "2016-073": "infecciosas-03",
+  "2016-079": "infecciosas-04",
+  "2016-080": "infecciosas-11",
+  "2017-061": "infecciosas-03",
+  "2017-070": "infecciosas-05",
+  "2017-076": "infecciosas-11",
+  "2017-077": "infecciosas-06",
+  "2018-061": "infecciosas-03",
+  "2018-062": "infecciosas-08",
+  "2018-063": "infecciosas-06",
+  "2018-074": "infecciosas-03",
+  "2021-169": "infecciosas-03",
+  "2021-175": "infecciosas-03",
+  "2021-176": "infecciosas-03",
+  "2021-178": "infecciosas-03",
+  "2021-263": "infecciosas-03",
+  "2021-264": "infecciosas-03",
+  "2021-265": "infecciosas-03",
+  "2021-266": "infecciosas-03",
+  "2021-268": "infecciosas-03",
+  "2021-269": "infecciosas-03",
+  "2021-280": "infecciosas-03",
+  "2022-067": "infecciosas-07",
+  "2022-070": "infecciosas-03",
+  "2022-077": "infecciosas-12",
+  "2022-168": "infecciosas-12",
+  "2022-180": "infecciosas-03",
+  "2022-260": "infecciosas-03",
+  "2022-262": "infecciosas-12",
+  "2022-266": "infecciosas-03",
+  "2023-068": "infecciosas-07",
+  "2023-071": "infecciosas-05",
+  "2023-072": "infecciosas-11",
+  "2023-073": "infecciosas-08",
+  "2023-076": "infecciosas-07",
+  "2024-063": "infecciosas-03",
+  "2024-067": "infecciosas-05",
+  "2025-073": "infecciosas-07",
+  "2025-075": "infecciosas-12",
+  "2026-066": "infecciosas-07"
+ }
+}

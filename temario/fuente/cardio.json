@@ -1,0 +1,1136 @@
+{
+ "asig": "cardio",
+ "temas": [
+  {
+   "id": "cardio-01",
+   "nombre": "Temas generales de medicina interna",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Dolor",
+    "Generalidades",
+    "Sistema sensitivo del dolor",
+    "Mecanismos periféricos",
+    "Sensibilización",
+    "Vías centrales del dolor",
+    "Mecanismos del dolor",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La medicina basada en evidencias fundamenta las decisiones en datos de estudios comparativos.",
+     "preguntas": [
+      "2018-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El melanoma cutáneo es más prevalente en personas de raza blanca.",
+     "preguntas": [
+      "2023-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El segundo ruido es el cierre de las válvulas aórtica y pulmonar.",
+     "preguntas": [
+      "2026-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rinorrea es típica de la abstinencia de opiáceos.",
+     "preguntas": [
+      "2026-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El delirium tremens es la forma más grave de abstinencia alcohólica.",
+     "preguntas": [
+      "2026-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiología del dolor",
+     "puntos": [
+      "Nociceptores periféricos; fibras A-delta (dolor rápido, punzante) y C (lento, sordo).",
+      "Vía espinotalámica: cruza en la médula y sube al tálamo y la corteza.",
+      "Sensibilización periférica y central: hiperalgesia y alodinia.",
+      "Modulación descendente (opioides endógenos, serotonina, noradrenalina)."
+     ]
+    },
+    {
+     "titulo": "Tipos de dolor",
+     "puntos": [
+      "Nociceptivo (somático o visceral), neuropático (lesión del nervio: quemante, eléctrico) y nociplástico.",
+      "Dolor referido: el visceral se siente en la piel del mismo segmento."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Escalera analgésica de la OMS: no opioides, opioides débiles y opioides potentes, con coadyuvantes.",
+      "Neuropático: gabapentinoides, antidepresivos tricíclicos o duales.",
+      "Los AINE dañan estómago y riñón y suben la presión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El CDC actualizó en 2022 su guía de opioides con 12 recomendaciones para dolor agudo, subagudo y crónico en adultos ambulatorios, priorizando los tratamientos no opioides.",
+     "fuente": "CDC 2022 · Guía de prescripción de opioides para el dolor",
+     "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El concepto de que las decisiones clínicas se fundamenten de manera formal en datos preferiblemente obtenidos en estudios comparativos es:",
+     "r": "Medicina basada en evidencias"
+    },
+    {
+     "p": "¿En qué raza es más prevalente el melanoma cutáneo?",
+     "r": "Blancos"
+    },
+    {
+     "p": "El segundo ruido cardiaco (S2) engloba el choque del cierre de dos válvulas que son:",
+     "r": "Aortica y Pulmonar"
+    },
+    {
+     "p": "¿Cuál es un síntoma característico del síndrome de abstinencia de opiáceos?",
+     "r": "Rinorrea"
+    },
+    {
+     "p": "¿Cuál es la forma más grave del síndrome de abstinencia por alcohol?",
+     "r": "Delirium tremens"
+    }
+   ]
+  },
+  {
+   "id": "cardio-02",
+   "nombre": "Enfermedades cardiovasculares",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 25 veces.",
+   "guia": [
+    "Insuficiencia cardíaca:",
+    "Definición",
+    "Etiología",
+    "Generalidades",
+    "Patogenia",
+    "Mecanismos básicos",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Extremidades frías y húmedas con choque indican choque por gasto cardiaco bajo.",
+     "preguntas": [
+      "2024-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El péptido natriurético tipo B ayuda al diagnóstico de insuficiencia cardiaca.",
+     "preguntas": [
+      "2024-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrilación auricular es la arritmia sostenida más común.",
+     "preguntas": [
+      "2025-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo QT representa la despolarización y la repolarización ventriculares.",
+     "preguntas": [
+      "2025-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope es la pérdida de conciencia brusca y transitoria, a veces por arritmia o causa neurocardiogénica.",
+     "preguntas": [
+      "2025-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pierna edematosa, febril y dolorosa en una mujer con anticonceptivos = tromboflebitis.",
+     "preguntas": [
+      "2016-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope es la pérdida de conciencia breve con recuperación espontánea por hipoperfusión cerebral global.",
+     "preguntas": [
+      "2016-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer ruido corresponde al cierre de las válvulas mitral y tricúspide.",
+     "preguntas": [
+      "2017-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estertores húmedos bilaterales y edemas en miembros inferiores = insuficiencia cardiaca.",
+     "preguntas": [
+      "2017-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ingurgitación yugular y los edemas son signos de presión alta en cavidades derechas.",
+     "preguntas": [
+      "2018-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El QRS representa la despolarización ventricular.",
+     "preguntas": [
+      "2021-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia cardiaca da disnea, fatiga, edemas y estertores.",
+     "preguntas": [
+      "2021-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muerte súbita cardiaca es inesperada en su momento y mecanismo.",
+     "preguntas": [
+      "2021-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenosina es el fármaco de elección en la taquicardia por reentrada intranodal.",
+     "preguntas": [
+      "2021-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrilación auricular es la arritmia sostenida más frecuente.",
+     "preguntas": [
+      "2021-267"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tríada de Beck es hipotensión, ruidos cardiacos apagados e ingurgitación yugular.",
+     "preguntas": [
+      "2022-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope es la pérdida de conciencia transitoria por hipoperfusión cerebral global.",
+     "preguntas": [
+      "2022-272"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El shock hipovolémico es el más frecuente.",
+     "preguntas": [
+      "2022-276"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La taquicardia disminuye la precarga (menor llenado diastólico).",
+     "preguntas": [
+      "2022-277"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercalcemia acorta el intervalo QT.",
+     "preguntas": [
+      "2022-278"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ausencia de pulso aparece la última en la isquemia arterial aguda e indica más gravedad.",
+     "preguntas": [
+      "2023-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El péptido natriurético tipo B ayuda a diagnosticar insuficiencia cardiaca.",
+     "preguntas": [
+      "2023-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disnea, diaforesis y esputo sanguinolento-espumoso: el examen da edema agudo de pulmón.",
+     "preguntas": [
+      "2023-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los betabloqueantes como el metoprolol reducen la mortalidad en la insuficiencia cardiaca con FE reducida.",
+     "preguntas": [
+      "2026-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiodarona es un antiarrítmico de clase III.",
+     "preguntas": [
+      "2026-067"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición y clasificación",
+     "puntos": [
+      "Síndrome clínico por alteración estructural o funcional del corazón con síntomas y signos.",
+      "Por fracción de eyección: reducida (40 % o menos), levemente reducida (41-49 %) y preservada (50 % o más).",
+      "Estadios A-D del ACC/AHA y clases funcionales I-IV de la NYHA."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Disnea, ortopnea, disnea paroxística nocturna, edemas, ingurgitación yugular, crepitantes, tercer ruido.",
+      "Péptidos natriuréticos (BNP o NT-proBNP) altos; ecocardiograma.",
+      "La causa más frecuente es la cardiopatía isquémica; también hipertensión y valvulopatías."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "FE reducida: cuatro pilares que reducen mortalidad: IECA/ARA II o mejor sacubitrilo-valsartán, betabloqueante (bisoprolol, carvedilol, metoprolol), antagonista mineralocorticoide y SGLT2i (dapagliflozina, empagliflozina).",
+      "Diuréticos para la congestión (no cambian la supervivencia).",
+      "Desfibrilador y resincronización en casos seleccionados.",
+      "Aguda: diuréticos intravenosos, vasodilatadores, oxígeno si hay hipoxemia; inotrópicos en el shock."
+     ]
+    },
+    {
+     "titulo": "Shock y síncope",
+     "puntos": [
+      "Shock cardiogénico: gasto bajo con resistencias altas.",
+      "El shock hipovolémico es el más frecuente en general.",
+      "Síncope: pérdida transitoria de conciencia por hipoperfusión cerebral global, de recuperación espontánea."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AHA/ACC/HFSA 2022 incorpora los SGLT2i como cuarto grupo de fármacos del tratamiento de la insuficiencia cardiaca con fracción reducida.",
+     "fuente": "AHA/ACC/HFSA 2022 · Guía de insuficiencia cardiaca",
+     "url": "https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma guía da a los SGLT2i una recomendación 2a en la fracción levemente reducida y en la preservada.",
+     "fuente": "AHA 2022 · Top Things to Know de la guía de insuficiencia cardiaca",
+     "url": "https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente femenina joven llega a la emergencia presentando edema en la pierna derecha, fiebre y dolor que le dificulta la marcha, usa anticonceptivos. ¿De estos cúal es su diagnóstico?",
+     "r": "Tromboflebitis"
+    },
+    {
+     "p": "La pérdida de conciencia transitoria de inicio rápido, duración corta y recuperación espontánea y completa, causada por una insuficiencia global aguda de flujo al cerebro, se llama:",
+     "r": "Síncope"
+    },
+    {
+     "p": "El primer ruido cardiaco (S1) engloba el choque del cierre de dos válvulas que son:",
+     "r": "Mitral y tricúspide"
+    },
+    {
+     "p": "Llega a la emergencia un paciente masculino de 68 años de edad, quejándose de disnea y fatiga de medianos esfuerzos y al examen físico se encuentran estertores húmedos dispersos en ambos campos pulmonares y edema importante en miembros inferiores, el diagnóstico probable seria:",
+     "r": "Insuficiencia Cardiaca."
+    },
+    {
+     "p": "Se consideran signos de aumento de presión en las cavidades derechas del corazón:",
+     "r": "Distención venosa yugular y edema"
+    },
+    {
+     "p": "El complejo QRS en el electrocardiograma de superficie representa lo siguiente:",
+     "r": "Despolarización ventricular"
+    },
+    {
+     "p": "Síndrome clínico complejo resultado de alteración estructural o funcional del llenado ventricular o de la expulsión de sangre, lo que a su vez ocasiona síntomas clínicos cardinales de disnea, fatiga y signos de edema y estertores.",
+     "r": "Insuficiencia cardiaca"
+    },
+    {
+     "p": "Se define como el fallecimiento natural por causas cardiacas de una persona en la que se identificó o no una cardiopatía, pero en quien fueron inesperados el momento y el mecanismo del deceso.",
+     "r": "Muerte súbita"
+    },
+    {
+     "p": "¿Fármaco de elección que se utiliza para tratar la taquicardia por reentrada intranodal?",
+     "r": "Adenosina"
+    },
+    {
+     "p": "Es la arritmia sostenida más frecuente:",
+     "r": "Fibrilación auricular"
+    },
+    {
+     "p": "La triada de Beck consiste en los siguientes signos:",
+     "r": "Hipotensión, disminución o desaparición de ruidos cardiacos y distensión venosa yugular"
+    },
+    {
+     "p": "La pérdida de la conciencia transitoria y autolimitada, causada por insuficiencia global aguda del flujo sanguíneo. Se conoce como:",
+     "r": "Síncope"
+    },
+    {
+     "p": "¿Cuál es el tipo de Schok más frecuentemente encontrado?",
+     "r": "Hipovolémico"
+    },
+    {
+     "p": "¿Cuál de las siguientes condiciones disminuye la precarga?",
+     "r": "Taquicardia"
+    },
+    {
+     "p": "De los siguientes trastornos electrolíticos, ¿Cuál podemos sugerir como causa de acortamiento del intervalo QT en el electrocardiograma?",
+     "r": "Hipercalcemia"
+    },
+    {
+     "p": "¿Qué síntoma o signo típico de la isquemia arterial aguda es el último en aparecer y en consecuencia es indicador de mayor gravedad?",
+     "r": "Ausencia de pulso"
+    },
+    {
+     "p": "¿Cuál de estos es el biomarcador que ayuda al diagnóstico de insuficiencia cardiaca?",
+     "r": "Péptido natriurético tipo B"
+    },
+    {
+     "p": "Paciente conocido con insuficiencia ventricular izquierda llega a la emergencia del Hospital Juan Pablo Pina; con historia de fiebre, dificultad respiratoria, diaforético, taquipnéico y con esputo sanguinolento. ¿Cuál es su sospecha clínica?",
+     "r": "Edema agudo del Pulmón"
+    },
+    {
+     "p": "Paciente femenina de 33 años que entra en estado de choque, presenta extremidades frías y húmedas, se ha considerado uso de inotrópicos para la reducción de la poscarga, la misma está en la UCI considerando que tiene:",
+     "r": "Estado de choque por un gasto cardiaco bajo"
+    },
+    {
+     "p": "¿Cuál de estos es el biomarcador que ayuda al diagnóstico de insuficiencia cardiaca?",
+     "r": "Péptido natriurético tipo B"
+    },
+    {
+     "p": "La arritmia cardíaca sostenida más común en la población general es:",
+     "r": "Fibrilación atrial"
+    },
+    {
+     "p": "Representa la repolarización ventricular y el tiempo requerido para la despolarización ventricular a nivel electrocardiográfico:",
+     "r": "Intervalo QT"
+    },
+    {
+     "p": "Es un síntoma que presenta pérdida de conciencia repentina y transitoria que puede estar asociada a un trastorno del ritmo cardíaco o a un síndrome neurocardiogénico:",
+     "r": "Sincope"
+    },
+    {
+     "p": "Un paciente adulto, con antecedentes de hipertensión arterial de larga data, se presenta a consulta por disnea de esfuerzo progresiva, ortopnea y edema maleolar. El ecocardiograma reporta una FE (fracción de eyección) del ventrículo izquierdo de 30%. ¿Cuál de los siguientes fármacos reduce la mortalidad en insuficiencia cardíaca con fracción de eyección reducida?",
+     "r": "Metoprolol"
+    },
+    {
+     "p": "¿A cuál clase de antiarrítmicos pertenece la amiodarona?",
+     "r": "III"
+    }
+   ]
+  },
+  {
+   "id": "cardio-03",
+   "nombre": "Enfermedades del endocardio y miocardio",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Miocarditis",
+    "Definición",
+    "Biopatologia",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Miocardiopatía dilatada",
+    "Definición",
+    "Fisiopatología",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El mixoma es el tumor cardiaco primario benigno más frecuente.",
+     "preguntas": [
+      "2024-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miocardiopatía hipertrófica es una hipertrofia ventricular izquierda sin causa que la explique.",
+     "preguntas": [
+      "2021-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia aórtica el pulso amplio y de colapso rápido es el pulso en martillo de agua.",
+     "preguntas": [
+      "2022-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trypanosoma cruzi (enfermedad de Chagas) es la causa infecciosa de miocarditis más asociada en Centro y Sudamérica.",
+     "preguntas": [
+      "2022-261"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis mitral es la lesión más frecuente de la cardiopatía reumática crónica.",
+     "preguntas": [
+      "2022-268"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miocardiopatía hipertrófica produce insuficiencia cardiaca con FE conservada.",
+     "preguntas": [
+      "2022-274"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Miocarditis",
+     "puntos": [
+      "Inflamación del miocardio; la causa más frecuente es viral. En Latinoamérica, Chagas (Trypanosoma cruzi).",
+      "Clínica: desde dolor torácico con troponina alta hasta insuficiencia cardiaca o arritmias.",
+      "La resonancia cardiaca es clave para el diagnóstico; biopsia en casos graves."
+     ]
+    },
+    {
+     "titulo": "Miocardiopatías",
+     "puntos": [
+      "Dilatada: ventrículo dilatado con FE baja; idiopática, alcohol, genética, periparto.",
+      "Hipertrófica: herencia dominante (genes sarcoméricos); hipertrofia septal asimétrica, obstrucción del tracto de salida, muerte súbita en jóvenes deportistas. FE preservada.",
+      "Restrictiva: amiloidosis, sarcoidosis."
+     ]
+    },
+    {
+     "titulo": "Pericardio",
+     "puntos": [
+      "Pericarditis aguda: dolor que mejora al inclinarse, roce, elevación difusa del ST con descenso del PR. AINE más colchicina.",
+      "Taponamiento: tríada de Beck (hipotensión, ruidos apagados, ingurgitación yugular) y pulso paradójico. Pericardiocentesis."
+     ]
+    },
+    {
+     "titulo": "Valvulopatías",
+     "puntos": [
+      "Estenosis mitral: casi siempre reumática; la lesión más frecuente de la cardiopatía reumática crónica.",
+      "Insuficiencia aórtica: pulso en martillo de agua, soplo diastólico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESC publicó en 2025 sus primeras guías conjuntas de miocarditis y pericarditis, que agrupa bajo el término síndrome inflamatorio miopericárdico y dan un papel central a la resonancia cardiaca.",
+     "fuente": "ESC 2025 · Guías de miocarditis y pericarditis",
+     "url": "https://www.escardio.org/The-ESC/Press-Office/Press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La miocardiopatía hipertrófica se define como:",
+     "r": "Hipertrofia a ventricular izquierda que se desarrolla en ausencia de factores hemodinámicos causales, como hipertensión, valvulopatía aórtica o enfermedades sistémicas por almacenamiento o por infiltración"
+    },
+    {
+     "p": "Brown Jr, Robert H. Esclerosis lateral amiotrófica y otras enfermedades de la neurona motora. En: Kasper D, Hauser S, Jameson J, Fauci A, Longo D, Loscalzo J. Harrison Principios de Medicina Interna. 19na edición. USA. McGraw Hill. 2015. p. 2631-2636. ¿En la insuficiencia aortica el signo clínico que se caracteriza por aumento y rápido, colapso del pulso se conoce de la siguiente manera?",
+     "r": "Pulso en martillo de agua"
+    },
+    {
+     "p": "¿Cuál de las siguientes causas o etiologías infecciosas es la que más se asocia a miocarditis en países pertenecientes a Centroamérica y Sudamérica?",
+     "r": "Tripanosoma cruzi"
+    },
+    {
+     "p": "¿Cuál es la lesión valvular más afectada en una cardiopatía reumática crónica?",
+     "r": "Estenosis mitral"
+    },
+    {
+     "p": "¿Cuál de estas, es causa de insuficiencia cardiaca que muestra fracción de eyección conservada o mayor de 50%?",
+     "r": "Miocardiopatía hipertrófica"
+    },
+    {
+     "p": "Es el tumor cardiaco primario benigno más frecuente en todos los grupos de edades y estos regularmente se presentan con signos y síntomas obstructivos:",
+     "r": "Mixoma"
+    }
+   ]
+  },
+  {
+   "id": "cardio-04",
+   "nombre": "Hipertensión arterial",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 11 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El caso clínico corresponde a hipertensión arterial en etapa 2.",
+     "preguntas": [
+      "2025-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cardiopatías son la causa más frecuente de muerte en hipertensos.",
+     "preguntas": [
+      "2025-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cardiopatías son la causa más común de muerte en hipertensos.",
+     "preguntas": [
+      "2016-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 80-95 % de las hipertensiones son esenciales.",
+     "preguntas": [
+      "2016-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión se diagnostica con el promedio de dos o más lecturas en dos o más visitas.",
+     "preguntas": [
+      "2017-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el tratamiento farmacológico se inicia con presión mayor de 140/90 mmHg.",
+     "preguntas": [
+      "2017-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cardiopatías son la causa más común de muerte en hipertensos.",
+     "preguntas": [
+      "2018-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen da 140/90 mmHg como punto de corte de emergencia y urgencia hipertensiva.",
+     "preguntas": [
+      "2022-078"
+     ],
+     "nota": "Las crisis hipertensivas (urgencia y emergencia) se definen con cifras de 180/120 mmHg o más; 140/90 es el umbral diagnóstico de hipertensión."
+    },
+    {
+     "texto": "Pregunta sobre el umbral para iniciar fármacos antihipertensivos (la respuesta publicada no se lee).",
+     "preguntas": [
+      "2022-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión no controlada pese a tres fármacos a dosis plenas = hipertensión resistente.",
+     "preguntas": [
+      "2022-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia cardiaca con FE reducida, la amlodipina baja la presión sin empeorar la morbimortalidad.",
+     "preguntas": [
+      "2022-264"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "ACC/AHA: elevada 120-129/<80; hipertensión estadio 1 130-139/80-89; estadio 2 140/90 o más.",
+      "Muchas guías (y los textos clásicos) usan 140/90 como umbral diagnóstico.",
+      "Confirmar con medidas fuera de la consulta (AMPA o MAPA) para descartar bata blanca.",
+      "Crisis hipertensiva: 180/120 o más. Emergencia si hay daño agudo de órgano; urgencia si no."
+     ]
+    },
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Esencial en el 90-95 %.",
+      "Secundaria: enfermedad renal, estenosis de arteria renal, hiperaldosteronismo (el más frecuente de los endocrinos), feocromocitoma, Cushing, coartación de aorta, apnea del sueño, fármacos.",
+      "Resistente: no controlada con tres fármacos a dosis plenas, uno de ellos diurético."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Cambios de estilo de vida: menos sal, dieta DASH, ejercicio, perder peso, menos alcohol.",
+      "Primera línea: IECA, ARA II, calcioantagonistas dihidropiridínicos y diuréticos tiazídicos.",
+      "Con 140/90 o más: empezar con dos fármacos, preferiblemente en una sola pastilla.",
+      "Emergencia: bajar la presión de forma controlada con fármacos intravenosos (labetalol, nicardipino, nitroprusiato)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AHA/ACC 2025 mantiene los criterios de 2017, fija un objetivo de menos de 130/80 para todos los adultos y añade la calculadora de riesgo PREVENT.",
+     "fuente": "AHA/ACC 2025 · Guía de hipertensión arterial (Top Things to Know)",
+     "url": "https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline%5Ctop-things-to-know",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía mantiene empezar con dos fármacos, mejor en una sola pastilla, cuando la presión es de 140/90 o más.",
+     "fuente": "ACC 2025 · Nota de prensa de la guía de hipertensión",
+     "url": "https://www.acc.org/about-acc/press-releases/2025/08/13/20/03/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿La causa más común de muerte en pacientes hipertensos es?",
+     "r": "Cardiopatías"
+    },
+    {
+     "p": "Entre el 80 al 95% de los casos la etiología de la Hipertensión arterial es debido a:",
+     "r": "Hipertensión esencial"
+    },
+    {
+     "p": "El diagnóstico de hipertensión arterial se basa en el promedio de:",
+     "r": "Dos o más lecturas de presión arterial durante dos o más visitas."
+    },
+    {
+     "p": "¿ En cuál de estos niveles de presión arterial se recomienda iniciar tratamiento farmacológico para hipertensión arterial?",
+     "r": "Presión arterial > 140/90 MmHg"
+    },
+    {
+     "p": "Las causas más comúnes de muerte en pacientes hipertensos son las:",
+     "r": "Cardiopatías"
+    },
+    {
+     "p": "Dougherty K.Mannell M, Naqvi O.Matson D. StoneJ.SARS-CoV 2B.1.617.2(delta), variant covid-19, abril mayo 2021. TERRERO. ESC. MED-UASD ¿Cuál de los siguientes valores es considerado punto de corte a partir del cual es diagnóstico de emergencia y urgencia hipertensiva?",
+     "r": "140/90 mmhg"
+    },
+    {
+     "p": "Americana de Psiquiatría ( APA ) Guía Latinoamericana de Diagnóstico Psiquiátrico ( www. Psiquiatraspm.org.mx ) APAL. Guadalajara, 2004 Manual Diagnóstico y estadístico de los Trastornos Mentales, 4ta, edición, texto revisado, ( DSM lV- TR ), Editorial Masson Cuando usted trata un paciente con diagnóstico de hipertensión arterial, le medica con diuréticos tiazídicos, IECA o ARA II, Bloqueadores de canales del Calcio a dosis full y varios meses después los niveles de presión arterial se mantienen en 150/90mmhg, ¿Cuál sería su diagnóstico?",
+     "r": "Hipertensión resistente"
+    },
+    {
+     "p": "Americana de Psiquiatría ( APA ) Guía Latinoamericana de Diagnóstico Psiquiátrico ( www. Psiquiatraspm.org.mx ) APAL. Guadalajara, 2004 Manual Diagnóstico y estadístico de los Trastornos Mentales, 4ta, edición, texto revisado, ( DSM lV- TR ), Editorial Masson ¿Cuál de los siguientes calcios antagonistas puede ayudar a un paciente con insuficiencia cardiaca con disminución de la fracción de eyección a disminuir los niveles tensionales sin afectar su calidad de vida ni morbimortalidad?",
+     "r": "Amlodipina"
+    },
+    {
+     "p": "Paciente masculino de 31 años, acude a consulta de Medicina Interna por presentar cuadro clínico caracterizado por cefalea frontal de 3 días de evolución, al examen físico se le calcula un Indicie de Masa corporal de 32 kg/m2, cifras tensionales en brazo derecho 150/90 mmHg, brazo izquierdo 140/90 mmHg. Según el reporte del 2018 del Colegio Estadounidense de Cardiología y la Asociación Estadounidense del Corazón cuál sería su diagnóstico:",
+     "r": "Cifras tensionales en Etapa 2 de Hipertensión Arterial."
+    },
+    {
+     "p": "Constituye la causa más frecuente de muerte en pacientes hipertensos:",
+     "r": "Cardiopatías"
+    }
+   ]
+  },
+  {
+   "id": "cardio-05",
+   "nombre": "Síndrome coronario agudo: Angina inestable e IAM sin elevación ST",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Ruptura de la placa",
+    "Formación del trombo",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Si no se tolera la aspirina en la cardiopatía isquémica, se usa clopidogrel 75 mg/día.",
+     "preguntas": [
+      "2017-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cateterismo cardiaco es la evaluación invasiva de la enfermedad coronaria.",
+     "preguntas": [
+      "2017-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuadro descrito corresponde a cardiopatía isquémica.",
+     "preguntas": [
+      "2021-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Náuseas y molestias epigástricas son equivalentes anginosos.",
+     "preguntas": [
+      "2023-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión es el principal factor de riesgo coronario modificable.",
+     "preguntas": [
+      "2026-074"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "Rotura o erosión de una placa aterosclerótica con trombo no oclusivo.",
+      "Angina inestable: isquemia sin necrosis (troponina normal). IAM sin elevación del ST: con troponina alta."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Dolor opresivo en reposo, de reciente comienzo o en aumento.",
+      "En mujeres, diabéticos y ancianos, equivalentes anginosos: disnea, náuseas, epigastralgia, diaforesis.",
+      "ECG: descenso del ST o inversión de la T; puede ser normal.",
+      "Troponina de alta sensibilidad seriada (algoritmos de 0-1 o 0-2 horas).",
+      "Estratificación de riesgo: escala GRACE."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Aspirina y un inhibidor P2Y12 (doble antiagregación), anticoagulación, estatina de alta intensidad, betabloqueante, nitratos para el dolor.",
+      "Coronariografía precoz (menos de 24 horas) en riesgo alto; inmediata si hay inestabilidad.",
+      "No dar fibrinólisis en el síndrome sin elevación del ST.",
+      "Prevención secundaria: control de factores de riesgo. La hipertensión es el principal factor de riesgo modificable."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACC/AHA 2025 de síndrome coronario agudo fija la doble antiagregación durante al menos 12 meses si el riesgo hemorrágico no es alto, estatina de alta intensidad para todos y añadir otro hipolipemiante si el LDL sigue en 70 o más.",
+     "fuente": "ACC 2025 · Resumen de la guía de síndrome coronario agudo",
+     "url": "https://acc.org/Latest-in-Cardiology/Journal-Scans/2025/02/27/17/01/ACC-AHA-Issue-New-Acute-Coronary-Syndromes-Guideline",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Los pacientes con cardiopatía isquémica que no toleran el ácido acetilsalicílico por diferentes razones, pueden usar una de estas opciones terapéuticas:",
+     "r": "Clopidogrel 75mg/d"
+    },
+    {
+     "p": "El estudio utilizado para la evaluación invasiva de la enfermedad coronaria es:",
+     "r": "Cateterismo cardíaco"
+    },
+    {
+     "p": "¿Cuál de las siguientes respuestas se ajusta a esta descripción?",
+     "r": "Cardiopatía isquémica"
+    },
+    {
+     "p": "Son considerados equivalentes anginosos:",
+     "r": "Náuseas y molestias epigástricas"
+    },
+    {
+     "p": "¿Cuál es el principal factor de riesgo modificable para el desarrollo de enfermedad coronaria?",
+     "r": "Hipertensión arterial"
+    }
+   ]
+  },
+  {
+   "id": "cardio-06",
+   "nombre": "IAM con elevación ST",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 4 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento."
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La cara inferior se ve en DII, DIII y aVF.",
+     "preguntas": [
+      "2021-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trombólisis se usa en el infarto con elevación del ST.",
+     "preguntas": [
+      "2022-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto tipo 3 es la muerte con sospecha de infarto antes de disponer de biomarcadores.",
+     "preguntas": [
+      "2022-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una presión diastólica mayor de 110 mmHg es criterio de exclusión de la fibrinólisis.",
+     "preguntas": [
+      "2022-273"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "Oclusión completa de una arteria coronaria con elevación persistente del ST o bloqueo de rama izquierda nuevo.",
+      "Definición universal: infarto tipo 1 (placa), tipo 2 (desequilibrio oferta-demanda), tipo 3 (muerte con sospecha antes de biomarcadores), tipos 4-5 (procedimientos)."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Elevación del ST en dos derivaciones contiguas.",
+      "Localización: inferior (II, III, aVF; coronaria derecha), anterior (V1-V4; descendente anterior), lateral (I, aVL, V5-V6; circunfleja).",
+      "En el inferior, buscar infarto de ventrículo derecho (V4R): evitar nitratos, dar volumen."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Reperfusión urgente: angioplastia primaria si puede hacerse en 120 minutos desde el diagnóstico.",
+      "Si no: fibrinólisis en los primeros 30 minutos (en las primeras 12 horas de síntomas).",
+      "Contraindicaciones absolutas de la fibrinólisis: hemorragia intracraneal previa, ictus isquémico en 3 meses, sangrado activo, disección aórtica. Presión mayor de 180/110 es contraindicación relativa.",
+      "Doble antiagregación, anticoagulación, estatina, betabloqueante, IECA."
+     ]
+    },
+    {
+     "titulo": "Complicaciones",
+     "puntos": [
+      "Arritmias (fibrilación ventricular, la principal causa de muerte precoz), shock cardiogénico, rotura de pared libre, comunicación interventricular, insuficiencia mitral por rotura de músculo papilar, aneurisma, pericarditis (Dressler)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACC/AHA 2025 recomienda acceso radial en la angioplastia y revascularización completa en el infarto con o sin elevación del ST.",
+     "fuente": "ACC/AHA 2025 · Guía de síndrome coronario agudo",
+     "url": "https://acc.org/Latest-in-Cardiology/Journal-Scans/2025/02/27/17/01/ACC-AHA-Issue-New-Acute-Coronary-Syndromes-Guideline",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Las lesiones de cara inferior en el electrocardiograma de superficie pueden ser observadas en cuales derivaciones?",
+     "r": "DII DIII AVF"
+    },
+    {
+     "p": "¿En cuál de los siguientes síndromes coronario agudo es utilizado la terapia trombolítica?",
+     "r": "Infarto agudo de miocardio con elevación del segmento ST"
+    },
+    {
+     "p": "Es el tipo de infarto agudo al miocardio en el cual ocurre la muerte del paciente sin disponibilidad de biomarcadores:",
+     "r": "Tipo"
+    },
+    {
+     "p": "En un paciente, al cual se le requiere realizar una fibrinolisis. ¿Cuál de los siguientes sería un criterio de exclusión?",
+     "r": "Tensión arterial diastólica > 110 mmhg"
+    }
+   ]
+  },
+  {
+   "id": "cardio-07",
+   "nombre": "Endocarditis infecciosa",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Definición",
+    "Fisiopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Un ecocardiograma positivo con insuficiencia valvular nueva es criterio mayor de endocarditis.",
+     "preguntas": [
+      "2025-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ecocardiograma transesofágico es la prueba de preferencia para diagnosticar endocarditis.",
+     "preguntas": [
+      "2023-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Staphylococcus aureus es la causa más común de endocarditis infecciosa.",
+     "preguntas": [
+      "2026-073"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etiología",
+     "puntos": [
+      "Staphylococcus aureus es hoy la causa más frecuente; muy típico en usuarios de drogas intravenosas (válvula tricúspide).",
+      "Estreptococos del grupo viridans: válvulas nativas dañadas tras procedimientos dentales.",
+      "Enterococos; Streptococcus gallolyticus (bovis) se asocia a cáncer de colon.",
+      "Hemocultivos negativos: grupo HACEK, Coxiella, Bartonella."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Criterios de Duke: mayores (hemocultivos típicos, imagen de vegetación o absceso) y menores (predisposición, fiebre, fenómenos vasculares e inmunológicos).",
+      "Fenómenos: manchas de Janeway, nódulos de Osler, manchas de Roth, hemorragias en astilla, glomerulonefritis.",
+      "Ecocardiograma transtorácico primero; transesofágico si la sospecha persiste o hay prótesis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Antibiótico prolongado (4-6 semanas) según germen.",
+      "Cirugía si hay insuficiencia cardiaca, infección no controlada (absceso) o riesgo embólico.",
+      "Profilaxis antibiótica antes de procedimientos dentales solo en alto riesgo: prótesis valvulares, endocarditis previa, ciertas cardiopatías congénitas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESC 2023 actualiza los criterios diagnósticos y admite pasar a antibiótico oral ambulatorio en pacientes estables, según el ensayo POET.",
+     "fuente": "ESC 2023 · Guías de endocarditis",
+     "url": "https://www.mdedge.com/content/esc-issues-new-guidelines-infective-endocarditis/page/0/1",
+     "anio": 2023
+    },
+    {
+     "texto": "En el ensayo POET, el paso a vía oral tras al menos 10 días intravenosos fue incluso mejor en supervivencia a 5 años que seguir con el intravenoso.",
+     "fuente": "ACC 2023 · Diez puntos de las guías ESC de endocarditis",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál de los siguientes estudios es el de preferencia para el diagnóstico de endocarditis infecciosa?",
+     "r": "Ecocardiograma transesofágico"
+    },
+    {
+     "p": "¿Cuál de los siguientes es un criterio mayor en la endocarditis infecciosa?",
+     "r": "Ecografía positiva. Insuficiencia valvular nueva"
+    },
+    {
+     "p": "¿Qué agente infeccioso es la causa más común de endocarditis infecciosa?",
+     "r": "Staphylococcus aureus"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-075": "cardio-04",
+  "2016-076": "cardio-04",
+  "2016-077": "cardio-02",
+  "2016-078": "cardio-02",
+  "2017-068": "cardio-05",
+  "2017-069": "cardio-05",
+  "2017-071": "cardio-02",
+  "2017-072": "cardio-02",
+  "2017-073": "cardio-04",
+  "2017-074": "cardio-04",
+  "2018-064": "cardio-01",
+  "2018-068": "cardio-04",
+  "2018-073": "cardio-02",
+  "2021-062": "cardio-02",
+  "2021-063": "cardio-06",
+  "2021-064": "cardio-02",
+  "2021-065": "cardio-03",
+  "2021-066": "cardio-05",
+  "2021-172": "cardio-02",
+  "2021-177": "cardio-02",
+  "2021-267": "cardio-02",
+  "2022-065": "cardio-03",
+  "2022-078": "cardio-04",
+  "2022-079": "cardio-04",
+  "2022-080": "cardio-06",
+  "2022-161": "cardio-02",
+  "2022-170": "cardio-04",
+  "2022-177": "cardio-06",
+  "2022-261": "cardio-03",
+  "2022-264": "cardio-04",
+  "2022-268": "cardio-03",
+  "2022-272": "cardio-02",
+  "2022-273": "cardio-06",
+  "2022-274": "cardio-03",
+  "2022-276": "cardio-02",
+  "2022-277": "cardio-02",
+  "2022-278": "cardio-02",
+  "2023-061": "cardio-01",
+  "2023-062": "cardio-07",
+  "2023-064": "cardio-02",
+  "2023-066": "cardio-02",
+  "2023-069": "cardio-02",
+  "2023-079": "cardio-05",
+  "2024-061": "cardio-02",
+  "2024-066": "cardio-02",
+  "2024-079": "cardio-03",
+  "2025-063": "cardio-02",
+  "2025-066": "cardio-02",
+  "2025-068": "cardio-04",
+  "2025-069": "cardio-02",
+  "2025-070": "cardio-07",
+  "2025-074": "cardio-04",
+  "2026-061": "cardio-02",
+  "2026-067": "cardio-02",
+  "2026-069": "cardio-01",
+  "2026-070": "cardio-01",
+  "2026-071": "cardio-01",
+  "2026-073": "cardio-07",
+  "2026-074": "cardio-05"
+ }
+}

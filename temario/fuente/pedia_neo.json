@@ -1,0 +1,768 @@
+{
+ "asig": "pedia_neo",
+ "temas": [
+  {
+   "id": "pedia_neo-01",
+   "nombre": "Recién nacido",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 38 veces.",
+   "guia": [
+    "Recién nacido normal",
+    "Visión global sobre mortalidad y morbilidad",
+    "Vínculo entre el lactante y sus progenitores",
+    "Prematuridad y bajo peso",
+    "Sepsis neonatal",
+    "Infecciones congénitas (complejo TORCH)"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los trastornos respiratorios son la causa más frecuente de ingreso en cuidados intensivos neonatales.",
+     "preguntas": [
+      "2024-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo de Moro está presente al nacer y desaparece hacia los 5-6 meses.",
+     "preguntas": [
+      "2025-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, perder un 10-12 % del peso en la primera semana es un hallazgo normal del recién nacido.",
+     "preguntas": [
+      "2025-031"
+     ],
+     "nota": "Muchas fuentes consideran normal hasta un 7-10 %; una pérdida mayor del 10 % obliga a revisar la alimentación."
+    },
+    {
+     "texto": "El citomegalovirus puede transmitirse en el periodo perinatal por la leche materna.",
+     "preguntas": [
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cefalohematoma es una hemorragia subperióstica que no sobrepasa las suturas.",
+     "preguntas": [
+      "2016-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de membrana hialina afecta sobre todo a prematuros por déficit de surfactante.",
+     "preguntas": [
+      "2016-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distensión abdominal, heces con sangre y neumatosis intestinal en un neonato = enterocolitis necrotizante.",
+     "preguntas": [
+      "2016-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina K 1 mg intramuscular al nacer previene la enfermedad hemorrágica del recién nacido.",
+     "preguntas": [
+      "2017-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Taquipnea con quejido que cede con poco oxígeno en un neonato = taquipnea transitoria del recién nacido.",
+     "preguntas": [
+      "2017-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia fisiológica del recién nacido a término no necesita tratamiento.",
+     "preguntas": [
+      "2017-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dificultad respiratoria, quejido, distensión, rechazo de tomas e ictericia en un neonato = sepsis neonatal.",
+     "preguntas": [
+      "2018-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las causas identificables de parto pretérmino son fetales y placentarias.",
+     "preguntas": [
+      "2021-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El líquido amniótico teñido de meconio puede ser signo de sufrimiento fetal.",
+     "preguntas": [
+      "2021-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos respiratorios son la causa más frecuente de ingreso en cuidados intensivos neonatales.",
+     "preguntas": [
+      "2021-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El parto prematuro es el que ocurre antes de las 37 semanas.",
+     "preguntas": [
+      "2021-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el bajo peso extremo es por debajo de 1500 g.",
+     "preguntas": [
+      "2021-124"
+     ],
+     "nota": "La clasificación habitual es: muy bajo peso menos de 1500 g y extremado bajo peso menos de 1000 g."
+    },
+    {
+     "texto": "La caída de hemoglobina a las 6-8 semanas es la anemia fisiológica del lactante.",
+     "preguntas": [
+      "2021-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dificultad respiratoria progresiva con vidrio esmerilado y volumen pulmonar bajo = síndrome de distrés respiratorio del recién nacido.",
+     "preguntas": [
+      "2021-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Infiltrados gruesos con atrapamiento aéreo y atelectasias en el neonato = aspiración de meconio.",
+     "preguntas": [
+      "2021-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estreptococo del grupo B es una causa principal de sepsis neonatal.",
+     "preguntas": [
+      "2021-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clamidia adquirida en el parto causa con más frecuencia conjuntivitis.",
+     "preguntas": [
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Identificar pronto a los recién nacidos de riesgo reduce la mortalidad y la morbilidad neonatales.",
+     "preguntas": [
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de dificultad respiratoria afecta a prematuros.",
+     "preguntas": [
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las infecciones nosocomiales causan morbimortalidad neonatal tardía.",
+     "preguntas": [
+      "2022-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caída progresiva de la hemoglobina tras el nacimiento produce la anemia fisiológica del lactante.",
+     "preguntas": [
+      "2022-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El peso al nacer y la edad gestacional son los principales indicadores de riesgo de mortalidad neonatal.",
+     "preguntas": [
+      "2022-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pinzamiento precoz del cordón aumenta el riesgo de ferropenia en el lactante.",
+     "preguntas": [
+      "2022-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Staphylococcus aureus es causa importante de infección neonatal.",
+     "preguntas": [
+      "2022-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sepsis precoz por estreptococo del grupo B se asocia a rotura prolongada de membranas.",
+     "preguntas": [
+      "2022-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el nivel de escolaridad puede clasificar el embarazo como de alto riesgo.",
+     "preguntas": [
+      "2022-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anencefalia es un defecto del tubo neural.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A todo recién nacido se le da vitamina K para prevenir la enfermedad hemorrágica.",
+     "preguntas": [
+      "2026-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía intravenosa (umbilical) es la preferida en la reanimación neonatal.",
+     "preguntas": [
+      "2026-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de dificultad respiratoria da imagen en vidrio esmerilado.",
+     "preguntas": [
+      "2026-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al recibir al neonato: calor, secado y estímulo táctil.",
+     "preguntas": [
+      "2026-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cordón umbilical contiene dos arterias y una vena.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cianosis (0-1), pulso menor de 100 (1), mueca (1), flexión (2) y llanto débil (1): Apgar en torno a 5.",
+     "preguntas": [
+      "2026-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dificultad respiratoria con vidrio esmerilado en el prematuro = enfermedad de membrana hialina.",
+     "preguntas": [
+      "2026-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Atención inmediata",
+     "puntos": [
+      "Secar, dar calor, estimular y valorar respiración, tono y frecuencia cardiaca.",
+      "Test de Apgar al minuto y a los 5 minutos: frecuencia cardiaca, respiración, tono, reflejos y color (0-2 cada uno). Valora la adaptación, no sirve para decidir si reanimar.",
+      "Pinzamiento tardío del cordón en el recién nacido que no necesita reanimación.",
+      "El cordón tiene dos arterias y una vena; una arteria única se asocia a malformaciones.",
+      "Vitamina K intramuscular a todos para prevenir la enfermedad hemorrágica; profilaxis ocular; vacuna de hepatitis B y BCG.",
+      "Contacto piel con piel e inicio de la lactancia en la primera hora: favorece el vínculo."
+     ]
+    },
+    {
+     "titulo": "Reanimación neonatal",
+     "puntos": [
+      "Lo prioritario es ventilar con eficacia: el mejor indicador es que suba la frecuencia cardiaca.",
+      "Ventilación con presión positiva si hay apnea, boqueo o frecuencia menor de 100.",
+      "Compresiones torácicas si la frecuencia sigue por debajo de 60 tras ventilar bien; relación 3:1.",
+      "Adrenalina si persiste por debajo de 60; la vía de elección es la vena umbilical."
+     ]
+    },
+    {
+     "titulo": "Prematuridad y bajo peso",
+     "puntos": [
+      "Pretérmino: menos de 37 semanas. Bajo peso: menos de 2500 g; muy bajo, menos de 1500 g.",
+      "Complicaciones: enfermedad de membrana hialina (déficit de surfactante, vidrio esmerilado), apneas, ductus, hemorragia intraventricular, enterocolitis necrosante, retinopatía, displasia broncopulmonar.",
+      "El peso al nacer y la edad gestacional son los principales predictores de mortalidad neonatal."
+     ]
+    },
+    {
+     "titulo": "Sepsis neonatal",
+     "puntos": [
+      "Precoz (menos de 72 horas): estreptococo del grupo B y E. coli; asociada a rotura prolongada de membranas, corioamnionitis y fiebre materna.",
+      "Tardía: gérmenes nosocomiales (estafilococos), también estreptococo del grupo B.",
+      "Clínica inespecífica: mala alimentación, inestabilidad térmica, apneas, letargia.",
+      "Tratamiento empírico de la precoz: ampicilina más gentamicina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías AHA-AAP 2025 de reanimación neonatal recomiendan, en el recién nacido que hace bien la transición, retrasar el pinzamiento del cordón al menos 60 segundos y el contacto piel con piel precoz.",
+     "fuente": "AHA-AAP 2025 · Reanimación neonatal",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41122887/",
+     "anio": 2025
+    },
+    {
+     "texto": "La OMS recomienda empezar el método canguro (contacto piel con piel) en el prematuro o con bajo peso inmediatamente tras el nacimiento, sin pasar antes por la incubadora.",
+     "fuente": "OMS 2022 · Cuidados del recién nacido prematuro o de bajo peso",
+     "url": "https://www.who.int/news/item//15-11-2022-who-advises-immediate-skin-to-skin-care-for-survival-of-small-and-preterm-babies",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Característica que identifica al cefalohematoma:",
+     "r": "Una hemorragia subperíostica que no sobrepasa las suturas."
+    },
+    {
+     "p": "¿Cuál de las siguientes patologías afecta sobre todo a prematuros siendo su principal causa el déficit del agente tensoactivo?",
+     "r": "Enfermedad de la membrana hialina"
+    },
+    {
+     "p": "Recién nacido de 10 días con antecedentes de parto pretérmino (33 semanas) que ingresa por distensión abdominal, deposiciones hemorrágicas y shock séptico. En la radiografia se aprecia neumatosis intestinal. Con mayor probabilidad el paciente presenta:",
+     "r": "Enterocolitis necrotizante"
+    },
+    {
+     "p": "Al nacimiento, ¿ cuál de las siguientes medidas es útil para la prevención de la enfermedad hemorrágica del recién nacido?",
+     "r": "Administración de vitamina K, 1 mg vía intramuscular"
+    },
+    {
+     "p": "Un recién nacido a término por cesárea presenta taquipnea de comienzo a las 2 h de vida, retracciones intercostales, quejido espiratorio y cianosis ocasional, que cede con baja perfusión de oxígeno, a la auscultación no hay estertores ni roncus. Su diagnóstico es:",
+     "r": "Taquipnea Transitoria neonatal (TTN)"
+    },
+    {
+     "p": "En el recién nacido a término, la anemia fisiológica se trata con:",
+     "r": "No necesita tratamiento"
+    },
+    {
+     "p": "A emergencia llega un recién nacido, con historia de inestabilidad térmica, pálido, piel moteada, dificultad respiratoria, quejidos, cianosis, distención abdominal, rechazo a la alimentación e ictericia. Ante este cuadro de signos y síntomas debemos pensar en:",
+     "r": "Sepsis neonatal"
+    },
+    {
+     "p": "Las causas identificables del parto pretérmino podemos señalar los siguientes:",
+     "r": "Fetales y placentarios"
+    },
+    {
+     "p": "La tinción del líquido amniótico con meconio puede ser signo de:",
+     "r": "Sufrimiento fetal"
+    },
+    {
+     "p": "Cuál de estas patologías son las causas más frecuentes de ingresos en las unidades de cuidados intensivos neonatales:",
+     "r": "Los trastornos respiratorios"
+    },
+    {
+     "p": "¿Cuál sería la mejor definición para parto Prematuro?",
+     "r": "Nacimiento que se produce antes de las 37 semanas"
+    },
+    {
+     "p": "¿Con cuántos gramos se considera a un recién nacido con bajo peso extremo?",
+     "r": "1.500 gramos"
+    },
+    {
+     "p": "La caída progresiva de la hemoglobina que se presenta durante las 6 a 8 semanas de vida, la anemia resultante se conoce como:",
+     "r": "Anemia fisiológica del lactante"
+    },
+    {
+     "p": "Entidad causada por deficiencia de agente tensioactivo pulmonar, que ocurre en prematuros y que se manifiesta por dificultad respiratoria desde el nacimiento, que es progresiva durante las primeras 48 a 72 horas. A nivel radiográfico se observa volumen pulmonar disminuido y aspecto de vidrio esmerilado.",
+     "r": "Síndrome de distrés respiratorio del Recién Nacido"
+    },
+    {
+     "p": "Recién nacido postérmino de 42 semanas de gestación, el cual presenta desde su nacimiento Taquipnea, hipoxemia severa y tórax híper-expandido, al auscultar sus campos pulmonares se encuentran estertores gruesos y subcrepitantes. Presenta además una coloración de piel pardo-grisáceo, con uñas teñidas de meconio. Se realiza Radiografía de tórax observándose infiltrados gruesos multifocales, con zonas de menor aireación y otras de sobre aireación, atrapamiento de aire y atelectasia. ¿Cuál sería su diagnóstico?",
+     "r": "Aspiración de meconio"
+    },
+    {
+     "p": "Una de las principales causas reconocidas de sepsis bacterial neonatal es debido a:",
+     "r": "Estreptococo del grupo B"
+    },
+    {
+     "p": "Un lactante que sea sometido durante el parto a una infección por C. trachomatis a través del canal del parto puede presentar complicaciones infecciosas. ¿Cuál de las siguientes es la más frecuente que pueda presentarse en esta población?",
+     "r": "Conjuntivitis"
+    },
+    {
+     "p": "Con la identificación lo antes posible a los niños recién nacidos que están en situación de especial riesgo se consigue:",
+     "r": "Reducir la mortalidad y la morbilidad neonatales"
+    },
+    {
+     "p": "El Síndrome de dificultad respiratoria afecta:",
+     "r": "Prematuros"
+    },
+    {
+     "p": "Las infecciones nosocomiales o adquiridas en el hospital son responsables de una:",
+     "r": "Una morbilidad y mortalidad tardía"
+    },
+    {
+     "p": "En la primera semana de vida se produce una caída progresiva de la concentración de hemoglobina que produce:",
+     "r": "Anemia Fisiológica de la lactancia"
+    },
+    {
+     "p": "Como indicadores principales del riesgo de mortalidad neonatal tenemos:",
+     "r": "Peso al nacer y la edad gestacional"
+    },
+    {
+     "p": "Una sección precoz del cordón umbilical aumenta el riesgo de:",
+     "r": "El lactante sufra déficit de Hierro"
+    },
+    {
+     "p": "¿Causa importante de infección neonatal?",
+     "r": "Estafilococo Áureus"
+    },
+    {
+     "p": "La infección precoz por estreptococo del grupo B se presenta en los primeros 7 días de vida y se asocia frecuentemente a:",
+     "r": "Rotura prolongada de membrana"
+    },
+    {
+     "p": "Las mujeres embarazadas se pueden clasificar de alto riesgo por:",
+     "r": "Nivel escolaridad"
+    },
+    {
+     "p": "¿Cuál de estos trastornos es considerado un defecto del tubo neural?",
+     "r": "Anencefalia"
+    },
+    {
+     "p": "La causa más frecuente de ingresos en las unidades de cuidados intensivos es debido a:",
+     "r": "Trastornos respiratorios"
+    },
+    {
+     "p": "¿Cuál de los siguientes reflejos está presente en el recién nacido y desaparece alrededor de los 5-6 meses posnatales?",
+     "r": "Reflejo de Moro"
+    },
+    {
+     "p": "¿Cuál de los siguientes signos es un hallazgo normal en un recién nacido?",
+     "r": "Pérdida de peso del 10% a un 12% durante la primera semana"
+    },
+    {
+     "p": "¿Cuál de estas es una vía de contagio de Citomegalovirus en la infección perinatal?",
+     "r": "Leche materna"
+    },
+    {
+     "p": "¿Qué vitamina se administra profilácticamente a todos los recién nacidos (Rn) para prevenir la enfermedad hemorrágica clásica?",
+     "r": "Vitamina K"
+    },
+    {
+     "p": "¿Cuál es la vía de administración preferida para la reanimación cardiopulmonar en neonatos?",
+     "r": "Intravenosa"
+    },
+    {
+     "p": "¿Qué hallazgo radiológico característico es típico en el síndrome de dificultad respiratoria?",
+     "r": "Aspecto en vidrio esmerilado"
+    },
+    {
+     "p": "Elija la acción que debe realizarse en primer lugar en la recepción del neonato:",
+     "r": "Proporcionar calor, secar con paños limpios y estimulo táctil"
+    },
+    {
+     "p": "Los elementos contenidos en el cordón umbilical del neonato son:",
+     "r": "Dos arterias y una vena"
+    },
+    {
+     "p": "Se recibe Rn con cianosis, pulso menor de 100 pulsaciones por minuto, con muecas al estímulo, extremidades en flexión y quejumbroso, ¿cuál es el apgar al minuto?",
+     "r": "5 puntos."
+    },
+    {
+     "p": "Rn menor de 37 semanas de gestación, que inicia dificultad respiratoria 2 a 3 horas después del nacimiento, con un aumento de la FR de 80/min o más, acompañado de quejido espiratorio, aleteo nasal y cianosis. Se realiza una radiografía de tórax donde se observa una imagen en vidrio esmerilado; el diagnóstico más probable es:",
+     "r": "Enfermedad de membrana hialina."
+    }
+   ]
+  },
+  {
+   "id": "pedia_neo-02",
+   "nombre": "Hiperbilirrubinemia neonatal",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "diagnóstico",
+    "Manifestaciones clínicas y tratamiento",
+    "Ictericia fisiológica (neonatal)",
+    "Kerniterus"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La ictericia que aparece por primera vez al 2.º o 3.er día suele ser fisiológica.",
+     "preguntas": [
+      "2024-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ictericia fisiológica se debe a la destrucción de hematíes fetales y a la conjugación hepática aún limitada.",
+     "preguntas": [
+      "2024-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ictericia del 2.º o 3.er día suele ser fisiológica.",
+     "preguntas": [
+      "2017-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ictericia neonatal se ve con bilirrubina por encima de 5 mg/dl.",
+     "preguntas": [
+      "2018-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El kernícterus es el depósito de bilirrubina no conjugada en los ganglios basales.",
+     "preguntas": [
+      "2021-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ictericia moderada al 2.º día, indirecta y bilirrubina menor de 15 mg/dl = ictericia fisiológica.",
+     "preguntas": [
+      "2026-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ictericia fisiológica",
+     "puntos": [
+      "Aparece después de las 24 horas, es indirecta y no supera los límites de fototerapia.",
+      "Causas: más hematíes con vida más corta, hígado inmaduro (poca glucuroniltransferasa) y más circulación enterohepática.",
+      "Ictericia por lactancia: precoz, por baja ingesta. Por leche materna: tardía y prolongada, benigna."
+     ]
+    },
+    {
+     "titulo": "Ictericia patológica",
+     "puntos": [
+      "Aparece en las primeras 24 horas, sube rápido, es directa o dura demasiado.",
+      "Hemólisis: incompatibilidad Rh o ABO, déficit de G6PD, esferocitosis.",
+      "Hiperbilirrubinemia directa (colestasis): atresia de vías biliares (heces acólicas), que se opera antes de los 2 meses (Kasai)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y kernicterus",
+     "puntos": [
+      "Fototerapia según nomogramas por horas de vida, edad gestacional y factores de riesgo.",
+      "Exanguinotransfusión si la bilirrubina es muy alta o hay signos de encefalopatía.",
+      "Kernicterus: depósito de bilirrubina indirecta en los ganglios basales; secuelas de parálisis cerebral coreoatetósica y sordera."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AAP 2022 sube ligeramente los umbrales de fototerapia y exanguinotransfusión, con nomogramas por edad gestacional y factores de riesgo de neurotoxicidad, y mantiene medir la bilirrubina a todos antes del alta.",
+     "fuente": "AAP 2022 · Guía de hiperbilirrubinemia en el recién nacido de 35 semanas o más",
+     "url": "https://www.aap.org/en/patient-care/hyperbilirubinemia/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La ictericia que aparece en el segundo o tercer día de vida suele ser:",
+     "r": "Suele ser fisiológica"
+    },
+    {
+     "p": "La ictericia en recién nacidos, es la coloración amarilla de la piel y mucosa debido al depósito de bilirrubina, tinte ictérico que se observa cuando los valores de bilirrubina exceden a:",
+     "r": "5mg/dl"
+    },
+    {
+     "p": "El Kernicterus, es un síndrome neurológico debido al depósito de bilirrubina no conjugada, ¿En cuál de estas estructuras?",
+     "r": "Ganglios basales"
+    },
+    {
+     "p": "Cuando la ictericia aparece por primera vez en el 2do o tercer día suele ser:",
+     "r": "Fisiológica"
+    },
+    {
+     "p": "Elija el enunciado correcto sobre la ictericia fisiológica en el recién nacido.",
+     "r": "Se debe a la destrucción de los hematíes fetales y a la limitación transitoria de su conjugación en el hígado inmaduro."
+    },
+    {
+     "p": "En un Rn a término que mantiene buen estado general, alimentándose al seno exclusivamente, con buena succión y que al segundo día de vida presenta ictericia de intensidad moderada y valores de bilirrubina total menor de 15 mg/dl, a expensas de la indirecta, pensamos en:",
+     "r": "Ictericia fisiológica."
+    }
+   ]
+  },
+  {
+   "id": "pedia_neo-03",
+   "nombre": "Hijo de madre diabética",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Fisiolopatología",
+    "Manifestaciones clínicas",
+    "Pronóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La hipoglucemia es la complicación más frecuente del hijo de madre diabética.",
+     "preguntas": [
+      "2023-024"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "La glucosa materna cruza la placenta, la insulina no.",
+      "El feto responde con hiperinsulinismo: crece más (macrosomía) y al cortar el cordón cae la glucosa."
+     ]
+    },
+    {
+     "titulo": "Manifestaciones",
+     "puntos": [
+      "Hipoglucemia: la complicación más frecuente.",
+      "Macrosomía con distocia de hombros y lesión del plexo braquial.",
+      "Síndrome de dificultad respiratoria (la insulina retrasa el surfactante), hipocalcemia, hipomagnesemia, policitemia e hiperbilirrubinemia.",
+      "Malformaciones si la diabetes es previa y mal controlada: cardiopatías, regresión caudal, colon izquierdo pequeño.",
+      "Miocardiopatía hipertrófica septal transitoria."
+     ]
+    },
+    {
+     "titulo": "Manejo",
+     "puntos": [
+      "Lactancia precoz y control de glucemia en las primeras horas.",
+      "Pronóstico bueno si se controla la glucemia materna."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Complicación más frecuente en los hijos de madre diabética:",
+     "r": "Hipoglicemia"
+    }
+   ]
+  },
+  {
+   "id": "pedia_neo-04",
+   "nombre": "Hipoglucemia neonatal",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Fisiolopatología",
+    "Manifestaciones clinícas",
+    "Pronóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición y riesgo",
+     "puntos": [
+      "Es normal que la glucemia baje en las primeras horas (hipoglucemia transitoria).",
+      "Umbral operativo clásico: menos de 47 mg/dl en el recién nacido con riesgo.",
+      "Riesgo: hijo de madre diabética, macrosómico, pequeño para la edad gestacional, prematuro, asfixia, sepsis, hipotermia."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Temblor, irritabilidad, hipotonía, mala succión, apneas, cianosis, convulsiones. Muchas veces asintomática.",
+      "La hipoglucemia grave o repetida puede dejar secuelas neurológicas."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Asintomática y leve: alimentar (pecho) y repetir la glucemia; gel de dextrosa oral.",
+      "Sintomática o persistente: bolo intravenoso de glucosa al 10 % (2 ml/kg) y perfusión.",
+      "Más allá de 48 horas o con necesidades altas de glucosa: buscar hiperinsulinismo, déficit hormonal o errores congénitos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AAP y la Pediatric Endocrine Society coinciden en que la hipoglucemia transitoria suele resolverse en 48 horas, y la que persiste después puede ser patológica.",
+     "fuente": "Revisión AAP y PES · Neonatal Hypoglycemia (Pediatrics in Review 2017)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28364046/",
+     "anio": 2017
+    }
+   ],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-021": "pedia_neo-01",
+  "2016-022": "pedia_neo-01",
+  "2016-023": "pedia_neo-01",
+  "2017-023": "pedia_neo-01",
+  "2017-029": "pedia_neo-01",
+  "2017-030": "pedia_neo-02",
+  "2017-034": "pedia_neo-01",
+  "2018-025": "pedia_neo-01",
+  "2018-027": "pedia_neo-02",
+  "2021-028": "pedia_neo-01",
+  "2021-029": "pedia_neo-01",
+  "2021-030": "pedia_neo-01",
+  "2021-031": "pedia_neo-02",
+  "2021-123": "pedia_neo-01",
+  "2021-124": "pedia_neo-01",
+  "2021-128": "pedia_neo-01",
+  "2021-138": "pedia_neo-01",
+  "2021-140": "pedia_neo-01",
+  "2021-226": "pedia_neo-01",
+  "2022-034": "pedia_neo-01",
+  "2022-036": "pedia_neo-01",
+  "2022-037": "pedia_neo-01",
+  "2022-038": "pedia_neo-01",
+  "2022-040": "pedia_neo-01",
+  "2022-124": "pedia_neo-01",
+  "2022-220": "pedia_neo-01",
+  "2022-223": "pedia_neo-01",
+  "2022-226": "pedia_neo-01",
+  "2022-234": "pedia_neo-01",
+  "2023-024": "pedia_neo-03",
+  "2023-036": "pedia_neo-01",
+  "2024-033": "pedia_neo-01",
+  "2024-034": "pedia_neo-02",
+  "2024-039": "pedia_neo-02",
+  "2025-028": "pedia_neo-01",
+  "2025-031": "pedia_neo-01",
+  "2025-039": "pedia_neo-01",
+  "2026-022": "pedia_neo-01",
+  "2026-024": "pedia_neo-01",
+  "2026-026": "pedia_neo-01",
+  "2026-028": "pedia_neo-01",
+  "2026-029": "pedia_neo-01",
+  "2026-038": "pedia_neo-01",
+  "2026-039": "pedia_neo-01",
+  "2026-040": "pedia_neo-02"
+ }
+}

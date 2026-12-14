@@ -1,0 +1,601 @@
+{
+ "asig": "pedia",
+ "temas": [
+  {
+   "id": "pedia-01",
+   "nombre": "Anemia ferropenica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Epidemiología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Prevención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la anemia drepanocítica la HbS puede llegar al 90 % de la hemoglobina total.",
+     "preguntas": [
+      "2025-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La palidez palmar es el signo más importante de ferropenia en niños.",
+     "preguntas": [
+      "2022-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dactilitis (manos y pies) con anemia y reticulocitosis = anemia falciforme.",
+     "preguntas": [
+      "2022-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ferropenia es la causa más frecuente de anemia infantil, sobre todo entre 6 y 24 meses.",
+     "preguntas": [
+      "2023-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemofilia A es el déficit de factor VIII.",
+     "preguntas": [
+      "2026-034"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "La anemia más frecuente en la infancia.",
+      "Edad típica: 6-24 meses, cuando se agotan los depósitos.",
+      "Factores: prematuridad, leche de vaca antes del año, dieta pobre en hierro, parásitos (uncinarias), pérdidas digestivas.",
+      "En adolescentes: menstruación y crecimiento rápido."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Anemia microcítica hipocrómica con ancho de distribución eritrocitaria alto.",
+      "Ferritina baja: el mejor marcador de depósitos (sube con la inflamación).",
+      "Hierro bajo, transferrina alta, saturación baja, protoporfirina eritrocitaria libre alta.",
+      "Diferencial: talasemia menor (índice de Mentzer menor de 13, RDW normal)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y prevención",
+     "puntos": [
+      "Hierro oral 3-6 mg/kg/día de hierro elemento, separado de la leche.",
+      "Reticulocitosis a los 7-10 días; mantener 2-3 meses tras normalizar la hemoglobina para llenar depósitos.",
+      "Pinzamiento tardío del cordón, lactancia materna, alimentos ricos en hierro desde los 6 meses, suplementos en prematuros."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS revisó en 2024 los umbrales de hemoglobina: en niños de 6 a 23 meses la anemia se define por debajo de 10,5 g/dl, y recomienda ajustar por altitud desde 500 m.",
+     "fuente": "OMS 2024 · Umbrales de hemoglobina (comentario en Rev Peru Med Exp Salud Publica)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11300700/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El signo más importante de la deficiencia de hierro en los niños se manifiesta en:",
+     "r": "Palidez en la palma de las manos"
+    },
+    {
+     "p": "Masculino de 8 meses quien es traído a consulta porque la madre ha notado que está muy pálido, presenta dolor e inflamación de las articulaciones de las manos y los pies. Se realiza hemograma que reporta: hematocrito 21% y reticulocitosis. ¿Cuál sería el diagnóstico más certero en este paciente?",
+     "r": "Anemia Falciforme"
+    },
+    {
+     "p": "Es la causa más frecuente de anemia en el niño, observándose en mayor medida en edad preescolar, especialmente entre los 6 y 24 meses de edad:",
+     "r": "Anemia por deficiencia de hierro"
+    },
+    {
+     "p": "La electroforesis de hemoglobina S (HbS) en la anemia drepanocítica suele alcanzar:",
+     "r": "el 90% de la Hb total."
+    },
+    {
+     "p": "La hemofilia A es una enfermedad hereditaria que se debe a la deficiencia o alteración del:",
+     "r": "Factor VIII"
+    }
+   ]
+  },
+  {
+   "id": "pedia-02",
+   "nombre": "Hipotiroidismo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Hipotiroidismo congénito",
+    "Definición",
+    "Etiología",
+    "Defectos transporte de yodo",
+    "Yodo radioctivo",
+    "Manifestaciones clínicas",
+    "Datos de laboratorio",
+    "Diagnóstico",
+    "Tratamiento",
+    "Complicaciones",
+    "Pronóstico"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "TSH baja con T3 y T4 altas = hipertiroidismo.",
+     "preguntas": [
+      "2021-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipotiroidismo congénito",
+     "puntos": [
+      "La causa prevenible más frecuente de discapacidad intelectual.",
+      "Causa principal: disgenesia tiroidea (ectopia, agenesia).",
+      "Casi todos son asintomáticos al nacer: cribado neonatal con TSH en talón (a las 48-72 horas).",
+      "Signos tardíos: ictericia prolongada, hernia umbilical, macroglosia, fontanela posterior amplia, estreñimiento, llanto ronco.",
+      "Iniciar levotiroxina antes de las 2 semanas de vida (10-15 µg/kg/día)."
+     ]
+    },
+    {
+     "titulo": "Hipotiroidismo adquirido",
+     "puntos": [
+      "Tiroiditis de Hashimoto la causa más frecuente en niños mayores.",
+      "Talla baja, retraso de la edad ósea, bajo rendimiento escolar, bocio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Femenina de 13 años de edad que presenta bocio difuso, irritabilidad, alteraciones del humor, exoftalmos, insomnio, ansiedad, escasa concentración, intolerancia al calor, palpitaciones, pérdida de peso con aumento del apetito, piel caliente y húmeda, temblor fino y taquicardia, TSH disminuida, y T3 y T4 aumentadas, tiroglobulina aumentada. ¿Cuál sería el diagnostico de este paciente?",
+     "r": "Hipertiroidismo"
+    }
+   ]
+  },
+  {
+   "id": "pedia-03",
+   "nombre": "Crisis comiciales en la infancia",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Etiología",
+    "Manifestaciones clínicas",
+    "Clasificación de las crisis convulsivas",
+    "Crisis parciales",
+    "Crisis ausencia",
+    "Crisis febriles",
+    "Mecanismos de crisis epilépticas",
+    "Tratamiento de la epilepsia",
+    "Diagnóstico",
+    "Complicaciones",
+    "Pronóstico"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Convulsión febril",
+     "puntos": [
+      "Entre 6 meses y 5 años, con fiebre, sin infección del SNC.",
+      "Simple: generalizada, menos de 15 minutos, una en 24 horas. Compleja: focal, prolongada o repetida.",
+      "Buen pronóstico; no requiere tratamiento antiepiléptico. Los antitérmicos no previenen la recurrencia.",
+      "Punción lumbar si hay signos meníngeos o en lactantes no vacunados."
+     ]
+    },
+    {
+     "titulo": "Epilepsias de la infancia",
+     "puntos": [
+      "Síndrome de West: espasmos infantiles, hipsarritmia, regresión. ACTH o vigabatrina (esclerosis tuberosa).",
+      "Ausencias típicas: escolares, punta-onda a 3 Hz; etosuximida o valproato.",
+      "Epilepsia rolándica (autolimitada con puntas centrotemporales): benigna.",
+      "Lennox-Gastaut: crisis múltiples y retraso."
+     ]
+    },
+    {
+     "titulo": "Estado epiléptico",
+     "puntos": [
+      "Crisis de más de 5 minutos.",
+      "Benzodiacepina (midazolam bucal o intranasal, diazepam rectal, lorazepam intravenoso), después levetiracetam, fenitoína o valproato.",
+      "Comprobar glucemia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ILAE actualizó en 2025 la clasificación de las crisis: mantiene cuatro clases (focales, generalizadas, de inicio desconocido y no clasificadas) y describe las focales por el estado de conciencia.",
+     "fuente": "ILAE 2025 · Clasificación actualizada de las crisis epilépticas",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40264351/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "pedia-04",
+   "nombre": "Urgencias pediátricas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 24 veces.",
+   "guia": [
+    "RCP pediatría",
+    "Anafilaxia",
+    "Convulsiones",
+    "Deshidratación",
+    "Crisis asmática",
+    "Intoxicaciones",
+    "Alteraciones hidro electrolíticas",
+    "Sepsis, septicemia , shock séptico",
+    "Trauma y quemaduras"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La dermatitis del pañal infectada se debe con más frecuencia a Candida.",
+     "preguntas": [
+      "2024-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ahogamiento es, según el examen, la segunda causa de muerte accidental en menores de 5 años.",
+     "preguntas": [
+      "2016-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia respiratoria es el factor que más a menudo precipita la inestabilidad cardiaca en niños.",
+     "preguntas": [
+      "2016-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vómitos en proyectil con lactante hambriento tras vomitar = estenosis hipertrófica del píloro.",
+     "preguntas": [
+      "2016-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diferencia de presión arterial entre brazos y piernas = coartación de aorta.",
+     "preguntas": [
+      "2016-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Hirschsprung es la causa más frecuente de obstrucción intestinal baja en el recién nacido.",
+     "preguntas": [
+      "2016-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Proteinuria intensa, hipoalbuminemia y C3 normal en un niño = síndrome nefrótico.",
+     "preguntas": [
+      "2017-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de vulvovaginitis en niñas prepúberes es, según el examen, la higiene excesiva.",
+     "preguntas": [
+      "2017-033"
+     ],
+     "nota": "La mayoría de los textos citan la higiene deficiente y los irritantes locales como causa más frecuente."
+    },
+    {
+     "texto": "En la apendicitis del niño lo fundamental es evitar las complicaciones.",
+     "preguntas": [
+      "2017-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, las quemaduras son la principal causa de muerte accidental en niños.",
+     "preguntas": [
+      "2018-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cardiopatía reumática es la causa más frecuente de cardiopatía adquirida en niños.",
+     "preguntas": [
+      "2018-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Accidentes de tráfico y ahogamiento son causas principales de muerte y discapacidad en niños.",
+     "preguntas": [
+      "2021-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenitis mesentérica es diagnóstico diferencial de la apendicitis en niños.",
+     "preguntas": [
+      "2021-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hemangioma es la lesión vascular más frecuente en la infancia.",
+     "preguntas": [
+      "2021-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vómitos en proyectil con lactante hambriento y una sola burbuja gástrica = estenosis hipertrófica del píloro.",
+     "preguntas": [
+      "2021-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cloruro alto en el sudor = fibrosis quística.",
+     "preguntas": [
+      "2021-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glomerulonefritis postestreptocócica con edema e hipertensión: el manejo inicial es furosemida.",
+     "preguntas": [
+      "2021-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre, adenopatías, exantema, conjuntivitis y lengua aframbuesada = enfermedad de Kawasaki.",
+     "preguntas": [
+      "2021-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras aspirar hidrocarburos, los cambios radiográficos aparecen en 2-8 horas, con máximo a las 48-72 horas.",
+     "preguntas": [
+      "2022-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hematuria, edema facial, oliguria e hipertensión en un niño = glomerulonefritis.",
+     "preguntas": [
+      "2022-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemorragia cerebral es la consecuencia más devastadora de la hipernatremia no tratada.",
+     "preguntas": [
+      "2022-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los traumatismos son la principal causa de morbimortalidad infantil (en mayores de 1 año).",
+     "preguntas": [
+      "2022-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión positiva no invasiva es útil en la insuficiencia respiratoria hipoxémica.",
+     "preguntas": [
+      "2022-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La invaginación intestinal es la urgencia abdominal más frecuente en menores de 3 años.",
+     "preguntas": [
+      "2026-027"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Prevención y accidentes",
+     "puntos": [
+      "Los traumatismos son la principal causa de muerte después del primer año.",
+      "Accidentes de tráfico, ahogamiento, quemaduras e intoxicaciones son las causas principales.",
+      "Aspiración de hidrocarburos: neumonitis química, con cambios radiológicos en horas; no provocar el vómito."
+     ]
+    },
+    {
+     "titulo": "Reanimación",
+     "puntos": [
+      "En niños la parada suele ser secundaria a insuficiencia respiratoria: abrir vía aérea y ventilar es prioritario.",
+      "Compresiones 1/3 del diámetro anteroposterior; 15:2 con dos reanimadores.",
+      "Ventilación no invasiva útil en la insuficiencia respiratoria hipoxémica."
+     ]
+    },
+    {
+     "titulo": "Abdomen agudo",
+     "puntos": [
+      "Estenosis hipertrófica de píloro: 2-8 semanas, vómitos en proyectil no biliosos, niño hambriento, oliva palpable, alcalosis hipoclorémica. Pilorotomía tras corregir.",
+      "Invaginación intestinal: 3 meses-3 años; dolor cólico, heces en jalea de grosella, masa en morcilla. Ecografía en diana; desinvaginación con enema.",
+      "Hirschsprung: retraso del meconio, sin células ganglionares; biopsia rectal.",
+      "Apendicitis: perforación más frecuente en pequeños. Diferencial con adenitis mesentérica."
+     ]
+    },
+    {
+     "titulo": "Otras urgencias",
+     "puntos": [
+      "Kawasaki: fiebre 5 días con conjuntivitis, labios y lengua aframbuesada, exantema, edema de manos y pies, adenopatía. Inmunoglobulina y aspirina; aneurismas coronarios.",
+      "Glomerulonefritis postestreptocócica: hematuria, edema, hipertensión, C3 bajo. Restringir sodio y furosemida.",
+      "Síndrome nefrótico de cambios mínimos: proteinuria masiva, C3 normal; prednisona.",
+      "Coartación de aorta: diferencia de presión brazos-piernas.",
+      "Hipernatremia: corregir lento por riesgo de edema cerebral.",
+      "Dermatitis del pañal sobreinfectada por Candida."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías AHA-AAP 2025 de soporte vital pediátrico eliminan la técnica de dos dedos en lactantes: usar dos pulgares rodeando el tórax o el talón de una mano.",
+     "fuente": "AHA-AAP 2025 · Guías de RCP pediátrica (HealthyChildren)",
+     "url": "https://www.healthychildren.org/English/news/Pages/AHA-and-AAP-release-update-CPR-guidelines-to-help-save-young-lives.aspx",
+     "anio": 2025
+    },
+    {
+     "texto": "Las mismas guías crean una cadena de supervivencia única para adultos y niños, dentro y fuera del hospital.",
+     "fuente": "AHA-AAP 2025 · Guías de RCP pediátrica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41122891/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "La segunda causa de muerte accidental de los niños menores de 5 años es:",
+     "r": "Ahogamiento."
+    },
+    {
+     "p": "¿Cuál es el factor que con mayor frecuencia precipita una inestabilidad cardíaca en los niños?",
+     "r": "Insufiencia respiratoria."
+    },
+    {
+     "p": "Un niño de un mes de nacido llega a la emergencia con un historial de vómito progresivo y en proyectil; tras el vómito, el lactante está hambriento y quiere alimentarse de nuevo. Podemos pensar que se trata de:",
+     "r": "Hipertrofia congénita del píloro."
+    },
+    {
+     "p": "Un niño de 8 años va a consulta por presentar: debilidad y dolor en las piernas después del ejercicio, al examen físico presenta disparidad de la presión arterial entre los brazos y las piernas, está cursando con una de estas enfermedades:",
+     "r": "Coartación de la aorta"
+    },
+    {
+     "p": "La causa más frecuente de la obstrucción intestinal inferior en los recien nacidos es debida a:",
+     "r": "Enfermedad de Hirschsprung"
+    },
+    {
+     "p": "Se trata de masculino de 3 años de edad que asiste a la consulta acompañado de su madre por presentar edema palpebral bilateral, malestar general y dolor abdominal. Al examen físico solo presenta leve dolor abdominal difuso. El examen de orina reporta 3+ (+++) de albúmina, hematuria microscópica, albúmina sérica de 2.9 g/dl y C3 normal. ¿ Cuál es el diagnóstico más probable?",
+     "r": "Síndrome nefrótico"
+    },
+    {
+     "p": "La vulvovaginitis es el problema ginecológico más común en las niñas pre púberes. De estas causas, ¿ cuál puede producirla con más frecuencia?",
+     "r": "La excesiva higiene"
+    },
+    {
+     "p": "El aspecto fundamental en el tratamiento de la apendicitis aguda en niños está dirigido a:",
+     "r": "Evitar las complicaciones"
+    },
+    {
+     "p": "¿Cuál es la principal causa de muerte en niños provocada por accidentes?",
+     "r": "Quemaduras"
+    },
+    {
+     "p": "En los niños la causa más frecuente de cardiopatía adquirida en todos los grupos de edad la constituye:",
+     "r": "Cardiopatía reumática"
+    },
+    {
+     "p": "Entre las causas principales de la muerte y discapacidad en los niños son:",
+     "r": "Accidentes de tráfico y ahogamiento"
+    },
+    {
+     "p": "¿Cuál de los siguientes, es diagnóstico diferencial de apendicitis en pacientes pediátricos?",
+     "r": "Adenitis mesentérica aguda"
+    },
+    {
+     "p": "Lesiones vasculares con mayor frecuencia durante la infancia y en la niñez.",
+     "r": "Hemangioma"
+    },
+    {
+     "p": "Recién nacido a término normal, que a las 5 semanas presenta vómitos no biliosos, que empeoran progresivamente, forzados y en proyectil. A veces se ve el peristaltismo gástrico. Después del vomito el lactante busca los alimentos. La radiografía simple muestra una burbuja de gas en el estómago. ¿Cuál sería su diagnóstico?",
+     "r": "Estenosis hipertróficas del píloro"
+    },
+    {
+     "p": "Se trata de paciente masculino de 7 años de edad el cual es llevado a consulta con su pediatra, la madre refiere tos crónica productiva, esteatorrea y retraso de crecimiento con respecto al que le correspondería para la edad. Se realiza prueba en sudor encontrándose altos niveles de cloruro con los datos obtenidos. ¿Cuál sería el cuadro clínico más probable?",
+     "r": "Fibrosis quística"
+    },
+    {
+     "p": "Masculino de 4 años, con historia de edema de inicio súbito desde hace 4 días, sobre todo en miembros inferiores y cara. Se fatiga inicialmente al subir escaleras y luego al caminar, además de oligo-anuria. Tiene al antecedente de dolor de garganta asociado a fiebre, 3 semanas previo al cuadro actual. Al examen físico: ingurgitación de venas yugulares, tensión arterial 150/100 mm/hg, frecuencia cardiaca en 130 Latidos/min. La auscultación cardiaca demostró Ritmo de galope. Orina: Sangre oculta ++, Albumina +, sedimentos positivos, Eritrocitos 100/campo, cilindros eritrocitarios ++, ASO 800. Creatinina 1.1 mg/dl ¿Cuál sería el manejo clínico inicial más adecuado?",
+     "r": "Administrar furosemida"
+    },
+    {
+     "p": "Nos llegó una niña en malas condiciones generales con fiebre, lesiones en piel, adenopatías, exantema, eritema, inyección conjuntival, y lengua frambuesada. ¿Cuál de estas condiciones considera está cursando esta niña?",
+     "r": "Enfermedad de Kawasaki"
+    },
+    {
+     "p": "¿Los cambios radiográficos pulmonares en niños que han aspirado derivados de hidrocarburos por lo general se presentan?",
+     "r": "Entre 2-8 horas y con un máximo de 48-72 horas"
+    },
+    {
+     "p": "Paciente de 8 años consulta por presentar hematuria, orina de color oscuro, edema facial, oliguria e hipertensión arterial. ¿Cuál es su probable diagnóstico?",
+     "r": "Glomerulonefritis"
+    },
+    {
+     "p": "La consecuencia más devastadora de la hipernatremia no tratada es:",
+     "r": "Hemorragia cerebral"
+    },
+    {
+     "p": "La principal causa de morbimortalidad infantil es:",
+     "r": "Traumatismo"
+    },
+    {
+     "p": "El soporte respiratorio no invasivo con presión positiva es útil para tratar las:",
+     "r": "Insuficiencia respiratoria hipoxémica"
+    },
+    {
+     "p": "La dermatitis del pañal es la infección más frecuente de las causadas por:",
+     "r": "Cándida"
+    },
+    {
+     "p": "¿Cuál es la urgencia abdominal más frecuente en niños menores de 3 años?",
+     "r": "Invaginación intestinal"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-032": "pedia-04",
+  "2016-033": "pedia-04",
+  "2016-037": "pedia-04",
+  "2016-039": "pedia-04",
+  "2016-040": "pedia-04",
+  "2017-027": "pedia-04",
+  "2017-033": "pedia-04",
+  "2017-040": "pedia-04",
+  "2018-024": "pedia-04",
+  "2018-037": "pedia-04",
+  "2021-027": "pedia-04",
+  "2021-126": "pedia-04",
+  "2021-132": "pedia-04",
+  "2021-133": "pedia-04",
+  "2021-134": "pedia-04",
+  "2021-136": "pedia-04",
+  "2021-139": "pedia-02",
+  "2021-233": "pedia-04",
+  "2022-033": "pedia-04",
+  "2022-121": "pedia-01",
+  "2022-122": "pedia-01",
+  "2022-221": "pedia-04",
+  "2022-231": "pedia-04",
+  "2022-236": "pedia-04",
+  "2022-238": "pedia-04",
+  "2023-035": "pedia-01",
+  "2024-030": "pedia-04",
+  "2025-035": "pedia-01",
+  "2026-027": "pedia-04",
+  "2026-034": "pedia-01"
+ }
+}

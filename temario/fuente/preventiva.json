@@ -1,0 +1,493 @@
+{
+ "asig": "preventiva",
+ "temas": [
+  {
+   "id": "preventiva-01",
+   "nombre": "La salud pública",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Concepto general",
+    "Importancia",
+    "Funciones",
+    "Rectoría y atención"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La promoción de la salud da a los pueblos los medios para mejorar su salud y controlarla.",
+     "preguntas": [
+      "2025-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La investigación científica es el conjunto de procesos sistemáticos, críticos y empíricos aplicados a un problema.",
+     "preguntas": [
+      "2023-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "Salud (OMS 1948): completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+      "Salud pública: esfuerzo organizado de la sociedad para proteger y mejorar la salud de la población.",
+      "Funciones esenciales de salud pública (OPS): vigilancia, promoción, regulación, acceso a servicios, recursos humanos."
+     ]
+    },
+    {
+     "titulo": "Niveles de prevención",
+     "puntos": [
+      "Primordial: evitar factores de riesgo.",
+      "Primaria: evitar la enfermedad (vacunas, cloración del agua).",
+      "Secundaria: diagnóstico precoz (cribados).",
+      "Terciaria: limitar secuelas (rehabilitación).",
+      "Cuaternaria: evitar el sobretratamiento."
+     ]
+    },
+    {
+     "titulo": "Promoción de la salud",
+     "puntos": [
+      "Carta de Ottawa (1986): políticas saludables, entornos, acción comunitaria, habilidades personales, reorientar servicios.",
+      "Determinantes sociales de la salud."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Conjunto de procesos sistemáticos, críticos y empíricos que se aplican al estudio de un fenómeno o problema:",
+     "r": "Investigación científica"
+    },
+    {
+     "p": "Consiste en proporcionar a los pueblos los medios necesarios para mejorar su salud y ejercer un mayor control sobre la misma:",
+     "r": "Promoción de la salud"
+    }
+   ]
+  },
+  {
+   "id": "preventiva-02",
+   "nombre": "Atención primaria en salud",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Historia",
+    "Elementos conceptuales de la atención primaria en salud",
+    "Organización de las actividades en atención primaria",
+    "Promoción de la salud",
+    "Prevención de las enfermedades",
+    "El equipo de atención primaria"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La unidad de atención primaria es la unidad básica y la puerta de entrada al sistema nacional de salud.",
+     "preguntas": [
+      "2025-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La unidad de atención primaria es la unidad básica y la puerta de entrada al sistema nacional de salud.",
+     "preguntas": [
+      "2017-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Atención primaria",
+     "puntos": [
+      "Declaración de Alma-Ata (1978): «Salud para todos en el año 2000».",
+      "Atención esencial, accesible, con participación comunitaria, primer nivel de contacto.",
+      "Declaración de Astaná (2018): renueva el compromiso con la atención primaria y la cobertura universal."
+     ]
+    },
+    {
+     "titulo": "Características",
+     "puntos": [
+      "Accesibilidad, longitudinalidad, integralidad, coordinación.",
+      "Enfoque familiar y comunitario.",
+      "En República Dominicana: Unidades de Atención Primaria (UNAP)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Constituye la unidad básica, funcional, operativa y la puerta de entrada al sistema nacional de salud y seguridad social:",
+     "r": "Unidad de atención primaria"
+    },
+    {
+     "p": "Constituye la unidad básica funcional y operativa y puerta de entrada al sistema nacional de salud y de seguridad social:",
+     "r": "Unidad de atención primaria"
+    }
+   ]
+  },
+  {
+   "id": "preventiva-03",
+   "nombre": "Epidemiología",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Definición",
+    "Utilidad",
+    "Categorías epidemiológicas",
+    "Objeto de la epidemiología",
+    "Técnicas y ciencias auxiliares"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La investigación científica es el conjunto de procesos sistemáticos, críticos y empíricos que estudian un fenómeno.",
+     "preguntas": [
+      "2024-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El huésped es la persona o animal vivo que, en condiciones naturales, aloja a un agente infeccioso.",
+     "preguntas": [
+      "2016-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo de incubación va de la infección a la aparición de los síntomas.",
+     "preguntas": [
+      "2016-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La investigación científica es el conjunto de acciones planificadas para resolver un problema científico.",
+     "preguntas": [
+      "2017-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El periodo de incubación va de la infección a los síntomas.",
+     "preguntas": [
+      "2021-207"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cadena epidemiológica",
+     "puntos": [
+      "Agente, reservorio, puerta de salida, transmisión, puerta de entrada y huésped susceptible.",
+      "Periodo de incubación: de la infección a los síntomas.",
+      "Periodo de latencia: de la infección a la capacidad de contagiar."
+     ]
+    },
+    {
+     "titulo": "Medidas",
+     "puntos": [
+      "Incidencia: casos nuevos en un periodo. Prevalencia: casos existentes.",
+      "Riesgo relativo (cohortes), odds ratio (casos y controles).",
+      "Sensibilidad, especificidad, valores predictivos (dependen de la prevalencia)."
+     ]
+    },
+    {
+     "titulo": "Diseños",
+     "puntos": [
+      "Observacionales: descriptivos, transversales, casos y controles, cohortes.",
+      "Experimentales: ensayo clínico aleatorizado (el de mayor evidencia individual).",
+      "Investigación científica: proceso sistemático, crítico y empírico."
+     ]
+    },
+    {
+     "titulo": "Sesgos",
+     "puntos": [
+      "Selección, información, confusión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Persona o animal vivo, incluyendo las aves y los artrópodos, que en circunstancias naturales permite la subsistencia o alojamiento de un agente infeccioso:",
+     "r": "Huésped"
+    },
+    {
+     "p": "Es el tiempo que transcurre desde la infección hasta la presentación de los síntomas:",
+     "r": "Periodo de incubación"
+    },
+    {
+     "p": "El conjunto de acciones planificadas, que se emprenden con la finalidad de resolver total o parcialmente un problema científico determinado es:",
+     "r": "Investigación científica"
+    },
+    {
+     "p": "¿Señale el tiempo que transcurre desde el inicio de la infección hasta la presentación de los síntomas?",
+     "r": "Periodo de incubación"
+    },
+    {
+     "p": "Conjunto de procesos sistemáticos, críticos y empíricos que se aplican al estudio de un fenómeno o problema:",
+     "r": "Investigación científica"
+    }
+   ]
+  },
+  {
+   "id": "preventiva-04",
+   "nombre": "El binomio salud enfermedad como hecho social",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Reproducción social, categorías",
+    "Perfil epidemiológico",
+    "Valores, elementos que potencian la salud",
+    "Mediaciones"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La influenza es una enfermedad estacional prevenible por vacuna.",
+     "preguntas": [
+      "2026-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelos",
+     "puntos": [
+      "Biomédico, biopsicosocial (Engel), determinantes sociales (Lalonde: biología, ambiente, estilos de vida y sistema sanitario).",
+      "La enfermedad como hecho social: depende de condiciones de vida, trabajo, educación."
+     ]
+    },
+    {
+     "titulo": "Historia natural",
+     "puntos": [
+      "Periodo prepatogénico y patogénico (Leavell y Clark).",
+      "Horizonte clínico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Enfermedad infecciosa aguda que tiene estacionalidad y es prevenible por vacuna:",
+     "r": "Influenza"
+    }
+   ]
+  },
+  {
+   "id": "preventiva-05",
+   "nombre": "Indicadores de salud",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Principales indicadores",
+    "Indicadores más utilizados",
+    "Selección de los indicadores"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Indicadores",
+     "puntos": [
+      "Mortalidad infantil: muertes en menores de 1 año por 1000 nacidos vivos; buen indicador del nivel de salud.",
+      "Mortalidad materna: por 100 000 nacidos vivos.",
+      "Esperanza de vida al nacer.",
+      "Años de vida ajustados por discapacidad (AVAD).",
+      "Tasa bruta de natalidad y mortalidad; tasas específicas y estandarizadas."
+     ]
+    },
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "Tasa: casos / población en riesgo × constante.",
+      "Razón y proporción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "preventiva-06",
+   "nombre": "Factores asociados a la enfermedad",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Agente causal",
+    "Variantes del agente causal",
+    "Huésped",
+    "Fundamentos de la tríada ecológica"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causalidad",
+     "puntos": [
+      "Factor de riesgo: aumenta la probabilidad de enfermar.",
+      "Criterios de Bradford Hill: fuerza, consistencia, temporalidad (el imprescindible), gradiente, plausibilidad."
+     ]
+    },
+    {
+     "titulo": "Medidas de impacto",
+     "puntos": [
+      "Riesgo atribuible, fracción atribuible, número necesario a tratar."
+     ]
+    },
+    {
+     "titulo": "Factores",
+     "puntos": [
+      "Biológicos, conductuales (tabaco, alcohol, sedentarismo, dieta), ambientales, sociales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "preventiva-07",
+   "nombre": "Vigilancia epidemiológica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Fundamentos e importancia de un sistema epidemiológico",
+    "Componentes y actividades de un sistema epidemiológico",
+    "Tipos de vigilancia epidemiológica",
+    "Patologías objeto de vigilancia en la R.D.",
+    "Pandemia por coronavirus."
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Un brote es el aumento súbito y localizado de casos relacionados.",
+     "preguntas": [
+      "2022-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vigilancia",
+     "puntos": [
+      "Recogida sistemática, análisis e interpretación de datos para la acción.",
+      "Pasiva (notificación) y activa (búsqueda).",
+      "Centinela.",
+      "Enfermedades de notificación obligatoria."
+     ]
+    },
+    {
+     "titulo": "Brotes",
+     "puntos": [
+      "Pasos: confirmar el brote, definir caso, describir (tiempo, lugar, persona), hipótesis, control, informe.",
+      "Curva epidémica: fuente común o propagada."
+     ]
+    },
+    {
+     "titulo": "Reglamento Sanitario Internacional",
+     "puntos": [
+      "Obliga a notificar eventos que puedan ser emergencias de salud pública de importancia internacional."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Asamblea Mundial de la Salud aprobó en 2024 enmiendas al Reglamento Sanitario Internacional que crean la categoría de «emergencia pandémica».",
+     "fuente": "OPS 2024 · Enmiendas al Reglamento Sanitario Internacional",
+     "url": "https://www.paho.org/es/noticias/1-6-2024-asamblea-mundial-salud-llega-acuerdo-sobre-conjunto-decisivo-enmiendas-amplio",
+     "anio": 2024
+    },
+    {
+     "texto": "El 20 de mayo de 2025 la Asamblea adoptó por consenso el primer Acuerdo de la OMS sobre Pandemias.",
+     "fuente": "OPS 2025 · Adopción del Acuerdo sobre Pandemias",
+     "url": "https://www.paho.org/es/noticias/20-5-2025-asamblea-mundial-salud-adopta-historico-acuerdo-sobre-pandemias-para-que-mundo",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Es el aumento inusual en el número de casos relacionados epidemiológicamente, de aparición súbita y diseminación localizada en un espacio específico",
+     "r": "Brote"
+    }
+   ]
+  },
+  {
+   "id": "preventiva-08",
+   "nombre": "Sistema dominicano de seguridad social",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Descripción",
+    "Regímenes de SDSS",
+    "Cobertura",
+    "Forma de financiamiento",
+    "Modalidades de ofertas y/o prestación de servicios",
+    "Cobertura del Seguro de Riesgo Laborales."
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ley 87-01",
+     "puntos": [
+      "Crea el Sistema Dominicano de Seguridad Social (2001).",
+      "Seguros: Familiar de Salud, Vejez, Discapacidad y Sobrevivencia (pensiones), y Riesgos Laborales.",
+      "Regímenes: contributivo (asalariados y empleadores), subsidiado (personas pobres, desempleados, discapacitados; financiado por el Estado) y contributivo-subsidiado (independientes; pendiente de implantar)."
+     ]
+    },
+    {
+     "titulo": "Instituciones",
+     "puntos": [
+      "CNSS: consejo rector.",
+      "TSS: recaudación. SISALRIL: supervisa salud y riesgos laborales. SIPEN: pensiones.",
+      "ARS: administradoras de riesgos de salud; SeNaSa es la pública.",
+      "AFP: fondos de pensiones. DIDA: defensa del afiliado.",
+      "Plan de Servicios de Salud (PDSS): mismo plan básico para contributivo y subsidiado."
+     ]
+    },
+    {
+     "titulo": "Ley General de Salud 42-01",
+     "puntos": [
+      "Organiza el Sistema Nacional de Salud; rectoría del Ministerio de Salud Pública.",
+      "Servicio Nacional de Salud (SNS) gestiona la red pública."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Según la TSS, en abril de 2025 había 5 697 426 personas cubiertas por el régimen subsidiado.",
+     "fuente": "TSS 2025 · Informe estadístico de cobertura de salud del SDSS",
+     "url": "https://www.tss.gob.do/transparencia/assets/iescs_sdss042025.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "En el 25 aniversario de la Ley 87-01 (2026), el CNSS informó que el 97,2 % de la población está afiliada y pidió reformarla.",
+     "fuente": "elDinero 2026 · CNSS y 25 años de la Ley 87-01",
+     "url": "https://eldinero.com.do/?p=364447",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2016-001": "preventiva-03",
+  "2016-014": "preventiva-03",
+  "2017-001": "preventiva-02",
+  "2017-016": "preventiva-03",
+  "2021-207": "preventiva-03",
+  "2022-018": "preventiva-07",
+  "2023-014": "preventiva-01",
+  "2024-013": "preventiva-03",
+  "2025-003": "preventiva-01",
+  "2025-014": "preventiva-02",
+  "2026-008": "preventiva-04"
+ }
+}

@@ -1,0 +1,586 @@
+{
+ "asig": "genetica",
+ "temas": [
+  {
+   "id": "genetica-01",
+   "nombre": "Generalidades y conceptos básicos sobre genética",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 2 veces.",
+   "guia": [
+    "Definición",
+    "Concepto de gen, cromosoma, locus, genotipo y fenotipo",
+    "Alelos, homocigoto y heterocigoto",
+    "Carácter dominante y carácter recesivo"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los genes son las unidades elementales de la herencia y están formados por ADN.",
+     "preguntas": [
+      "2017-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El código genético traduce la secuencia de nucleótidos del ARNm a proteínas.",
+     "preguntas": [
+      "2023-010"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "Gen: segmento de ADN que codifica un producto.",
+      "Alelo, locus, genotipo, fenotipo, homocigoto, heterocigoto.",
+      "Cariotipo humano: 46 cromosomas (22 pares de autosomas y XX o XY)."
+     ]
+    },
+    {
+     "titulo": "Variación",
+     "puntos": [
+      "Mutaciones puntuales, deleciones, duplicaciones, expansión de trinucleótidos (anticipación).",
+      "Penetrancia y expresividad variable.",
+      "Mosaicismo, imprinting, herencia mitocondrial (materna)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Son considerados la unidad elemental de la herencia y están compuestos por ADN:",
+     "r": "Genes"
+    },
+    {
+     "p": "Conjunto de reglas usadas para traducir la secuencia de nucleótidos del ARNm a una secuencia de Proteínas en el proceso de Traducción.",
+     "r": "Código Genético"
+    }
+   ]
+  },
+  {
+   "id": "genetica-02",
+   "nombre": "Leyes de Mendel",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Primera ley de Mendel",
+    "Segunda ley de Mendel"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leyes de Mendel",
+     "puntos": [
+      "Primera: uniformidad de la primera generación.",
+      "Segunda: segregación (3:1 en F2 para un carácter).",
+      "Tercera: transmisión independiente (9:3:3:1), salvo genes ligados."
+     ]
+    },
+    {
+     "titulo": "Excepciones",
+     "puntos": [
+      "Dominancia incompleta, codominancia (grupos AB0), alelos múltiples, epistasis, ligamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "genetica-03",
+   "nombre": "Ciclo celular",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Fases de división celular",
+    "Mitosis",
+    "Meiosis",
+    "Gametogénesis"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La profase es la primera fase de la mitosis.",
+     "preguntas": [
+      "2025-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "G1, S (síntesis de ADN), G2 y M (mitosis: profase, metafase, anafase, telofase).",
+      "G0: células en reposo.",
+      "Puntos de control: p53 (G1/S), ciclinas y CDK."
+     ]
+    },
+    {
+     "titulo": "Meiosis",
+     "puntos": [
+      "Dos divisiones; reduce a haploide; entrecruzamiento en profase I.",
+      "No disyunción: aneuploidías (más frecuente en meiosis I materna con la edad)."
+     ]
+    },
+    {
+     "titulo": "Cáncer",
+     "puntos": [
+      "Oncogenes (ganancia de función) y genes supresores (Rb, p53; hipótesis de los dos golpes)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "La siguiente corresponde a la primera fase de la mitosis celular:",
+     "r": "Profase"
+    }
+   ]
+  },
+  {
+   "id": "genetica-04",
+   "nombre": "Genética molecular",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "ADN y ARN",
+    "Replicación",
+    "Transcripción",
+    "Traducción",
+    "Mecanismos de control genético",
+    "Mutación"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Los genes estructurales codifican proteínas o ARN.",
+     "preguntas": [
+      "2017-013"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dogma central",
+     "puntos": [
+      "Replicación (ADN polimerasa, semiconservativa), transcripción (ARN polimerasa) y traducción (ribosomas).",
+      "Código genético: tripletes; degenerado.",
+      "Splicing: elimina intrones."
+     ]
+    },
+    {
+     "titulo": "Técnicas",
+     "puntos": [
+      "PCR, secuenciación, hibridación (FISH), microarrays, exoma.",
+      "Southern (ADN), Northern (ARN), Western (proteínas)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Son los encargados de producir la codificación de las proteinas o del ácido ribonucleico:",
+     "r": "Genes estructurales"
+    }
+   ]
+  },
+  {
+   "id": "genetica-05",
+   "nombre": "Herencia mendeliana",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 6 veces.",
+   "guia": [
+    "Herencia autosómica dominante",
+    "Herencia autosómica recesiva",
+    "Herencia autosómica con limitación sexual",
+    "Herencia ligada al cromosoma X, dominante y recesiva",
+    "Árbol genealógico, simbología, construcción e interpretación"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la drepanocitosis (herencia autosómica recesiva), si los dos padres son portadores, cada hijo tiene un 25 % de probabilidad de estar enfermo.",
+     "preguntas": [
+      "2024-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia falciforme aumenta la rigidez del eritrocito, la viscosidad y la deshidratación celular.",
+     "preguntas": [
+      "2021-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la drepanocitosis la valina sustituye al ácido glutámico de la globina beta.",
+     "preguntas": [
+      "2022-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La herencia autosómica dominante se expresa con un solo progenitor afectado.",
+     "preguntas": [
+      "2023-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acondroplasia es la displasia ósea hereditaria más frecuente.",
+     "preguntas": [
+      "2023-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La herencia autosómica dominante se expresa con un solo progenitor afectado.",
+     "preguntas": [
+      "2026-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autosómica dominante",
+     "puntos": [
+      "Un solo alelo basta; afectados en todas las generaciones; 50 % de riesgo para los hijos.",
+      "Ejemplos: acondroplasia (la displasia ósea más frecuente; FGFR3), Marfan, neurofibromatosis, Huntington, poliquistosis renal del adulto, hipercolesterolemia familiar."
+     ]
+    },
+    {
+     "titulo": "Autosómica recesiva",
+     "puntos": [
+      "Padres portadores: 25 % afectados, 50 % portadores.",
+      "Ejemplos: fibrosis quística, drepanocitosis (valina por glutámico en globina beta), fenilcetonuria, talasemias, la mayoría de errores metabólicos.",
+      "Consanguinidad aumenta el riesgo."
+     ]
+    },
+    {
+     "titulo": "Ligada al X",
+     "puntos": [
+      "Recesiva: afecta a varones; madres portadoras; no hay transmisión de padre a hijo. Hemofilia, Duchenne, daltonismo, déficit de G6PD.",
+      "Dominante: raquitismo hipofosfatémico, Rett."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Trastorno hereditario causado por una mutación del gen de la globina β que sustituye por valina el sexto aminoácido, el ácido glutámico. La HbS (α2β26 Glu→Val) se polimeriza de forma reversible cuando se desoxigena para formar una red gelatinosa de polímeros fibrosos que incrementa la rigidez de la membrana del eritrocito, aumenta la viscosidad y produce deshidratación por escape de potasio y entrada de calcio.",
+     "r": "Anemia falciforme o drepanocítica"
+    },
+    {
+     "p": "¿Por cuál aminoácido se sustituye el ácido glutámico en la globina en pacientes con síndrome drepanocítico?",
+     "r": "Valina"
+    },
+    {
+     "p": "¿Cuál es el tipo de herencia que solo se expresa fenotípicamente cuando solo uno de los padres está afectado?",
+     "r": "Herencia autosómica dominante"
+    },
+    {
+     "p": "Displasia ósea hereditaria más frecuente:",
+     "r": "Acondroplasia"
+    },
+    {
+     "p": "En la falcemia: Siendo los dos padres portadores, que % probabilidad existe para que su hijo salga enfermo:",
+     "r": "25%"
+    },
+    {
+     "p": "Tipo de herencia que solo se expresa fenotípicamente cuando solo uno de los padres es anormal:",
+     "r": "Herencia autosómica dominante"
+    }
+   ]
+  },
+  {
+   "id": "genetica-06",
+   "nombre": "Herencia multifactorial",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Malformaciones congénitas",
+    "Enfermedades sistémicas",
+    "Dermatoglifos"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Herencia multifactorial",
+     "puntos": [
+      "Genes múltiples con factores ambientales.",
+      "Ejemplos: labio y paladar hendido, defectos del tubo neural, estenosis pilórica, luxación de cadera, cardiopatías congénitas, diabetes, hipertensión.",
+      "El riesgo aumenta con el número de familiares afectados y con la gravedad.",
+      "Umbral distinto por sexo (estenosis pilórica más en varones)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "genetica-07",
+   "nombre": "Citogenética",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Aspectos generales",
+    "Clasificación de los cromosomas",
+    "Cariotipo",
+    "Cromosomopatías numéricas",
+    "Síndrome de Down",
+    "Síndrome de Edwards",
+    "Síndrome de Patau",
+    "Trisomía 8",
+    "Trisomía 22",
+    "Cromosomopatías estructurales",
+    "Síndrome de Du cri du chat",
+    "Síndrome de Wolf",
+    "Cromosomopatías sexuales",
+    "Síndrome de Turner",
+    "Síndrome de Klinefelter",
+    "Trisomía X",
+    "Síndrome de XYY",
+    "Cromatina X, generalidades, hipótesis de Mary Lyon"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Según el examen, el síndrome de Turner (45,X) es la alteración cromosómica más frecuente en los abortos.",
+     "preguntas": [
+      "2024-020"
+     ],
+     "nota": "Muchas fuentes citan como más frecuente la trisomía 16 entre las trisomías y el 45,X como la monosomía más frecuente. El examen dio por buena «Síndrome de Turner»."
+    },
+    {
+     "texto": "El síndrome de Down es la principal causa genética de discapacidad intelectual moderada.",
+     "preguntas": [
+      "2021-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Down es la principal causa genética de discapacidad intelectual moderada.",
+     "preguntas": [
+      "2022-103"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aneuploidías",
+     "puntos": [
+      "Síndrome de Down (trisomía 21): la causa genética más frecuente de discapacidad intelectual; por no disyunción (95 %), translocación robertsoniana o mosaico; cardiopatía (canal AV), atresia duodenal, leucemia, Alzheimer precoz.",
+      "Edwards (18): puños cerrados, pies en mecedora.",
+      "Patau (13): labio leporino, polidactilia, holoprosencefalia."
+     ]
+    },
+    {
+     "titulo": "Cromosomas sexuales",
+     "puntos": [
+      "Turner (45,X): talla baja, cuello alado, coartación de aorta, disgenesia gonadal; muy frecuente en abortos.",
+      "Klinefelter (47,XXY): testículos pequeños, ginecomastia, infertilidad."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Microdeleciones: DiGeorge (22q11), Williams (7q11), Prader-Willi y Angelman (15q, imprinting).",
+      "X frágil: la causa hereditaria más frecuente de discapacidad intelectual (expansión CGG)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Principal causa genética de discapacidad intelectual moderada:",
+     "r": "Síndrome de Down"
+    },
+    {
+     "p": "Esta condición se considera ser la principal la causa genética de discapacidad intelectual moderada:",
+     "r": "Síndrome de Down"
+    },
+    {
+     "p": "¿Cuál de estas alteraciones cromosómicas se presenta más frecuente en abortos?",
+     "r": "Síndrome de Turner"
+    }
+   ]
+  },
+  {
+   "id": "genetica-08",
+   "nombre": "Estados intersexuales",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Clasificación de Krebs",
+    "Clasificación de los intersexos",
+    "Síndrome de feminización testicular",
+    "Síndrome adrenogenital congénito",
+    "Hipospadias perineo-escrotal pseudovaginal"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencias del desarrollo sexual",
+     "puntos": [
+      "Cariotipo 46,XX con virilización: hiperplasia suprarrenal congénita (21-hidroxilasa), la causa más frecuente.",
+      "46,XY infravirilizado: insensibilidad a andrógenos (fenotipo femenino, testículos), déficit de 5-alfa-reductasa.",
+      "Ovotesticular: tejido ovárico y testicular.",
+      "Disgenesia gonadal: Turner, Swyer (46,XY con gónadas en cintilla)."
+     ]
+    },
+    {
+     "titulo": "Manejo",
+     "puntos": [
+      "Equipo multidisciplinar; cariotipo, hormonas, imagen.",
+      "Descartar crisis suprarrenal con pérdida salina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "genetica-09",
+   "nombre": "Genética de los grupos sanguíneos",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Sistema ABO",
+    "Sistema Rh",
+    "Subgrupos sanguíneos"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "La madre Rh negativa recibe la anti-D antes de las 72 horas tras el parto.",
+     "preguntas": [
+      "2022-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sistema AB0",
+     "puntos": [
+      "Alelos A y B codominantes sobre O.",
+      "Anticuerpos naturales IgM contra los antígenos ausentes.",
+      "O: donante universal de hematíes; AB: receptor universal."
+     ]
+    },
+    {
+     "titulo": "Sistema Rh",
+     "puntos": [
+      "Antígeno D. Rh negativo: dd.",
+      "Isoinmunización: madre Rh negativa con feto Rh positivo; prevención con anti-D.",
+      "Enfermedad hemolítica del recién nacido: Coombs directo positivo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Una embarazada Rho Negativa dio a luz a su niño, por lo que debe ser vacunada con la vacuna RhoGam. ¿Qué tiempo después del parto debe ser vacunada?",
+     "r": "Antes de las 72 horas"
+    }
+   ]
+  },
+  {
+   "id": "genetica-10",
+   "nombre": "Asesoramiento genético",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición y principios"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Asesoramiento genético",
+     "puntos": [
+      "Informar sobre riesgo, herencia y opciones; no directivo.",
+      "Árbol genealógico de al menos tres generaciones.",
+      "Riesgos de recurrencia según el tipo de herencia.",
+      "Consideraciones éticas: confidencialidad, autonomía, derecho a no saber."
+     ]
+    },
+    {
+     "titulo": "Indicaciones",
+     "puntos": [
+      "Edad materna avanzada, hijo previo afectado, consanguinidad, abortos recurrentes, cribado prenatal positivo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "genetica-11",
+   "nombre": "Diagnósticos prenatales",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Amniocentesis",
+    "Ecografía",
+    "AFP sérica materna",
+    "DNA fetal libre"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cribado prenatal",
+     "puntos": [
+      "Primer trimestre: translucencia nucal, PAPP-A, beta-hCG libre.",
+      "Segundo: triple o cuádruple (AFP, hCG, estriol, inhibina).",
+      "ADN fetal libre en sangre materna desde las 10 semanas: el cribado más sensible para trisomías 21, 18 y 13."
+     ]
+    },
+    {
+     "titulo": "Pruebas diagnósticas",
+     "puntos": [
+      "Biopsia corial (10-13 semanas) y amniocentesis (desde la semana 15).",
+      "Cariotipo, FISH, microarrays.",
+      "Ecografía morfológica a las 18-22 semanas.",
+      "AFP alta: defectos del tubo neural y de pared abdominal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACOG (Practice Bulletin 226, 2020) indica ofrecer el cribado y las pruebas diagnósticas a todas las embarazadas, sea cual sea su edad.",
+     "fuente": "ACOG 2020 · Practice Bulletin 226",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32804883/",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": []
+  }
+ ],
+ "asignacion": {
+  "2017-003": "genetica-01",
+  "2017-013": "genetica-04",
+  "2021-006": "genetica-07",
+  "2021-014": "genetica-05",
+  "2022-103": "genetica-07",
+  "2022-210": "genetica-09",
+  "2022-218": "genetica-05",
+  "2023-009": "genetica-05",
+  "2023-010": "genetica-01",
+  "2023-015": "genetica-05",
+  "2024-018": "genetica-05",
+  "2024-020": "genetica-07",
+  "2025-011": "genetica-03",
+  "2026-014": "genetica-05"
+ }
+}

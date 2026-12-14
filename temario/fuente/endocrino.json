@@ -1,0 +1,634 @@
+{
+ "asig": "endocrino",
+ "temas": [
+  {
+   "id": "endocrino-01",
+   "nombre": "Desnutrición proteico-calórica",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El déficit de tiamina es frecuente en el alcoholismo.",
+     "preguntas": [
+      "2016-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Formas clínicas",
+     "puntos": [
+      "Marasmo: déficit global de energía; emaciación, sin edemas, albúmina casi normal.",
+      "Kwashiorkor: déficit sobre todo proteico; edemas, hígado graso, dermatosis, pelo despigmentado, albúmina baja.",
+      "Medidas: peso para la talla, perímetro braquial (menos de 115 mm es grave en niños de 6-59 meses), edemas bilaterales."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Fase de estabilización: tratar hipoglucemia, hipotermia, deshidratación (con cuidado), infecciones y déficits de micronutrientes.",
+      "Fórmulas F-75 y luego F-100 o alimento terapéutico listo para usar.",
+      "Síndrome de realimentación: hipofosfatemia, hipopotasemia, hipomagnesemia; empezar despacio."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS publicó en 2023 una nueva guía de desnutrición aguda en menores de 5 años que reemplaza la de 2013 y cubre también la emaciación moderada.",
+     "fuente": "OMS 2023 · Guía de emaciación y edema nutricional",
+     "url": "https://www.who.int/publications/i/item/9789240082830",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "El deficit de tiamina, es frecuente en:",
+     "r": "Alcoholismo"
+    }
+   ]
+  },
+  {
+   "id": "endocrino-02",
+   "nombre": "Trastornos de la alimentación",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Anorexia nerviosa",
+    "Bulimia nerviosa",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anorexia nerviosa",
+     "puntos": [
+      "Restricción con peso significativamente bajo, miedo intenso a engordar, distorsión de la imagen corporal.",
+      "Bradicardia, hipotensión, lanugo, amenorrea, osteoporosis.",
+      "La mortalidad más alta de los trastornos psiquiátricos."
+     ]
+    },
+    {
+     "titulo": "Bulimia y atracones",
+     "puntos": [
+      "Bulimia: atracones con conductas compensatorias (vómito, laxantes); peso normal; hipopotasemia, alcalosis, signo de Russell, hipertrofia parotídea.",
+      "Trastorno por atracón: atracones sin compensación; asociado a obesidad."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Psicoterapia (terapia cognitivo-conductual, terapia familiar en adolescentes).",
+      "Recuperación nutricional gradual vigilando la realimentación.",
+      "Fluoxetina en la bulimia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "endocrino-03",
+   "nombre": "Obesidad",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Fisiopatología",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "IMC 30 o más; sobrepeso 25-29,9. Perímetro de cintura para la obesidad central.",
+      "Asociada a diabetes tipo 2, hipertensión, dislipemia, apnea del sueño, hígado graso, artrosis y cánceres."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Dieta hipocalórica, actividad física y terapia conductual.",
+      "Fármacos: agonistas de GLP-1 (semaglutida), tirzepatida, orlistat.",
+      "Cirugía bariátrica: IMC de 40 o más, o 35 con comorbilidades."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una comisión de The Lancet Diabetes & Endocrinology (2025) distingue obesidad clínica (con disfunción de órganos) de obesidad preclínica, y pide confirmar el exceso de grasa con algo más que el IMC.",
+     "fuente": "Lancet Diabetes Endocrinol 2025 · Comisión de obesidad clínica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39824205/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": []
+  },
+  {
+   "id": "endocrino-04",
+   "nombre": "Enfermedades endocrinas",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 5 veces.",
+   "guia": [
+    "Diabetes insípida",
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "El feocromocitoma produce hipertensión secundaria con crisis; su extirpación las evita.",
+     "preguntas": [
+      "2017-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma papilar es el cáncer de tiroides más frecuente (70-90 %).",
+     "preguntas": [
+      "2021-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Feocromocitoma y paraganglioma son tumores productores de catecolaminas y pueden formar parte del MEN2.",
+     "preguntas": [
+      "2021-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipertensión con renina suprimida = sospecha de hiperaldosteronismo primario.",
+     "preguntas": [
+      "2026-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mialgia, debilidad, dolor óseo y raquitismo = déficit de vitamina D.",
+     "preguntas": [
+      "2026-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Principios",
+     "puntos": [
+      "Retroalimentación negativa: el eje hipotálamo-hipófisis-glándula.",
+      "Hipofunción por destrucción o déficit; hiperfunción por tumor o autoinmunidad.",
+      "Medir la hormona con su reguladora (TSH con T4, ACTH con cortisol)."
+     ]
+    },
+    {
+     "titulo": "Suprarrenal",
+     "puntos": [
+      "Addison: insuficiencia primaria, autoinmune; hiperpigmentación, hipotensión, hiponatremia, hiperpotasemia. Hidrocortisona y fludrocortisona.",
+      "Crisis suprarrenal: hidrocortisona intravenosa y suero.",
+      "Hiperaldosteronismo primario: hipertensión con hipopotasemia.",
+      "Feocromocitoma: crisis de cefalea, sudor y palpitaciones; metanefrinas; alfabloqueo antes que betabloqueo."
+     ]
+    },
+    {
+     "titulo": "Hipófisis y calcio",
+     "puntos": [
+      "Prolactinoma: el adenoma hipofisario funcionante más frecuente; cabergolina.",
+      "Acromegalia: IGF-1 alto, no se suprime la GH con glucosa.",
+      "Diabetes insípida: poliuria con orina diluida.",
+      "Hiperparatiroidismo primario: hipercalcemia, adenoma; litiasis, osteoporosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Uno de estos tumores produce hipertensión secundaria y su extirpación impide las crisis hipertensivas que pueden ser mortales:",
+     "r": "Feocromocitoma"
+    },
+    {
+     "p": "Es el tipo de cáncer de tiroides más frecuente y constituye 70 a 90% de los tumores malignos bien diferenciados de la tiroides?",
+     "r": "Carcinoma papilar"
+    },
+    {
+     "p": "¿Son tumores productores de catecolaminas provenientes del sistema nervioso simpático, parasimpático o heredarse como parte de la neoplasia endocrina múltiple tipo MEN2?",
+     "r": "Feocromocitoma y paraglaglioma"
+    },
+    {
+     "p": "Mujer de 32 años con PA 170/98 en tres antihipertensivos, incluyendo un diurético. El potasio es 2.9 mEq/L y disminución de la actividad de renina plasmática (PRA). ¿Cuál es la causa más probable de hipertensión arterial secundaria que debe sospecharse en este caso?",
+     "r": "Hiperaldosteronismo primario"
+    },
+    {
+     "p": "La hipovitaminosis manifestada por mialgia, debilidad, dolor óseo y raquitismo, es secundaria a déficit de:",
+     "r": "Vitamina D"
+    }
+   ]
+  },
+  {
+   "id": "endocrino-05",
+   "nombre": "Hipotiroidismo",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 3 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología",
+    "Manifestaciones clínicas",
+    "Diagnóstico y tratamiento",
+    ""
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "Infiltrado linfocitario con metaplasia oxífila en la punción tiroidea = tiroiditis de Hashimoto.",
+     "preguntas": [
+      "2021-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotiroidismo primario cursa con TSH alta y T4 libre baja.",
+     "preguntas": [
+      "2022-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona tiroidea regula la diferenciación en el desarrollo y el equilibrio térmico.",
+     "preguntas": [
+      "2026-080"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Tiroiditis de Hashimoto: la causa más frecuente en zonas con yodo suficiente; anticuerpos anti-TPO.",
+      "Déficit de yodo en el mundo; posablación o cirugía; fármacos (amiodarona, litio).",
+      "Central: TSH baja o normal con T4 baja."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Cansancio, frío, aumento de peso, estreñimiento, piel seca, bradicardia, reflejos lentos.",
+      "TSH alta con T4 libre baja. Subclínico: TSH alta con T4 normal.",
+      "Hipotiroidismo congénito: cribado neonatal; si no se trata, retraso mental.",
+      "Coma mixedematoso: hipotermia, alteración de conciencia; levotiroxina intravenosa más hidrocortisona."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Levotiroxina en ayunas; ajustar con TSH a las 6-8 semanas.",
+      "En ancianos y cardiópatas, empezar con dosis bajas.",
+      "En el embarazo, subir la dosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Una joven de 28, asiste a la consulta de del primer nivel de atención con dolor en cara anterior de cuello y masa visible en dicha área, un reporte de sonografía tiroidea revela infiltración linfocítica marcada de la glándula tiroides con formación de centros germinales, atrofia de folículos tiroideos acompañada de metaplasia oxífila, ausencia de coloide y fibrosis leve o moderada. De las siguientes condiciones, ¿Cuál considera usted está cursando esta joven?",
+     "r": "Tiroiditis de Hashimoto"
+    },
+    {
+     "p": "Cuáles son los hallazgos de laboratorio en pacientes con hipotiroidismo primario:",
+     "r": "Aumento de TSH y disminución de T4 libre"
+    },
+    {
+     "p": "¿Cuál de estas hormonas desempeña una función fundamental en la diferenciación celular durante el desarrollo y ayuda a conservar el equilibrio térmico y metabólico del adulto?",
+     "r": "Hormona tiroidea"
+    }
+   ]
+  },
+  {
+   "id": "endocrino-06",
+   "nombre": "Tirotoxicosis",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 1 vez.",
+   "guia": [
+    "Generalidades",
+    "Patogenia",
+    "Manifestaciones clínicas",
+    "Estudios de laboratorio",
+    "Diagnóstico diferencial"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "TSH suprimida, T4 alta y captación baja = tiroiditis subaguda.",
+     "preguntas": [
+      "2026-062"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "Enfermedad de Graves: la causa más frecuente; anticuerpos contra el receptor de TSH, oftalmopatía, mixedema pretibial.",
+      "Bocio multinodular tóxico y adenoma tóxico.",
+      "Tiroiditis (subaguda dolorosa, silente, posparto): captación baja."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "TSH baja con T4 libre (o T3) alta.",
+      "Gammagrafía: captación difusa (Graves), nodular (bocio, adenoma) o ausente (tiroiditis)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Betabloqueante para los síntomas.",
+      "Antitiroideos: metimazol de elección; propiltiouracilo en el primer trimestre y en la tormenta.",
+      "Yodo radiactivo o cirugía. El radioyodo está contraindicado en embarazo.",
+      "Tormenta tiroidea: propiltiouracilo, yodo (después), betabloqueante, corticoides.",
+      "Agranulocitosis por antitiroideos: suspender si hay fiebre con odinofagia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una revisión de 2025 en American Family Physician recuerda que el metimazol puede mantenerse con seguridad hasta 10 años en la enfermedad de Graves.",
+     "fuente": "American Family Physician 2025 · Hipertiroidismo",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40834371/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Paciente con hipertiroidismo severo presenta TSH suprimida, T4 libre muy elevada y captación de yodo radiactivo baja. ¿Cuál es la causa más probable de estos hallazgos?",
+     "r": "Tiroiditis subaguda"
+    }
+   ]
+  },
+  {
+   "id": "endocrino-07",
+   "nombre": "Exceso de glucocorticoides: Síndrome de Cushing",
+   "resumen": "Tema de la Guía Temática oficial 2026. No salió en los ENURM publicados (2016-2026).",
+   "guia": [
+    "Generalidades",
+    "Manifestaciones clínicas",
+    "Diagnóstico Diferencial",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "La más frecuente: corticoides exógenos.",
+      "Endógeno: enfermedad de Cushing (adenoma hipofisario productor de ACTH, la causa endógena más frecuente), ACTH ectópica (carcinoma microcítico), tumor suprarrenal."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Obesidad central, cara de luna llena, giba, estrías rojo-vinosas, fragilidad capilar, miopatía proximal.",
+      "Hipertensión, hiperglucemia, osteoporosis, hipopotasemia (más en el ectópico)."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "Cribado: cortisol libre en orina de 24 horas, cortisol salival nocturno o supresión con 1 mg de dexametasona.",
+      "ACTH baja: origen suprarrenal. ACTH alta: hipofisario o ectópico; supresión con dosis alta y cateterismo de senos petrosos.",
+      "Tratamiento: cirugía de la causa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": []
+  },
+  {
+   "id": "endocrino-08",
+   "nombre": "Diabetes Mellitus",
+   "resumen": "Tema de la Guía Temática oficial 2026. En los ENURM publicados salió 11 veces.",
+   "guia": [
+    "Definición",
+    "Biopatología de la diabetes",
+    "Manifestaciones clínicas diabetes tipo 1 y 2",
+    "Tratamiento"
+   ],
+   "lectura": [],
+   "hechos": [
+    {
+     "texto": "En la cetoacidosis diabética aparece la respiración de Kussmaul.",
+     "preguntas": [
+      "2016-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cetoacidosis es la complicación aguda más frecuente de la diabetes tipo 1.",
+     "preguntas": [
+      "2016-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poliuria, polidipsia, polifagia y pérdida de peso en un joven = diabetes tipo 1.",
+     "preguntas": [
+      "2017-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glucemia de 215 mg/dl a los 120 minutos de una sobrecarga de 75 g = diabetes mellitus.",
+     "preguntas": [
+      "2018-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Confusión, sudoración, palidez y taquicardia en un diabético = hipoglucemia.",
+     "preguntas": [
+      "2018-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes mellitus agrupa trastornos metabólicos con hiperglucemia.",
+     "preguntas": [
+      "2021-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de insulina con exceso de hormonas contrarreguladoras produce cetoacidosis diabética.",
+     "preguntas": [
+      "2021-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una glucemia al azar mayor de 200 mg/dl con síntomas diagnostica diabetes.",
+     "preguntas": [
+      "2021-261"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un pH arterial menor de 7,3 es criterio de cetoacidosis diabética.",
+     "preguntas": [
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes tipo 2 es un grupo heterogéneo con resistencia a la insulina y secreción alterada.",
+     "preguntas": [
+      "2022-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cetoacidosis diabética eleva el anión gap.",
+     "preguntas": [
+      "2022-178"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Glucemia en ayunas de 126 mg/dl o más, HbA1c de 6,5 % o más, 200 o más a las 2 horas de una sobrecarga de 75 g, o 200 o más al azar con síntomas.",
+      "Tipo 1: destrucción autoinmune; jóvenes con poliuria, polidipsia, polifagia y pérdida de peso.",
+      "Tipo 2: resistencia a la insulina con fallo progresivo de la secreción."
+     ]
+    },
+    {
+     "titulo": "Complicaciones agudas",
+     "puntos": [
+      "Cetoacidosis: glucosa mayor de 250, pH menor de 7,3, bicarbonato bajo, anión gap alto, cetonas. Respiración de Kussmaul.",
+      "Tratamiento: suero salino, insulina intravenosa y potasio (vigilarlo; reponer antes si está bajo).",
+      "Estado hiperosmolar: tipo 2, glucosa muy alta, sin cetosis.",
+      "Hipoglucemia: sudor, temblor, palidez, taquicardia, confusión. Glucosa oral o intravenosa, o glucagón."
+     ]
+    },
+    {
+     "titulo": "Tratamiento crónico",
+     "puntos": [
+      "Tipo 1: insulina basal-bolo o bomba.",
+      "Tipo 2: estilo de vida y metformina; SGLT2i o agonistas de GLP-1 si hay enfermedad cardiovascular, renal o insuficiencia cardiaca.",
+      "Objetivo general de HbA1c menor de 7 %.",
+      "Complicaciones crónicas: retinopatía, nefropatía (albuminuria), neuropatía, pie diabético, enfermedad cardiovascular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los Standards of Care 2026 de la ADA amplían la monitorización continua de glucosa a los mayores con diabetes tipo 2 en tratamiento con insulina.",
+     "fuente": "ADA 2026 · Standards of Care (resumen de cambios en CGM)",
+     "url": "https://www.aafp.org/sponsored-resources/dexcom-cgm-ada-2026-standards-of-care",
+     "anio": 2026
+    },
+    {
+     "texto": "También retiran los requisitos previos para usar sistemas automáticos de insulina y orientan sobre los fármacos para la obesidad en personas con diabetes.",
+     "fuente": "ACP Diabetes Monthly · ADA 2026",
+     "url": "https://diabetesguide.acponline.org/archives/2025/12/12/1.htm",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Tipo de respiración compensadora en una paciente diabética en coma, con niveles de glicemia de 350 mg% y presencia de cuerpos cetónicos en orina.",
+     "r": "Kussmaul"
+    },
+    {
+     "p": "¿La complicación aguda más frecuente de los pacientes diabéticos tipo 1 es?",
+     "r": "Cetoacidosis Diabética"
+    },
+    {
+     "p": "Paciente femenina de 18 años que acude a la consulta quejándose de poliuria; durante el interrogatorio se evidencia que cursa también con polifagia, polidipsia y que ha perdido 20 libras en tres meses sin hacer dieta, ¿ cuál es el diagnóstico más probable?",
+     "r": "Diabetes mellitus tipo I"
+    },
+    {
+     "p": "Señale el diagnóstico del siguiente cuadro clínico: Un paciente de sesenta años con hipercolesterolemia, glucemia en ayunas de 120 mg/dl y una de 215 mg/dl a los 120 min de la administración oral de una solución de glucosada conteniendo 75 g de glucosa en agua; presenta:",
+     "r": "Diabetes Mellitus"
+    },
+    {
+     "p": "Un paciente se encuentra en el hospital para realizarse unas analíticas de sangre y de repente presenta confusión, diaforesis, palidez y alteración de la conciencia; al tomar su pulso se nota que esta taquicárdico. Su primera impresión diagnóstica es:",
+     "r": "Cuadro de hipoglucemia"
+    },
+    {
+     "p": "¿Se trata de un grupo de trastornos metabólicos frecuentes que comparten el fenotipo de la hiperglucemia?",
+     "r": "Diabetes mellitus"
+    },
+    {
+     "p": "Trastorno el cual es de un resultado de déficit relativo o absoluto de insulina combinado con exceso de hormonas antagonistas (glucagón, catecolaminas, cortisol y hormona del crecimiento)",
+     "r": "Cetoacidosis diabética"
+    },
+    {
+     "p": "En lo referente al diagnóstico de la Diabetes Mellitus:",
+     "r": "Glicemia al azar mayor de 200mg/dl en un paciente con síntomas"
+    },
+    {
+     "p": "Cual de los siguientes es parte de los criterios diagnósticos de cetoacidosis diabetica:",
+     "r": "Ph arterial <7.3"
+    },
+    {
+     "p": "Como se define la Diabetes mellitus tipo 2:",
+     "r": "Es un grupo heterogéneo de trastornos que se caracterizan por grados variables de resistencia a la insulina."
+    },
+    {
+     "p": "¿En cuál de las siguientes complicaciones de diabetes mellitus II, está más amentado El Anión Gap (Brecha aniónica o Anión Gap)?",
+     "r": "Cetoacidosis diabética"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-065": "endocrino-08",
+  "2016-068": "endocrino-01",
+  "2016-074": "endocrino-08",
+  "2017-065": "endocrino-08",
+  "2017-066": "endocrino-04",
+  "2018-066": "endocrino-08",
+  "2018-070": "endocrino-08",
+  "2021-070": "endocrino-05",
+  "2021-071": "endocrino-04",
+  "2021-072": "endocrino-04",
+  "2021-073": "endocrino-08",
+  "2021-074": "endocrino-08",
+  "2021-261": "endocrino-08",
+  "2022-162": "endocrino-05",
+  "2022-171": "endocrino-08",
+  "2022-175": "endocrino-08",
+  "2022-178": "endocrino-08",
+  "2026-062": "endocrino-06",
+  "2026-063": "endocrino-04",
+  "2026-079": "endocrino-04",
+  "2026-080": "endocrino-05"
+ }
+}
